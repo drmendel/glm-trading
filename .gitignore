@@ -1,0 +1,18 @@
+# secrets
+.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# licensed / third-party market data (Yahoo terms: personal use) - regenerate locally
+data/cache/
+
+# course materials (instructor's copyright, not part of the submission)
+/GLM_Stock_Trading_Final_Project_Three_Pathways_Final.pdf
+/Generative_Language_Models_in_Stock_Trading_Day1_2026 1.pdf
+/Generative_Language_Models_in_Stock_Trading_Day2_2026.pdf
+/transcript_1.txt
