@@ -1,0 +1,146 @@
+{
+  "company": "OCCIDENTAL PETROLEUM CORP /DE/",
+  "cik": 797468,
+  "tickers": [
+    "OXY",
+    "OXY-WT"
+  ],
+  "filings": [
+    {
+      "accession": "0001628280-26-000153",
+      "form": "8-K",
+      "items": "2.01,7.01,9.01",
+      "accepted_utc": "2026-01-02T21:17:16.000Z",
+      "primary_document": "oxy-20260102.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026000153/oxy-20260102.htm"
+    },
+    {
+      "accession": "0001628280-26-002483",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-01-20T12:00:20.000Z",
+      "primary_document": "oxy-20260120.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026002483/oxy-20260120.htm"
+    },
+    {
+      "accession": "0001628280-26-009054",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-02-18T21:15:11.000Z",
+      "primary_document": "oxy-20260218.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026009054/oxy-20260218.htm"
+    },
+    {
+      "accession": "0001628280-26-009059",
+      "form": "10-K",
+      "items": "",
+      "accepted_utc": "2026-02-18T21:17:36.000Z",
+      "primary_document": "oxy-20251231.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026009059/oxy-20251231.htm"
+    },
+    {
+      "accession": "0000950157-26-000166",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2026-02-19T12:11:12.000Z",
+      "primary_document": "form8-k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000095015726000166/form8-k.htm"
+    },
+    {
+      "accession": "0000950157-26-000265",
+      "form": "8-K",
+      "items": "1.01,3.03,8.01,9.01",
+      "accepted_utc": "2026-03-09T20:19:05.000Z",
+      "primary_document": "form8-k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000095015726000265/form8-k.htm"
+    },
+    {
+      "accession": "0001628280-26-024581",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-04-10T11:15:27.000Z",
+      "primary_document": "oxy-20260410.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026024581/oxy-20260410.htm"
+    },
+    {
+      "accession": "0000950157-26-000569",
+      "form": "8-K",
+      "items": "5.02,5.07,7.01,9.01",
+      "accepted_utc": "2026-05-04T21:20:53.000Z",
+      "primary_document": "form8-k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000095015726000569/form8-k.htm"
+    },
+    {
+      "accession": "0001628280-26-030567",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-05-05T20:16:53.000Z",
+      "primary_document": "oxy-20260505.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026030567/oxy-20260505.htm"
+    },
+    {
+      "accession": "0001628280-26-030584",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2026-05-05T20:18:31.000Z",
+      "primary_document": "oxy-20260331.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026030584/oxy-20260331.htm"
+    },
+    {
+      "accession": "0001628280-26-047886",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-07-10T20:15:43.000Z",
+      "primary_document": "oxy-20260710.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026047886/oxy-20260710.htm"
+    },
+    {
+      "accession": "0001628280-26-053377",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-08-05T20:16:18.000Z",
+      "primary_document": "oxy-20260805.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026053377/oxy-20260805.htm"
+    },
+    {
+      "accession": "0001628280-26-053388",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2026-08-05T20:18:40.000Z",
+      "primary_document": "oxy-20260630.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026053388/oxy-20260630.htm"
+    },
+    {
+      "accession": "0001628280-26-065586",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-10-13T11:01:22.000Z",
+      "primary_document": "oxy-20261013.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026065586/oxy-20261013.htm"
+    },
+    {
+      "accession": "0001628280-26-072193",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-11-09T21:13:54.000Z",
+      "primary_document": "oxy-20261109.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026072193/oxy-20261109.htm"
+    },
+    {
+      "accession": "0001628280-26-072198",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2026-11-09T21:15:34.000Z",
+      "primary_document": "oxy-20260930.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026072198/oxy-20260930.htm"
+    },
+    {
+      "accession": "0000950157-26-001273",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2026-11-18T13:08:25.000Z",
+      "primary_document": "form8-k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000095015726001273/form8-k.htm"
+    }
+  ]
+}

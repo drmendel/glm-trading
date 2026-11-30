@@ -16,3 +16,6 @@ data/cache/
 /Generative_Language_Models_in_Stock_Trading_Day1_2026 1.pdf
 /Generative_Language_Models_in_Stock_Trading_Day2_2026.pdf
 /transcript_1.txt
+
+# claude code worktrees
+.claude/
