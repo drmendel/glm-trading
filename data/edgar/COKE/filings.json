@@ -1,0 +1,385 @@
+{
+  "company": "Coca-Cola Consolidated, Inc.",
+  "cik": 317540,
+  "tickers": [
+    "COKE"
+  ],
+  "filings": [
+    {
+      "accession": "0000317540-23-000040",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2023-08-02T20:13:42.000Z",
+      "primary_document": "coke-20230802.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754023000040/coke-20230802.htm"
+    },
+    {
+      "accession": "0000317540-23-000041",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2023-08-02T20:16:30.000Z",
+      "primary_document": "coke-20230630.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754023000041/coke-20230630.htm"
+    },
+    {
+      "accession": "0000317540-23-000048",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2023-11-01T20:14:28.000Z",
+      "primary_document": "coke-20231101.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754023000048/coke-20231101.htm"
+    },
+    {
+      "accession": "0000317540-23-000049",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2023-11-01T20:16:36.000Z",
+      "primary_document": "coke-20230929.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754023000049/coke-20230929.htm"
+    },
+    {
+      "accession": "0000317540-23-000052",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2023-12-05T21:26:06.000Z",
+      "primary_document": "coke-20231205.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754023000052/coke-20231205.htm"
+    },
+    {
+      "accession": "0001193125-23-295560",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2023-12-14T22:02:59.000Z",
+      "primary_document": "d617843d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000119312523295560/d617843d8k.htm"
+    },
+    {
+      "accession": "0000317540-24-000008",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2024-02-21T21:14:37.000Z",
+      "primary_document": "coke-20240221.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754024000008/coke-20240221.htm"
+    },
+    {
+      "accession": "0000317540-24-000009",
+      "form": "10-K",
+      "items": "",
+      "accepted_utc": "2024-02-21T21:19:51.000Z",
+      "primary_document": "coke-20231231.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754024000009/coke-20231231.htm"
+    },
+    {
+      "accession": "0001193125-24-042853",
+      "form": "8-K",
+      "items": "5.02",
+      "accepted_utc": "2024-02-22T21:19:08.000Z",
+      "primary_document": "d765405d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000119312524042853/d765405d8k.htm"
+    },
+    {
+      "accession": "0000317540-24-000030",
+      "form": "8-K",
+      "items": "1.01,2.02,8.01,9.01",
+      "accepted_utc": "2024-05-06T20:14:29.000Z",
+      "primary_document": "coke-20240506.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754024000030/coke-20240506.htm"
+    },
+    {
+      "accession": "0000317540-24-000032",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2024-05-06T20:18:12.000Z",
+      "primary_document": "coke-20240329.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754024000032/coke-20240329.htm"
+    },
+    {
+      "accession": "0000317540-24-000036",
+      "form": "8-K",
+      "items": "5.07",
+      "accepted_utc": "2024-05-17T20:07:36.000Z",
+      "primary_document": "coke-20240514.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754024000036/coke-20240514.htm"
+    },
+    {
+      "accession": "0001193125-24-147064",
+      "form": "8-K",
+      "items": "1.01,9.01",
+      "accepted_utc": "2024-05-24T20:16:07.000Z",
+      "primary_document": "d843060d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000119312524147064/d843060d8k.htm"
+    },
+    {
+      "accession": "0001193125-24-149170",
+      "form": "8-K",
+      "items": "1.01,2.03,9.01",
+      "accepted_utc": "2024-05-29T20:16:01.000Z",
+      "primary_document": "d836557d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000119312524149170/d836557d8k.htm"
+    },
+    {
+      "accession": "0001193125-24-158384",
+      "form": "8-K",
+      "items": "1.01,2.03,9.01",
+      "accepted_utc": "2024-06-10T20:36:55.000Z",
+      "primary_document": "d529254d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000119312524158384/d529254d8k.htm"
+    },
+    {
+      "accession": "0001193125-24-166951",
+      "form": "8-K",
+      "items": "1.02",
+      "accepted_utc": "2024-06-24T20:16:01.000Z",
+      "primary_document": "d844488d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000119312524166951/d844488d8k.htm"
+    },
+    {
+      "accession": "0001193125-24-175619",
+      "form": "8-K",
+      "items": "7.01",
+      "accepted_utc": "2024-07-05T20:20:29.000Z",
+      "primary_document": "d829443d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000119312524175619/d829443d8k.htm"
+    },
+    {
+      "accession": "0000317540-24-000045",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2024-07-31T20:12:17.000Z",
+      "primary_document": "coke-20240731.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754024000045/coke-20240731.htm"
+    },
+    {
+      "accession": "0000317540-24-000046",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2024-07-31T20:13:47.000Z",
+      "primary_document": "coke-20240628.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754024000046/coke-20240628.htm"
+    },
+    {
+      "accession": "0000317540-24-000049",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2024-08-20T20:12:22.000Z",
+      "primary_document": "coke-20240820.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754024000049/coke-20240820.htm"
+    },
+    {
+      "accession": "0000317540-24-000060",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2024-10-30T20:12:36.000Z",
+      "primary_document": "coke-20241030.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754024000060/coke-20241030.htm"
+    },
+    {
+      "accession": "0000317540-24-000061",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2024-10-30T20:14:29.000Z",
+      "primary_document": "coke-20240927.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754024000061/coke-20240927.htm"
+    },
+    {
+      "accession": "0000317540-25-000002",
+      "form": "8-K",
+      "items": "5.02,7.01,9.01",
+      "accepted_utc": "2025-01-10T13:34:32.000Z",
+      "primary_document": "coke-20250107.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754025000002/coke-20250107.htm"
+    },
+    {
+      "accession": "0000317540-25-000020",
+      "form": "8-K/A",
+      "items": "5.02,9.01",
+      "accepted_utc": "2025-02-20T21:07:48.000Z",
+      "primary_document": "coke-20250107.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754025000020/coke-20250107.htm"
+    },
+    {
+      "accession": "0000317540-25-000022",
+      "form": "8-K",
+      "items": "5.02",
+      "accepted_utc": "2025-02-20T21:09:53.000Z",
+      "primary_document": "coke-20250218.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754025000022/coke-20250218.htm"
+    },
+    {
+      "accession": "0000317540-25-000024",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2025-02-20T21:13:04.000Z",
+      "primary_document": "coke-20250220.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754025000024/coke-20250220.htm"
+    },
+    {
+      "accession": "0000317540-25-000025",
+      "form": "10-K",
+      "items": "",
+      "accepted_utc": "2025-02-20T21:16:08.000Z",
+      "primary_document": "coke-20241231.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754025000025/coke-20241231.htm"
+    },
+    {
+      "accession": "0000317540-25-000030",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2025-03-04T21:14:09.000Z",
+      "primary_document": "coke-20250304.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754025000030/coke-20250304.htm"
+    },
+    {
+      "accession": "0000317540-25-000052",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2025-04-30T20:12:11.000Z",
+      "primary_document": "coke-20250430.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754025000052/coke-20250430.htm"
+    },
+    {
+      "accession": "0000317540-25-000053",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2025-04-30T20:14:44.000Z",
+      "primary_document": "coke-20250328.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754025000053/coke-20250328.htm"
+    },
+    {
+      "accession": "0000317540-25-000062",
+      "form": "8-K",
+      "items": "5.03,5.07,9.01",
+      "accepted_utc": "2025-05-16T20:12:59.000Z",
+      "primary_document": "coke-20250513.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754025000062/coke-20250513.htm"
+    },
+    {
+      "accession": "0000317540-25-000069",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2025-07-24T20:11:35.000Z",
+      "primary_document": "coke-20250724.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754025000069/coke-20250724.htm"
+    },
+    {
+      "accession": "0000317540-25-000070",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2025-07-24T20:13:26.000Z",
+      "primary_document": "coke-20250627.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754025000070/coke-20250627.htm"
+    },
+    {
+      "accession": "0000317540-25-000072",
+      "form": "8-K",
+      "items": "5.02",
+      "accepted_utc": "2025-09-04T20:06:33.000Z",
+      "primary_document": "coke-20250828.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000031754025000072/coke-20250828.htm"
+    },
+    {
+      "accession": "0001628280-25-047121",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2025-10-29T20:14:32.000Z",
+      "primary_document": "coke-20251029.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828025047121/coke-20251029.htm"
+    },
+    {
+      "accession": "0001628280-25-047124",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2025-10-29T20:16:36.000Z",
+      "primary_document": "coke-20250926.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828025047124/coke-20250926.htm"
+    },
+    {
+      "accession": "0001628280-25-050682",
+      "form": "8-K",
+      "items": "1.01,1.02,2.03,5.02,7.01,9.01",
+      "accepted_utc": "2025-11-07T21:32:52.000Z",
+      "primary_document": "coke-20251107.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828025050682/coke-20251107.htm"
+    },
+    {
+      "accession": "0001628280-25-055830",
+      "form": "8-K",
+      "items": "1.01,2.03,9.01",
+      "accepted_utc": "2025-12-08T21:17:39.000Z",
+      "primary_document": "coke-20251208.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828025055830/coke-20251208.htm"
+    },
+    {
+      "accession": "0001628280-26-009048",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-02-18T21:14:04.000Z",
+      "primary_document": "coke-20260218.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828026009048/coke-20260218.htm"
+    },
+    {
+      "accession": "0001628280-26-009057",
+      "form": "10-K",
+      "items": "",
+      "accepted_utc": "2026-02-18T21:17:15.000Z",
+      "primary_document": "coke-20251231.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828026009057/coke-20251231.htm"
+    },
+    {
+      "accession": "0001628280-26-031296",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-05-06T20:17:59.000Z",
+      "primary_document": "coke-20260506.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828026031296/coke-20260506.htm"
+    },
+    {
+      "accession": "0001628280-26-031302",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2026-05-06T20:20:28.000Z",
+      "primary_document": "coke-20260403.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828026031302/coke-20260403.htm"
+    },
+    {
+      "accession": "0001628280-26-034592",
+      "form": "8-K",
+      "items": "5.07",
+      "accepted_utc": "2026-05-13T20:06:34.000Z",
+      "primary_document": "coke-20260512.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828026034592/coke-20260512.htm"
+    },
+    {
+      "accession": "0001628280-26-053365",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-08-05T20:13:40.000Z",
+      "primary_document": "coke-20260805.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828026053365/coke-20260805.htm"
+    },
+    {
+      "accession": "0001628280-26-053370",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2026-08-05T20:16:10.000Z",
+      "primary_document": "coke-20260703.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828026053370/coke-20260703.htm"
+    },
+    {
+      "accession": "0001628280-26-070164",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-11-04T21:15:39.000Z",
+      "primary_document": "coke-20261104.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828026070164/coke-20261104.htm"
+    },
+    {
+      "accession": "0001628280-26-070175",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2026-11-04T21:18:52.000Z",
+      "primary_document": "coke-20261002.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828026070175/coke-20261002.htm"
+    }
+  ]
+}

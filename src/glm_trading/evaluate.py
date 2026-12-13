@@ -65,9 +65,9 @@ def lookahead_audit(records: list[dict], cfg: Config) -> list[str]:
         cutoff = decision_cutoff(day, cfg)
         snap = r["snapshot"]
         if snap["price_date"] > r["decision_date"]:
-            problems.append(f"{day}: OXY bar {snap['price_date']} after decision date")
-        if snap["oil_date"] and snap["oil_date"] >= r["decision_date"]:
-            problems.append(f"{day}: oil bar {snap['oil_date']} not strictly before decision date")
+            problems.append(f"{day}: stock bar {snap['price_date']} after decision date")
+        if snap.get("market_date") and snap["market_date"] > r["decision_date"]:
+            problems.append(f"{day}: market bar {snap['market_date']} after decision date")
         for acc in r["filings_visible"]:
             if filings[acc].accepted > cutoff:
                 problems.append(f"{day}: filing {acc} visible before its acceptance")
@@ -121,7 +121,7 @@ def figures(cfg: Config, period: str, out_dir: Path) -> list[Path]:
     out_dir.mkdir(parents=True, exist_ok=True)
     fig, ax = plt.subplots(figsize=(7.2, 2.8), dpi=200)
     ax.plot(eq.index, eq["strategy"], label="LLM workflow (long/flat)", color="#1f5fa8", lw=1.6)
-    ax.plot(eq.index, eq["buy_and_hold"], label="Buy-and-hold OXY", color="#8a8a8a", lw=1.2, ls="--")
+    ax.plot(eq.index, eq["buy_and_hold"], label="Buy-and-hold", color="#8a8a8a", lw=1.2, ls="--")
     marks = {"BUY": ("^", "#1a8f3c"), "SELL": ("v", "#c0392b"), "NO_TRADE": ("x", "#7f7f7f"), "HOLD": (".", "#1f5fa8")}
     for r in records:
         d = pd.Timestamp(r["decision_date"])

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000037996-24-000180",
+ "form": "8-K",
+ "accepted_utc": "2024-10-02T13:17:59.000Z",
+ "ok": true,
+ "summary": "Ford reported a range of U.S. sales and subscription growth metrics for Q3 2024. The data show increases in overall sales, hybrid and electric vehicle volumes, and software subscriptions.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Ford U.S. retail sales climbed 4% in Q3 2024, with overall sales up 1% while the industry declined 2%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Ford Motor Company U.S. retail sales climb 4% in Q3, with overall sales up 1%, compared to a 2% decline for the total industry"
+  },
+  {
+   "id": "F2",
+   "statement": "Ford is the No. 1 hybrid truck brand with a 77% segment share and total hybrid sales up 38% year‑over‑year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Ford is No. 1 in hybrid trucks with a 77% segment share; total hybrid sales up 38%"
+  },
+  {
+   "id": "F3",
+   "statement": "F‑Series sales totaled 550,835 units through September 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "F-Series sales totaled 550,835 through September."
+  },
+  {
+   "id": "F4",
+   "statement": "The F‑Series outsells the Chevrolet Silverado by 138,000 trucks and the Ram by 282,000 trucks.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The F-Series now outsells the Chevrolet Silverado by 138,000 and the Ram by 282,000 trucks"
+  },
+  {
+   "id": "F5",
+   "statement": "F‑150 hybrid sales rose 64% in Q3 to 20,129 units, making it the best‑selling hybrid truck.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "F-150 hybrid sales rose 64% in the third quarter to 20,129, making it the best-selling hybrid truck."
+  },
+  {
+   "id": "F6",
+   "statement": "Lincoln Nautilus sales totaled 8,799 units in Q3, the best third‑quarter performance since 2007.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Nautilus sales totaled 8,799, its best third-quarter performance since 2007."
+  },
+  {
+   "id": "F7",
+   "statement": "Ford brand electric‑vehicle sales are up 45% year‑to‑date, with 67,689 EVs sold through September and a 12% quarterly gain.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Ford brand electric vehicle sales are up 45% this year, second only to Tesla in the U.S. market."
+  },
+  {
+   "id": "F8",
+   "statement": "Ford Pro Intelligence software subscriptions reached approximately 620,000, up about 30% year‑over‑year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Ford Pro Intelligence software platform now has approximately 620,000 active subscriptions, based on end-of-quarter estimates, up about 30% year-over-year."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4b7552dfbf99429cff43df15c38fd5010e54227a887a24df9d44233537bd1593"
+ ]
+}

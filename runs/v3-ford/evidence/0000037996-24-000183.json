@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000037996-24-000183",
+ "form": "8-K",
+ "accepted_utc": "2024-10-28T20:07:46.000Z",
+ "ok": true,
+ "summary": "Ford reported Q3 2024 revenue growth and higher adjusted EBIT, but net income fell due to an EV charge. The company announced a dividend and provided full‑year guidance on earnings, cash flow and capital spending.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Third‑quarter revenue was $46 billion, up 5% year‑over‑year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Ford’s third-quarter revenue was $46 billion, up 5% from the same period a year ago."
+  },
+  {
+   "id": "F2",
+   "statement": "Net income fell to $0.9 billion, down $0.3 billion from Q3 2023 because of a $1 billion EV‑related charge.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Company net income was $0.9 billion, down $0.3 billion from third-quarter 2023, due largely to a previously announced $1 billion electric vehicle-related charge"
+  },
+  {
+   "id": "F3",
+   "statement": "Adjusted EBIT increased to $2.6 billion, a $352 million improvement year‑over‑year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted earnings before interest and taxes, or EBIT, was $2.6 billion, a $352 million improvement year-over-year."
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted free cash flow was $3.2 billion in the quarter.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Cash flow from operations in the third quarter was $5.5 billion, and adjusted free cash flow was $3.2 billion."
+  },
+  {
+   "id": "F5",
+   "statement": "Ford declared a fourth‑quarter regular dividend of 15 cents per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "The company also declared a fourth-quarter regular dividend of 15 cents per share, payable on December 2 to shareholders of record at the close of business on November 7."
+  },
+  {
+   "id": "F6",
+   "statement": "Full‑year 2024 adjusted EBIT is now expected to be about $10 billion.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Full-Year 2024 Outlook Ford now expects adjusted EBIT of about $10 billion with adjusted free cash flow between $7.5 billion and $8.5 billion."
+  },
+  {
+   "id": "F7",
+   "statement": "Capital expenditures for 2024 are expected to be between $8 billion and $8.5 billion.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital expenditures are expected to be between $8 - $8.5 billion."
+  },
+  {
+   "id": "F8",
+   "statement": "At quarter‑end, Ford held nearly $28 billion in cash and $46 billion in liquidity.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "At quarter-end, Ford had nearly $28 billion in cash and $46 billion in liquidity, providing considerable flexibility in a dynamic environment."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "946a890615f8d1951cd5ff2622fd826ad81f9e340841b263fc2b3200845803a1"
+ ]
+}

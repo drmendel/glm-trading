@@ -1,0 +1,60 @@
+{
+ "filing_id": "0000037996-24-000174",
+ "form": "8-K",
+ "accepted_utc": "2024-09-12T12:02:23.000Z",
+ "ok": true,
+ "summary": "Ford announced the retirement of Ted Cannis and interim leadership changes for Ford Pro, while highlighting strong growth metrics for the division. The company also reiterated a $70 billion revenue target for Ford Pro and noted a large profit opportunity in services.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Ted Cannis, CEO of Ford Pro and Ford Customer Service Division, will retire at the end of September after a 35‑year career with Ford.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Ted Cannis, CEO, Ford Pro and Ford Customer Service Division, has elected to retire at the end of this month after an accomplished 35-year career with the company."
+  },
+  {
+   "id": "F3",
+   "statement": "Daniel Justo has been appointed vice president of the Ford Customer Service Division, effective October 1.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Daniel Justo is appointed vice president, FCSD, and a company officer, effective Oct. 1."
+  },
+  {
+   "id": "F5",
+   "statement": "Ford Pro reported 600,000 paid subscriptions in the second quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "evidenced by the 600,000 paid subscriptions in the second quarter"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Andrew Frick, president of Ford Blue, will lead Ford Pro on an interim basis until a new leader is announced.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Andrew Frick, president of Ford Blue, also will lead Ford Pro on an interim basis until the company announces a new leader.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Ford Pro is tracking toward $70 billion in revenue for the current year.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Ford Pro … is tracking towards $70 billion in revenue this year – a Fortune 100-size company in its own right,",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "Ford sees an estimated $100 billion‑plus profit pool in maintenance, repair, parts and other services.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "estimated $100 billion‑plus profit pool for maintenance, repair, parts, and other services",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "61bd3ee0fb50fac1826e1587f624124f9988edadcfad7d368369e727bc3e954d"
+ ]
+}

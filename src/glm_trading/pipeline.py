@@ -11,7 +11,7 @@ import pandas as pd
 from . import edgar, promptlib
 from .backtest import Simulator, buy_and_hold
 from .config import Config, Period
-from .evidence import evidence_catalog, load_or_extract, render_catalog
+from .evidence import evidence_catalog, load_or_extract, market_catalog, render_catalog
 from .indicators import technical_snapshot
 from .llm import LLMClient, LLMResult
 from .prices import data_as_of, decision_dates, fetch_prices, next_trading_day, staleness_days, validate_prices
@@ -34,11 +34,11 @@ def canonical_id(evidence_id: str) -> str:
     return evidence_id.strip().strip("[]").strip()
 
 
-def market_problems(oxy: pd.DataFrame, oil: pd.DataFrame, day: date, cfg: Config) -> list[str]:
-    """R3 checks on the market data visible at the decision time."""
+def market_problems(stock: pd.DataFrame, market: pd.DataFrame, day: date, cfg: Config) -> list[str]:
+    """R3 checks on the price data visible at the decision time."""
     problems = []
-    for name, df in (("OXY", oxy), ("WTI", oil)):
-        lag = staleness_days(df, day if name == "OXY" else day - timedelta(days=1))
+    for name, df in ((cfg.ticker, stock), (cfg.market_symbol, market)):
+        lag = staleness_days(df, day)
         if lag is None or lag > cfg.max_price_staleness_days:
             problems.append(f"{name} prices stale (latest bar {lag} days old)")
         recent = data_as_of(df, day).iloc[-60:]
@@ -48,10 +48,13 @@ def market_problems(oxy: pd.DataFrame, oil: pd.DataFrame, day: date, cfg: Config
     return problems
 
 
-def fundamental_check(day: date, catalog: dict, client: LLMClient) -> LLMResult:
+def fundamental_check(day: date, market: dict, facts: dict, client: LLMClient, cfg: Config) -> LLMResult:
     messages = [
-        {"role": "system", "content": promptlib.load("fundamental_system")},
-        {"role": "user", "content": promptlib.render("fundamental_user", decision_date=day.isoformat(), facts=render_catalog(catalog))},
+        {"role": "system", "content": promptlib.render("fundamental_system", **promptlib.company_vars(cfg))},
+        {
+            "role": "user",
+            "content": promptlib.render("fundamental_user", decision_date=day.isoformat(), market=render_catalog(market), facts=render_catalog(facts)),
+        },
     ]
     return client.complete_json("fundamental", messages, FUNDAMENTAL_SCHEMA, meta={"decision_date": day.isoformat()})
 
@@ -63,50 +66,52 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
     log_path.unlink(missing_ok=True)
     client = LLMClient(cfg, mode=mode, log_path=log_path)
 
-    oxy = fetch_prices(cfg.ticker, cfg)
-    oil = fetch_prices(cfg.oil_symbol, cfg)
+    stock = fetch_prices(cfg.ticker, cfg)
+    market = fetch_prices(cfg.market_symbol, cfg)
     filings = edgar.list_filings(cfg, cfg.history_start, cfg.data_end)
-    dates = decision_dates(oxy.index, period)
-    start, end = evaluation_window(oxy.index, dates)
+    dates = decision_dates(stock.index, period)
+    start, end = evaluation_window(stock.index, dates)
 
-    sim = Simulator(oxy.loc[pd.Timestamp(start) : pd.Timestamp(end)], cfg)
+    sim = Simulator(stock.loc[pd.Timestamp(start) : pd.Timestamp(end)], cfg)
     extracted: dict[str, object] = {}
     records = []
     for i, day in enumerate(dates):
         sim.advance_to(day)
-        snap = technical_snapshot(oxy, oil, day, cfg)
+        snap = technical_snapshot(stock, market, day, cfg)
         visible = edgar.available_filings(filings, day, cfg)
         pairs = []
         for f in visible:
             if f.accession not in extracted:
                 extracted[f.accession] = load_or_extract(f, edgar.filing_text(f, cfg), client, cfg)
             pairs.append((f, extracted[f.accession]))
-        catalog = evidence_catalog(pairs, day, cfg)
+        facts = evidence_catalog(pairs, day, cfg)
+        market_items = market_catalog(snap, cfg)
+        catalog = {**market_items, **facts}
 
-        llm_needed = bool(catalog)
-        res = fundamental_check(day, catalog, client) if llm_needed else None
+        llm_needed = bool(facts)  # without filing facts no red flag is possible
+        res = fundamental_check(day, market_items, facts, client, cfg) if llm_needed else None
         llm = res.data if (res and res.ok) else None
         raw_ids = list(llm["evidence_ids"]) if llm else []
         if llm:
             # Formatting only (surrounding brackets/whitespace); an invented id still fails R3.
             llm["evidence_ids"] = [canonical_id(e) for e in raw_ids]
-        problems = validation_problems(llm, llm_needed, day, catalog, cfg, market_problems(oxy, oil, day, cfg))
+        problems = validation_problems(llm, llm_needed, day, catalog, cfg, market_problems(stock, market, day, cfg))
         if res and not res.ok:
             problems.append(f"LLM output invalid after retry: {res.error}")
         position = sim.position_text()
-        d = decide(sim.is_long, snap, llm, problems, cfg)
+        d = decide(sim.is_long, snap, llm, problems, cfg, first_week=(i == 0))
         sim.submit(d.final)
 
-        exec_day = next_trading_day(oxy.index, day)
-        next_exec = next_trading_day(oxy.index, dates[i + 1]) if i + 1 < len(dates) else end
-        outcome = float(oxy.loc[pd.Timestamp(next_exec), "Open"] / oxy.loc[pd.Timestamp(exec_day), "Open"] - 1)
+        exec_day = next_trading_day(stock.index, day)
+        next_exec = next_trading_day(stock.index, dates[i + 1]) if i + 1 < len(dates) else end
+        outcome = float(stock.loc[pd.Timestamp(next_exec), "Open"] / stock.loc[pd.Timestamp(exec_day), "Open"] - 1)
         records.append(
             {
                 "decision_date": day.isoformat(),
                 "position_before": position,
                 "snapshot": snap,
                 "filings_visible": [f.accession for f in visible],
-                "facts_visible": len(catalog),
+                "facts_visible": len(facts),
                 "llm_called": llm_needed,
                 "llm_ok": bool(llm) or not llm_needed,
                 "llm": llm,
@@ -124,7 +129,7 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
 
     sim.advance_to(end - timedelta(days=1))
     sim.close_out(end)
-    bh = buy_and_hold(oxy, start, end, cfg)
+    bh = buy_and_hold(stock, start, end, cfg)
 
     with (out_dir / "decisions.jsonl").open("w") as fh:
         for r in records:

@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000037996-24-000144",
+ "form": "10-Q",
+ "accepted_utc": "2024-07-24T23:23:59.000Z",
+ "ok": true,
+ "summary": "The filing reports a modest increase in equity and strong net income, along with detailed sales and risk management figures. It also notes share repurchases and potential tax collateral exposure.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Total equity attributable to Ford increased to $43.6 billion at June 30 2024, up $0.8 billion from December 31 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "At June 30, 2024, total equity attributable to Ford was $43.6 billion, an increase of $0.8 billion compared with December 31, 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "Net income contributed $3.2 billion to the equity increase for the quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Increase/ (Decrease) Net income/(loss) $ 3.2"
+  },
+  {
+   "id": "F3",
+   "statement": "U.S. total vehicle sales volume in Q2 2024 was 536,050 units.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Internal Combustion Vehicles 458,271 490,285 Total Vehicles 536,050 579,968"
+  },
+  {
+   "id": "F4",
+   "statement": "U.S. electric vehicle sales volume in Q2 2024 was 23,957 units.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "U.S. Sales U.S. Wholesales Electric Vehicles 23,957 24,323"
+  },
+  {
+   "id": "F5",
+   "statement": "Foreign exchange forward contracts had a net fair‑value asset of $51 million at June 30 2024, versus a $319 million liability at year‑end 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "the net fair value of foreign exchange forward contracts (including adjustments for credit risk) as of June 30, 2024, was an asset of $51 million, compared with a liability of $319 million as of December 31, 2023."
+  },
+  {
+   "id": "F6",
+   "statement": "Commodity forward contracts showed a net fair‑value asset of $54 million at June 30 2024, improving from a $9 million liability at December 31 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The net fair value of commodity forward contracts (including adjustments for credit risk) as of June 30, 2024, was an asset of $54 million, compared with a liability of $9 million at December 31, 2023."
+  },
+  {
+   "id": "F8",
+   "statement": "Ford repurchased 19,299,600 shares in May 2024 at an average price of $12.34 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "May 1, 2024 through May 31, 2024 19,299,600 12.34 19,299,600"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "A 1 % decrease in interest rates would reduce Ford Credit’s pre‑tax cash flow by $95 million over the next 12 months.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "such a decrease in interest rates would decrease its pre-tax cash flow by $95 million over the next 12 months, compared with a decrease of $78 million at December 31, 2023.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "4478e3762ec60f234ea9127e5d261871fdaa4865466d64068443042177a18ad1"
+ ]
+}

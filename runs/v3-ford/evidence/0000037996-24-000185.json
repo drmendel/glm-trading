@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000037996-24-000185",
+ "form": "10-Q",
+ "accepted_utc": "2024-10-28T23:24:49.000Z",
+ "ok": true,
+ "summary": "The filing reports a modest increase in equity and net income, alongside higher foreign exchange liabilities and lower shareholder distributions. It also details U.S. vehicle sales, commodity contract positions, interest rate risk, and ongoing share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Total equity attributable to Ford was $44.3 billion at September 30 2024, up $1.5 billion from December 31 2023.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "At September 30, 2024, total equity attributable to Ford was $44.3 billion, an increase of $1.5 billion compared with December 31, 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "Net income contributed $4.0 billion to the equity increase in the quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income/(loss) $ 4.0 Shareholder distributions (2.8) Other comprehensive income/(loss), net —"
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholder distributions of $2.8 billion reduced equity during the quarter.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "Shareholder distributions (2.8) Other comprehensive income/(loss), net —"
+  },
+  {
+   "id": "F4",
+   "statement": "U.S. sales of electric vehicles in Q3 2024 were 23,509 units.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "U.S. Sales U.S. Wholesales Electric Vehicles 23,509 17,390 Hybrid Vehicles"
+  },
+  {
+   "id": "F5",
+   "statement": "Liability on foreign‑exchange forward contracts rose to $396 million at September 30 2024 from $319 million at year‑end 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "as of September 30, 2024, was a liability of $396 million, compared with a liability of $319 million as of December 31, 2023"
+  },
+  {
+   "id": "F6",
+   "statement": "Commodity forward contracts showed an asset of $41 million at September 30 2024, improving from a $9 million liability at year‑end 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "as of September 30, 2024, was an asset of $41 million, compared with a liability of $9 million"
+  },
+  {
+   "id": "F7",
+   "statement": "A 1 % decrease in interest rates would cut Ford Credit’s pre‑tax cash flow by $103 million over 12 months, versus a $78 million impact a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "a decrease in interest rates would decrease its pre-tax cash flow by $103 million over the next 12 months, compared with a decrease of $78 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Ford repurchased 2.95 million shares in August 2024 at an average price of $10.95 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "August 1, 2024 through August 31, 2024 2,950,000 10.95 2,950,000"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "f15ebf3234a777ea9dca815e0f1bce66242c339e8f3d2dc39180dfa6561a1498"
+ ]
+}

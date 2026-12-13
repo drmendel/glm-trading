@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000037996-25-000013",
+ "form": "10-K",
+ "accepted_utc": "2025-02-06T01:44:08.000Z",
+ "ok": true,
+ "summary": "The filing provides several updates on Ford Credit’s market risk sensitivities, derivative positions, cash holdings, and a new 10b5‑1 trading arrangement. These items affect projected depreciation, liquidity exposure, and executive trading plans.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "A 100‑basis‑point change in assumptions would alter projected lifetime depreciation for Ford Credit’s U.S. Ford and Lincoln operating lease portfolio by +/- $50 million for auction values and +/- $5 million for return volumes as of December 31 2024.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Future auction values +/- 100 bps $(50)/$50 Return volumes +/- 100 5/(5)"
+  },
+  {
+   "id": "F2",
+   "statement": "As of December 31 2024, Ford’s net fair value of foreign‑exchange forward contracts was an asset of $410 million, compared with a liability of $319 million at December 31 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "as of December 31, 2024 was an asset of $410 million, compared with a liability of $319 million as of December 31, 2023."
+  },
+  {
+   "id": "F3",
+   "statement": "A 10% adverse move in foreign‑exchange rates would change the fair‑value impact to $2.9 billion at December 31 2024, down from $3.1 billion at December 31 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "would have been $2.9 billion at December 31, 2024, compared with $3.1 billion at December 31, 2023."
+  },
+  {
+   "id": "F4",
+   "statement": "The net fair value of commodity forward contracts was a liability of $8 million at December 31 2024, versus a liability of $9 million at December 31 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "as of December 31, 2024 was a liability of $8 million, compared with a liability of $9 million as of December 31, 2023."
+  },
+  {
+   "id": "F5",
+   "statement": "A 10% adverse shift in commodity prices would affect fair value by $189 million at December 31 2024, lower than $203 million at December 31 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "would have been $189 million at December 31, 2024, compared with $203 million at December 31, 2023."
+  },
+  {
+   "id": "F6",
+   "statement": "Company cash held in investment portfolios declined to $28.5 billion at December 31 2024 from $28.8 billion at December 31 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "At December 31, 2024, we had Company cash of $28.5 billion in our investment portfolios, compared to $28.8 billion at December 31, 2023."
+  },
+  {
+   "id": "F7",
+   "statement": "A hypothetical 1‑percentage‑point rise in interest rates would reduce portfolio value by $233 million at December 31 2024, versus a $222 million reduction at December 31 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "would be reduced by $233 million, as calculated as of December 31, 2024. This compares to $222 million, as calculated as of December 31, 2023."
+  },
+  {
+   "id": "F8",
+   "statement": "Andrew Frick, President of Ford Blue and Ford Customer Service Division, adopted a Rule 10b5‑1 trading arrangement on December 24 2024 for up to 85,896 shares of common stock.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "provides for the potential sale of up to 85,896 shares of Common Stock of the Company, subject to certain conditions."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4b8861de4ce4684c7e3cb3e8bb2b2be01bcbb7ad16d55d0428a48bd7cc018481"
+ ]
+}

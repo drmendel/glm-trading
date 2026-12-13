@@ -19,9 +19,9 @@ class Period:
     last_decision: date
 
 
-# Workflow v2. The Design Period is all of 2026 that was already inspected while building v1
-# (its last Decision Date is the last one whose full horizon is observable on 2026-11-30).
-# The Test Period is an untouched window after the model's June 2024 knowledge cutoff.
+# Workflow v3 (Coca-Cola Consolidated, COKE). The Design Period is 2026 up to the last Decision Date whose full horizon is
+# observable on 2026-11-30. The Test Period is a window after the model's June 2024 knowledge cutoff
+# whose COKE returns were never inspected before prompts and rules were frozen.
 DESIGN = Period("design", date(2026, 4, 1), date(2026, 11, 20))
 TEST = Period("test", date(2024, 7, 1), date(2025, 12, 31))
 PERIODS = {p.name: p for p in (DESIGN, TEST)}
@@ -29,10 +29,13 @@ PERIODS = {p.name: p for p in (DESIGN, TEST)}
 
 @dataclass(frozen=True)
 class Config:
-    ticker: str = "OXY"
-    company_name: str = "OCCIDENTAL PETROLEUM"
-    cik: int = 797468
-    oil_symbol: str = "CL=F"
+    ticker: str = "COKE"
+    company: str = "Coca-Cola Consolidated, Inc."
+    exchange: str = "Nasdaq"
+    company_name: str = "COCA-COLA CONSOLIDATED"  # must appear in the SEC registrant name
+    cik: int = 317540
+    market_symbol: str = "SPY"  # S&P 500 ETF: the regime confirmation for a broad-market stock
+    market_name: str = "S&P 500 (SPY)"
     market_tz: str = "America/New_York"
     decision_time: time = time(16, 0)
 
@@ -40,11 +43,15 @@ class Config:
     history_start: date = date(2023, 7, 1)
     data_end: date = date(2026, 11, 30)
 
-    # Indicators
+    # Indicators (the SMA(200) pair drives the rules; the rest is context for the LLM)
     rsi_window: int = 14
-    sma_fast: int = 20  # re-entry speed
-    sma_trend: int = 200  # slow trend filter for OXY
-    oil_trend: int = 200  # slow trend filter for WTI
+    sma_trend: int = 200
+    macd_fast: int = 12
+    macd_slow: int = 26
+    macd_signal: int = 9
+    high_window: int = 252  # 52-week high
+    volume_short: int = 20
+    volume_long: int = 100
 
     # Evidence
     filing_forms: tuple[str, ...] = ("8-K", "8-K/A", "10-Q", "10-K")
@@ -53,7 +60,6 @@ class Config:
 
     # Decision and risk rules
     min_confidence: float = 0.6  # R1: an LLM red flag counts only at this confidence
-    oversold_rsi: float = 35.0  # dip without a fundamental cause keeps or restores the long position
     max_price_staleness_days: int = 3  # R3 (stale market data)
 
     # Backtest
@@ -70,7 +76,7 @@ class Config:
     )
 
     data_dir: Path = REPO_ROOT / "data"
-    runs_dir: Path = REPO_ROOT / "runs" / "v2"
+    runs_dir: Path = REPO_ROOT / "runs" / "v3"
     llm_cache_dir: Path = REPO_ROOT / "runs" / "llm_cache"  # shared by all workflow versions
 
     @property
@@ -79,7 +85,7 @@ class Config:
 
     @property
     def edgar_dir(self) -> Path:
-        return self.data_dir / "edgar"
+        return self.data_dir / "edgar" / self.ticker
 
 
 def load_config() -> Config:

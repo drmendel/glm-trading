@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000037996-24-000137",
+ "form": "8-K",
+ "accepted_utc": "2024-07-11T20:12:45.000Z",
+ "ok": true,
+ "summary": "Ford Motor Company reported the election of Adriana Cisneros to its board of directors, expanding the board to 15 members. The filing contains no other price‑relevant information.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Ford elected Adriana Cisneros to its board, expanding the board to 15 directors, effective July 11, 2024.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Her addition expands the board to 15 directors."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "1bf718f1a470ac35cefecbfd7668245da15e9ea1e696014310805f58bd8a428e"
+ ]
+}

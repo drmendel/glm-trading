@@ -1,0 +1,44 @@
+{
+ "filing_id": "0000037996-25-000006",
+ "form": "8-K",
+ "accepted_utc": "2025-01-23T22:08:53.000Z",
+ "ok": true,
+ "summary": "Ford disclosed an expected pre‑tax pension and OPEB remeasurement gain of $0.7 billion for Q4 2024, which should lift after‑tax net income by about $0.4 billion. The company also noted improved funding levels for its pension and OPEB plans and no cash impact from the remeasurement.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Ford expects a pre‑tax remeasurement gain of approximately $0.7 billion in its fourth‑quarter 2024 results related to pension and OPEB plans.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "We expect to record a pre-tax remeasurement gain in our fourth quarter 2024 results of approximately $0.7 billion related to our pension and OPEB plans."
+  },
+  {
+   "id": "F2",
+   "statement": "The remeasurement is expected to increase Ford's after‑tax net income by about $0.4 billion.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "the remeasurement is expected to increase our net income by about $0.4 billion"
+  },
+  {
+   "id": "F4",
+   "statement": "The remeasurement had no impact on Ford's cash in 2024 and does not change its pension contribution expectations for 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The remeasurement did not have an impact on our cash in 2024 and does not change our expectations for pension contributions in 2025."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Ford projects its pension and OPEB plans will be under‑funded by $0.5 billion and $4.4 billion respectively at year‑end 2024, down from $2.3 billion and $4.7 billion at year‑end 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "underfunded status for our pension and OPEB plans to be about $0.5 billion and $4.4 billion at year-end 2024, compared with $2.3 billion and $4.7 billion at year-end 2023.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "67f2617083c5f001a2bbe751ac077a905dde0dc610aa25451b47a0dff4b0f0f8"
+ ]
+}

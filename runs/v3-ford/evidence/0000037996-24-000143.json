@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000037996-24-000143",
+ "form": "8-K",
+ "accepted_utc": "2024-07-24T20:08:06.000Z",
+ "ok": true,
+ "summary": "Ford reported Q2 2024 revenue of $47.8 billion, a 6% increase year‑over‑year, while net income fell to $1.8 billion. The company raised its free‑cash‑flow outlook, maintained EBIT guidance, announced a 15‑cent dividend and plans to add up to 100,000 Super Duty trucks capacity at a new plant.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Second‑quarter 2024 revenue was $47.8 billion, up 6% year‑over‑year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Ford’s second-quarter revenue was $47.8 billion, up 6% year-over-year on a slight increase in wholesales."
+  },
+  {
+   "id": "F2",
+   "statement": "Second‑quarter 2024 net income was $1.8 billion, down $0.1 billion from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Company net income was $1.8 billion and adjusted earnings before interest and taxes, or EBIT, was $2.8 billion."
+  },
+  {
+   "id": "F3",
+   "statement": "Adjusted EBIT for the quarter was $2.8 billion, a decrease of $1.0 billion year‑over‑year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Company Adj. EBIT ($B) 3.8 2.8 (1.0)"
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted free cash flow reached $3.2 billion, an increase of $0.3 billion year‑over‑year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Non-GAAP Company Adj. Free Cash Flow ($B) $ 2.9 $ 3.2 $ 0.3"
+  },
+  {
+   "id": "F5",
+   "statement": "Ford declared a third‑quarter regular dividend of 15 cents per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "The company today declared a third-quarter regular dividend of 15 cents per share, payable Sept. 3"
+  },
+  {
+   "id": "F7",
+   "statement": "Capital expenditures for the year are targeted at $8.0‑$9.0 billion, with an objective to stay at the lower end.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Capital expenditures for the year are still anticipated to be between $8.0 billion and $9.0 billion, with an enterprise-wide objective for the lower end of the range."
+  },
+  {
+   "id": "F8",
+   "statement": "A new Oakville Assembly plant will add capacity for up to 100,000 Super Duty trucks starting in 2026.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Beginning in 2026, the company’s Oakville Assembly Complex in Ontario, Canada, will initially add capacity of up to 100,000 Super Duty trucks"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "Guidance remains $10‑$12 billion adjusted EBIT and adjusted free cash flow raised to $7.5‑$8.5 billion.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Ford’s guidance range for adjusted EBIT remains $10 billion to $12 billion and expectations for adjusted FCF have been raised by $1 billion, to between $7.5 billion and $8.5 billion.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "6df33228cd68e13c38e39eca3dc022dc9257036f79e1183cc75f4c460916deb9"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "filing_id": "0000037996-24-000071",
+ "form": "8-K",
+ "accepted_utc": "2024-04-22T20:30:14.000Z",
+ "ok": true,
+ "summary": "Ford entered into three credit agreement amendments that restructure the timing and amounts of its debt commitments. The changes extend maturities and adjust commitment levels across its credit facilities.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Twenty-First Amendment reduces commitments maturing April 26, 2026 from $3.4 billion to $25 million and pushes $3.4 billion to mature on April 22, 2027.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "lenders have $25 million of commitments maturing on April 26, 2026, $3.4 billion of commitments maturing on April 22, 2027"
+  },
+  {
+   "id": "F2",
+   "statement": "The amendment also adds $10.0 billion of commitments maturing on April 20, 2029.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "and $10.0 billion of commitments maturing on April 20, 2029."
+  },
+  {
+   "id": "F3",
+   "statement": "The Sixth Amendment keeps total revolving commitments at $2.0 billion but extends their maturity to April 22, 2027.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "lenders have maintained the same level of total commitments with $2.0 billion of commitments maturing on April 22, 2027."
+  },
+  {
+   "id": "F4",
+   "statement": "The 364-Day Third Amendment raises revolving commitments from $1.8 billion to $2.5 billion and extends maturity to April 21, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "lenders have $2.5 billion of commitments maturing on April 21, 2025."
+  },
+  {
+   "id": "F5",
+   "statement": "Prior to the 364-Day Third Amendment, lenders held $1.8 billion of revolving commitments maturing on April 24, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Prior to the 364-Day Third Amendment, lenders held revolving commitments totaling $1.8 billion maturing on April 24, 2024."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "The Supplemental Sixth Amendment leaves the total revolving commitment amount unchanged at $2.0 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "lenders held revolving commitments totaling $2.0 billion, ... As a result of the Supplemental Sixth Amendment, lenders have maintained the same level of total commitments with $2.0 billion",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "f3a2b8f70c82bc831412000be5d9ec258a39f462849665216fc0b6664b096f69"
+ ]
+}

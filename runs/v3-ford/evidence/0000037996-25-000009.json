@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000037996-25-000009",
+ "form": "8-K",
+ "accepted_utc": "2025-02-05T13:06:44.000Z",
+ "ok": true,
+ "summary": "Ford announced several senior leadership changes, including a new chief financial officer and new heads of strategy and international markets. The changes are presented as part of the company’s Ford+ growth plan.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Sherry House was appointed Chief Financial Officer of Ford, effective February 6, 2025.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "approved the appointment of Sherry House as Chief Financial Officer of the Company, effective February 6, 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "John Lawler will remain with Ford as Vice Chair, focusing on strategy and partnerships.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Lawler will retain his position as Vice Chair of the Company, a position he has held since June 3, 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "Marin Gjaja was named chief strategy officer, bringing 25 years of consulting experience.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Marin Gjaja is named chief strategy officer after holding key leadership roles since joining the company in 2022, including COO for Ford Model e."
+  },
+  {
+   "id": "F4",
+   "statement": "David McClelland will retire toward the end of the first quarter after a 32‑year career at Ford.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "David McClelland, who led strategy at Ford since 2019, has elected to retire toward the end of the first quarter after a 32-year global career with Ford."
+  },
+  {
+   "id": "F5",
+   "statement": "Andrew Frick assumes additional duties as president of Ford Blue and Ford Model e.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Andrew Frick takes on additional responsibility as president, Ford Blue and Ford Model e."
+  },
+  {
+   "id": "F6",
+   "statement": "Kay Hart will become general manager of Ford Model e after leading International Markets Group to record profitability.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Kay Hart, who led Ford’s International Markets Group to record profitability, will be appointed general manager of Ford Model e, reporting to Frick."
+  },
+  {
+   "id": "F7",
+   "statement": "Sam Wu, president and CEO of Ford China, will also lead Ford’s International Markets Group.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Sam Wu, president and CEO, Ford China, is taking an expanded role to include leading International Markets Group."
+  },
+  {
+   "id": "F8",
+   "statement": "Ford’s Compensation, Talent and Culture Committee did not approve any compensation related to Ms. House’s CFO appointment.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "did not take any compensation actions with respect to Ms. House in connection with her appointment as Chief Financial Officer."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "457bde459f4d0e260c4f10a7238917f6e45602b9af6d0a41b4ec408999916994"
+ ]
+}

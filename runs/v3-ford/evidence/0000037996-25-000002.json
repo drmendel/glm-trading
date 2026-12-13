@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000037996-25-000002",
+ "form": "8-K",
+ "accepted_utc": "2025-01-03T15:25:19.000Z",
+ "ok": true,
+ "summary": "Ford's January 3, 2025 8‑K reports strong U.S. retail sales growth in 2024, including record electrified vehicle sales and inventory buildup ahead of new model launches. The filing also highlights growth in software subscriptions and Lincoln sales.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Ford U.S. retail sales grew 6% in 2024, double the estimated overall retail industry rate.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Ford Motor Company U.S. retail sales gain 17% in Q4, driving full-year 2024 retail gains of 6% - twice the rate of the estimated overall retail industry"
+  },
+  {
+   "id": "F2",
+   "statement": "Total Ford electrified vehicle sales reached a record 285,291 in 2024, up 38% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Total Ford electrified vehicle sales (hybrid, plug-in hybrid and electric) hit a record 285,291 this year – up 38%"
+  },
+  {
+   "id": "F3",
+   "statement": "Ford F‑Series Q4 sales were up 21% year over year, keeping the model the best‑selling truck for the 48th straight year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Total F-Series Q4 sales were up 21% to end the year as America’s best-selling truck for the 48th straight year."
+  },
+  {
+   "id": "F4",
+   "statement": "Ford total U.S. sales in Q4 increased 9% to 2,078,832 vehicles, compared with a 4% full‑year gain.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Ford total Q4 sales increased 9% compared to a full-year sales gain of 4%, with a total of 2,078,832 vehicles sold."
+  },
+  {
+   "id": "F5",
+   "statement": "Ford increased vehicle inventory entering 2025 to offset expected supply reductions during plant changeovers for new Expedition, Navigator and Bronco models.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Entering 2025, Ford bolstered its vehicle inventory to help offset the impact of expected supply reductions during plant changeovers for key product launches, including the new Expedition, Navigator and Bronco."
+  },
+  {
+   "id": "F6",
+   "statement": "Ford Pro Intelligence software platform subscriptions grew about 27% year over year to roughly 649,000 active subscriptions.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The Ford Pro Intelligence software platform now has approximately 649,000 active subscriptions, based on end-of-quarter estimates, up about 27% year-over-year."
+  },
+  {
+   "id": "F7",
+   "statement": "Lincoln sales rose 28% in 2024 to 104,823 vehicles, delivering the brand's best annual retail sales since 2007.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Lincoln sales were up 28% on sales of 104,823. Lincoln achieved its best annual retail sales results since 2007."
+  },
+  {
+   "id": "F8",
+   "statement": "Customer usage of Ford's BlueCruise hands‑free technology reached 300 million cumulative miles by the end of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "By the end of 2024, customer usage reached 300 million cumulative hands-free highway miles driven across Ford and Lincoln."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "cfbd9cd8e6f103779b3ded597fc79f7cd40c459babec9cecd188bcd9500ed72a"
+ ]
+}

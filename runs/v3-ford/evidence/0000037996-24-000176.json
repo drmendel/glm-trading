@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000037996-24-000176",
+ "form": "8-K",
+ "accepted_utc": "2024-09-13T20:30:07.000Z",
+ "ok": true,
+ "summary": "Ford filed an amendment extending its Tax Benefit Preservation Plan to 2027 and disclosed the size of its tax attributes. The filing also outlines provisions that could affect share ownership and board discretion.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Amendment No. 5 extends the Tax Benefit Preservation Plan expiration to September 30, 2027.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Amendment No. 5 to the TBPP, which was approved by Ford’s Board of Directors, extends the expiration date of the TBPP to September 30, 2027"
+  },
+  {
+   "id": "F2",
+   "statement": "At year‑end 2023 Ford had tax attributes that could offset approximately $43 billion of taxable income.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "At year-end 2023, Ford had tax attributes that would offset approximately $43 billion of taxable income."
+  },
+  {
+   "id": "F3",
+   "statement": "If any person acquires 4.99% or more of outstanding common shares, a triggering event could cause significant dilution.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "if any person or group acquires 4.99 percent or more of the outstanding shares of common stock (subject to certain exceptions), there would be a triggering event under the TBPP resulting in significant dilution"
+  },
+  {
+   "id": "F4",
+   "statement": "Ford’s Board can exempt any acquisition of common stock from the TBPP provisions.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Ford’s Board of Directors has the discretion to exempt any acquisition of common stock from the provisions of the TBPP."
+  },
+  {
+   "id": "F5",
+   "statement": "The TBPP may be amended or terminated by the Board while the rights remain redeemable.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The TBPP may be amended or terminated by the Board of Directors as long as the rights remain redeemable."
+  },
+  {
+   "id": "F6",
+   "statement": "The TBPP is intended to preserve Ford’s substantial tax attributes, including tax credit carryforwards.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The TBPP is designed to preserve Ford’s substantial tax attributes, including tax credit carryforwards."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9ccee8c113a4370e51df56db1430e8cca80042f7de81f1d91549653de3981b1b"
+ ]
+}

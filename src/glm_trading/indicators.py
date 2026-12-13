@@ -1,4 +1,9 @@
-"""Technical indicators and oil-price features, computed only from data visible on a Decision Date."""
+"""Technical indicators, computed only from data visible on a Decision Date.
+
+The stock's and the market's SMA(200) drive the decision rules. RSI, MACD, distance from the
+52-week high, the 1-month return and relative volume are well-known indicators shown to the LLM as
+context for its red-flag judgement.
+"""
 
 from __future__ import annotations
 
@@ -26,28 +31,36 @@ def rsi(close: pd.Series, window: int = 14) -> pd.Series:
     return out.where(avg_loss != 0, 100.0).where(avg_gain.notna())
 
 
-def _last(series: pd.Series) -> float | None:
+def macd_histogram(close: pd.Series, fast: int = 12, slow: int = 26, signal: int = 9) -> pd.Series:
+    """MACD line (EMA fast − EMA slow) minus its signal EMA; positive = upward momentum."""
+    line = close.ewm(span=fast, adjust=False).mean() - close.ewm(span=slow, adjust=False).mean()
+    hist = line - line.ewm(span=signal, adjust=False).mean()
+    return hist.where(pd.Series(range(len(close)), index=close.index) >= slow + signal)
+
+
+def _last(series: pd.Series, nd: int = 2) -> float | None:
     v = series.iloc[-1] if len(series) else float("nan")
-    return None if pd.isna(v) else round(float(v), 2)
+    return None if pd.isna(v) else round(float(v), nd)
 
 
-def technical_snapshot(oxy: pd.DataFrame, oil: pd.DataFrame, day: date, cfg: Config) -> dict:
-    """All market Evidence for one Decision Date.
-
-    OXY uses bars up to and including `day` (its 16:00 close is known at decision time).
-    Oil uses bars strictly before `day`: Yahoo's CL=F daily bar may close after 16:00 New York,
-    so the previous day's value is the latest one that was certainly available.
-    """
-    close = data_as_of(oxy, day)["Close"]
-    oil_close = oil.loc[: pd.Timestamp(day) - pd.Timedelta(days=1)]["Close"]
+def technical_snapshot(stock: pd.DataFrame, market: pd.DataFrame, day: date, cfg: Config) -> dict:
+    """All market Evidence for one Decision Date. Both series use bars up to and including `day`:
+    the stock and SPY both close at 16:00 New York, the decision time."""
+    s = data_as_of(stock, day)
+    close, volume = s["Close"], s["Volume"]
+    m = data_as_of(market, day)["Close"]
+    high = close.rolling(cfg.high_window, min_periods=cfg.high_window).max()
+    vol_ratio = volume.rolling(cfg.volume_short).mean() / volume.rolling(cfg.volume_long, min_periods=cfg.volume_long).mean()
     return {
         "price_date": close.index[-1].date().isoformat(),
         "close": _last(close),
-        "week_return": round(float(close.iloc[-1] / close.iloc[-6] - 1), 4) if len(close) > 5 else None,
-        "rsi14": None if _last(rsi(close, cfg.rsi_window)) is None else round(float(rsi(close, cfg.rsi_window).iloc[-1]), 1),
-        "sma20": _last(sma(close, cfg.sma_fast)),
         "sma200": _last(sma(close, cfg.sma_trend)),
-        "oil_date": oil_close.index[-1].date().isoformat() if len(oil_close) else None,
-        "oil_close": _last(oil_close),
-        "oil_sma200": _last(sma(oil_close, cfg.oil_trend)),
+        "return_1m": round(float(close.iloc[-1] / close.iloc[-22] - 1), 4) if len(close) > 21 else None,
+        "rsi14": _last(rsi(close, cfg.rsi_window), 1),
+        "macd_hist": _last(macd_histogram(close, cfg.macd_fast, cfg.macd_slow, cfg.macd_signal), 3),
+        "from_52w_high": None if _last(high) is None else round(float(close.iloc[-1] / high.iloc[-1] - 1), 4),
+        "volume_ratio": _last(vol_ratio),
+        "market_date": m.index[-1].date().isoformat() if len(m) else None,
+        "market_close": _last(m),
+        "market_sma200": _last(sma(m, cfg.sma_trend)),
     }

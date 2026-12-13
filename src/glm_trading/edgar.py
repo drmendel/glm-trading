@@ -75,7 +75,7 @@ def _get(s: requests.Session, url: str) -> requests.Response:
 
 
 def list_filings(cfg: Config, start: date, end: date, refresh: bool = False) -> list[Filing]:
-    """OXY Filings of the configured forms accepted between `start` and `end` (inclusive)."""
+    """Filings of the configured forms accepted between `start` and `end` (inclusive)."""
     index_path = cfg.edgar_dir / "filings.json"
     if index_path.exists() and not refresh:
         return [Filing(**f) for f in json.loads(index_path.read_text())["filings"]]

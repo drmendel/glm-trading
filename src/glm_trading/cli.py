@@ -27,7 +27,7 @@ def main(argv: list[str] | None = None) -> None:
     lock = cfg.runs_dir / "prompts.lock.json"
 
     if args.cmd == "fetch":
-        for sym in (cfg.ticker, cfg.oil_symbol):
+        for sym in (cfg.ticker, cfg.market_symbol):
             df = fetch_prices(sym, cfg, refresh=args.refresh)
             issues = validate_prices(df)
             print(f"{sym}: {len(df)} bars {df.index[0].date()}..{df.index[-1].date()}, {len(issues)} issues")

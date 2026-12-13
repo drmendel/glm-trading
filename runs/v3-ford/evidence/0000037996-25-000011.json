@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000037996-25-000011",
+ "form": "8-K",
+ "accepted_utc": "2025-02-05T21:09:13.000Z",
+ "ok": true,
+ "summary": "Ford reported strong fourth‑quarter and full‑year 2024 financial results, declared a regular and supplemental dividend, and provided 2025 guidance. The outlook includes lower adjusted EBIT expectations and a breakeven first‑quarter outlook.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Fourth‑quarter 2024 revenue rose to $48.2 billion with net income of $1.8 billion and adjusted EBIT of $2.1 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Fourth-quarter revenue increased to $48.2 billion; net income of $1.8 billion; adjusted EBIT of $2.1 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "Full‑year 2024 revenue increased to $185 billion, net income to $5.9 billion and adjusted EBIT to $10.2 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Full-year revenue increased to $185 billion; net income of $5.9 billion; adjusted EBIT of $10.2 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "Ford declared a regular dividend of 15 cents per share and a supplemental dividend of 15 cents per share payable March 3, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Company declares first quarter regular and supplemental dividends, each of 15 cents per share, payable March 3 to shareholders of record on Feb. 18"
+  },
+  {
+   "id": "F4",
+   "statement": "Full‑year 2025 guidance projects adjusted EBIT of $7.0‑$8.5 billion, adjusted free cash flow of $3.5‑$4.5 billion and capital spending of $8‑$9 billion.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "Outlook for full-year 2025 includes adjusted EBIT of $7.0 billion to $8.5 billion, adjusted FCF of $3.5 billion to $4.5 billion, and capital spending of $8 billion to $9 billion"
+  },
+  {
+   "id": "F5",
+   "statement": "Ford expects first‑quarter 2025 adjusted EBIT to be roughly breakeven.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "expects first quarter 2025 adjusted EBIT to be roughly breakeven"
+  },
+  {
+   "id": "F6",
+   "statement": "Ford Pro segment generated $9.0 billion in EBIT with a 13.5% margin, meeting its mid‑teens target.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Ford Pro generated $9.0 billion in EBIT – a margin of 13.5%"
+  },
+  {
+   "id": "F7",
+   "statement": "At year end, Ford held over $28 billion in cash and nearly $47 billion in liquidity.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "At year end, Ford had over $28 billion in cash and nearly $47 billion in liquidity"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "35bc3f588cec4d7f516980cf26d819d9ca99658ee465909f6ea4f18d4f0ff450"
+ ]
+}

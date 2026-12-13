@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000037996-24-000074",
+ "form": "8-K",
+ "accepted_utc": "2024-04-24T20:07:59.000Z",
+ "ok": true,
+ "summary": "Ford reported modest revenue growth and a lower net income for Q1 2024, while raising its free cash flow outlook and tightening capex guidance. The company also announced a dividend and strong Ford Pro segment performance.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Ford’s revenue for the 2024 first quarter was $42.8 billion, up 3% year‑over‑year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Ford’s revenue for the 2024 first quarter was $42.8 billion, up 3% year-over-year"
+  },
+  {
+   "id": "F2",
+   "statement": "Net income for Q1 was $1.3 billion, down from $1.66 billion a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income for Q1 was $1.3 billion; adjusted earnings before interest and taxes, or EBIT, totaled $2.8 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "Ford raised its full‑year adjusted free cash flow target to $6.5 billion‑$7.5 billion, up from $6 billion‑$7 billion.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "adjusted free cash flow of $6.5 billion to $7.5 billion – up from the initial outlook of $6 billion to $7 billion"
+  },
+  {
+   "id": "F4",
+   "statement": "Capital‑expenditure guidance was tightened to $8 billion‑$9 billion for the year.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "CAPEX guidance tightened to $8 billion to $9 billion"
+  },
+  {
+   "id": "F5",
+   "statement": "Ford declared a second‑quarter regular dividend of 15 cents per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Company declares second-quarter regular dividend of 15 cents per share"
+  },
+  {
+   "id": "F6",
+   "statement": "Ford Pro generated first‑quarter revenue of $18.0 billion, up 36%, with EBIT of $3.0 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Ford Pro achieved first-quarter revenue of $18.0 billion, up 36%, together with EBIT of $3.0 billion"
+  },
+  {
+   "id": "F7",
+   "statement": "Full‑year adjusted EBIT guidance remains unchanged, tracking to the higher end of the $10 billion‑$12 billion range.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "full-year adjusted EBIT guidance range is unchanged, with the company tracking to the higher end of the $10 billion to $12 billion range"
+  },
+  {
+   "id": "F8",
+   "statement": "CFO John Lawler said the balance sheet is “rock solid,” with $25 billion in cash and nearly $43 billion in liquidity at quarter‑end.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "CFO John Lawler said that the company’s balance sheet remains “rock solid,” with $25 billion in cash and nearly $43 billion in liquidity at quarter-end"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "dc6d8df8ce47003c2e2ab957325e6301a462d15c8361b774fc2a6cd1b7844997"
+ ]
+}

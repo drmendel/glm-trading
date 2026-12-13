@@ -1,0 +1,66 @@
+{
+ "filing_id": "0000037996-25-000067",
+ "form": "8-K",
+ "accepted_utc": "2025-04-17T20:26:16.000Z",
+ "ok": true,
+ "summary": "Ford entered into multiple amendments to its credit facilities that extend maturities and preserve commitment levels, while adding a $4 billion liquidity covenant and sustainability‑linked margin provisions. The changes also include rating covenants and removal of material‑adverse‑change triggers.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Twenty-Second Amendment gives lenders $3.4 billion of commitments maturing on April 17, 2028 and $10.1 billion maturing on April 17, 2030.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "As a result of the Twenty-Second Amendment, lenders have $3.4 billion of commitments maturing on April 17, 2028 and $10.1 billion of commitments maturing on April 17, 2030."
+  },
+  {
+   "id": "F2",
+   "statement": "The Supplemental Seventh Amendment keeps revolving commitments at $2.0 billion, extending their maturity to April 17, 2028.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "As a result of the Supplemental Seventh Amendment, lenders have maintained the same level of total commitments with $2.0 billion of commitments maturing on April 17, 2028."
+  },
+  {
+   "id": "F3",
+   "statement": "The 364‑Day Fourth Amendment extends $2.5 billion of revolving commitments to mature on April 16, 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "As a result of the 364-Day Fourth Amendment, lenders have $2.5 billion of commitments maturing on April 16, 2026."
+  },
+  {
+   "id": "F4",
+   "statement": "The amended credit agreements require Ford to maintain a minimum of $4 billion in cash, cash equivalents, marketable securities and/or availability under the facilities.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Amended Credit Agreements contain a liquidity covenant that requires Ford to maintain a minimum of $4 billion in aggregate of domestic cash, cash equivalents, and loaned and marketable securities and/or availability under the Amended Credit Agreements."
+  },
+  {
+   "id": "F7",
+   "statement": "The amended credit agreements contain no material‑adverse‑change conditions or rating triggers that could limit funding or force early repayment.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Amended Credit Agreements are free of material adverse change conditions to borrowing and credit rating triggers that could limit Ford’s ability to obtain funding or trigger early repayment."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "Ford must keep at least two investment‑grade ratings from Fitch, Moody’s or S&P on its senior unsecured long‑term debt.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "requirements for subsidiaries to guarantee the obligations if Ford fails to maintain at least two investment grade ratings from Fitch, Moody’s, and S&P on its senior, unsecured, long‑term indebtedness.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "The borrowing margin may be adjusted based on Ford’s achievement of sustainability‑linked targets for emissions and carbon‑free electricity.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The applicable margin may be adjusted if Ford achieves, or fails to achieve, certain sustainability‑linked targets related to global manufacturing facility greenhouse gas emissions, carbon‑free electricity consumption, and Ford Europe CO₂ tailpipe emissions, on an annual basis.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "bda9fd2a103f56f2d43b43070a9237d4dd9818a0ac21ea3dc9b782033d772324"
+ ]
+}

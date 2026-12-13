@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000037996-24-000134",
+ "form": "8-K",
+ "accepted_utc": "2024-07-03T13:25:59.000Z",
+ "ok": true,
+ "summary": "The 8‑K filing reports a news release about Ford's U.S. sales for the second quarter of 2024 but provides no specific quantitative or actionable information. No price‑relevant facts could be extracted from the text.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "47d2f120979e3a8ebf09f8e5877648c0b9902b74e17527523f5e4af63217ba86"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000037996-25-000065",
+ "form": "8-K",
+ "accepted_utc": "2025-04-01T13:17:50.000Z",
+ "ok": true,
+ "summary": "The filing includes a news release reporting Ford’s U.S. first‑quarter 2025 sales and related metrics. Several sales and subscription figures showed year‑over‑year growth, while total Ford sales declined slightly.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Overall U.S. retail sales rose 5% in Q1 2025, driven by a 19% increase in March.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Overall Ford retail sales rose 5% in the quarter driven higher by strong March results, which increased 19%"
+  },
+  {
+   "id": "F2",
+   "statement": "Sales of the F‑Series truck grew 24% in the first quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Sales of F-Series, America’s best-selling truck, grew 24%"
+  },
+  {
+   "id": "F3",
+   "statement": "Electrified vehicle sales reached a record 73,623 units in Q1, up 26% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "electrified vehicle sales start the year totaling a record 73,623 in the first quarter – up 26%"
+  },
+  {
+   "id": "F5",
+   "statement": "Ford Pro Intelligence subscriptions were about 674,000, up roughly 20% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Ford Pro Intelligence software platform subscriptions, based on end-of-quarter estimates, up about 20% year-over-year with approximately 674,000 active subscriptions"
+  },
+  {
+   "id": "F6",
+   "statement": "Off‑road performance vehicles totaled 105,222 units in Q1, up 20% from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Ford off-road performance vehicles totaled 105,222 pickups and SUVs in the first quarter – up 20%"
+  },
+  {
+   "id": "F7",
+   "statement": "Bronco sales were 32,595 SUVs in Q1, up 35% versus the same period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "sales of 32,595 SUVs, up 35% compared to the same period last year"
+  },
+  {
+   "id": "F8",
+   "statement": "Customer usage of BlueCruise reached an estimated 5 million hands‑free highway hours by the end of Q1.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "customer usage reached an estimated 5 million cumulative hands-free highway hours driven across Ford and Lincoln"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Overall total Ford sales for the quarter decreased 1% year over year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Overall total Ford sales for the quarter decreased 1% year over year",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "4f7b18d12180f270caa65bf647272319f3a74750bbf79c30dc261fd8e6bc46db"
+ ]
+}

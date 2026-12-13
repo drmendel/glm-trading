@@ -45,9 +45,9 @@ class ScriptedLLM:
 def world(cfg, july_filing, monkeypatch):
     cache = cfg.cache_dir
     cache.mkdir(parents=True)
-    # OXY falls steadily (below SMA20 and SMA200); oil is strong, so only a red flag can trigger risk-off.
+    # OXY falls steadily (below SMA200); the market is strong, so only a red flag can trigger risk-off.
     make_prices("2025-06-02", [80 - 0.08 * i for i in range(320)]).to_csv(cache / "OXY.csv")
-    make_prices("2025-06-02", [60 + 0.05 * i for i in range(320)]).to_csv(cache / "CL_F.csv")
+    make_prices("2025-06-02", [400 + 0.5 * i for i in range(320)]).to_csv(cache / "SPY.csv")
     (cfg.edgar_dir / "text").mkdir(parents=True)
     (cfg.edgar_dir / "filings.json").write_text(json.dumps({"filings": [asdict(july_filing)]}))
     (cfg.edgar_dir / "text" / f"{july_filing.accession}.txt").write_text(FILING_TEXT)
@@ -80,13 +80,13 @@ def test_end_to_end_default_long_then_red_flag_exit(world):
     assert s["trades"]["n_trades"] == 1 and s["decisions"]["red_flags_raised"] == 2
 
 
-def test_stale_oil_prices_trigger_r3(world):
+def test_stale_market_prices_trigger_r3(world):
     cfg, _ = world
-    oil = cfg.cache_dir / "CL_F.csv"
-    df = pd.read_csv(oil, index_col="Date", parse_dates=["Date"])
-    df.drop(df.loc["2026-07-13":"2026-07-24"].index).to_csv(oil)
+    spy = cfg.cache_dir / "SPY.csv"
+    df = pd.read_csv(spy, index_col="Date", parse_dates=["Date"])
+    df.drop(df.loc["2026-07-13":"2026-07-24"].index).to_csv(spy)
     run_period(PERIOD, cfg)
     by_day = {r["decision_date"]: r for r in records(cfg)}
     assert by_day["2026-07-10"]["final"] == "BUY"
     assert by_day["2026-07-17"]["final"] == "NO_TRADE" and "R3" in by_day["2026-07-17"]["rules_fired"]
-    assert any("WTI prices stale" in r for r in by_day["2026-07-17"]["reasons"])
+    assert any("SPY prices stale" in r for r in by_day["2026-07-17"]["reasons"])

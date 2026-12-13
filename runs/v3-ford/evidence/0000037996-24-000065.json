@@ -1,0 +1,42 @@
+{
+ "filing_id": "0000037996-24-000065",
+ "form": "8-K",
+ "accepted_utc": "2024-03-26T11:31:38.000Z",
+ "ok": true,
+ "summary": "Ford CFO John Lawler reaffirmed the company’s full‑year 2024 operating guidance for adjusted EBIT, free cash flow and capital spending. The company also announced the date for its first‑quarter 2024 earnings release.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Ford reaffirmed its adjusted earnings before interest and taxes (adjusted EBIT) guidance of $10 billion to $12 billion for full‑year 2024.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "adjusted earnings before interest and taxes of $10 billion to $12 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "Ford reaffirmed its adjusted free cash flow guidance of $6 billion to $7 billion for full‑year 2024.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "adjusted free cash flow of $6 billion to $7 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "Ford reaffirmed its capital expenditures guidance of $8 billion to $9.5 billion for full‑year 2024.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "capital expenditures of $8 billion to $9.5 billion"
+  },
+  {
+   "id": "F4",
+   "statement": "Ford announced it will report its first‑quarter 2024 financial results on Wednesday, April 24.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Ford plans to report first-quarter 2024 financial results on Wednesday, April 24"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "2f9e224d1b00f2b4c8bffef86de77fbeac20bed737bcba9f99ab1bb0bb8f52b7"
+ ]
+}

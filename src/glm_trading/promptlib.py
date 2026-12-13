@@ -19,6 +19,10 @@ def render(name: str, **values) -> str:
     return Template(load(name)).substitute(**values)
 
 
+def company_vars(cfg) -> dict[str, str]:
+    return {"company": cfg.company, "exchange": cfg.exchange, "ticker": cfg.ticker}
+
+
 def fingerprint() -> dict[str, str]:
     return {n: hashlib.sha256(load(n).encode()).hexdigest() for n in NAMES}
 

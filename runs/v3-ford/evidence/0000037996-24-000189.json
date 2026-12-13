@@ -1,0 +1,35 @@
+{
+ "filing_id": "0000037996-24-000189",
+ "form": "8-K",
+ "accepted_utc": "2024-10-31T11:09:49.000Z",
+ "ok": true,
+ "summary": "The filing reports the resignation of Peter C. Stern, President of Ford Integrated Services, and interim leadership by Michael R. Amend. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Peter C. Stern, President of Ford Integrated Services, announced his resignation to pursue a new opportunity.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Peter C. Stern, President, Ford Integrated Services, to resign from his position in order to pursue a new opportunity."
+  },
+  {
+   "id": "F2",
+   "statement": "Mr. Stern will provide transition services until his separation from the Company effective December 15, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Stern will provide transition services until his separation from the Company effective December 15, 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "Michael R. Amend will lead Ford Integrated Services on an interim basis until a replacement is appointed.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Michael R. Amend, the Company’s Chief Enterprise Technology Officer, will also lead Ford Integrated Services, on an interim basis, until Mr. Stern’s replacement is appointed."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "73cb7da4bd527a54fcdbe29697a62d78f28d2541981f6a23e5ee1632fd323868"
+ ]
+}

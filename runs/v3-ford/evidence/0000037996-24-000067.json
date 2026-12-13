@@ -1,0 +1,74 @@
+{
+ "filing_id": "0000037996-24-000067",
+ "form": "8-K",
+ "accepted_utc": "2024-04-03T13:24:20.000Z",
+ "ok": true,
+ "summary": "The filing includes a news release reporting strong first‑quarter 2024 U.S. sales across trucks, hybrids, electric and commercial vehicles, with multiple year‑over‑year increases. The highlighted growth in key models and segments suggests positive momentum for Ford.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Ford and Lincoln sales climbed 7% in Q1 2024, outpacing the overall industry.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Ford and Lincoln sales climbed 7 percent, outpacing the overall industry."
+  },
+  {
+   "id": "F2",
+   "statement": "Overall hybrid vehicle sales in Q1 2024 were up 42% to 38,421 units, a record best‑ever.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Overall hybrid sales in Q1 were up 42 percent on sales of 38,421 vehicles."
+  },
+  {
+   "id": "F3",
+   "statement": "Maverick Hybrid sales rose 77% year‑over‑year to 19,660 units.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Maverick Hybrid sales were up 77 percent over a year ago on sales of 19,660."
+  },
+  {
+   "id": "F5",
+   "statement": "Super Duty sales increased 23% year‑over‑year in Q1 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Super Duty sales in Q1 were up 23 percent from a year ago."
+  },
+  {
+   "id": "F8",
+   "statement": "Ford’s commercial vans sales grew 19% to 55,295 units in Q1 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "sales of 55,295 vans, up 19 percent in Q1."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Ford's F‑150 sales reached 152,943 units in Q1 2024, making it the best‑selling truck.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "F-Series begins the year as America’s best‑selling truck with 152,943 sales.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "Ford EV sales surged 86% in Q1 2024 to 20,223 units.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "sales started the year strong, up 86 percent. Ford sold 20,223 EVs in Q1.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "F‑150 Lightning sales rose 80% to 7,743 trucks in Q1 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "America’s best‑selling electric truck, the F-150 Lightning, had sales of 7,743 trucks, up 80 percent.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "a5066bb6cdb4c411c0e276fe1cccbd8dc495f38b2b476f1482f656a3298c0dda"
+ ]
+}

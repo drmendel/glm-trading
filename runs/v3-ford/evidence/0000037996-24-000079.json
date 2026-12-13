@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000037996-24-000079",
+ "form": "8-K",
+ "accepted_utc": "2024-05-14T20:07:18.000Z",
+ "ok": true,
+ "summary": "Ford held its annual shareholders meeting on May 9, 2024, voting on several governance matters. The meeting resulted in the election of directors, ratification of the auditor, and approval of compensation and stock plan proposals, while rejecting a recapitalization plan and certain disclosure proposals.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The election of directors was approved, with each nominee receiving large numbers of 'For' votes on May 9, 2024.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Kimberly A. Casiano 4,502,167,470 187,221,045 23,330,725 945,738,196"
+  },
+  {
+   "id": "F2",
+   "statement": "Shareholders ratified PricewaterhouseCoopers LLP as the independent registered public accounting firm for 2024.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "For Against Abstain Broker Non-Votes 5,506,982,721 126,729,755 24,744,960 0"
+  },
+  {
+   "id": "F3",
+   "statement": "The non‑binding advisory 'say‑on‑pay' vote to approve executive compensation was approved.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "For Against Abstain Broker Non-Votes 4,352,314,256 331,784,343 28,620,641 945,738,196"
+  },
+  {
+   "id": "F4",
+   "statement": "Shareholders approved the 2024 Stock Plan for Non‑Employee Directors.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "For Against Abstain Broker Non-Votes 4,523,751,363 164,001,224 24,966,653 945,738,196"
+  },
+  {
+   "id": "F5",
+   "statement": "A proposal to recapitalize the company so that all outstanding stock has one vote per share was rejected.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "For Against Abstain Broker Non-Votes 1,794,837,533 2,894,375,732 23,505,975 945,738,196"
+  },
+  {
+   "id": "F6",
+   "statement": "Shareholders rejected a proposal to disclose the company's reliance on child labor outside the United States.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "For Against Abstain Broker Non-Votes 262,621,495 4,403,120,660 46,977,085 945,738,196"
+  },
+  {
+   "id": "F7",
+   "statement": "A proposal to report on the company's supply chain transparency and traceability was rejected.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "For Against Abstain Broker Non-Votes 308,296,271 4,366,729,662 37,693,307 945,738,196"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7b285c4fd1e56b5369c65f4f51aa1a17acf58140c1aba597a15ffd1ce8185918"
+ ]
+}

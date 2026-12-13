@@ -12,7 +12,12 @@ from glm_trading.edgar import Filing
 
 @pytest.fixture
 def cfg(tmp_path) -> Config:
+    # Tests use a real OXY filing as fixture, so the test company is OXY; the market series is SPY.
     return Config(
+        ticker="OXY",
+        company="Occidental Petroleum Corporation",
+        company_name="OCCIDENTAL PETROLEUM",
+        cik=797468,
         data_dir=tmp_path / "data",
         runs_dir=tmp_path / "runs",
         llm_cache_dir=tmp_path / "llm_cache",

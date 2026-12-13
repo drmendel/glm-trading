@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000037996-24-000077",
+ "form": "8-K",
+ "accepted_utc": "2024-05-10T12:04:31.000Z",
+ "ok": true,
+ "summary": "The filing announces senior leadership appointments and related compensation adjustments. No other financial data is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "John Lawler was appointed Vice Chair of Ford effective June 3, 2024 while retaining his CFO role.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "On May 8, 2024, the Board of Directors of Ford Motor Company (the “Company”) approved the appointment of John Lawler as Vice Chair of the Company, effective June 3, 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "Sherry House was appointed Vice President of Finance effective June 3, 2024 and is expected to become CFO in early 2025.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Also on May 8, 2024, the Board of Directors of the Company appointed Sherry House as Vice President of Finance, effective June 3, 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "John Lawler's annual bonus target was increased to 150% of his unchanged base salary of $1,242,077.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Approved an increase in his annual bonus target to 150% of his unchanged base salary of $1,242,077;"
+  },
+  {
+   "id": "F4",
+   "statement": "John Lawler's annual stock award target was raised from $4,000,000 to $6,500,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Approved an increase in his annual stock award target from $4,000,000 to $6,500,000;"
+  },
+  {
+   "id": "F5",
+   "statement": "John Lawler's Defined Benefit Supplemental Executive Retirement Plan contribution was increased from 0.8% to 0.9%.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Approved an increase in his Defined Benefit Supplemental Executive Retirement Plan Contribution from 0.8% to 0.9%;"
+  },
+  {
+   "id": "F6",
+   "statement": "Sherry House was granted a base salary of $900,000, prorated for the portion of the year she is employed.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Approved a base salary of $900,000 (pro-rated for the portion of the year Ms. House is employed by the Company);"
+  },
+  {
+   "id": "F7",
+   "statement": "Sherry House's annual bonus target was set at 125% of her base salary.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Approved an annual bonus target of 125% of her base salary;"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "Sherry House received a sign‑on bonus of $4,250,000, paid as $1,250,000 cash and $3,000,000 in restricted stock units.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Approved a sign-on bonus of $4,250,000 that will be paid $1,250,000 in cash and $3,000,000 in restricted stock units.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "a399d66e523e44715dde18c951f3757577dc1dc0de5afd351387b66598dc3072"
+ ]
+}

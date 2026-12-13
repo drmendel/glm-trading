@@ -1,0 +1,3 @@
+# the database holds licensed course material and Yahoo prices: local only
+*.db
+*.db.tmp

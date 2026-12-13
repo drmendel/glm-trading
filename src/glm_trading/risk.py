@@ -1,10 +1,9 @@
-"""Decision synthesis (code): default long, slow risk-off exit, fast re-entry, validation veto.
+"""Decision synthesis (code), workflow v3: invested by default, slow 200-day exit and re-entry.
 
-Target position each week:
-    red_flag  = LLM says a material negative fundamental development exists, with confidence >= 0.6  (R1)
-    risk_off  = close < SMA200 and close < SMA20 and (WTI < its SMA200 or red_flag)                    (R2)
-    dip       = RSI14 <= 35 and not red_flag
-    target    = FLAT if risk_off and not dip, else LONG
+    red_flag = LLM says a material negative fundamental development exists, citing a filing fact,
+               with confidence >= 0.6                                                        (R1)
+    while LONG: go FLAT only if close < SMA200 and (market < its SMA200 or red_flag)         (R2)
+    while FLAT: go LONG again only when close > SMA200
 The Decision is the move from the current position to the target: BUY, SELL or HOLD.
 R3 replaces it with NO_TRADE (position unchanged) when the inputs cannot be trusted.
 """
@@ -22,12 +21,11 @@ from .edgar import decision_cutoff
 class Signals:
     red_flag: bool
     risk_off: bool
-    dip: bool
     target_long: bool
     reasons: list[str] = field(default_factory=list)
 
 
-def signals(snap: dict, llm: dict | None, cfg: Config) -> Signals:
+def signals(is_long: bool, snap: dict, llm: dict | None, cfg: Config) -> Signals:
     reasons = []
     red_flag = False
     if llm and llm["material_negative"]:
@@ -36,16 +34,18 @@ def signals(snap: dict, llm: dict | None, cfg: Config) -> Signals:
             reasons.append(f"R1 red flag accepted (confidence {llm['confidence']:.2f})")
         else:
             reasons.append(f"R1 red flag ignored (confidence {llm['confidence']:.2f} < {cfg.min_confidence})")
-    close, sma20, sma200 = snap["close"], snap["sma20"], snap["sma200"]
-    oil_weak = snap["oil_sma200"] is not None and snap["oil_close"] < snap["oil_sma200"]
-    trend_down = sma200 is not None and close < sma200 and close < sma20
-    risk_off = trend_down and (oil_weak or red_flag)
-    if risk_off:
-        reasons.append("R2 risk-off: close below SMA200 and SMA20, " + ("WTI below its SMA200" if oil_weak else "plus fundamental red flag"))
-    dip = snap["rsi14"] is not None and snap["rsi14"] <= cfg.oversold_rsi and not red_flag
-    if risk_off and dip:
-        reasons.append(f"oversold dip (RSI {snap['rsi14']}) without fundamental cause overrides risk-off")
-    return Signals(red_flag, risk_off, dip, target_long=not (risk_off and not dip), reasons=reasons)
+    close, sma200 = snap["close"], snap["sma200"]
+    below = sma200 is not None and close < sma200
+    market_weak = snap["market_sma200"] is not None and snap["market_close"] < snap["market_sma200"]
+    risk_off = below and (market_weak or red_flag)
+    if is_long:
+        target_long = not risk_off
+        if risk_off:
+            reasons.append("R2 risk-off: close below SMA200, " + ("market below its SMA200" if market_weak else "confirmed by a fundamental red flag"))
+    else:
+        target_long = sma200 is not None and close > sma200
+        reasons.append("re-entry: close above SMA200" if target_long else "stay in cash until close is above SMA200")
+    return Signals(red_flag, risk_off, target_long, reasons)
 
 
 def move(is_long: bool, target_long: bool) -> str:
@@ -72,12 +72,12 @@ def validation_problems(
     unknown = [e for e in llm["evidence_ids"] if e not in catalog]
     if unknown:
         problems.append(f"unknown evidence ids {unknown}")
-    if llm["material_negative"] and not llm["evidence_ids"]:
-        problems.append("red flag without cited evidence")
+    if llm["material_negative"] and not any(catalog.get(e, {}).get("kind") == "filing" for e in llm["evidence_ids"]):
+        problems.append("red flag without a cited filing fact")
     cutoff = decision_cutoff(day, cfg)
     for e in llm["evidence_ids"]:
-        item = catalog.get(e)
-        if item and datetime.fromisoformat(item["accepted_utc"].replace("Z", "+00:00")) > cutoff:
+        item = catalog.get(e, {})
+        if item.get("kind") == "filing" and datetime.fromisoformat(item["accepted_utc"].replace("Z", "+00:00")) > cutoff:
             problems.append(f"{e} accepted after the {cutoff.isoformat()} cut-off")
     return problems
 
@@ -90,8 +90,9 @@ class Decision:
     reasons: list[str]
 
 
-def decide(is_long: bool, snap: dict, llm: dict | None, problems: list[str], cfg: Config) -> Decision:
-    sig = signals(snap, llm if not problems else None, cfg)
+def decide(is_long: bool, snap: dict, llm: dict | None, problems: list[str], cfg: Config, first_week: bool = False) -> Decision:
+    """`first_week`: the strategy starts invested by default, so the first week applies the exit rule, not the re-entry rule."""
+    sig = signals(is_long or first_week, snap, llm if not problems else None, cfg)
     proposed = move(is_long, sig.target_long)
     fired = [r.split()[0] for r in sig.reasons if r.startswith(("R1", "R2"))]
     if problems:

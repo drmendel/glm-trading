@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000037996-24-000191",
+ "form": "8-K/A",
+ "accepted_utc": "2024-11-07T21:23:50.000Z",
+ "ok": true,
+ "summary": "Ford disclosed that President Peter C. Stern will resign and that his separation date has been moved to December 31, 2024. These are management changes with neutral impact on shareholders.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Peter C. Stern, President of Ford Integrated Services, will resign to pursue a new opportunity.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Peter C. Stern, President, Ford Integrated Services, will resign from his position in order to pursue a new opportunity"
+  },
+  {
+   "id": "F2",
+   "statement": "His separation date has been extended to December 31, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The effective date of Mr. Stern’s separation from the Company has been extended to December 31, 2024."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "cc3de8974787554222dd42223636169d55a532bb558e972a303b17a5bbaec34a"
+ ]
+}

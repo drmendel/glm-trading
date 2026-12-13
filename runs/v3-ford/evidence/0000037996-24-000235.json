@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000037996-24-000235",
+ "form": "8-K",
+ "accepted_utc": "2024-12-16T21:44:54.000Z",
+ "ok": false,
+ "summary": "",
+ "facts": [],
+ "rejected": [],
+ "error": "identity mismatch: ticker=F filing_id=0000037996-24-000000",
+ "llm_keys": [
+  "5d133476b3f3e81106c3413431154d8f1b3d829f9b33b517a3c9a148cd0d1e2a"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000037996-24-000195",
+ "form": "8-K",
+ "accepted_utc": "2024-11-14T15:07:48.000Z",
+ "ok": true,
+ "summary": "Ford entered a three‑year consent order with NHTSA that includes a $165 million civil penalty and related compliance obligations. The settlement entails cash outflows, a held amount, and a $45 million investment in safety analytics and testing.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On November 13, 2024, Ford entered into a consent order with the National Highway Traffic Safety Administration.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "On November 13, 2024, Ford Motor Company (“Ford” or the “Company”) entered into a consent order (the “Consent Order”) with the National Highway Traffic Safety Administration (“NHTSA”)"
+  },
+  {
+   "id": "F2",
+   "statement": "The consent order includes a $165 million civil penalty.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "The Consent Order includes a $165 million civil penalty, which consists of a $65 million cash payment from Ford, $55 million held in abeyance"
+  },
+  {
+   "id": "F3",
+   "statement": "Ford must make a $65 million cash payment as part of the penalty.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "The Consent Order includes a $165 million civil penalty, which consists of a $65 million cash payment from Ford, $55 million held in abeyance"
+  },
+  {
+   "id": "F4",
+   "statement": "$55 million of the penalty is held in abeyance pending Ford’s compliance.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "The Consent Order includes a $165 million civil penalty, which consists of a $65 million cash payment from Ford, $55 million held in abeyance"
+  },
+  {
+   "id": "F5",
+   "statement": "Ford will invest $45 million in advanced data analytics, a new testing facility, and other compliance projects.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "and $45 million that Ford will use to invest in advanced data analytics, a new testing facility, and certain other projects"
+  },
+  {
+   "id": "F6",
+   "statement": "Ford must submit a monthly Safety Evaluation List to NHTSA and meet with NHTSA each quarter.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Ford has agreed to submit a monthly Safety Evaluation List (“SEL”) to NHTSA and to meet with NHTSA each quarter"
+  },
+  {
+   "id": "F7",
+   "statement": "Ford will hire an independent third party selected by NHTSA to assess its adherence to the consent order.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Ford has agreed to hire an independent third party selected by NHTSA to assess the Company’s adherence to the Consent Order"
+  },
+  {
+   "id": "F8",
+   "statement": "The consent order term is three years, with a possible one‑year extension at NHTSA’s discretion.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The term of the Consent Order is three years, and it may be extended for one additional year at NHTSA’s discretion."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "865366011c0143fce7bdafffcd73eff891f366582cb1555aecc3a6c7c669cbc8"
+ ]
+}

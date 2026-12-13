@@ -46,7 +46,7 @@ class FilingEvidence:
 def extract(filing: Filing, text: str, client: LLMClient, cfg: Config) -> FilingEvidence:
     accepted_ny = filing.accepted_local(cfg.market_tz).strftime("%Y-%m-%d %H:%M")
     messages = [
-        {"role": "system", "content": promptlib.load("evidence_system")},
+        {"role": "system", "content": promptlib.render("evidence_system", **promptlib.company_vars(cfg))},
         {
             "role": "user",
             "content": promptlib.render(
@@ -96,11 +96,33 @@ def evidence_catalog(filings: list[tuple[Filing, FilingEvidence]], day: date, cf
         header = f"{filing.form} accepted {filing.accepted_local(cfg.market_tz):%Y-%m-%d %H:%M} New York ({age} days before decision)"
         for fact in ev.facts:
             cat[f"{filing.accession}:{fact['id']}"] = {
+                "kind": "filing",
                 "filing_id": filing.accession,
                 "accepted_utc": filing.accepted_utc,
                 "text": f"{header}: {fact['statement']} [{fact['category']}, {fact['direction']}]",
             }
     return cat
+
+
+def market_catalog(snap: dict, cfg: Config) -> dict[str, dict]:
+    """Indicator context for the LLM, keyed by citable ids (computed by code, exact)."""
+
+    def pct(x):
+        return "n/a" if x is None else f"{x:+.1%}"
+
+    def rel(a, b):
+        return "n/a" if a is None or b is None else ("above" if a > b else "below")
+
+    items = {
+        "M:CLOSE_VS_SMA200": f"{cfg.ticker} close {snap['close']} on {snap['price_date']} is {rel(snap['close'], snap['sma200'])} its 200-day average {snap['sma200']}",
+        "M:RETURN_1M": f"{cfg.ticker} 1-month return {pct(snap['return_1m'])}",
+        "M:RSI14": f"RSI(14) {snap['rsi14']} (above 70 overbought, below 30 oversold)",
+        "M:MACD": f"MACD(12,26,9) histogram {snap['macd_hist']} ({'positive = upward momentum' if (snap['macd_hist'] or 0) > 0 else 'negative = downward momentum'})",
+        "M:FROM_52W_HIGH": f"{pct(snap['from_52w_high'])} from the 52-week high",
+        "M:VOLUME": f"20-day average volume is {snap['volume_ratio']}× the 100-day average",
+        "M:MARKET_TREND": f"{cfg.market_name} close {snap['market_close']} is {rel(snap['market_close'], snap['market_sma200'])} its 200-day average {snap['market_sma200']}",
+    }
+    return {k: {"kind": "market", "text": v} for k, v in items.items()}
 
 
 def render_catalog(cat: dict[str, dict]) -> str:
