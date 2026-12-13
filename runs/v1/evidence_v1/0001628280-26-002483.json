@@ -1,0 +1,60 @@
+{
+ "filing_id": "0001628280-26-002483",
+ "form": "8-K",
+ "accepted_utc": "2026-01-20T12:00:20.000Z",
+ "ok": true,
+ "summary": "The filing presents Occidental's Q4 2025 earnings considerations, including the completion of the OxyChem sale, tax rate expectations, share count and realized commodity prices. No new guidance or material corporate actions beyond the divestiture are disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental completed the sale of OxyChem on January 2, 2026, and will report its results as discontinued operations starting with the 2025 annual report.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "Occidental completed the sale of Occidental Chemical Corporation (\"OxyChem\") on January 2, 2026. Consequently, the results of operations and cash flows associated with OxyChem will be reported as discontinued operations for all periods presented"
+  },
+  {
+   "id": "F2",
+   "statement": "The company expects its adjusted effective tax rate for Q4 2025 to be 35%‑37% for continuing operations and 24%‑26% for discontinued operations.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Occidental expects the range for its fourth quarter 2025 adjusted effective tax rate to be 35% to 37% for continuing operations and 24% to 26% for discontinued operations."
+  },
+  {
+   "id": "F3",
+   "statement": "Average diluted shares outstanding for the fourth quarter of 2025 were 1,002.9 million shares.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Average diluted shares outstanding for the fourth quarter of 2025 were 1,002.9 million shares."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Occidental's average realized worldwide oil price for Q4 2025 was $58.99 per barrel, slightly below the average WTI index price of $59.14.",
+   "category": "production",
+   "direction": "negative",
+   "quote": "Average Realized Prices ... Oil ... Total Worldwide $ 58.99 ... Average Index Prices WTI oil ($/Bbl) $ 59.14",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Average realized worldwide NGL price for Q4 2025 was $16.66 per barrel, representing 28% of the average WTI price.",
+   "category": "production",
+   "direction": "negative",
+   "quote": "Average Realized Prices ... NGL ... Total Worldwide $ 16.66 ... Worldwide NGL as a percentage of average WTI 28 %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "Average realized worldwide natural gas price for Q4 2025 was $1.29 per MCF, about 31% of the NYMEX gas index price of $3.61.",
+   "category": "production",
+   "direction": "negative",
+   "quote": "Average Realized Prices ... Natural Gas ... Total Worldwide $ 1.29 ... Average Index Prices NYMEX gas ($/Mcf) $ 3.61 ... Domestic natural gas as a percentage of average NYMEX 31 %",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "9d8acf27799c833e67abab0b26c0a20b3111a0aed62024c36d8a2614124c5c8e"
+ ]
+}

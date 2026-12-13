@@ -1,0 +1,35 @@
+{
+ "filing_id": "0001628280-25-036241",
+ "form": "8-K",
+ "accepted_utc": "2025-07-28T21:20:06.000Z",
+ "ok": true,
+ "summary": "Occidental filed a prospectus supplement for its common stock issuable upon exercise of outstanding warrants. The filing also notes that 31,990,880 warrants remain outstanding as of July 21, 2025.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On July 28, 2025 Occidental filed a prospectus supplement under its shelf registration statement for common stock issuable upon exercise of its outstanding warrants.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "On July 28, 2025, Occidental Petroleum Corporation (“Occidental”) filed a prospectus supplement pursuant to Occidental’s existing effective shelf registration statement on Form S-3 (File No. 333-288999)"
+  },
+  {
+   "id": "F2",
+   "statement": "As of July 21, 2025, 31,990,880 warrants remain outstanding, representing potential dilution to shareholders.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "as of July 21, 2025, 31,990,880 Warrants remain outstanding"
+  },
+  {
+   "id": "F3",
+   "statement": "Occidental issued the publicly traded warrants on August 3, 2020.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Occidental issued the Warrants on August 3, 2020"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e822d07ce7db210dfb7a805151e83fd4ad7494ba5b1152e240a7c2f25aa27510"
+ ]
+}

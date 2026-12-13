@@ -1,0 +1,63 @@
+{
+ "filing_id": "0001140361-25-037245",
+ "form": "8-K",
+ "accepted_utc": "2025-10-03T20:39:54.000Z",
+ "ok": true,
+ "summary": "Occidental Petroleum disclosed the promotion of Richard A. Jackson to Chief Operating Officer and related compensation adjustments. No other financial or operational information was provided.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Richard A. Jackson was promoted to Chief Operating Officer effective immediately on October 1, 2025.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "promoted Richard A. Jackson, 49, to Chief Operating Officer, effective immediately."
+  },
+  {
+   "id": "F2",
+   "statement": "Jackson's base salary was increased to $925,000 per year.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "base salary was increased to $925,000 per year"
+  },
+  {
+   "id": "F3",
+   "statement": "He is eligible for a target annual cash incentive award of $925,000 for 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "eligible for a target annual cash incentive award of $925,000 for 2025"
+  },
+  {
+   "id": "F4",
+   "statement": "Jackson received a grant of restricted stock units valued at $1,500,000, vesting in equal annual installments over three years.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "grant of restricted stock units valued at $1,500,000, which vests in equal annual installments over a three-year period"
+  },
+  {
+   "id": "F5",
+   "statement": "He has over 25 years of experience in the oil and gas industry.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Mr. Jackson has over 25 years of experience in the oil and gas industry"
+  },
+  {
+   "id": "F6",
+   "statement": "Jackson will continue serving as Senior Vice President, a role he has held since October 2020.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "He will continue serving as Senior Vice President, a position to which he was appointed in October 2020."
+  },
+  {
+   "id": "F7",
+   "statement": "Occidental issued a press release announcing the promotion on October 2, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Press Release, dated October 2, 2025, issued by Occidental Petroleum Corporation."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "fb921f3eba8bbd9d7ed1d522fda8d8d531221c53b060c103b4bcc37bd1f9de4c"
+ ]
+}

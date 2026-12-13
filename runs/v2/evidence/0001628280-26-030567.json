@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-26-030567",
+ "form": "8-K",
+ "accepted_utc": "2026-05-05T20:16:53.000Z",
+ "ok": true,
+ "summary": "Occidental reported strong Q1 2026 results with higher earnings, production and cash flow while reducing debt. The company also incurred capital spending and continued its dividend. ",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental reported net income attributable to common stockholders of $3.2 billion and earnings per diluted share of $3.13 for the first quarter of 2026.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net income attributable to common stockholders of $3.2 billion, or earnings per diluted share (EPS) of $3.13"
+  },
+  {
+   "id": "F2",
+   "statement": "Adjusted earnings per diluted share from continuing operations were $1.06 for the quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "adjusted EPS from continuing operations of $1.06"
+  },
+  {
+   "id": "F3",
+   "statement": "The company repaid $7.1 billion of principal debt through May 5, lowering total principal debt to $13.3 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "repaying $7.1 billion of principal debt through May 5 and reducing principal debt to $13.3 billion"
+  },
+  {
+   "id": "F4",
+   "statement": "Capital expenditures for the quarter were $1.6 billion.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "Capital expenditures of $1.6 billion"
+  },
+  {
+   "id": "F5",
+   "statement": "Total company production reached 1,426 Mboed, exceeding the high end of the company's guidance.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Total company production of 1,426 Mboed exceeded the high end of guidance"
+  },
+  {
+   "id": "F6",
+   "statement": "Average realized crude oil prices were $71.93 per barrel for WTI and $77.93 per barrel for Brent in the quarter.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "First quarter average WTI and Brent marker prices were $71.93 per barrel and $77.93 per barrel, respectively."
+  },
+  {
+   "id": "F7",
+   "statement": "Operating cash flow before working capital amounted to $3.2 billion for the quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "and $3.2 billion of operating cash flow before working capital"
+  },
+  {
+   "id": "F8",
+   "statement": "The company paid a dividend of $0.24 per common share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "DIVIDENDS PER COMMON SHARE $ 0.24"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "aa14f5fc06a1e3e54a7b92e2f1974da4facfc1028c5d5975b5f618c9e5d01433"
+ ]
+}

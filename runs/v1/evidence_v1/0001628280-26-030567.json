@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001628280-26-030567",
+ "form": "8-K",
+ "accepted_utc": "2026-05-05T20:16:53.000Z",
+ "ok": true,
+ "summary": "Occidental Petroleum reported strong Q1 2026 financial results, including higher net income, production and cash flow, while also reducing debt. The company increased capital spending, paid a dividend and continued share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental reported Q1 2026 net income of $3.2 billion, or EPS of $3.13, a substantial increase from the prior quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net income attributable to common stockholders of $3.2 billion, or earnings per diluted share (EPS) of $3.13"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating cash flow from continuing operations was $1.4 billion, and total operating cash flow before working capital reached $3.2 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating cash flow from continuing operations of $1.4 billion included a use of working capital of $1.8 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "The company spent $1.6 billion on capital expenditures in Q1 2026.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "Capital expenditures of $1.6 billion"
+  },
+  {
+   "id": "F4",
+   "statement": "Occidental repaid $7.1 billion of principal debt through May 5, lowering total principal debt to $13.3 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "repaying $7.1 billion of principal debt through May 5 and reducing principal debt to $13.3 billion"
+  },
+  {
+   "id": "F5",
+   "statement": "Total production reached 1,426 Mboed in Q1 2026, surpassing the high end of its guidance.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Total company production of 1,426 Mboed exceeded the high end of guidance"
+  },
+  {
+   "id": "F6",
+   "statement": "Average realized crude oil prices were $71.93 per barrel for WTI and $77.93 per barrel for Brent, up 18% from the prior quarter.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "First quarter average WTI and Brent marker prices were $71.93 per barrel and $77.93 per barrel, respectively"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "The company declared a dividend of $0.26 per common share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Dividends per common share $0.26",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Treasury stock increased to $15,676 million, indicating ongoing share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Treasury stock (15,597) ... (15,676)",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "eceb73d3b71cdad98cc3e01eecb86a2641a173ec76b2513464a7e1cdd42aa29b"
+ ]
+}

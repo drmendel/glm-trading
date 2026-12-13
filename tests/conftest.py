@@ -12,7 +12,13 @@ from glm_trading.edgar import Filing
 
 @pytest.fixture
 def cfg(tmp_path) -> Config:
-    return Config(data_dir=tmp_path / "data", runs_dir=tmp_path / "runs", llm_base_url="http://unused", llm_model="test-model")
+    return Config(
+        data_dir=tmp_path / "data",
+        runs_dir=tmp_path / "runs",
+        llm_cache_dir=tmp_path / "llm_cache",
+        llm_base_url="http://unused",
+        llm_model="test-model",
+    )
 
 
 def make_prices(start: str, closes: list[float], spread: float = 0.5) -> pd.DataFrame:

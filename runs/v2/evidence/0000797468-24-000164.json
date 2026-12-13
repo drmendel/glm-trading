@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000797468-24-000164",
+ "form": "10-Q",
+ "accepted_utc": "2024-11-12T21:15:23.000Z",
+ "ok": true,
+ "summary": "The filing reports lower oil prices, reduced cash flow and net income, but higher capital spending, debt repayment, dividend payout and share buyback capacity. Midstream earnings improved sharply while oil‑and‑gas earnings fell.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The average WTI price per barrel for the three months ended September 30, 2024 was $75.09, down from $80.56 in the prior quarter and $82.26 a year earlier.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "The average WTI price per barrel for the three months ended September 30, 2024 was $75.09, compared to $80.56 for the three months ended June 30, 2024 and $82.26 for the three months ended September 30, 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating cash flow from continuing operations was $8.2 billion for the nine months ended September 30, 2024, a decline from $9.1 billion a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Operating cash flow from continuing operations was $8.2 billion for the nine months ended September 30, 2024, compared to $9.1 billion for the nine months ended September 30, 2023."
+  },
+  {
+   "id": "F3",
+   "statement": "Capital expenditures rose to $5.2 billion for the nine months ended September 30, 2024, up from $4.7 billion in the same period last year.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Capital expenditures, of which the majority were for the oil and gas segment, were approximately $5.2 billion for the nine months ended September 30, 2024, compared to $4.7 billion for the nine months ended September 30, 2023."
+  },
+  {
+   "id": "F4",
+   "statement": "Occidental repaid $4.0 billion of debt during the three months ended September 30, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "In the three months ended September 30, 2024, Occidental repaid $4.0 billion of debt."
+  },
+  {
+   "id": "F5",
+   "statement": "Occidental declared dividends of $606 million, or $0.66 per share, for the nine months ended September 30, 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "During the nine months ended September 30, 2024, Occidental declared dividends to common shareholders of $606 million or $0.66 per share."
+  },
+  {
+   "id": "F6",
+   "statement": "Oil and gas segment net income fell to $1,165 million in the quarter ended September 30, 2024, from $1,639 million in the prior quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Three months ended September 30, 2024 % Change Three months ended June 30, 2024 Net income Oil and gas (a) $ 1,165 (29) % $ 1,639"
+  },
+  {
+   "id": "F7",
+   "statement": "Midstream and marketing earnings surged to $631 million for the quarter ended September 30, 2024, compared with $116 million in the prior quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Midstream and marketing segment earnings for the three months ended September 30, 2024 were $631 million, compared to segment earnings of $116 million for the three months ended June 30, 2024."
+  },
+  {
+   "id": "F8",
+   "statement": "Occidental has about $1.2 billion remaining under its share repurchase program as of September 30, 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "As of September 30, 2024, Occidental has approximately $1.2 billion remaining under its share repurchase program, which was authorized in 2023."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "17ad69bd3fcd89acb75cbbcbaa814eea938dd6c273df02ff68fc2198a7569be0"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "filing_id": "0001140361-25-037234",
+ "form": "8-K",
+ "accepted_utc": "2025-10-03T20:23:12.000Z",
+ "ok": true,
+ "summary": "Occidental disclosed a definitive agreement to sell its OxyChem business to Berkshire Hathaway for $9.7 billion in cash, subject to regulatory approvals and various indemnification and guaranty provisions. The filing outlines closing deadlines, liability retainments, and other transaction terms that may affect shareholder value.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental entered into a purchase agreement to sell its OxyChem business to Berkshire Hathaway for $9.7 billion in cash.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "for $9.7 billion, subject to customary adjustments for cash and indebtedness"
+  },
+  {
+   "id": "F2",
+   "statement": "The closing of the OxyChem sale must occur by March 30 2026, with an automatic 90‑day extension if regulatory approvals are not obtained.",
+   "category": "acquisitions_divestitures",
+   "direction": "negative",
+   "quote": "if the Closing has not occurred on or before March 30, 2026, subject to an automatic extension of 90 days"
+  },
+  {
+   "id": "F3",
+   "statement": "Environmental Resource Holdings will retain liability for OxyChem’s legacy site environmental issues.",
+   "category": "acquisitions_divestitures",
+   "direction": "negative",
+   "quote": "ERH will retain environmental liabilities relating to OxyChem’s legacy sites"
+  },
+  {
+   "id": "F5",
+   "statement": "The transaction is contingent on obtaining required regulatory consents and approvals.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "the receipt of certain other required regulatory consents or approvals"
+  },
+  {
+   "id": "F6",
+   "statement": "Occidental will provide a guaranty to Berkshire Hathaway, guaranteeing OCH’s and ERH’s indemnification obligations.",
+   "category": "acquisitions_divestitures",
+   "direction": "negative",
+   "quote": "Occidental will also enter into a Guaranty in favor of Berkshire Hathaway"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Occidental Chemical Holding agreed to indemnify Berkshire Hathaway for any pre‑closing liabilities of OxyChem.",
+   "category": "acquisitions_divestitures",
+   "direction": "negative",
+   "quote": "OCH has also agreed to indemnify Berkshire Hathaway for any (a) pre‑closing liabilities of OxyChem",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "7b60e4ca7f9e8f07d2d4ba97344fc0ad219a6f554f31575eb501ff3f8399adc8"
+ ]
+}

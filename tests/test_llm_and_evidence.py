@@ -7,7 +7,7 @@ import pytest
 from glm_trading import promptlib
 from glm_trading.evidence import extract, quote_in_text
 from glm_trading.llm import LLMClient, ReplayMissError
-from glm_trading.schemas import DECISION_SCHEMA
+from glm_trading.schemas import FUNDAMENTAL_SCHEMA
 
 
 class FakeTransport:
@@ -21,39 +21,39 @@ class FakeTransport:
         return {"content": content if isinstance(content, str) else json.dumps(content), "reasoning": None, "usage": {}, "model": model}
 
 
-GOOD = {"ticker": "OXY", "decision_date": "2026-07-17", "decision": "HOLD", "confidence": 0.6, "evidence_ids": ["M:RSI14"], "rationale": "r", "risks": []}
+GOOD = {"ticker": "OXY", "decision_date": "2026-07-17", "material_negative": False, "confidence": 0.3, "evidence_ids": [], "rationale": "r"}
 MSGS = [{"role": "user", "content": "decide"}]
 
 
 def test_valid_output_is_cached_and_replayable(cfg):
     t = FakeTransport([GOOD])
-    r = LLMClient(cfg, transport=t).complete_json("decision", MSGS, DECISION_SCHEMA)
+    r = LLMClient(cfg, transport=t).complete_json("decision", MSGS, FUNDAMENTAL_SCHEMA)
     assert r.ok and r.data == GOOD
-    again = LLMClient(cfg, mode="replay").complete_json("decision", MSGS, DECISION_SCHEMA)
+    again = LLMClient(cfg, mode="replay").complete_json("decision", MSGS, FUNDAMENTAL_SCHEMA)
     assert again.ok and again.data == GOOD and again.attempts[0]["cached"]
     assert t.calls == 1
 
 
 def test_replay_without_cache_raises(cfg):
     with pytest.raises(ReplayMissError):
-        LLMClient(cfg, mode="replay").complete_json("decision", MSGS, DECISION_SCHEMA)
+        LLMClient(cfg, mode="replay").complete_json("decision", MSGS, FUNDAMENTAL_SCHEMA)
 
 
 def test_invalid_json_gets_one_retry(cfg):
     t = FakeTransport(["not json", GOOD])
-    r = LLMClient(cfg, transport=t).complete_json("decision", MSGS, DECISION_SCHEMA)
+    r = LLMClient(cfg, transport=t).complete_json("decision", MSGS, FUNDAMENTAL_SCHEMA)
     assert r.ok and len(r.attempts) == 2
 
 
 def test_schema_violation_twice_fails_without_raising(cfg):
-    bad = {**GOOD, "decision": "STRONG_BUY"}
-    r = LLMClient(cfg, transport=FakeTransport([bad, bad])).complete_json("decision", MSGS, DECISION_SCHEMA)
+    bad = {**GOOD, "material_negative": "yes"}
+    r = LLMClient(cfg, transport=FakeTransport([bad, bad])).complete_json("decision", MSGS, FUNDAMENTAL_SCHEMA)
     assert not r.ok and "ValidationError" in r.error
 
 
 def test_calls_are_logged(cfg, tmp_path):
     log = tmp_path / "calls.jsonl"
-    LLMClient(cfg, transport=FakeTransport([GOOD]), log_path=log).complete_json("decision", MSGS, DECISION_SCHEMA, meta={"d": 1})
+    LLMClient(cfg, transport=FakeTransport([GOOD]), log_path=log).complete_json("decision", MSGS, FUNDAMENTAL_SCHEMA, meta={"d": 1})
     line = json.loads(log.read_text())
     assert line["stage"] == "decision" and line["meta"] == {"d": 1}
 
@@ -95,7 +95,7 @@ def test_prompt_lock_detects_changes(tmp_path, monkeypatch):
     promptlib.write_lock(lock)
     promptlib.check_lock(lock)
     data = json.loads(lock.read_text())
-    data["decision_system"] = "0" * 64
+    data["fundamental_system"] = "0" * 64
     lock.write_text(json.dumps(data))
     with pytest.raises(promptlib.PromptsChangedError):
         promptlib.check_lock(lock)

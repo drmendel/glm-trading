@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000797468-25-000067",
+ "form": "8-K",
+ "accepted_utc": "2025-04-09T20:15:37.000Z",
+ "ok": true,
+ "summary": "Occidental provided average realized price data for oil, NGL and natural gas for the first quarter of 2025, along with percentages of those prices relative to benchmark indexes. No forward‑looking guidance or other material events were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The average realized oil price worldwide for the first quarter of 2025 was $71.07 per barrel.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Oil ($/Bbl) United States $ 70.80 International $ 72.59 Total Worldwide $ 71.07"
+  },
+  {
+   "id": "F2",
+   "statement": "The average realized NGL price worldwide for the first quarter of 2025 was $25.94 per barrel.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "NGL ($/Bbl) United States $ 25.67 International $ 27.85 Total Worldwide $ 25.94"
+  },
+  {
+   "id": "F3",
+   "statement": "The average realized natural gas price worldwide for the first quarter of 2025 was $2.30 per MCF.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Natural Gas ($/Mcf) United States $ 2.42 International $ 1.90 Total Worldwide $ 2.30"
+  },
+  {
+   "id": "F4",
+   "statement": "Worldwide oil realized price was 100% of the average WTI index price for the quarter.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Worldwide oil as a percentage of average WTI 100 %"
+  },
+  {
+   "id": "F5",
+   "statement": "Worldwide oil realized price was 95% of the average Brent index price for the quarter.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Worldwide oil as a percentage of average Brent 95 %"
+  },
+  {
+   "id": "F6",
+   "statement": "Worldwide NGL realized price was 36% of the average WTI index price for the quarter.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Worldwide NGL as a percentage of average WTI 36 %"
+  },
+  {
+   "id": "F7",
+   "statement": "Domestic natural gas realized price was 67% of the average NYMEX index price for the quarter.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Domestic natural gas as a percentage of average NYMEX 67 %"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "6ab137a4b47e16ebcbcea03f181caf347dc94fbaebe5daed7e3a4e483715366e"
+ ]
+}

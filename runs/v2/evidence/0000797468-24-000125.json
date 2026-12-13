@@ -1,0 +1,68 @@
+{
+ "filing_id": "0000797468-24-000125",
+ "form": "8-K",
+ "accepted_utc": "2024-07-19T12:41:04.000Z",
+ "ok": true,
+ "summary": "Occidental reported progress on its CrownRock acquisition and a potential Ecopetrol transaction, including expected closing dates and financing details. The filing also provides CrownRock's 2023 financial results, showing strong earnings but significant debt.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental expects the CrownRock acquisition to close in August 2024 after completing the financing marketing period.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "The Acquisition is expected to close in August 2024, after completion of the financing marketing period contemplated by the Purchase Agreement."
+  },
+  {
+   "id": "F2",
+   "statement": "The Hart‑Scott‑Rodino waiting period has expired, satisfying the pre‑closing conditions for the CrownRock acquisition.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "With the expiration of the waiting period, the conditions to closing have been satisfied, other than those that are to be satisfied at closing."
+  },
+  {
+   "id": "F4",
+   "statement": "Occidental plans to use any proceeds from the Ecopetrol transaction to repay a portion of its term loans.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Occidental expects to use any proceeds from the Ecopetrol Transaction to pay down a portion of its term loans."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "If finalized, Ecopetrol will purchase an undivided 30% interest in CrownRock assets for approximately $3.6 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "If consummated, Occidental expects the Ecopetrol Transaction purchase price to be approximately $3.6 billion (which equates to approximately thirty percent (30%) of the aggregate consideration to be paid by Occidental in connection with the Acquisition).",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "CrownRock reported net income of $1.278 billion for the year ended December 31, 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 1,278,593 Net loss attributable to non-controlling interest 18",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "CrownRock's cash and cash equivalents totaled $144.8 million at year‑end 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 144,794 Cash and cash equivalents, beginning of period 97,241",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "CrownRock carried net long‑term debt of $1.237 billion as of December 31, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-term debt, net 1,237,249 Total liabilities 1,388,803",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "d7e5be2d7b2595698b2ddaa7729927a92e7efd4a41f8aa0588ed2fab2577fd3e"
+ ]
+}

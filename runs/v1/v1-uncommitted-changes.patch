@@ -1,0 +1,121 @@
+diff --git a/src/glm_trading/llm.py b/src/glm_trading/llm.py
+index 1f9adad..3249fd8 100644
+--- a/src/glm_trading/llm.py
++++ b/src/glm_trading/llm.py
+@@ -44,13 +44,24 @@ def openai_transport(cfg: Config) -> Transport:
+ 
+     client = OpenAI(base_url=cfg.llm_base_url, api_key=os.environ["OE_GENAI_API_KEY"], timeout=300, max_retries=3)
+ 
++    import openai
++
+     def call(model: str, temperature: float, messages: list[dict], schema: dict) -> dict:
+-        r = client.chat.completions.create(
+-            model=model,
+-            temperature=temperature,
+-            messages=messages,
+-            response_format={"type": "json_schema", "json_schema": {"name": "output", "strict": True, "schema": schema}},
+-        )
++        # The university endpoint occasionally answers a valid request with a bare HTTP 400 or 5xx;
++        # the same request succeeds moments later, so retry server-side failures with backoff.
++        for attempt in range(5):
++            try:
++                r = client.chat.completions.create(
++                    model=model,
++                    temperature=temperature,
++                    messages=messages,
++                    response_format={"type": "json_schema", "json_schema": {"name": "output", "strict": True, "schema": schema}},
++                )
++                break
++            except (openai.BadRequestError, openai.InternalServerError, openai.APIConnectionError):
++                if attempt == 4:
++                    raise
++                time.sleep(15 * (attempt + 1))
+         msg = r.choices[0].message
+         extra = msg.model_extra or {}
+         return {
+diff --git a/src/glm_trading/pipeline.py b/src/glm_trading/pipeline.py
+index acb0405..cc86eb1 100644
+--- a/src/glm_trading/pipeline.py
++++ b/src/glm_trading/pipeline.py
+@@ -30,6 +30,10 @@ def evaluation_window(trading_days: pd.DatetimeIndex, dates: list[date]) -> tupl
+     return start, end
+ 
+ 
++def canonical_id(evidence_id: str) -> str:
++    return evidence_id.strip().strip("[]").strip()
++
++
+ def market_problems(oxy: pd.DataFrame, oil: pd.DataFrame, day: date, cfg: Config) -> list[str]:
+     """R3 checks on the market data visible at the decision time."""
+     problems = []
+@@ -83,6 +87,10 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
+         catalog = evidence_catalog(snap, pairs, day, cfg)
+         position = sim.position_text()
+         res = decide(day, position, catalog, client, cfg)
++        raw_ids = list(res.data["evidence_ids"]) if res.ok else []
++        if res.ok:
++            # Formatting only (surrounding brackets/whitespace); an invented id still fails R3.
++            res.data["evidence_ids"] = [canonical_id(e) for e in raw_ids]
+         problems = validation_problems(res.data if res.ok else None, day, catalog, cfg, market_problems(oxy, oil, day, cfg))
+         if not res.ok:
+             problems.append(f"LLM output invalid after retry: {res.error}")
+@@ -102,6 +110,7 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
+                 "llm_ok": res.ok,
+                 "llm": res.data,
+                 "llm_keys": [a["key"] for a in res.attempts],
++                "evidence_ids_raw": raw_ids,
+                 "proposed": g.proposed,
+                 "final": g.final,
+                 "rules_fired": g.fired,
+diff --git a/src/glm_trading/prompts/decision_system.md b/src/glm_trading/prompts/decision_system.md
+index cc50802..21c7e71 100644
+--- a/src/glm_trading/prompts/decision_system.md
++++ b/src/glm_trading/prompts/decision_system.md
+@@ -8,13 +8,13 @@ Setting:
+ Allowed decisions:
+ - BUY: be LONG next week (enter if currently FLAT; if already LONG this is the same as HOLD).
+ - SELL: be FLAT next week (exit if currently LONG; if already FLAT this is the same as HOLD).
+-- HOLD: keep the current position unchanged because the evidence supports it.
++- HOLD: keep the current position unchanged because the evidence supports it. HOLD while LONG means you expect OXY to rise over the coming week; if you do not, choose SELL or NO_TRADE. HOLD while FLAT means you expect OXY not to rise; if you do, choose BUY.
+ - NO_TRADE: abstain, because the evidence is missing, stale, contradictory or too weak to justify an action. The current position is left unchanged. NO_TRADE is a legitimate risk control, not a failure.
+ 
+ Evidence rules:
+ 1. Use ONLY the evidence items listed in the EVIDENCE section. Every item has an id. Do not use any knowledge from memory about OXY, oil markets or events after or before the decision date.
+ 2. Filing facts are model-extracted from SEC filings; market items are computed by code and are exact.
+-3. Cite the ids of every item your decision relies on in "evidence_ids" (at least one market item). Never invent ids.
++3. Cite the ids of every item your decision relies on in "evidence_ids" (at least one market item). Write each id without the square brackets, exactly as listed, for example "M:RSI14" or "0001628280-26-030567:F2". Never invent or modify ids; an unknown id invalidates the whole decision.
+ 4. Weigh: trend (close versus SMA20 and SMA50), momentum (RSI14: above 70 overbought, below 30 oversold), the oil price change (OXY's main external driver), and recent filing facts (newer facts matter more).
+ 5. If the items conflict and no side clearly dominates, choose NO_TRADE or HOLD rather than forcing BUY or SELL.
+ 
+diff --git a/src/glm_trading/prompts/evidence_system.md b/src/glm_trading/prompts/evidence_system.md
+index 752414f..5822f5b 100644
+--- a/src/glm_trading/prompts/evidence_system.md
++++ b/src/glm_trading/prompts/evidence_system.md
+@@ -11,7 +11,8 @@ Rules:
+    - "statement": one sentence in your own words, including the number and period when the text gives them.
+    - "category": one of the allowed categories.
+    - "direction": "positive", "negative" or "neutral" for OXY shareholders, judged only from the text.
+-   - "quote": a short verbatim excerpt (5 to 30 words) copied character-for-character from the filing that supports the statement. Do not paraphrase inside "quote".
++   - "quote": one contiguous passage of 5 to 30 words copied character-for-character from the filing that supports the statement. Copy it exactly, including numbers, units and punctuation. Never join separate passages, never use "..." and never paraphrase inside "quote". Prefer quotes from narrative sentences; quote a table only if you copy one row exactly as it appears.
++   - Code verifies every quote against the filing; a fact whose quote is not found is discarded.
+ 5. If the filing contains nothing price-relevant (for example a purely administrative filing), return an empty "facts" list and say so in "summary".
+ 6. "ticker" must be "OXY" and "filing_id" must repeat the filing id you were given.
+ 7. "summary": two sentences at most, neutral tone.
+diff --git a/tests/test_risk.py b/tests/test_risk.py
+index 0cbcfb4..43fac93 100644
+--- a/tests/test_risk.py
++++ b/tests/test_risk.py
+@@ -80,3 +80,13 @@ def test_r3_evidence_after_cutoff_is_vetoed():
+ def test_r3_stale_market_data():
+     g = run(out(), market=["OXY prices stale (latest bar 6 days old)"])
+     assert (g.final, g.fired) == ("NO_TRADE", ["R3"])
++
++
++def test_bracketed_ids_are_normalised_but_invented_ids_still_vetoed():
++    from glm_trading.pipeline import canonical_id
++
++    ids = [canonical_id(e) for e in ["[M:RSI14]", " [0001628280-26-047886:F1] "]]
++    assert ids == ["M:RSI14", "0001628280-26-047886:F1"]
++    assert run(out(evidence_ids=ids)).final == "BUY"
++    invented = [canonical_id(e) for e in ["[M:RSI14]", "[0000950157-26-047886:F1]"]]
++    assert run(out(evidence_ids=invented)).fired == ["R3"]

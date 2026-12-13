@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-26-053377",
+ "form": "8-K",
+ "accepted_utc": "2026-08-05T20:16:18.000Z",
+ "ok": true,
+ "summary": "Occidental reported strong second‑quarter results, raising its dividend and cutting debt while generating robust cash flow and production. Midstream performance also beat guidance, supporting a positive outlook.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental increased its quarterly dividend by 8% to $0.28 per share, payable October 15, 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Increased quarterly dividend by an additional 8% this year to $0.28 per share, payable October 15, 2026, to stockholders of record as of September 10, 2026"
+  },
+  {
+   "id": "F2",
+   "statement": "The company reduced principal debt by $1.9 billion to $11.8 billion, moving toward its $10 billion target.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Reduced principal debt by $1.9 billion to $11.8 billion, advancing toward the $10.0 billion milestone"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating cash flow from continuing operations was $5.1 billion for the quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Generated $5.1 billion of operating cash flow from continuing operations"
+  },
+  {
+   "id": "F4",
+   "statement": "Free cash flow before working capital reached $3.0 billion, the highest since Q3 2022, with capital expenditures of $1.6 billion.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Delivered $3.0 billion of free cash flow before working capital from continuing operations, the highest level since the third quarter of 2022, with capital expenditures of $1.6 billion"
+  },
+  {
+   "id": "F5",
+   "statement": "Global production was 1,433 Mboe per day, exceeding the high end of the company's guidance.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Produced 1,433 Mboed globally, exceeding the high end of guidance"
+  },
+  {
+   "id": "F6",
+   "statement": "The quarter's earnings per share were $2.75, with adjusted EPS from continuing operations of $2.40.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported EPS of $2.75; adjusted EPS from continuing operations of $2.40"
+  },
+  {
+   "id": "F7",
+   "statement": "Oil and gas pre‑tax income rose to $2.8 billion, up from $1.0 billion in the prior quarter, driven by higher realized crude prices.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Oil and Gas Pre-tax income from oil and gas totaled $2.8 billion for the second quarter of 2026, compared to $1.0 billion for the first quarter of 2026."
+  },
+  {
+   "id": "F8",
+   "statement": "Midstream and marketing pre‑tax adjusted income exceeded the high end of guidance.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Midstream and marketing pre-tax adjusted income exceeded the high end of guidance"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d4fa05411d5dd5a449ec107d109ea0bec04d34c5f608fea7292bff5353a7c4c3"
+ ]
+}

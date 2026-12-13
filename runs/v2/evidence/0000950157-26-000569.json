@@ -1,0 +1,58 @@
+{
+ "filing_id": "0000950157-26-000569",
+ "form": "8-K",
+ "accepted_utc": "2026-05-04T21:20:53.000Z",
+ "ok": true,
+ "summary": "The filing reports the retirement of CEO Vicki Hollub and the appointment of Richard Jackson as the new President and CEO, along with related compensation details. It also includes shareholder vote results approving board nominees, executive compensation, and the auditor selection.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "CEO Vicki Hollub announced her retirement effective June 1, 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "informed the Board of Directors of Occidental (the “Board”) of her decision to retire, effective as of June 1, 2026"
+  },
+  {
+   "id": "F3",
+   "statement": "Mr. Jackson’s base salary will be $1,400,000 per year with a cash incentive target of 150% of base salary.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Jackson’s base salary will be increased to $1,400,000 per year and his target annual cash incentive award will be increased to 150% of base salary"
+  },
+  {
+   "id": "F4",
+   "statement": "All ten board nominees were elected with over 96% approval from shareholders.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Vicky A. Bailey 701,817,615 97.52%"
+  },
+  {
+   "id": "F5",
+   "statement": "Shareholders approved the advisory vote on named executive officer compensation with 94.34% voting for.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "For 679,690,815 94.34%"
+  },
+  {
+   "id": "F6",
+   "statement": "Shareholders ratified KPMG as the independent auditor with 97.70% voting for.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "For 817,350,114 97.70%"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Richard A. Jackson was appointed President and CEO and a board member, effective June 1, 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "the Board approved the appointment of Richard A. Jackson, 50, as Occidental’s President and CEO and as a member of the Board, in each case effective as of the Transition Date.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "03f7a81c8be2594123b18febe212b55508938e95b586ad45b3fb3862e2f9c7e1"
+ ]
+}

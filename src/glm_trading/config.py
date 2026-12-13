@@ -19,9 +19,11 @@ class Period:
     last_decision: date
 
 
-DESIGN = Period("design", date(2026, 4, 1), date(2026, 6, 30))
-# The last Decision Date whose full Decision Horizon is observable on 2026-11-30.
-TEST = Period("test", date(2026, 7, 1), date(2026, 11, 20))
+# Workflow v2. The Design Period is all of 2026 that was already inspected while building v1
+# (its last Decision Date is the last one whose full horizon is observable on 2026-11-30).
+# The Test Period is an untouched window after the model's June 2024 knowledge cutoff.
+DESIGN = Period("design", date(2026, 4, 1), date(2026, 11, 20))
+TEST = Period("test", date(2024, 7, 1), date(2025, 12, 31))
 PERIODS = {p.name: p for p in (DESIGN, TEST)}
 
 
@@ -34,28 +36,24 @@ class Config:
     market_tz: str = "America/New_York"
     decision_time: time = time(16, 0)
 
-    # Price history starts early enough to warm up SMA(50) before the Design Period.
-    history_start: date = date(2025, 10, 1)
+    # Price history starts early enough to warm up SMA(200) before the first Test Period decision.
+    history_start: date = date(2023, 7, 1)
     data_end: date = date(2026, 11, 30)
 
     # Indicators
     rsi_window: int = 14
-    sma_fast: int = 20
-    sma_slow: int = 50
-    atr_window: int = 14
-    oil_short_days: int = 5
-    oil_long_days: int = 20
+    sma_fast: int = 20  # re-entry speed
+    sma_trend: int = 200  # slow trend filter for OXY
+    oil_trend: int = 200  # slow trend filter for WTI
 
     # Evidence
     filing_forms: tuple[str, ...] = ("8-K", "8-K/A", "10-Q", "10-K")
     evidence_max_age_days: int = 100
     filing_text_max_chars: int = 60_000
 
-    # Risk rules
-    min_confidence: float = 0.6  # R1
-    max_atr_pct: float = 0.05  # R2
-    stop_atr_multiple: float = 2.0  # R4
-    reward_risk_ratio: float = 5.0  # R4
+    # Decision and risk rules
+    min_confidence: float = 0.6  # R1: an LLM red flag counts only at this confidence
+    oversold_rsi: float = 35.0  # dip without a fundamental cause keeps or restores the long position
     max_price_staleness_days: int = 3  # R3 (stale market data)
 
     # Backtest
@@ -72,7 +70,8 @@ class Config:
     )
 
     data_dir: Path = REPO_ROOT / "data"
-    runs_dir: Path = REPO_ROOT / "runs"
+    runs_dir: Path = REPO_ROOT / "runs" / "v2"
+    llm_cache_dir: Path = REPO_ROOT / "runs" / "llm_cache"  # shared by all workflow versions
 
     @property
     def cache_dir(self) -> Path:

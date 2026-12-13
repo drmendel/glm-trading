@@ -1,0 +1,75 @@
+{
+ "filing_id": "0000950157-26-000166",
+ "form": "8-K",
+ "accepted_utc": "2026-02-19T12:11:12.000Z",
+ "ok": true,
+ "summary": "Occidental announced cash tender offers to repurchase up to $700 million of its senior notes and debentures, funded with cash on hand and proceeds from a recent divestiture. The company is also seeking consents to amend certain note covenants and has set specific deadlines and premiums for the offers.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "The tender offers will be funded with cash on hand, including proceeds from the January 2 2026 sale of all equity interests in Occidental Chemical Corporation and its subsidiaries.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Occidental intends to fund the Tender Offers with cash on hand, including proceeds from the January 2, 2026 consummation of the sale of all of the issued and outstanding equity interests in Occidental Chemical Corporation and its subsidiaries."
+  },
+  {
+   "id": "F3",
+   "statement": "Holders who tender their notes by the early tender deadline of March 4 2026 will receive an early tender premium of $30 per $1,000 principal for each series.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "will receive, in addition to the applicable tender offer consideration, the applicable early tender premium for such series of Subject Notes"
+  },
+  {
+   "id": "F4",
+   "statement": "The tender offers and consent solicitations will expire at 5:00 p.m. New York time on March 19 2026 unless extended or terminated earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Tender Offers and Consent Solicitations will each expire at 5:00 p.m., New York City time, on March 19, 2026"
+  },
+  {
+   "id": "F7",
+   "statement": "Citigroup Global Markets Inc. has been appointed as the sole Lead Dealer Manager for the tender offers.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Citigroup Global Markets Inc. is the sole Lead Dealer Manager (the “ Lead Dealer Manager ”) in connection with the Tender Offers"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Occidental commenced cash tender offers to repurchase up to $700.0 million of its senior notes and debentures, with a $58.0 million sub‑cap for the zero‑coupon 2036 notes.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "subject to a maximum aggregate principal amount of $700.0 million and a $58.0 million aggregate principal amount sub‑cap in the case of the 0.000% 2036 Notes",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Occidental is seeking consents to amend the indentures of the 6.125% 20231, 6.625% 2030 notes and 7.200%/7.950% 2029 debentures, which would eliminate certain covenants and shorten the redemption notice period to five business days.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "would, among other things, eliminate certain of the covenants contained in the indenture governing the Consent Notes ... and change the minimum notice period for a notice of redemption ... to 5 business days",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "The aggregate principal amounts outstanding are $1.142 billion for the 6.125% senior notes due 2031 and $1.449 billion for the 6.625% senior notes due 2030.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "6.125% Senior Notes due 2031 ... $1,142,749,000 ... 6.625% Senior Notes due 2030 ... $1,449,459,000",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Total consideration for each $1,000 of notes tendered early will be calculated using a fixed spread plus the yield of the reference U.S. Treasury security as of March 5 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "will be determined ... by reference to the applicable fixed spread ... plus the yield of the applicable U.S. Treasury security ... at 10:00 a.m., New York City time, on March 5, 2026",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "34cfc8ca76e1a530c5c704b14205d679c8b7c08ca31fad4b3a5b9cbb82b0c6d1"
+ ]
+}

@@ -11,7 +11,8 @@ Rules:
    - "statement": one sentence in your own words, including the number and period when the text gives them.
    - "category": one of the allowed categories.
    - "direction": "positive", "negative" or "neutral" for OXY shareholders, judged only from the text.
-   - "quote": a short verbatim excerpt (5 to 30 words) copied character-for-character from the filing that supports the statement. Do not paraphrase inside "quote".
+   - "quote": one contiguous passage of 5 to 30 words copied character-for-character from the filing that supports the statement. Copy it exactly, including numbers, units and punctuation. Never join separate passages, never use "..." and never paraphrase inside "quote". Prefer quotes from narrative sentences; quote a table only if you copy one row exactly as it appears.
+   - Code verifies every quote against the filing; a fact whose quote is not found is discarded.
 5. If the filing contains nothing price-relevant (for example a purely administrative filing), return an empty "facts" list and say so in "summary".
 6. "ticker" must be "OXY" and "filing_id" must repeat the filing id you were given.
 7. "summary": two sentences at most, neutral tone.

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000797468-25-000111",
+ "form": "10-Q",
+ "accepted_utc": "2025-08-06T20:21:25.000Z",
+ "ok": true,
+ "summary": "The filing reports lower oil prices and reduced net income, while highlighting debt repayment and improved cash flow. Segment results show mixed performance with gains in chemical and midstream areas.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The average WTI price per barrel for the three months ended June 30, 2025 was $63.74, down from $71.42 in the prior quarter.",
+   "category": "production",
+   "direction": "negative",
+   "quote": "The average WTI price per barrel for the three months ended June 30, 2025 was $63.74, compared to $71.42 for the three months ended March 31, 2025"
+  },
+  {
+   "id": "F2",
+   "statement": "Occidental repaid an additional $700 million of its two‑year term loan, reducing total debt to $21.4 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "to repay an additional $700 million of the two-year term loan due 2026, reducing principal debt outstanding to $21.4 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income for the quarter ended June 30, 2025 was $468 million, a 50% decline from $945 million in the prior quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income $ 468 (50) % $ 945"
+  },
+  {
+   "id": "F4",
+   "statement": "Oil and gas segment earnings fell to $0.9 billion in Q2 2025 from $1.7 billion in Q1 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Oil and gas segment earnings were $0.9 billion for the three months ended June 30, 2025, compared with segment earnings of $1.7 billion for the three months ended March 31, 2025."
+  },
+  {
+   "id": "F5",
+   "statement": "Chemical segment earnings rose to $213 million in Q2 2025 from $185 million in Q1 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Chemical segment earnings for the three months ended June 30, 2025 were $213 million, compared to $185 million for the three months ended March 31, 2025."
+  },
+  {
+   "id": "F6",
+   "statement": "Midstream and marketing earnings improved to $49 million in Q2 2025 after a $77 million loss in Q1 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Midstream and marketing segment earnings for the three months ended June 30, 2025 were $49 million, compared to segment losses of $77 million for the three months ended March 31, 2025."
+  },
+  {
+   "id": "F7",
+   "statement": "Operating cash flow from continuing operations increased to $5.1 billion for the six months ended June 30, 2025 versus $4.4 billion a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating cash flow from continuing operations was $5.1 billion for the six months ended June 30, 2025, compared to $4.4 billion for the six months ended June 30, 2024."
+  },
+  {
+   "id": "F8",
+   "statement": "Occidental paid approximately $800 million in common and preferred dividends during the six‑month period.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "payments of common and preferred dividends of approximately $800 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "1a9ca4b9bfcc675c6d5526b3120a576f6f980be3a5f36c1a67ffbcc30189b5ee"
+ ]
+}

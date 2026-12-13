@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000797468-24-000134",
+ "form": "8-K",
+ "accepted_utc": "2024-08-07T20:18:46.000Z",
+ "ok": true,
+ "summary": "Occidental reported strong Q2 2024 financial results with higher net income, cash flow and production. The company also posted higher realized oil prices and maintained capital spending.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net income was $1.0 billion, or $1.03 per diluted share, for the second quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net income and adjusted income attributable to common stockholders for the second quarter of 2024 of $1.0 billion, or $1.03 per diluted share."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating cash flow was $2.4 billion and operating cash flow before working capital was $3.0 billion in Q2 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating cash flow of $2.4 billion and operating cash flow before working capital of $3.0 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "Capital spending amounted to $1.8 billion in the quarter.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital spending of $1.8 billion and contributions from noncontrolling interest of $42 million resulted in quarterly free cash flow"
+  },
+  {
+   "id": "F4",
+   "statement": "Quarterly free cash flow before working capital was $1.3 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "quarterly free cash flow before working capital of $1.3 billion"
+  },
+  {
+   "id": "F5",
+   "statement": "Total company production reached 1,258 Mboed, exceeding the guidance midpoint by 6 Mboed.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Total company production of 1,258 Mboed exceeded the mid-point of guidance by 6 Mboed"
+  },
+  {
+   "id": "F6",
+   "statement": "Midstream and marketing pre‑tax adjusted income beat guidance by more than $180 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Midstream and marketing exceeded guidance for pre-tax adjusted income by over $180 million"
+  },
+  {
+   "id": "F7",
+   "statement": "OxyChem posted pre‑tax income of $296 million, roughly in line with guidance.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "OxyChem approximated guidance with pre-tax income of $296 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Average worldwide realized crude oil price rose 5% QoQ to $79.89 per barrel.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "Average worldwide realized crude oil prices increased by 5% from the prior quarter to $79.89 per barrel"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "1f38520cd1b5b6b7524552268052c09c974b25b6e3b9333ef02688c36513ad9e"
+ ]
+}

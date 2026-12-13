@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001628280-26-000153",
+ "form": "8-K",
+ "accepted_utc": "2026-01-02T21:17:16.000Z",
+ "ok": true,
+ "summary": "Occidental completed the sale of its OxyChem business for $9.7 billion and redeemed $6.5 billion of debt, resulting in a stronger balance sheet but lower pro‑forma earnings. The company also retained legacy environmental liabilities from the divested assets.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental completed the divestiture of its OxyChem chemical business to Berkshire Hathaway for $9.7 billion in cash.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "completed the Divestiture for $9.7 billion in cash"
+  },
+  {
+   "id": "F2",
+   "statement": "The transaction included redemption of $6.5 billion of Occidental’s aggregate outstanding principal debt.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "redemption of $6.5 billion of Occidental’s aggregate outstanding principal debt"
+  },
+  {
+   "id": "F5",
+   "statement": "Pro forma basic earnings per share for the nine months ended September 30 2025 are $1.73, compared with $2.39 historically.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "basic $ 1.73 $ 1.54"
+  },
+  {
+   "id": "F6",
+   "statement": "Management said the divestiture “accelerates our strategy to strengthen Occidental's balance sheet and focus on our deep and diverse oil and gas portfolio.”",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "accelerates our strategy to strengthen Occidental's balance sheet and focus on our deep and diverse oil and gas portfolio"
+  },
+  {
+   "id": "F7",
+   "statement": "Occidental retained OxyChem’s legacy tort claims and environmental liabilities through its subsidiary ERH.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "has retained OxyChem’s legacy tort claims and environmental liabilities"
+  },
+  {
+   "id": "F8",
+   "statement": "Net after‑tax cash proceeds from the divestiture amount to $7.75 billion, enhancing liquidity.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Net after-tax proceeds $ 7,750"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Pro forma balance sheet shows long‑term debt net falling from $20.8 billion to $15.9 billion after the transactions.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Long-term debt, net 20,846 ... 15,900",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Pro forma net income attributable to common shareholders for the nine months ended September 30 2025 is $1.531 billion, down from $2.255 billion historically.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income from continuing operations attributable to Common Stockholders 1,531",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "45445ab994ac72495051108dc64b9ca8bced3a0e635571a044c6a8f22f426722"
+ ]
+}

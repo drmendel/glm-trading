@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001628280-26-009054",
+ "form": "8-K",
+ "accepted_utc": "2026-02-18T21:15:11.000Z",
+ "ok": true,
+ "summary": "Occidental reported a Q4 2025 net loss but posted strong adjusted earnings, cash flow and production. The company also raised its dividend and reduced debt after the OxyChem sale.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "Adjusted income attributable to common stockholders was $315 million, or $0.31 per diluted share, for Q4 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "adjusted income attributable to common stockholders of $315 million, or $0.31 per diluted share, for the fourth quarter of 2025"
+  },
+  {
+   "id": "F3",
+   "statement": "The quarterly dividend was increased by more than 8% to $0.26 per share, payable April 15 2026.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Increased quarterly dividend by more than 8% to $0.26 per share, payable April 15, 2026"
+  },
+  {
+   "id": "F4",
+   "statement": "The OxyChem sale reduced debt by $5.8 billion since mid‑December 2025, leaving principal debt at $15.0 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "reducing debt by $5.8 billion since mid-December 2025 and bringing principal debt to date to $15.0 billion"
+  },
+  {
+   "id": "F5",
+   "statement": "Total company production reached 1,481 Mboe/d in Q4 2025, exceeding the high end of guidance.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Total company production of 1,481 Mboed exceeded the high end of guidance"
+  },
+  {
+   "id": "F6",
+   "statement": "Average worldwide realized crude oil prices fell 9% quarter‑over‑quarter to $59.22 per barrel.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Average worldwide realized crude oil prices decreased by 9% from the previous quarter to $59.22 per barrel"
+  },
+  {
+   "id": "F7",
+   "statement": "Operating cash flow for the quarter was $2.6 billion, with operating cash flow before working capital of $2.7 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating cash flow of $2.6 billion and operating cash flow before working capital of $2.7 billion"
+  },
+  {
+   "id": "F8",
+   "statement": "Quarterly free cash flow before working capital amounted to $1.0 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "quarterly free cash flow before working capital of $1.0 billion"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Occidental posted a net loss attributable to common stockholders of $68 million, or $0.07 per diluted share, for Q4 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "net loss attributable to common stockholders of $68 million, or $0.07 per diluted share, for the fourth quarter of 2025",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "3fa7780ac067c875123b49902165bca912f0330c8272a96c23da0bf7eaf0990f"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000797468-25-000075",
+ "form": "8-K",
+ "accepted_utc": "2025-05-07T20:15:03.000Z",
+ "ok": true,
+ "summary": "The 8‑K reports Occidental's Q1 2025 results, including earnings, cash flow, production and guidance updates. Several positive operational and financial metrics were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental reported net income of $766 million and diluted earnings of $0.77 per share for Q1 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net income attributable to common stockholders of $766 million, or $0.77 per diluted share"
+  },
+  {
+   "id": "F2",
+   "statement": "Adjusted diluted earnings per share were $0.87 for the quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "adjusted earnings per diluted share of $0.87"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating cash flow for the quarter was $2.1 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "first quarter operating cash flow of $2.1 billion"
+  },
+  {
+   "id": "F4",
+   "statement": "Free cash flow before working capital amounted to $1.2 billion in Q1 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "quarterly free cash flow before working capital of $1.2 billion"
+  },
+  {
+   "id": "F5",
+   "statement": "Total company production reached 1,391 Mboe/d, matching the midpoint of its guidance.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Total company production at the mid-point of guidance with 1,391 Mboed"
+  },
+  {
+   "id": "F6",
+   "statement": "The company completed $1.3 billion of asset sales and repaid $2.3 billion of debt during the quarter.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Closed asset sales of $1.3 billion in the first quarter and repaid debt of $2.3 billion to date in 2025"
+  },
+  {
+   "id": "F7",
+   "statement": "Occidental lowered its 2025 capital guidance by $200 million and domestic operating cost guidance by $150 million.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Reducing the mid-point of 2025 capital guidance by $200 million and domestic operating costs by $150 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Midstream and marketing beat its pre‑tax adjusted income guidance by $127 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Midstream and marketing exceeded the mid-point of guidance for pre-tax adjusted income by $127 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "322b0f166b05791061184ea6baadf759297747e3a6bdc05b22011098ab7de946"
+ ]
+}

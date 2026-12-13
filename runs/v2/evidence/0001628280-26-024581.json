@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-26-024581",
+ "form": "8-K",
+ "accepted_utc": "2026-04-10T11:15:27.000Z",
+ "ok": true,
+ "summary": "The filing provides average diluted shares and realized commodity prices for Q1 2026. It also shows how those realized prices compare to average index levels.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Average diluted shares outstanding for the first quarter of 2026 were 1,006.9 million shares.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Average diluted shares outstanding for the first quarter of 2026 were 1,006.9 million shares."
+  },
+  {
+   "id": "F2",
+   "statement": "Average realized worldwide oil price in Q1 2026 was $69.91 per barrel.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "Oil ($/Bbl) United States $ 70.31 International $ 67.59 Total Worldwide $ 69.91"
+  },
+  {
+   "id": "F3",
+   "statement": "Average realized worldwide NGL price in Q1 2026 was $18.99 per barrel.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "NGL ($/Bbl) United States $ 18.45 International $ 23.52 Total Worldwide $ 18.99"
+  },
+  {
+   "id": "F4",
+   "statement": "Average realized worldwide natural gas price in Q1 2026 was $1.20 per Mcf.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "Natural Gas ($/Mcf) United States $ 1.01 International $ 1.93 Total Worldwide $ 1.20"
+  },
+  {
+   "id": "F5",
+   "statement": "Average index price for WTI oil in Q1 2026 was $71.93 per barrel.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "Average Index Prices WTI oil ($/Bbl) $ 71.93 Brent oil ($/Bbl) $ 77.93 NYMEX gas ($/Mcf) $ 3.93"
+  },
+  {
+   "id": "F6",
+   "statement": "Worldwide realized oil price was 97% of the average WTI index price.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "Worldwide oil as a percentage of average WTI 97 %"
+  },
+  {
+   "id": "F7",
+   "statement": "Worldwide realized oil price was 90% of the average Brent index price.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "Worldwide oil as a percentage of average Brent 90 %"
+  },
+  {
+   "id": "F8",
+   "statement": "Domestic natural gas realized price was 26% of the average NYMEX gas index price.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "Domestic natural gas as a percentage of average NYMEX 26 %"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "696877bb8cfff0b5d17f0b5bea325ac8e8628c55f14778994bc8ade15912dd61"
+ ]
+}

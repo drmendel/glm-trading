@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000797468-25-000109",
+ "form": "8-K",
+ "accepted_utc": "2025-08-06T20:17:25.000Z",
+ "ok": true,
+ "summary": "The filing reports Occidental’s Q2 2025 financial and operational results. Key highlights include profit, production above guidance, lower oil prices, debt repayment and divestitures.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net income attributable to common stockholders was $288 million, or $0.26 per diluted share in Q2 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net income attributable to common stockholders of $288 million, or $0.26 per diluted share"
+  },
+  {
+   "id": "F2",
+   "statement": "Adjusted earnings per diluted share were $0.39 for the quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "adjusted earnings per diluted share of $0.39"
+  },
+  {
+   "id": "F3",
+   "statement": "Total company production was 1,400 Mboed, above the mid‑point of guidance.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Total company production above the mid-point of guidance with 1,400 Mboed"
+  },
+  {
+   "id": "F4",
+   "statement": "Average worldwide realized crude oil prices fell 10% from the prior quarter to $63.76 per barrel.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Average worldwide realized crude oil prices decreased by 10% from the prior quarter to $63.76 per barrel"
+  },
+  {
+   "id": "F5",
+   "statement": "Capital spending was $2.0 billion for the quarter.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Capital spending of $2.0 billion"
+  },
+  {
+   "id": "F6",
+   "statement": "Occidental has repaid $3.0 billion of debt year‑to‑date.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Occidental has repaid $3.0 billion of debt year-to-date"
+  },
+  {
+   "id": "F7",
+   "statement": "The company announced $950 million of additional divestitures, with about $370 million already closed.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "Announcing $950 million of additional divestitures since the start of the second quarter of 2025, of which approximately $370 million has already closed."
+  },
+  {
+   "id": "F8",
+   "statement": "Quarterly free cash flow before working capital was $0.7 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "quarterly free cash flow before working capital of $0.7 billion"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "893a94772bfeed568344f2958d51f2266bb20bd7c3b8c594e9e57632bceb7d97"
+ ]
+}

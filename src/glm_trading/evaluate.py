@@ -28,7 +28,9 @@ def equity_metrics(eq: pd.Series, long_mask: pd.Series | None = None) -> dict:
     vol = rets.std() * math.sqrt(252)
     sharpe = (rets.mean() / rets.std() * math.sqrt(252)) if rets.std() > 0 else float("nan")
     dd = (eq / eq.cummax() - 1).min()
-    out = {"total_return": total, "ann_volatility": vol, "sharpe": sharpe, "max_drawdown": dd}
+    years = (pd.Timestamp(eq.index[-1]) - pd.Timestamp(eq.index[0])).days / 365.25
+    ann = (1 + total) ** (1 / years) - 1 if years > 0 else float("nan")
+    out = {"total_return": total, "ann_return": ann, "ann_volatility": vol, "sharpe": sharpe, "max_drawdown": dd}
     if long_mask is not None:
         out["time_in_market"] = float(long_mask.mean())
     return out
@@ -45,7 +47,10 @@ def decision_stats(records: list[dict]) -> dict:
         "final_counts": final.value_counts().to_dict(),
         "proposed_counts": proposed.value_counts().to_dict(),
         "rules_fired_counts": fired.value_counts().to_dict(),
-        "llm_valid_rate": sum(r["llm_ok"] for r in records) / len(records),
+        "llm_calls": sum(r["llm_called"] for r in records),
+        "llm_valid_rate": sum(r["llm_ok"] for r in records if r["llm_called"]) / max(1, sum(r["llm_called"] for r in records)),
+        "red_flags_raised": sum(bool(r["llm"] and r["llm"]["material_negative"]) for r in records),
+        "risk_off_weeks": sum("R2" in r["rules_fired"] for r in records),
         "buy_sell_directional_hits": f"{len(correct)}/{len(acted)}",
         "mean_confidence": float(pd.Series([r["llm"]["confidence"] for r in records if r["llm"]]).mean()),
     }

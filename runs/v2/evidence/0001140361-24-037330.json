@@ -1,0 +1,49 @@
+{
+ "filing_id": "0001140361-24-037330",
+ "form": "8-K",
+ "accepted_utc": "2024-08-14T20:25:06.000Z",
+ "ok": true,
+ "summary": "Occidental entered into an underwriting agreement for a secondary offering by CrownRock, which closed on August 14, 2024. The company did not sell shares nor receive proceeds, and the agreement includes standard legal provisions.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On August 12, 2024, Occidental entered into an underwriting agreement for the sale of 29,560,619 shares by CrownRock Holdings.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "29,560,619 shares of the Company’s common stock, par value $0.20 per share"
+  },
+  {
+   "id": "F2",
+   "statement": "The offering closed on August 14, 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Offering closed on August 14, 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "Occidental did not sell any of its own shares in the offering and will not receive any proceeds.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Company did not sell any of its shares of common stock in the Offering and the Company will not receive any of the proceeds from the Offering."
+  },
+  {
+   "id": "F4",
+   "statement": "The registration statement on Form S-3 (Registration No. 333-281228) became effective on August 2, 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "became effective when filed with the U.S. Securities and Exchange Commission on August 2, 2024"
+  },
+  {
+   "id": "F5",
+   "statement": "The underwriting agreement contains customary representations, warranties, covenants and indemnification obligations for the parties.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Underwriting Agreement contains customary representations, warranties and covenants, customary conditions to closing, indemnification obligations of the Company, the Underwriters and the Selling Stockholder"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0c45a2b138aa29b6b2c009da96757fcfabf411b960a929d0500c3bab899f33fe"
+ ]
+}

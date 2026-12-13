@@ -1,0 +1,37 @@
+{
+ "filing_id": "0000950157-24-001041",
+ "form": "8-K",
+ "accepted_utc": "2024-08-02T13:13:03.000Z",
+ "ok": true,
+ "summary": "Occidental announced the termination of its exchange offer and related consent solicitation for CrownRock Notes. No consideration will be paid and the proposed indenture amendments will not take effect.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "Because the exchange offer was terminated, no consideration will be paid to CrownRock Note holders and the tendered notes will be returned.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "the total consideration will not be paid or become payable to holders of the CrownRock Notes"
+  },
+  {
+   "id": "F3",
+   "statement": "The termination of the consent solicitation means the proposed amendments to the CrownRock Indenture will not become effective.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "the proposed amendments to the CrownRock Indenture will not become effective"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Occidental terminated its previously announced offer to exchange all outstanding 5.000% Senior Notes due 2029 for up to $376,084,000 of new notes and cash.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "terminate its previously announced offer to exchange ... any and all outstanding 5.000% Senior Notes due 2029",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "e5fbda67c6cf5c5a683f9ddcad55f6c2d2acdbda344de91ccee1b82674ce24ad"
+ ]
+}

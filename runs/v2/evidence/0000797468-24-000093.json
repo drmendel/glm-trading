@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000797468-24-000093",
+ "form": "8-K",
+ "accepted_utc": "2024-05-07T20:17:25.000Z",
+ "ok": true,
+ "summary": "The filing reports Occidental's Q1 2024 financial and operational results, including earnings, cash flow, production and pricing data. Key figures show profit, strong cash generation and modest capital spending. ",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental reported net income attributable to common stockholders of $718 million, or $0.75 per diluted share for Q1 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net income attributable to common stockholders for the first quarter of 2024 of $718 million, or $0.75 per diluted share"
+  },
+  {
+   "id": "F2",
+   "statement": "Adjusted earnings per diluted share were $0.63 in the first quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "adjusted earnings per diluted share of $0.63"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating cash flow for the quarter was $2.0 billion.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Strong operational performance drove operating cash flow of $2.0 billion"
+  },
+  {
+   "id": "F4",
+   "statement": "Capital spending during the quarter amounted to $1.8 billion.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital spending of $1.8 billion"
+  },
+  {
+   "id": "F5",
+   "statement": "Total company production was 1,172 Mboed, near the midpoint of guidance for Q1 2024.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Total company production of 1,172 Mboed near the mid-point of guidance"
+  },
+  {
+   "id": "F6",
+   "statement": "Average worldwide realized crude oil prices fell 4% to $76.04 per barrel versus the prior quarter.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Average worldwide realized crude oil prices decreased by 4% from the prior quarter to $76.04 per barrel"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "Free cash flow before working capital was $720 million for the quarter.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Free Cash Flow Before Working Capital (Non-GAAP) $ 720",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Current maturities of long‑term debt stood at $1.203 billion at quarter end.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Current maturities of long-term debt $ 1,203",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "fe3bc426e5d310e35d4faf69f17bcf8e739e441b962dbd63e36e0899bed65e33"
+ ]
+}

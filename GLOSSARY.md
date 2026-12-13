@@ -13,7 +13,7 @@ A **Decision** that deliberately abstains because evidence is missing, stale, co
 _Avoid_: Skip, abstain, neutral
 
 **Position**:
-Whether the strategy holds the **Asset** with all of its capital (long) or is entirely in cash (flat); the project is long-only and never short.
+Whether the strategy holds the **Asset** with all of its capital (long) or is entirely in cash (flat); the project is long-only, never short, and long by default.
 _Avoid_: Exposure, holding
 
 **BUY / SELL / HOLD**:
@@ -21,16 +21,20 @@ BUY moves the **Position** to long, SELL moves it to flat, HOLD keeps the curren
 _Avoid_: Long/short, enter/exit
 
 **Risk Rule**:
-An explicit, coded condition that can override the LLM's proposed **Decision**, typically forcing **NO_TRADE** or blocking a BUY.
+An explicit, coded condition that shapes or overrides a **Decision**: the confidence gate on a **Red Flag**, the **Risk-off** exit, and the validation veto that forces **NO_TRADE**.
 _Avoid_: Filter, guardrail, check
 
-**Stop-loss**:
-A **Risk Rule** that closes a long **Position** once the price falls two ATR(14) below the entry price, checked against each day's low.
-_Avoid_: Stop, exit level
+**Red Flag**:
+The LLM's judgement, citing verified **Filing** facts with confidence of at least 0.6, that a material negative fundamental development exists.
+_Avoid_: Sentiment, negative news, signal
 
-**Target**:
-The price five stop-loss distances above entry at which a long **Position** is closed, checked against each day's high; if a day touches both, the **Stop-loss** counts first.
-_Avoid_: Take-profit, objective
+**Risk-off**:
+The state in which the **Asset** closes below both its 20-day and 200-day averages and the move is confirmed by a weak **Oil Price** (below its 200-day average) or a **Red Flag**; the only state in which the **Position** is flat.
+_Avoid_: Bear market, downtrend, exit signal
+
+**Oversold Dip**:
+A week with RSI(14) at or below 35 and no **Red Flag**: a fall without a fundamental cause, which overrides **Risk-off** and keeps or restores the long **Position**.
+_Avoid_: Buy the dip, rebound
 
 **Decision Date**:
 The last trading day of a week (normally Friday), at 16:00 New York time, when a **Decision** is made; only **Evidence** whose **Availability Time** is at or before that moment may be used, and the **Decision** is executed at the next trading day's open.
@@ -55,7 +59,7 @@ A dated piece of market data or financial text, with a source identifier and an 
 _Avoid_: Data, context, source, news
 
 **Oil Price**:
-The front-month WTI crude oil futures price, used as market **Evidence** because it is the main external driver of the **Asset**'s value.
+The front-month WTI crude oil futures price, used as market **Evidence** (relative to its own 200-day average) because it is the main external driver of the **Asset**'s value.
 _Avoid_: Crude, oil, commodity price
 
 **Filing**:
@@ -69,11 +73,11 @@ _Avoid_: Timestamp, publish date
 ## Evaluation
 
 **Design Period**:
-The **Decision Dates** in April–June 2026, before the **Test Period**, used to build and tune prompts and rules; its results are never reported as evidence of performance.
+The **Decision Dates** from April to November 2026, already inspected while building the workflow, used to build and tune prompts and rules; its results are never reported as evidence of performance.
 _Avoid_: Training set, in-sample
 
 **Test Period**:
-The **Decision Dates** in July–November 2026, after the LLM's training cutoff, on which the workflow is evaluated with prompts and rules frozen beforehand.
+The **Decision Dates** from July 2024 to December 2025: after the LLM's training cutoff and never inspected during design, evaluated once with prompts and rules frozen beforehand.
 _Avoid_: Backtest window, out-of-sample, validation set
 
 **Baseline**:

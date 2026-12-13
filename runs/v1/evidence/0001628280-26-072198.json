@@ -1,0 +1,63 @@
+{
+ "filing_id": "0001628280-26-072198",
+ "form": "10-Q",
+ "accepted_utc": "2026-11-09T21:15:34.000Z",
+ "ok": true,
+ "summary": "Occidental Petroleum reported mixed operating results in Q3 2026, with a decline in quarterly net income but a strong year‑to‑date profit increase. The company also completed the OxyChem divestiture, reduced debt and continued share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The sale of OxyChem generated a gain of approximately $3.1 billion, boosting earnings.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "The transaction resulted in a gain of approximately $3.1 billion, net of taxes."
+  },
+  {
+   "id": "F2",
+   "statement": "Occidental used cash to repay about $10.4 billion of debt during the nine months ended September 30, 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "to repay approximately $10.4 billion of debt."
+  },
+  {
+   "id": "F3",
+   "statement": "Quarterly net income fell 39% to $1.821 billion for the three months ended September 30, 2026 versus the prior quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "net income decreased for the three months ended September 30, 2026, compared to the three months ended June 30, 2026"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income for the nine months ended September 30, 2026 rose 263% to $8.176 billion versus the same period in 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net income increased for the nine months ended September 30, 2026, compared to the same period in 2025"
+  },
+  {
+   "id": "F5",
+   "statement": "Occidental repurchased approximately 3.5 million shares at an average price of $58.73 in 2026.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total 2026 3,518,380 $ 58.73"
+  },
+  {
+   "id": "F6",
+   "statement": "As of September 30, 2026, the company had $3.9 billion of cash and $4.2 billion of borrowing capacity under its revolving credit facility.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "included $3.9 billion of cash and cash equivalents and $4.2 billion of borrowing capacity"
+  },
+  {
+   "id": "F7",
+   "statement": "Capital expenditures for the nine months ended September 30, 2026 were $4.5 billion, down from $4.9 billion a year earlier.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "were $4.5 billion for the nine months ended September 30, 2026"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "03f9866e57881a7c890e8a6a1f08b242ab176b868bb65125b521aedf071430ce"
+ ]
+}

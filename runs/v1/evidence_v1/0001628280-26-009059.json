@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001628280-26-009059",
+ "form": "10-K",
+ "accepted_utc": "2026-02-18T21:17:36.000Z",
+ "ok": true,
+ "summary": "The filing reports lower oil prices, a sizable gain from the OxyChem sale, and ongoing debt reduction and dividend payments. It also notes modest declines in proved reserves and continued capital investment.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The average annual WTI price in 2025 was $64.81 per barrel, a 14% decline from $75.72 in 2024.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "average annual WTI price per barrel decreased to $64.81 from $75.72"
+  },
+  {
+   "id": "F2",
+   "statement": "The average annual Brent price in 2025 fell to $68.18 per barrel, down 15% from $79.79 in 2024.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "average annual Brent price per barrel decreased to $68.18 from $79.79"
+  },
+  {
+   "id": "F3",
+   "statement": "The OxyChem transaction closed on January 2, 2026, generating an estimated net gain of $3.2 billion after taxes.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "sale was completed on January 2, 2026, resulting in an estimated gain of $3.2 billion, net of taxes"
+  },
+  {
+   "id": "F5",
+   "statement": "In 2025 the company declared a dividend of $945 million, or $0.96 per share, to common shareholders.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "In 2025, the Company declared dividends to common shareholders of $945 million, or $0.96 per share"
+  },
+  {
+   "id": "F6",
+   "statement": "As of December 31 2025, $1.2 billion remained available under the $3.0 billion share‑repurchase program.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "As of December 31, 2025, $1.2 billion remained of the Company’s $3.0 billion share repurchase program"
+  },
+  {
+   "id": "F8",
+   "statement": "Proved reserves at year‑end 2025 were 4,603 MMboe, a slight decline from 4,612 MMboe at year‑end 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "The Company had proved reserves from continuing operations at year-end 2025 of 4,603 MMboe, compared to the year-end 2024 proved reserves of 4,612 MMboe"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "The company repaid approximately $4.0 billion of debt in 2025 and an additional $5.4 billion after year‑end, leaving principal debt at about $15 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "In 2025, the Company used proceeds from divestitures and cash on hand to repay approximately $4.0 billion of debt. ... used proceeds from the OxyChem Transaction to pay or satisfy and discharge an additional $5.4 billion of debt. As of the date of this filing, the principal debt outstanding was approximately $15 billion",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "The company invested $5.6 billion in oil and gas assets and $0.7 billion in the midstream and marketing segment during 2025.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In 2025, the Company invested $5.6 billion in high-return oil and gas assets ... in the midstream and marketing segment, the Company invested $0.7 billion",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "de3839fa61f3e6a95dd3df1b00cf9492fea43d7c6574013efe93eb99130ffd64"
+ ]
+}

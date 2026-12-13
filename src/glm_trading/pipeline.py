@@ -1,4 +1,4 @@
-"""Runs one period end to end and writes the decision log, trades and equity curves to runs/<period>/."""
+"""Runs one period end to end and writes the decision log, trades and equity curves to runs/v2/<period>/."""
 
 from __future__ import annotations
 
@@ -13,10 +13,10 @@ from .backtest import Simulator, buy_and_hold
 from .config import Config, Period
 from .evidence import evidence_catalog, load_or_extract, render_catalog
 from .indicators import technical_snapshot
-from .llm import LLMClient
+from .llm import LLMClient, LLMResult
 from .prices import data_as_of, decision_dates, fetch_prices, next_trading_day, staleness_days, validate_prices
-from .risk import gate, validation_problems
-from .schemas import DECISION_SCHEMA
+from .risk import decide, validation_problems
+from .schemas import FUNDAMENTAL_SCHEMA
 
 
 def evaluation_window(trading_days: pd.DatetimeIndex, dates: list[date]) -> tuple[date, date]:
@@ -28,6 +28,10 @@ def evaluation_window(trading_days: pd.DatetimeIndex, dates: list[date]) -> tupl
     if start is None or end is None:
         raise ValueError("price data does not cover the evaluation window")
     return start, end
+
+
+def canonical_id(evidence_id: str) -> str:
+    return evidence_id.strip().strip("[]").strip()
 
 
 def market_problems(oxy: pd.DataFrame, oil: pd.DataFrame, day: date, cfg: Config) -> list[str]:
@@ -44,15 +48,12 @@ def market_problems(oxy: pd.DataFrame, oil: pd.DataFrame, day: date, cfg: Config
     return problems
 
 
-def decide(day: date, position: str, catalog: dict, client: LLMClient, cfg: Config):
+def fundamental_check(day: date, catalog: dict, client: LLMClient) -> LLMResult:
     messages = [
-        {"role": "system", "content": promptlib.load("decision_system")},
-        {
-            "role": "user",
-            "content": promptlib.render("decision_user", decision_date=day.isoformat(), position=position, evidence=render_catalog(catalog)),
-        },
+        {"role": "system", "content": promptlib.load("fundamental_system")},
+        {"role": "user", "content": promptlib.render("fundamental_user", decision_date=day.isoformat(), facts=render_catalog(catalog))},
     ]
-    return client.complete_json("decision", messages, DECISION_SCHEMA, meta={"decision_date": day.isoformat()})
+    return client.complete_json("fundamental", messages, FUNDAMENTAL_SCHEMA, meta={"decision_date": day.isoformat()})
 
 
 def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
@@ -80,14 +81,21 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
             if f.accession not in extracted:
                 extracted[f.accession] = load_or_extract(f, edgar.filing_text(f, cfg), client, cfg)
             pairs.append((f, extracted[f.accession]))
-        catalog = evidence_catalog(snap, pairs, day, cfg)
-        position = sim.position_text()
-        res = decide(day, position, catalog, client, cfg)
-        problems = validation_problems(res.data if res.ok else None, day, catalog, cfg, market_problems(oxy, oil, day, cfg))
-        if not res.ok:
+        catalog = evidence_catalog(pairs, day, cfg)
+
+        llm_needed = bool(catalog)
+        res = fundamental_check(day, catalog, client) if llm_needed else None
+        llm = res.data if (res and res.ok) else None
+        raw_ids = list(llm["evidence_ids"]) if llm else []
+        if llm:
+            # Formatting only (surrounding brackets/whitespace); an invented id still fails R3.
+            llm["evidence_ids"] = [canonical_id(e) for e in raw_ids]
+        problems = validation_problems(llm, llm_needed, day, catalog, cfg, market_problems(oxy, oil, day, cfg))
+        if res and not res.ok:
             problems.append(f"LLM output invalid after retry: {res.error}")
-        g = gate(res.data if res.ok else None, snap, problems, cfg)
-        sim.submit(g.final, snap["atr14"])
+        position = sim.position_text()
+        d = decide(sim.is_long, snap, llm, problems, cfg)
+        sim.submit(d.final)
 
         exec_day = next_trading_day(oxy.index, day)
         next_exec = next_trading_day(oxy.index, dates[i + 1]) if i + 1 < len(dates) else end
@@ -98,14 +106,16 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
                 "position_before": position,
                 "snapshot": snap,
                 "filings_visible": [f.accession for f in visible],
-                "catalog_size": len(catalog),
-                "llm_ok": res.ok,
-                "llm": res.data,
-                "llm_keys": [a["key"] for a in res.attempts],
-                "proposed": g.proposed,
-                "final": g.final,
-                "rules_fired": g.fired,
-                "gate_reasons": g.reasons,
+                "facts_visible": len(catalog),
+                "llm_called": llm_needed,
+                "llm_ok": bool(llm) or not llm_needed,
+                "llm": llm,
+                "llm_keys": [a["key"] for a in res.attempts] if res else [],
+                "evidence_ids_raw": raw_ids,
+                "proposed": d.proposed,
+                "final": d.final,
+                "rules_fired": d.fired,
+                "reasons": d.reasons,
                 "execution_day": exec_day.isoformat(),
                 "outcome_open_to_open": round(outcome, 5),
                 "outcome_window_end": next_exec.isoformat(),
@@ -119,8 +129,9 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
     with (out_dir / "decisions.jsonl").open("w") as fh:
         for r in records:
             fh.write(json.dumps(r, ensure_ascii=False) + "\n")
-    trades = pd.DataFrame([asdict(t) for t in sim.trades])
-    trades.to_csv(out_dir / "trades.csv", index=False)
+    pd.DataFrame([asdict(t) for t in sim.trades], columns=["entry_day", "entry_price", "exit_day", "exit_price", "exit_reason"]).to_csv(
+        out_dir / "trades.csv", index=False
+    )
     eq = pd.DataFrame({"strategy": pd.Series(sim.equity), "buy_and_hold": bh, "long": pd.Series(sim.long_days)})
     eq.index.name = "date"
     eq.to_csv(out_dir / "equity.csv")

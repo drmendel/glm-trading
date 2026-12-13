@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000797468-24-000083",
+ "form": "8-K",
+ "accepted_utc": "2024-04-10T11:30:29.000Z",
+ "ok": true,
+ "summary": "Occidental provided operational and financial details for Q1 2024, including production guidance, costs, tax rates and realized prices. The information highlights both ongoing challenges and favorable pricing conditions.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Total company production is expected to stay within the guidance range for the first quarter of 2024.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Total company production is expected to remain within the guidance range for the first quarter of 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "Occidental temporarily halted certain operations in the eastern Gulf of Mexico at the request of the Main Pass Oil Gathering system operator.",
+   "category": "production",
+   "direction": "negative",
+   "quote": "On November 16, 2023, at the request of the Main Pass Oil Gathering system operator, Occidental temporarily halted certain operations in the eastern Gulf of Mexico."
+  },
+  {
+   "id": "F3",
+   "statement": "Domestic operating cost is $10.31 per barrel of oil equivalent.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "Domestic Operating Cost ($/boe) $ 10.31"
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted total effective tax rate for the quarter is expected to be between 28% and 30%.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "Adjusted Total Effective Tax Rate (%) 28-30%"
+  },
+  {
+   "id": "F5",
+   "statement": "Average realized oil price in the United States was $75.54 per barrel, representing 99% of the average WTI index price.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "Average Realized Prices Oil ($/Bbl) United States $ 75.54 International $ 78.29 Total Worldwide $ 76.04"
+  },
+  {
+   "id": "F6",
+   "statement": "Worldwide oil realized price was 99% of the average WTI index price.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "Worldwide oil as a percentage of average WTI 99 %"
+  },
+  {
+   "id": "F7",
+   "statement": "Domestic natural gas realized price was 69% of the average NYMEX index price.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Domestic natural gas as a percentage of average NYMEX 69 %"
+  },
+  {
+   "id": "F8",
+   "statement": "Average diluted shares outstanding for the first quarter of 2024 were 948.6 million shares.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "Average diluted shares outstanding for the first quarter of 2024 were 948.6 million shares."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ac1e4085911fc8f4462941027f6c9553ad420efc4d40737f36cfd2fc961f1413"
+ ]
+}

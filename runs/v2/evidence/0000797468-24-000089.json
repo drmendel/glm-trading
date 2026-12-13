@@ -1,0 +1,42 @@
+{
+ "filing_id": "0000797468-24-000089",
+ "form": "8-K",
+ "accepted_utc": "2024-05-06T21:18:44.000Z",
+ "ok": true,
+ "summary": "Occidental Petroleum reported the outcomes of shareholder votes from its 2024 Annual Meeting held on May 2, 2024. The votes covered director elections, executive compensation, auditor selection, and a lobbying report proposal.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "At the 2024 Annual Meeting on May 2, 2024, shareholders elected all ten board nominees proposed by the Board of Directors.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "The ten nominees proposed by the Board of Directors were elected by the Company’s shareholders by the following votes:"
+  },
+  {
+   "id": "F2",
+   "statement": "Shareholders approved the advisory vote on named executive officer compensation with 96.72% voting for and 3.06% against at the May 2, 2024 meeting.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "For 614,952,130 96.72 % Against 19,446,038 3.06 %"
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholders ratified KPMG as the independent auditor for 2024, with 97.79% voting for and 2.09% against at the May 2, 2024 meeting.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "For 731,125,884 97.79 % Against 15,619,153 2.09 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Shareholders rejected the proposal for an annual lobbying report, with only 14.47% voting for and 85.07% against at the May 2, 2024 meeting.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "For 91,991,735 14.47 % Against 540,898,366 85.07 %"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "b6157afbc55eec4df69c247ed7273eaa3e5674d585d125998140152975bc21a4"
+ ]
+}

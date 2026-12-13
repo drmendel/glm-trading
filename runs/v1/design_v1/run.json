@@ -1,0 +1,80 @@
+{
+  "period": "design",
+  "decision_dates": [
+    "2026-04-02",
+    "2026-04-10",
+    "2026-04-17",
+    "2026-04-24",
+    "2026-05-01",
+    "2026-05-08",
+    "2026-05-15",
+    "2026-05-22",
+    "2026-05-29",
+    "2026-06-05",
+    "2026-06-12",
+    "2026-06-18",
+    "2026-06-26"
+  ],
+  "evaluation_start": "2026-04-06",
+  "evaluation_end": "2026-07-06",
+  "mode": "live",
+  "model": "gpt-oss:120b",
+  "prompt_fingerprint": {
+    "evidence_system": "87e879d4fa682c0dfce97093aa47baa42628175aed2723ba22b4c8e254f35767",
+    "evidence_user": "df63da64c4f4b2e40484c56a7c767785e02bec936f8bddd5a4d7a0aa4bdcd1c2",
+    "decision_system": "e14ebc721cf8982e8d226cfcfa5020567c598da6af4c3923d7631bb97eea8122",
+    "decision_user": "3e1b42d3c0da0a1e29207bb8cb1d1f7b1406938c035c22ba056d2ef24471fbef"
+  },
+  "filings_extracted": {
+    "0001628280-26-000153": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 2
+    },
+    "0001628280-26-002483": {
+      "ok": true,
+      "facts": 3,
+      "rejected": 3
+    },
+    "0001628280-26-009054": {
+      "ok": true,
+      "facts": 5,
+      "rejected": 3
+    },
+    "0001628280-26-009059": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 2
+    },
+    "0000950157-26-000166": {
+      "ok": true,
+      "facts": 4,
+      "rejected": 4
+    },
+    "0000950157-26-000265": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 7
+    },
+    "0001628280-26-024581": {
+      "ok": true,
+      "facts": 5,
+      "rejected": 3
+    },
+    "0000950157-26-000569": {
+      "ok": true,
+      "facts": 0,
+      "rejected": 5
+    },
+    "0001628280-26-030567": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 2
+    },
+    "0001628280-26-030584": {
+      "ok": true,
+      "facts": 4,
+      "rejected": 4
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+ "filing_id": "0001628280-26-065586",
+ "form": "8-K",
+ "accepted_utc": "2026-10-13T11:01:22.000Z",
+ "ok": true,
+ "summary": "The filing provides several operational and financial details for Q3 2026, including production volumes, operating costs, realized prices and a cash‑flow impact from oil collar settlements. No new guidance or corporate actions were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Total company production for Q3 2026 is within Occidental's guidance range.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Total company production for the third quarter of 2026 is within Occidental's guidance range and includes the temporary Gulf of America downtime described below."
+  },
+  {
+   "id": "F3",
+   "statement": "Domestic lease operating cost was $8.54 per barrel of oil equivalent.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Domestic lease operating cost ($/boe) $ 8.54"
+  },
+  {
+   "id": "F4",
+   "statement": "Crude oil collar settlements reduced operating cash flow before working capital by $94 million.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Crude oil collar settlements for the third quarter of 2026 negatively impacted operating cash flow before working capital by $94 million."
+  },
+  {
+   "id": "F5",
+   "statement": "Average realized oil price worldwide was $85.91 per barrel.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "Average Realized Prices Oil ($/Bbl) United States $ 85.93 International $ 85.80 Total Worldwide $ 85.91"
+  },
+  {
+   "id": "F6",
+   "statement": "Worldwide oil realized price equaled 100% of the average WTI index price.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "Worldwide oil as a percentage of average WTI 100 %"
+  },
+  {
+   "id": "F7",
+   "statement": "Production at Gulf of America facilities was temporarily curtailed due to a third‑party gas pipeline constraint.",
+   "category": "production",
+   "direction": "negative",
+   "quote": "In September, Occidental temporarily curtailed production at certain Gulf of America facilities due to a third-party gas pipeline constraint and maintenance activities."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Gulf of America net sales volumes for the quarter were 110 Mboed.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Gulf of America net sales volumes (Mboed) 110.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "99ab53c917b9f16d04c4081bb8e02f5414c9f516e8d134ca426796e6608b1deb"
+ ]
+}

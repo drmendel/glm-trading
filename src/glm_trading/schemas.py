@@ -43,17 +43,16 @@ EVIDENCE_SCHEMA = {
 
 DECISIONS = ["BUY", "SELL", "HOLD", "NO_TRADE"]
 
-DECISION_SCHEMA = {
+FUNDAMENTAL_SCHEMA = {
     "type": "object",
     "properties": {
         "ticker": {"type": "string"},
         "decision_date": {"type": "string", "pattern": r"^\d{4}-\d{2}-\d{2}$"},
-        "decision": {"type": "string", "enum": DECISIONS},
+        "material_negative": {"type": "boolean"},
         "confidence": {"type": "number", "minimum": 0, "maximum": 1},
-        "evidence_ids": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+        "evidence_ids": {"type": "array", "items": {"type": "string"}},
         "rationale": {"type": "string"},
-        "risks": {"type": "array", "items": {"type": "string"}},
     },
-    "required": ["ticker", "decision_date", "decision", "confidence", "evidence_ids", "rationale", "risks"],
+    "required": ["ticker", "decision_date", "material_negative", "confidence", "evidence_ids", "rationale"],
     "additionalProperties": False,
 }

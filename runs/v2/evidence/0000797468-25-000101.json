@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000797468-25-000101",
+ "form": "8-K",
+ "accepted_utc": "2025-07-14T11:00:38.000Z",
+ "ok": true,
+ "summary": "Occidental provided its Q2 2025 earnings considerations, highlighting production curtailments, tax rate expectations, and realized price information. The company expects total production to stay within guidance for the quarter.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Gulf of America sales volumes for Q2 2025 are estimated at 125 Mboed due to production curtailments.",
+   "category": "production",
+   "direction": "negative",
+   "quote": "Occidental's Gulf of America sales volumes for the second quarter of 2025 are estimated to be 125 Mboed."
+  },
+  {
+   "id": "F2",
+   "statement": "Adjusted Effective Tax Rate is expected to be 35‑37% for the year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Adjusted Effective Tax Rate is expected to be 35-37%"
+  },
+  {
+   "id": "F3",
+   "statement": "Average realized oil price in the United States was $62.83 per barrel.",
+   "category": "production",
+   "direction": "negative",
+   "quote": "United States $ 62.83 International $ 68.88 Total Worldwide $ 63.76"
+  },
+  {
+   "id": "F4",
+   "statement": "Average realized natural gas price in the United States was $1.33 per Mcf.",
+   "category": "production",
+   "direction": "negative",
+   "quote": "Natural Gas ($/Mcf) United States $ 1.33 International $ 1.90 Total Worldwide $ 1.46"
+  },
+  {
+   "id": "F5",
+   "statement": "Average diluted shares outstanding for Q2 2025 were 1,010.4 million shares.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Average diluted shares outstanding for the second quarter of 2025 were 1,010.4 million shares."
+  },
+  {
+   "id": "F6",
+   "statement": "Total company production is expected to remain within the guidance range for the quarter.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Total company production is expected to remain within the guidance range for the quarter."
+  },
+  {
+   "id": "F7",
+   "statement": "Worldwide oil realized price equals 100% of the average WTI index.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Worldwide oil as a percentage of average WTI 100 %"
+  },
+  {
+   "id": "F8",
+   "statement": "Worldwide NGL realized price equals 32% of the average WTI index.",
+   "category": "production",
+   "direction": "negative",
+   "quote": "Worldwide NGL as a percentage of average WTI 32 %"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "55334c20fb5f379c6f25fb6de40525666e9b12dd026b6b65fd2f4a7fc35dc780"
+ ]
+}

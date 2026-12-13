@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000797468-25-000003",
+ "form": "8-K",
+ "accepted_utc": "2025-01-10T21:05:20.000Z",
+ "ok": true,
+ "summary": "The filing provides Occidental’s Q4 2024 earnings considerations, including average diluted shares and realized commodity prices. No new operational or financial guidance was disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Average diluted shares outstanding for the fourth quarter of 2024 were 983.9 million shares.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Average diluted shares outstanding for the fourth quarter of 2024 were 983.9 million shares."
+  },
+  {
+   "id": "F2",
+   "statement": "The average realized oil price in the United States was $69.27 per barrel for Q4 2024.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "Oil ($/Bbl) United States $ 69.27"
+  },
+  {
+   "id": "F3",
+   "statement": "The average realized oil price internationally was $72.55 per barrel for Q4 2024.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "Oil ($/Bbl) United States $ 69.27 International $ 72.55"
+  },
+  {
+   "id": "F4",
+   "statement": "The average realized NGL price in the United States was $21.14 per barrel for Q4 2024.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "NGL ($/Bbl) United States $ 21.14"
+  },
+  {
+   "id": "F5",
+   "statement": "The average realized natural gas price in the United States was $1.26 per Mcf for Q4 2024.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Natural Gas ($/Mcf) United States $ 1.26"
+  },
+  {
+   "id": "F6",
+   "statement": "Worldwide oil realized price was 99% of the average WTI price for Q4 2024.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "Worldwide oil as a percentage of average WTI 99 %"
+  },
+  {
+   "id": "F7",
+   "statement": "Domestic natural gas realized price was 47% of the average NYMEX price for Q4 2024.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Domestic natural gas as a percentage of average NYMEX 47 %"
+  },
+  {
+   "id": "F8",
+   "statement": "Worldwide NGL realized price was 31% of the average WTI price for Q4 2024.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Worldwide NGL as a percentage of average WTI 31 %"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "c96e3cf3f08186b1f9ed7fab2793074b3f88760bd8ad24e65bf56f3117c03646"
+ ]
+}

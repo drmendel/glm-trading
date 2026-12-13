@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-25-051056",
+ "form": "8-K",
+ "accepted_utc": "2025-11-10T21:15:35.000Z",
+ "ok": true,
+ "summary": "Occidental reported strong cash generation, debt reduction and production that beat guidance in Q3 2025. Earnings and adjusted earnings per share were modestly positive.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental generated operating cash flow of $2.8 billion in the third quarter of 2025.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Strong operational performance drove operating cash flow of $2.8 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating cash flow before working capital was $3.2 billion for the quarter.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "operating cash flow before working capital of $3.2 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "Capital spending amounted to $1.8 billion in the third quarter.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital spending of $1.8 billion"
+  },
+  {
+   "id": "F4",
+   "statement": "The company repaid $1.3 billion of debt, lowering principal debt to $20.8 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Repaid $1.3 billion of debt during the third quarter of 2025, reducing Occidental's principal debt balance to $20.8 billion"
+  },
+  {
+   "id": "F5",
+   "statement": "Net income attributable to common stockholders was $661 million, or $0.65 per diluted share.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net income attributable to common stockholders of $661 million, or $0.65 per diluted share"
+  },
+  {
+   "id": "F6",
+   "statement": "Adjusted earnings per diluted share were $0.64 for the quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "adjusted earnings per diluted share of $0.64"
+  },
+  {
+   "id": "F7",
+   "statement": "Total company average production exceeded the high end of guidance with 1,465 Mboed.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Total company average production exceeded the high end of guidance with 1,465 Mboed"
+  },
+  {
+   "id": "F8",
+   "statement": "Average WTI and Brent prices were $64.93 and $68.14 per barrel, respectively.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "average WTI and Brent marker prices were $64.93 per barrel and $68.14 per barrel, respectively"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "1bd4384ef501a0f8471126b577a7bf21c54c1af6dd821d33a535dc2a665e3155"
+ ]
+}

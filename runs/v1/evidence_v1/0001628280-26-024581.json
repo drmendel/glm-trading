@@ -1,0 +1,74 @@
+{
+ "filing_id": "0001628280-26-024581",
+ "form": "8-K",
+ "accepted_utc": "2026-04-10T11:15:27.000Z",
+ "ok": true,
+ "summary": "The filing provides Occidental's first‑quarter 2026 earnings considerations, including average diluted shares and realized commodity prices. Several realized prices are below benchmark index levels, which may be viewed negatively by investors.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Average diluted shares outstanding for the first quarter of 2026 were 1,006.9 million shares.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Average diluted shares outstanding for the first quarter of 2026 were 1,006.9 million shares."
+  },
+  {
+   "id": "F2",
+   "statement": "Average realized oil price in the United States for Q1 2026 was $70.31 per barrel.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Oil ($/Bbl) United States $ 70.31"
+  },
+  {
+   "id": "F4",
+   "statement": "Worldwide oil realized price was 90% of the average Brent index price in Q1 2026.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Worldwide oil as a percentage of average Brent 90 %"
+  },
+  {
+   "id": "F7",
+   "statement": "Average realized natural gas price in the United States for Q1 2026 was $1.01 per MCF.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Natural Gas ($/Mcf) United States $ 1.01"
+  },
+  {
+   "id": "F8",
+   "statement": "Average realized NGL price in the United States for Q1 2026 was $18.45 per barrel.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "NGL ($/Bbl) United States $ 18.45"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Average realized oil price worldwide for Q1 2026 was $69.91 per barrel, 97% of the average WTI index price.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Total Worldwide $ 69.91 ... Worldwide oil as a percentage of average WTI 97 %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Average realized NGL price worldwide for Q1 2026 was $18.99 per barrel, only 26% of the average WTI index price.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Total Worldwide $ 18.99 ... Worldwide NGL as a percentage of average WTI 26 %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "Average realized natural gas price worldwide for Q1 2026 was $1.20 per MCF, 26% of the average NYMEX index price.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Total Worldwide $ 1.20 ... Domestic natural gas as a percentage of average NYMEX 26 %",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "dfd3eaefcb60a8410603ab5052fc95dc64c492e246ce1b6cf956d089562a5635"
+ ]
+}

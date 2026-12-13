@@ -1,0 +1,49 @@
+{
+ "filing_id": "0001140361-25-006670",
+ "form": "8-K",
+ "accepted_utc": "2025-03-03T14:27:15.000Z",
+ "ok": true,
+ "summary": "Occidental amended its warrant agreement, temporarily lowering the exercise price to $21.30 for a limited period in March 2025. The filing also includes a prospectus supplement and a validity opinion for the shares issuable upon warrant exercise.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The exercise price of the company's publicly traded warrants was temporarily reduced to $21.30 if the warrants are exercised.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "was temporarily reduced to $21.30 if the Warrants are exercised"
+  },
+  {
+   "id": "F2",
+   "statement": "The Offer to Exercise the warrants began on March 3, 2025 and ends at 5:00 p.m. Eastern Time on March 31, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Offer to Exercise commenced on March 3, 2025 and will end at 5:00 p.m. (Eastern Time) on March 31, 2025"
+  },
+  {
+   "id": "F3",
+   "statement": "After March 31, 2025, warrants can no longer be exercised at the reduced price of $21.30.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "At and after the Expiration Date, Warrants may no longer be exercised at the reduced exercise price of $21.30."
+  },
+  {
+   "id": "F4",
+   "statement": "On March 3, 2025, the company filed a prospectus supplement for shares issuable upon warrant exercise under its shelf registration.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "On March 3, 2025, the Company filed a prospectus supplement, dated March 3, 2025, pursuant to the Company’s existing effective shelf registration statement"
+  },
+  {
+   "id": "F5",
+   "statement": "A validity opinion regarding the common stock issuable upon warrant exercise is attached as Exhibit 5.1.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "A copy of the validity opinion in respect of the Common Stock issuable upon exercise of the Warrants is attached hereto as Exhibit 5.1"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5fdbea1e8ca2bbf736a577af5a4195fda084ca6e226ca299775fb31c75b18512"
+ ]
+}

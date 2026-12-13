@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000797468-24-000142",
+ "form": "8-K",
+ "accepted_utc": "2024-08-12T20:05:30.000Z",
+ "ok": true,
+ "summary": "Occidental completed its acquisition of CrownRock and provided detailed interim financial information for the partnership. The filing includes net income, cash, debt, distributions and other operational metrics.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental completed the acquisition of 100% of CrownRock's partner interests on August 1, 2024.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "On August 1, 2024, Occidental Petroleum Corporation (“Occidental”) consummated the previously announced acquisition (the \"Acquisition\") of 100% of the issued and outstanding partner interests of CrownRock, L.P."
+  },
+  {
+   "id": "F2",
+   "statement": "CrownRock reported net income of $616.1 million for the six months ended June 30, 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Total other income (expense) (33,947) Net income $ 616,071"
+  },
+  {
+   "id": "F3",
+   "statement": "CrownRock had cash and cash equivalents of $431.1 million as of June 30, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Cash and cash equivalents $ 431,064"
+  },
+  {
+   "id": "F5",
+   "statement": "CrownRock distributed $197.9 million to its sole limited partner during the six months ended June 30, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "During the six months ended June 30, 2024, the Partnership distributed $197.9 million"
+  },
+  {
+   "id": "F6",
+   "statement": "CrownRock's revolving credit facility was terminated on August 1, 2024 following the acquisition.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "In conjunction with the closing of the Partnership Sale Transaction on August 1, 2024 (See Note M – Subsequent Events), the Partnership’s Credit Facility was terminated."
+  },
+  {
+   "id": "F7",
+   "statement": "As of June 30, 2024, CrownRock is allowed to make additional discretionary distributions of approximately $1.17 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "as of June 30, 2024, the Partnership is allowed to make additional discretionary distributions to Holdings of approximately $1.17 billion"
+  },
+  {
+   "id": "F8",
+   "statement": "CrownRock determined there was no impairment of its long‑lived assets as of June 30, 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The Partnership performed such a review at June 30, 2024 and determined there was no impairment."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "CrownRock's long‑term debt was $1.239 billion at June 30, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-term debt, net $ 1,238,507",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "cb6401b49070e114753ac0c9015db53fbdb00f2ef61faea2f7135c7dc1657513"
+ ]
+}

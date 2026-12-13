@@ -1,0 +1,42 @@
+{
+ "filing_id": "0001628280-26-047886",
+ "form": "8-K",
+ "accepted_utc": "2026-07-10T20:15:43.000Z",
+ "ok": true,
+ "summary": "The filing provides Q2 2026 earnings considerations, including cash flow impacts from oil collar settlements and realized commodity prices. Key metrics such as oil and natural gas realized prices and their relation to index benchmarks are disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Crude oil collar settlements reduced operating cash flow before working capital by $156 million in Q2 2026.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Crude oil collar settlements for the second quarter of 2026 negatively impacted operating cash flow before working capital by $156 million."
+  },
+  {
+   "id": "F2",
+   "statement": "Total worldwide realized oil price was $96.78 per barrel in Q2 2026.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Oil ($/Bbl) United States $ 96.93 International $ 95.83 Total Worldwide $ 96.78"
+  },
+  {
+   "id": "F3",
+   "statement": "Worldwide oil realized price was 104% of the average WTI index, indicating a premium.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Worldwide oil as a percentage of average WTI 104 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Total worldwide realized natural gas price was $(0.80) per MCF in Q2 2026, below the NYMEX index price.",
+   "category": "production",
+   "direction": "negative",
+   "quote": "Natural Gas ($/Mcf) United States $ (1.48) International $ 1.95 Total Worldwide $ (0.80)"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ac6b63e954a9522e2abd5b9010afc892b6fe21cc812f7f9010cb8be4284b396f"
+ ]
+}

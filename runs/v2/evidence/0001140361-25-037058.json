@@ -1,0 +1,63 @@
+{
+ "filing_id": "0001140361-25-037058",
+ "form": "8-K",
+ "accepted_utc": "2025-10-02T11:13:24.000Z",
+ "ok": true,
+ "summary": "Occidental announced the sale of its OxyChem business to Berkshire Hathaway for $9.7 billion, with proceeds earmarked for debt reduction and shareholder returns. The transaction is expected to close in Q4 2025 pending regulatory approvals.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental agreed to sell its OxyChem chemical business to Berkshire Hathaway in an all‑cash transaction valued at $9.7 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "acquire Occidental’s chemical business, OxyChem, in an all-cash transaction for $9.7 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "Occidental plans to use $6.5 billion of the transaction proceeds to reduce its debt.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Occidental expects to use $6.5 billion of the transaction proceeds to reduce debt"
+  },
+  {
+   "id": "F3",
+   "statement": "The company expects to achieve a post‑CrownRock debt target of less than $15 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Achieves <$15 B debt target, accelerating shareholder returns"
+  },
+  {
+   "id": "F4",
+   "statement": "Occidental anticipates annual interest‑expense savings of more than $350 million from the transaction.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Expect to realize >$350 MM of annual interest expense savings"
+  },
+  {
+   "id": "F5",
+   "statement": "The transaction enables an opportunistic, multi‑year share repurchase program.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Opportunistic, multi-year share repurchase program"
+  },
+  {
+   "id": "F6",
+   "statement": "Immediate debt repayment of approximately $6.5 billion will be made using transaction proceeds.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Immediate debt repayment of ~$6.5 B"
+  },
+  {
+   "id": "F7",
+   "statement": "Closing of the transaction is subject to regulatory approvals and other customary closing conditions.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "subject to regulatory approvals and other customary closing conditions"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "f9ebaf6e296d1659dc75802b8da765c54560c7e8f5f86040e0cfd0987bdf31c4"
+ ]
+}

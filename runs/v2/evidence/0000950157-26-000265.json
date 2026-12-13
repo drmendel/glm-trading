@@ -1,0 +1,65 @@
+{
+ "filing_id": "0000950157-26-000265",
+ "form": "8-K",
+ "accepted_utc": "2026-03-09T20:19:05.000Z",
+ "ok": true,
+ "summary": "Occidental announced an increase in the amount of debt it may repurchase and provided early tender results for several senior notes. The company also secured consent for amendments to the 6.125% 2031 notes and detailed the terms of the supplemental indenture.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental increased the maximum aggregate principal amount it may purchase from $700 million to $1.2 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "increasing the maximum aggregate principal amount of Notes it will accept for purchase (as amended herein, the “ Aggregate Cap ”), from the previously announced amount of $700,000,000 to $1,200,000,000."
+  },
+  {
+   "id": "F2",
+   "statement": "Required consent to amend the 6.125% 2031 notes has been received.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Requisite Consent required to approve the Proposed Amendments with respect to the 6.125% 2031 Notes has been received"
+  },
+  {
+   "id": "F3",
+   "statement": "The early settlement date for the tendered notes is set for March 9, 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "early settlement date for Notes validly tendered and not validly withdrawn at or prior to the Early Tender Time and accepted for purchase will be March 9, 2026"
+  },
+  {
+   "id": "F4",
+   "statement": "The Fifth Supplemental Indenture became operative on March 9, 2026.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "which became operative on March 9, 2026"
+  },
+  {
+   "id": "F6",
+   "statement": "The purchase of all tendered notes would exceed the aggregate cap, triggering proration.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "would cause Occidental to purchase an aggregate principal amount of Notes that exceeds the Aggregate Cap."
+  },
+  {
+   "id": "F7",
+   "statement": "Consent to amend the 6.625% 2030 notes and related 2029 debentures was not obtained.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Requisite Consent required to approve the Proposed Amendments with respect to the 6.625% 2030 Notes, the 7.200% 2029 Debentures and the 7.950% 2029 Debentures was not obtained"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "Occidental accepted $21.533 million of its Zero Coupon Senior Notes due 2036 in the early tender.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Zero Coupon Senior Notes due 2036 $21,533,000 $21,533,000",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "c7a86f44c0c254ad7687ed9ef06b457aabddfb2e95337f51f92083312e6390eb"
+ ]
+}

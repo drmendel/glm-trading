@@ -1,0 +1,58 @@
+{
+ "filing_id": "0001140361-24-044281",
+ "form": "8-K",
+ "accepted_utc": "2024-10-25T20:34:12.000Z",
+ "ok": true,
+ "summary": "Occidental disclosed an unsolicited mini‑tender offer for a small portion of its shares at a discount to market price. The company does not endorse the offer and advises shareholders not to tender.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental received notice of an unsolicited mini‑tender offer by TRC to purchase up to 2 million shares at $51.51 per share.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "to purchase up to 2 million shares of Occidental common stock at $51.51 per share"
+  },
+  {
+   "id": "F2",
+   "statement": "The offer price of $51.51 represents an approximate 4.45% discount to the closing price of $53.91 on October 14, 2024.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "approximate 4.45% discount to the closing price of Occidental common stock as of October 14, 2024 ($53.91 per share)"
+  },
+  {
+   "id": "F3",
+   "statement": "The offer is conditioned on Occidental’s stock price not falling below $51.22 per share, which is 5% less than the October 14 closing price.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "stock price not fall below $51.22 per share (5% less than the October 14 closing price of $53.91)."
+  },
+  {
+   "id": "F4",
+   "statement": "The mini‑tender offer is scheduled to expire at 11:59 p.m. New York time on November 12, 2024 unless extended or terminated earlier.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "expire at 11:59 p.m., New York City time, on November 12, 2024"
+  },
+  {
+   "id": "F5",
+   "statement": "Occidental does not endorse the unsolicited offer and has no association with TRC or its mini‑tender documentation.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "does not endorse TRC’s unsolicited offer, has no association with TRC, its mini-tender offer"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "The SEC cautions investors that some bidders make mini‑tender offers at below‑market prices, hoping to catch investors off guard.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "some bidders make mini-tender offers at below market prices, hoping that they will catch investors off guard",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "a39007d5f69144af49bc70be472418bea2a92a767e36e17a59221ed0eaf5b499"
+ ]
+}

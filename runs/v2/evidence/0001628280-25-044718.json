@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-25-044718",
+ "form": "8-K",
+ "accepted_utc": "2025-10-10T11:15:55.000Z",
+ "ok": true,
+ "summary": "The 8‑K supplies average diluted share count and realized price information for the third quarter of 2025 and mentions a possible sale of Occidental's chemical business. No other price‑relevant events are disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Average diluted shares outstanding for the third quarter of 2025 were 1,003.1 million shares.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Average diluted shares outstanding for the third quarter of 2025 were 1,003.1 million shares."
+  },
+  {
+   "id": "F2",
+   "statement": "Occidental's average realized oil price worldwide in Q3 2025 was $64.78 per barrel.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Oil ($/Bbl) United States $ 64.55 International $ 66.03 Total Worldwide $ 64.78"
+  },
+  {
+   "id": "F3",
+   "statement": "Occidental's average realized NGL price worldwide in Q3 2025 was $19.60 per barrel.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "NGL ($/Bbl) United States $ 18.98 International $ 24.40 Total Worldwide $ 19.60"
+  },
+  {
+   "id": "F4",
+   "statement": "Occidental's average realized natural gas price worldwide in Q3 2025 was $1.57 per MCF.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Natural Gas ($/Mcf) United States $ 1.48 International $ 1.89 Total Worldwide $ 1.57"
+  },
+  {
+   "id": "F5",
+   "statement": "Worldwide oil realized price was 100% of the average WTI index price in Q3 2025.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Worldwide oil as a percentage of average WTI 100 %"
+  },
+  {
+   "id": "F6",
+   "statement": "Occidental is considering the sale of its chemical business to Berkshire Hathaway Inc.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "the proposed sale of Occidental's chemical business to Berkshire Hathaway Inc.;"
+  },
+  {
+   "id": "F7",
+   "statement": "The average WTI index price referenced for Q3 2025 was $64.93 per barrel.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "WTI oil ($/Bbl) $ 64.93"
+  },
+  {
+   "id": "F8",
+   "statement": "The average Brent index price referenced for Q3 2025 was $68.14 per barrel.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Brent oil ($/Bbl) $ 68.14"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "73a209595886c8bf73f224594995d18d9192dbbede5f88983a11ad95014f1cbb"
+ ]
+}

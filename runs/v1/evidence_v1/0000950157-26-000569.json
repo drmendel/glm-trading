@@ -1,0 +1,54 @@
+{
+ "filing_id": "0000950157-26-000569",
+ "form": "8-K",
+ "accepted_utc": "2026-05-04T21:20:53.000Z",
+ "ok": true,
+ "summary": "Occidental disclosed a CEO succession plan and related compensation changes, along with shareholder approvals of executive compensation, board elections, and auditor selection. The items were approved by overwhelming majorities at the 2026 Annual Meeting.",
+ "facts": [],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Vicki Hollub will retire as President and CEO on June 1, 2026, and Richard A. Jackson will succeed her as President and CEO effective the same date.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Vicki Hollub ... decided to retire, effective as of June 1, 2026 ... appointed Richard A. Jackson ... as President and CEO ... effective as of the Transition Date.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F2",
+   "statement": "Richard A. Jackson’s compensation will increase to a $1.4 million base salary, a cash incentive target of 150% of base salary, and a $6 million RSU grant vesting over three years.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Jackson’s base salary will be increased to $1,400,000 per year ... target annual cash incentive award will be increased to 150% of base salary ... grant of restricted stock units valued at $6,000,000.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholders approved the advisory vote on named executive officer compensation with 94.34% voting in favor.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The advisory vote to approve named executive officer compensation was approved ... For 679,690,815 (94.34%).",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "All ten board nominees were elected by shareholders, each receiving over 96% of the votes, with Robert M. Shearer receiving 99.18%.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The ten nominees proposed by the Board were elected ... Robert M. Shearer ... 99.18%.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Shareholders ratified KPMG as Occidental’s independent auditor for 2026, with 97.70% voting in favor.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The ratification of the selection of KPMG ... was approved ... For 817,350,114 (97.70%).",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "5e93b3e7318377a3194236a3d95296e2a2c3daad9da857ac88959db2ce63dfe9"
+ ]
+}

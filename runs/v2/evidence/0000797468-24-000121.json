@@ -1,0 +1,59 @@
+{
+ "filing_id": "0000797468-24-000121",
+ "form": "8-K",
+ "accepted_utc": "2024-07-10T20:15:22.000Z",
+ "ok": true,
+ "summary": "Occidental provided a set of operational and pricing metrics for the second quarter of 2024. The filing also referenced a potential acquisition of CrownRock, L.P.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Average diluted shares outstanding for the second quarter of 2024 were 958.9 million shares.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Average Diluted Shares Outstanding Average diluted shares outstanding for the second quarter of 2024 were 958.9 million shares."
+  },
+  {
+   "id": "F2",
+   "statement": "Average realized oil price worldwide was $79.89 per barrel, slightly below the average WTI index price.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Average Realized Prices Oil ($/Bbl) United States $ 79.79 International $ 80.40 Total Worldwide $ 79.89"
+  },
+  {
+   "id": "F5",
+   "statement": "Worldwide oil realized price was 99% of the average WTI price.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "Worldwide oil as a percentage of average WTI 99 %"
+  },
+  {
+   "id": "F6",
+   "statement": "Management mentioned a potential acquisition of CrownRock, L.P.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "the acquisition of CrownRock, L.P.;"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Average realized NGL price worldwide was $21.23 per barrel.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "Average Realized Prices NGL ($/Bbl) United States $ 20.19 International $ 28.11 Total Worldwide $ 21.23",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Average realized natural gas price worldwide was $0.92 per Mcf, well below the NYMEX gas index price.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Average Realized Prices Natural Gas ($/Mcf) United States $ 0.54 International $ 1.91 Total Worldwide $ 0.92",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "08271ed726ad3489fedfa8901d4e73b4ff87c142b059f0fb1fbc026951c5a125"
+ ]
+}

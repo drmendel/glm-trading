@@ -1,0 +1,74 @@
+{
+ "filing_id": "0001628280-26-009054",
+ "form": "8-K",
+ "accepted_utc": "2026-02-18T21:15:11.000Z",
+ "ok": true,
+ "summary": "Occidental reported a Q4 2025 net loss but posted adjusted earnings, raised its dividend and reduced debt after the OxyChem sale. Production beat guidance while realized commodity prices fell sharply.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental posted a net loss attributable to common stockholders of $68 million, or $0.07 per diluted share for the fourth quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "net loss attributable to common stockholders of $68 million, or $0.07 per diluted share"
+  },
+  {
+   "id": "F2",
+   "statement": "Adjusted income attributable to common stockholders was $315 million, or $0.31 per diluted share for the fourth quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "adjusted income attributable to common stockholders of $315 million, or $0.31 per diluted share"
+  },
+  {
+   "id": "F3",
+   "statement": "The quarterly dividend was increased by more than 8% to $0.26 per share, payable on April 15, 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Increased quarterly dividend by more than 8% to $0.26 per share, payable April 15, 2026"
+  },
+  {
+   "id": "F4",
+   "statement": "The sale of OxyChem reduced total debt by $5.8 billion since mid‑December 2025, leaving principal debt at $15.0 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "reducing debt by $5.8 billion since mid-December 2025 and bringing principal debt to date to $15.0 billion"
+  },
+  {
+   "id": "F5",
+   "statement": "Total company production averaged 1,481 Mboe/d in Q4 2025, exceeding the high end of guidance by 21 Mboe/d.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Total company production of 1,481 Mboed exceeded the high end of guidance"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "Average realized crude oil prices fell 9% to $59.22 per barrel, NGL prices fell 15% to $16.68 per barrel, and domestic gas prices fell 24% to $1.12 per MCF in Q4 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Average worldwide realized crude oil prices decreased by 9% ... natural gas liquids prices decreased by 15% ... Average domestic realized gas prices fell by 24%",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Operating cash flow for the quarter was $2.6 billion, generating $1.0 billion of free cash flow before working capital.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating cash flow of $2.6 billion ... resulted in quarterly free cash flow before working capital of $1.0 billion",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Year‑end proved reserves stood at 4.6 billion BOE with an all‑in reserves replacement ratio of 98% and an organic replacement ratio of 107%.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "worldwide year‑end proved reserves of 4.6 billion BOE with all‑in reserves replacement ratio of 98% and organic reserves replacement ratio of 107%",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "842d061736b86c9ac9569ce9e1daf4c14a050cca0bc80c4670344545d6475a3e"
+ ]
+}

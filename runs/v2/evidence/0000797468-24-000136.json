@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000797468-24-000136",
+ "form": "10-Q",
+ "accepted_utc": "2024-08-07T20:20:48.000Z",
+ "ok": true,
+ "summary": "The filing reports higher oil prices, increased net income and a completed CrownRock acquisition, while operating cash flow declined and capital spending rose. Dividend and share repurchase activity continued, and debt maturities remain manageable.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The average WTI price per barrel for the three months ended June 30, 2024 was $80.56, higher than $76.96 in the prior quarter and $73.83 a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The average WTI price per barrel for the three months ended June 30, 2024 was $80.56, compared to $76.96 for the three months ended March 31, 2024 and $73.83 for the three months ended June 30, 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "Net income attributable to common stockholders for the three months ended June 30, 2024 was $992 million, a 38% increase from $718 million in the prior quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income attributable to common stockholders $ 992 38 % $ 718"
+  },
+  {
+   "id": "F3",
+   "statement": "Capital expenditures for the six months ended June 30, 2024 were approximately $3.6 billion, up from $3.1 billion in the same period last year.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital expenditures, of which the majority were for the oil and gas segment, were approximately $3.6 billion for the six months ended June 30, 2024, compared to $3.1 billion for the six months ended June 30, 2023."
+  },
+  {
+   "id": "F4",
+   "statement": "Operating cash flow for the six months ended June 30, 2024 fell to $4.4 billion from $5.9 billion a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Operating cash flow was $4.4 billion for the six months ended June 30, 2024, compared to $5.9 billion for the six months ended June 30, 2023."
+  },
+  {
+   "id": "F5",
+   "statement": "Occidental declared dividends of $398 million, or $0.44 per share, for the six months ended June 30, 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "During the six months ended June 30, 2024, Occidental declared dividends to common shareholders of $398 million or $0.44 per share."
+  },
+  {
+   "id": "F6",
+   "statement": "As of June 30, 2024, Occidental has $1.2 billion of debt maturities due in the next 12 months.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "As of June 30, 2024, Occidental has $1.2 billion of debt maturities due in the next 12 months."
+  },
+  {
+   "id": "F7",
+   "statement": "The CrownRock acquisition closed on August 1, 2024, adding to Occidental's Permian Basin oil and gas portfolio.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "The acquisition closed August 1, 2024, adding to Occidental's oil and gas portfolio in the Permian Basin."
+  },
+  {
+   "id": "F8",
+   "statement": "Occidental has approximately $1.2 billion remaining under its share repurchase program as of June 30, 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "As of June 30, 2024, Occidental has approximately $1.2 billion remaining under its share repurchase program, which was authorized in 2023."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "b50f63ad9706f96b31dfb605b14b546fafd62baf42222dd6c22cc1de44d949a6"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-26-053388",
+ "form": "10-Q",
+ "accepted_utc": "2026-08-05T20:18:40.000Z",
+ "ok": true,
+ "summary": "The filing reports higher oil prices, a dividend increase, a large gain from the OxyChem sale, and significant debt repayment. Net income fell year‑over‑year while segment earnings rose and liquidity remains strong.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The average WTI price per barrel rose to $92.79 for the three months ended June 30, 2026, up from $71.93 in the prior quarter.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "The average WTI price per barrel was $92.79 for the three months ended June 30, 2026, compared with $71.93 for the three months ended March 31, 2026."
+  },
+  {
+   "id": "F2",
+   "statement": "In August 2026 the Board increased the quarterly dividend by 8% to $0.28 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "In August 2026, the Board increased the quarterly dividend by 8% to $0.28 per share, which will be payable on October 15, 2026 to shareholders of record as of September 10, 2026."
+  },
+  {
+   "id": "F3",
+   "statement": "Occidental completed the sale of OxyChem for $9.5 billion, generating an after‑tax gain of about $3.1 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "The Company completed the sale of OxyChem on January 2, 2026 in an all-cash transaction for an adjusted sales price of $9.5 billion, subject to additional post-closing adjustments."
+  },
+  {
+   "id": "F4",
+   "statement": "During the six months ended June 30, 2026 the company repaid approximately $8.6 billion of debt using proceeds from the OxyChem sale and cash operations.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the six months ended June 30, 2026, the Company used after-tax proceeds from the OxyChem Transaction and cash from operations to repay approximately $8.6 billion of debt."
+  },
+  {
+   "id": "F5",
+   "statement": "Net income attributable to common stockholders declined to $2.8 billion for the quarter, down 12% from $3.2 billion a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income attributable to common stockholders $ 2,807 (12) % $ 3,175"
+  },
+  {
+   "id": "F6",
+   "statement": "Oil and gas segment earnings rose to $2.8 billion for the three months ended June 30, 2026, compared with $1.0 billion in the prior quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Oil and gas segment earnings were $2.8 billion for the three months ended June 30, 2026, compared with $1.0 billion for the three months ended March 31, 2026."
+  },
+  {
+   "id": "F7",
+   "statement": "As of June 30, 2026 the company had $4.2 billion of cash and $4.2 billion of borrowing capacity under its revolving credit facility.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "As of June 30, 2026, the Company's sources of liquidity included $4.2 billion of cash and cash equivalents and $4.2 billion of borrowing capacity under its RCF, which matures on June 30, 2028."
+  },
+  {
+   "id": "F8",
+   "statement": "Occidental repurchased 2,019,323 shares for an average price of $58.09 during the six months ended June 30, 2026.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total 2026 2,019,323 $ 58.09 —"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "74460c8bfaa6eef41912d850a18558762816f8137fb54cca2489fc1ae020e2e2"
+ ]
+}

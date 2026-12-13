@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-25-051071",
+ "form": "10-Q",
+ "accepted_utc": "2025-11-10T21:23:29.000Z",
+ "ok": true,
+ "summary": "The filing reports higher oil prices versus the prior quarter, strong earnings growth, and progress on debt reduction and the OxyChem divestiture. Production volumes and capital spending also increased.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The average WTI price per barrel for the three months ended September 30, 2025 was $64.93, up from $63.74 the prior quarter but down from $75.09 a year earlier.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "The average WTI price per barrel for the three months ended September 30, 2025 was $64.93, compared to $63.74 for the three months ended June 30, 2025 and $75.09 for the three months ended September 30, 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "Net income for the three months ended September 30, 2025 was $842 million, an 80% increase from $468 million in the prior quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 842 80 % $ 468"
+  },
+  {
+   "id": "F3",
+   "statement": "Berkshire Hathaway agreed to acquire OxyChem for $9.7 billion in an all‑cash transaction.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "Berkshire Hathaway will acquire OxyChem for $9.7 billion in an all-cash transaction."
+  },
+  {
+   "id": "F4",
+   "statement": "Occidental repaid all of its $1.0 billion senior notes due 2025, $1.2 billion senior notes due 2026 and $1.4 billion term loan due 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "repay all of the $1.0 billion senior notes due 2025, $1.2 billion of senior notes due 2026, and $1.4 billion of the two-year term loan due 2026."
+  },
+  {
+   "id": "F5",
+   "statement": "Proceeds from the warrant exercise were used to repay near‑term debt maturities.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The proceeds from the warrant exercise were used to repay near-term debt maturities."
+  },
+  {
+   "id": "F6",
+   "statement": "As of September 30, 2025, Occidental had $2.2 billion of cash and $4.15 billion of borrowing capacity under its revolving credit facility.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "As of September 30, 2025, Occidental's sources of liquidity included $2.2 billion of cash and cash equivalents and $4.15 billion of borrowing capacity under its RCF"
+  },
+  {
+   "id": "F7",
+   "statement": "Capital expenditures rose to $5.7 billion for the nine months ended September 30, 2025, up from $5.2 billion a year earlier.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Capital expenditures, of which the majority were for the oil and gas segment, were $5.7 billion for the nine months ended September 30, 2025, compared to $5.2 billion for the nine months ended September 30, 2024."
+  },
+  {
+   "id": "F8",
+   "statement": "Average daily sales volumes increased in the three months ended September 30, 2025 versus June 30, 2025, driven by higher Midland Basin production.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Average daily sales volumes increased for the three months ended September 30, 2025, compared to the three months ended June 30, 2025, mainly due to higher production from current year drilling plans in the Midland Basin."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "90da3f5fed96b77310ae9f6947070fafdea4b5f8ac841564efa11e4d5c759df4"
+ ]
+}

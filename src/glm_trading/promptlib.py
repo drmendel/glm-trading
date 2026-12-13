@@ -8,7 +8,7 @@ from importlib import resources
 from pathlib import Path
 from string import Template
 
-NAMES = ("evidence_system", "evidence_user", "decision_system", "decision_user")
+NAMES = ("evidence_system", "evidence_user", "fundamental_system", "fundamental_user")
 
 
 def load(name: str) -> str:

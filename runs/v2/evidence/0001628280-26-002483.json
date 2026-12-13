@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-26-002483",
+ "form": "8-K",
+ "accepted_utc": "2026-01-20T12:00:20.000Z",
+ "ok": true,
+ "summary": "Occidental disclosed the completion of the OxyChem sale and provided guidance on its Q4 2025 tax rate, share count, and realized commodity prices. The filing also presented average realized oil, NGL and natural gas prices and their percentages relative to benchmark indices.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental completed the sale of OxyChem on January 2, 2026, and will report its results as discontinued operations.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "Occidental completed the sale of Occidental Chemical Corporation (\"OxyChem\") on January 2, 2026."
+  },
+  {
+   "id": "F2",
+   "statement": "The company expects its Q4 2025 adjusted effective tax rate to be 35%‑37% for continuing operations and 24%‑26% for discontinued operations.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "Occidental expects the range for its fourth quarter 2025 adjusted effective tax rate to be 35% to 37% for continuing operations and 24% to 26% for discontinued operations."
+  },
+  {
+   "id": "F3",
+   "statement": "Average diluted shares outstanding for Q4 2025 were 1,002.9 million shares.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Average diluted shares outstanding for the fourth quarter of 2025 were 1,002.9 million shares."
+  },
+  {
+   "id": "F4",
+   "statement": "Average realized oil price for the three months ended December 31, 2025 was $58.01 per barrel in the United States and $64.68 internationally, $58.99 worldwide.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Oil ($/Bbl) United States $ 58.01 International $ 64.68 Total Worldwide $ 58.99"
+  },
+  {
+   "id": "F5",
+   "statement": "Average realized NGL price for the same period was $15.78 per barrel in the United States and $23.78 internationally, $16.66 worldwide.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "NGL ($/Bbl) United States $ 15.78 International $ 23.78 Total Worldwide $ 16.66"
+  },
+  {
+   "id": "F6",
+   "statement": "Average realized natural gas price for the same period was $1.12 per Mcf in the United States and $1.87 internationally, $1.29 worldwide.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Natural Gas ($/Mcf) United States $ 1.12 International $ 1.87 Total Worldwide $ 1.29"
+  },
+  {
+   "id": "F7",
+   "statement": "Worldwide realized oil price was 100% of the average WTI index and 94% of the average Brent index.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Worldwide oil as a percentage of average WTI 100 %"
+  },
+  {
+   "id": "F8",
+   "statement": "Domestic natural gas realized price was 31% of the average NYMEX index.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Domestic natural gas as a percentage of average NYMEX 31 %"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e9813702fd1241abe1cc41eb4d73d4022df61ea8485e7da351d06517677146f1"
+ ]
+}

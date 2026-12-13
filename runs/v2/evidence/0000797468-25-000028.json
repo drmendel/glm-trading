@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000797468-25-000028",
+ "form": "8-K",
+ "accepted_utc": "2025-02-18T21:19:33.000Z",
+ "ok": true,
+ "summary": "The filing contains an earnings press release with several operational and financial highlights for Q4 2024. Key points include debt repayment, divestitures, dividend increase, production, reserves and cash flow metrics.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental completed its near‑term debt repayment target of $4.5 billion, improving its balance sheet.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Completed our near-term debt repayment target of $4.5 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "The company announced additional $1.2 billion of divestitures in the first quarter of 2025.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "Announced additional $1.2 billion of divestitures in the first quarter of 2025"
+  },
+  {
+   "id": "F3",
+   "statement": "Occidental increased its quarterly dividend by 9% to $0.24 per share, payable April 15 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Increased quarterly dividend by 9% to $0.24 per share, payable April 15, 2025"
+  },
+  {
+   "id": "F5",
+   "statement": "Adjusted income for Q4 2024 was $792 million ($0.80 per diluted share), a profit on a non‑GAAP basis.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "adjusted income attributable to common stockholders of $792 million, or $0.80 per diluted share"
+  },
+  {
+   "id": "F6",
+   "statement": "Total company production of 1,463 Mboed exceeded the mid‑point of guidance by 13 Mboed.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Total company production of 1,463 Mboed exceeded the mid-point of guidance by 13 Mboed"
+  },
+  {
+   "id": "F7",
+   "statement": "2024 all‑in reserve replacement was 230% and organic reserve replacement was 112%, indicating strong reserve growth.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "2024 all-in reserve replacement of 230% and organic reserves replacement of 112%"
+  },
+  {
+   "id": "F8",
+   "statement": "Capital spending for the quarter was $1.8 billion.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital spending of $1.8 billion"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "The company reported a net loss of $297 million ($0.32 per diluted share) for Q4 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Occidental announced a net loss attributable to common stockholders of $297 million, or $0.32 per diluted share",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "4aec8df303bdf0dc6af13bd6b75bea215217e41bc411d908288851f78c2a6742"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "filing_id": "0001628280-26-000153",
+ "form": "8-K",
+ "accepted_utc": "2026-01-02T21:17:16.000Z",
+ "ok": true,
+ "summary": "Occidental completed the sale of its OxyChem business for $9.7 billion, generating net after‑tax cash of $7.75 billion and redeeming $6.5 billion of debt. Pro forma results show lower assets and earnings, while retained environmental liabilities pose a risk.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "The transaction generated net after‑tax proceeds of $7.75 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Net after-tax proceeds $ 7,750"
+  },
+  {
+   "id": "F3",
+   "statement": "Occidental redeemed $6.5 billion of term loan and senior notes, reducing its debt.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Face value of Term Loan and Senior Notes redeemed $ (6,500)"
+  },
+  {
+   "id": "F4",
+   "statement": "Pro forma total assets decreased to $78,451 million from $83,472 million.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "TOTAL ASSETS 83,472 (6,234) 1,213 78,451"
+  },
+  {
+   "id": "F5",
+   "statement": "Pro forma net income attributable to common shareholders for the nine months ended September 30 2025 fell to $1.531 billion.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Income (loss) from continuing operations attributable to Common Stockholders 1,715 (412) 228 1,531"
+  },
+  {
+   "id": "F6",
+   "statement": "Diluted earnings per share for the nine months ended September 30 2025 were $1.50, down from the prior period.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income from continuing operations attributable to common stockholders—diluted $ 1.68 $ 1.50"
+  },
+  {
+   "id": "F7",
+   "statement": "Occidental retained OxyChem’s legacy tort claims and environmental liabilities, creating ongoing legal risk.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Environmental Resource Holdings, LLC (ERH), has retained OxyChem’s legacy tort claims and environmental liabilities"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Occidental completed the divestiture of its chemical business for $9.7 billion in cash.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Occidental completed the Divestiture for $9.7 billion in cash, subject to customary purchase price adjustments.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "018799403ca401ecd6c3cc4bb6fb9bcee846350706ba01119fb303fdeb559853"
+ ]
+}

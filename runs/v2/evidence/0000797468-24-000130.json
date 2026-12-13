@@ -1,0 +1,51 @@
+{
+ "filing_id": "0000797468-24-000130",
+ "form": "8-K",
+ "accepted_utc": "2024-08-01T20:21:36.000Z",
+ "ok": true,
+ "summary": "Occidental completed its acquisition of CrownRock on August 1, 2024, with a total consideration of about $12.4 billion. The deal involved cash, stock issuance and debt assumption.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "The total consideration for the CrownRock acquisition was approximately $12.4 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "aggregate consideration for the Transactions was approximately $12.4 billion, consisting of approximately $9.4 billion in cash"
+  },
+  {
+   "id": "F3",
+   "statement": "The acquisition included about $9.4 billion in cash payments.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "aggregate consideration for the Transactions was approximately $12.4 billion, consisting of approximately $9.4 billion in cash"
+  },
+  {
+   "id": "F4",
+   "statement": "Occidental issued 29,560,619 shares of common stock as part of the purchase price.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "29,560,619 shares of Common Stock (the “Stock Consideration”)"
+  },
+  {
+   "id": "F5",
+   "statement": "The company assumed $1.2 billion of CrownRock's existing debt.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "assumption of $1.2 billion of existing debt of CrownRock"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Occidental completed the acquisition of 100% of CrownRock's partner interests on August 1, 2024.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "On August 1, 2024, Occidental consummated the previously announced acquisition of 100% of the issued and outstanding partner interests of CrownRock, L.P.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "84f393e54515d0fb1cc5650dee2e35b6d05d9678381c6a46182f5a52100f58e7"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "filing_id": "0000950157-26-001273",
+ "form": "8-K",
+ "accepted_utc": "2026-11-18T13:08:25.000Z",
+ "ok": true,
+ "summary": "Occidental announced cash tender offers to repurchase up to $500 million of senior notes in each of two pools and will fund the purchases with cash on hand. The offers include early tender premiums, a December 17 expiration, and consent solicitations to amend note covenants.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental commenced cash tender offers to repurchase up to $500 million of its 7.200% Debentures due 2029.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "up to $500.0 million aggregate principal amount (which amount may be increased by Occidental) of its outstanding 7.200% Debentures due 2029"
+  },
+  {
+   "id": "F2",
+   "statement": "The tender offers and consent solicitations will expire at 5:00 p.m. New York City time on December 17, 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Each Tender Offer and Consent Solicitation will expire at 5:00 p.m., New York City time, on December 17, 2026, unless extended or earlier terminated by Occidental"
+  },
+  {
+   "id": "F3",
+   "statement": "The early‑tender deadline for note holders is 5:00 p.m. New York City time on December 2, 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "5:00 p.m., New York City time, on December 2, 2026"
+  },
+  {
+   "id": "F5",
+   "statement": "Occidental intends to fund the tender offers with cash on hand.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Occidental intends to fund the Tender Offers with cash on hand."
+  },
+  {
+   "id": "F6",
+   "statement": "The company is seeking consents to eliminate certain covenants in the notes’ indentures.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "eliminate certain of the covenants contained in the indentures governing the Notes"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "The early tender premium offered to note holders is $30 per $1,000 principal amount.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Early Tender Premium (3) $30",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "010264a8fd46e18bff4e35ca4fbf2f2c7f8796334a90af84f82cd21327a33b10"
+ ]
+}

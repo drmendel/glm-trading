@@ -1,0 +1,49 @@
+{
+ "filing_id": "0000797468-25-000072",
+ "form": "8-K",
+ "accepted_utc": "2025-05-06T21:21:37.000Z",
+ "ok": true,
+ "summary": "Occidental held its 2025 Annual Meeting and shareholders approved all board nominations, executive compensation, auditor selection and a long‑term incentive plan. The votes were overwhelmingly in favor, indicating strong shareholder support.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "All ten board nominees were elected by shareholders, receiving between 95.85% and 98.20% support.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "The ten nominees proposed by the Board of Directors were elected by the Company’s shareholders by the following votes:"
+  },
+  {
+   "id": "F2",
+   "statement": "The advisory vote to approve named executive officer compensation was approved with 94.05% of votes cast for the proposal.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The advisory vote to approve named executive officer compensation was approved by the Company’s shareholders by the following vote: For 598,713,723 94.05 %"
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholders ratified KPMG as the independent auditor for 2025, with 97.94% voting in favor.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The ratification of the selection of KPMG as the Company’s independent auditor for the year ending December 31, 2025 was approved"
+  },
+  {
+   "id": "F4",
+   "statement": "The Amended and Restated 2015 Long‑Term Incentive Plan was approved by shareholders, receiving 97.12% support.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The proposal to approve the Company’s Amended and Restated 2015 Long-Term Incentive Plan was approved"
+  },
+  {
+   "id": "F5",
+   "statement": "Director Vicki Hollub was re‑elected with 97.91% of votes cast for her.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Vicki Hollub 622,458,172 97.91 %"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "3384dc9234a5f8471bddbf19dae4a7e3147d493251df53327ca1db6580690c7c"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "filing_id": "0000950157-24-001028",
+ "form": "8-K",
+ "accepted_utc": "2024-07-26T20:58:23.000Z",
+ "ok": true,
+ "summary": "Occidental issued $5 billion of senior notes and will use the net proceeds for its CrownRock acquisition and refinancing. The notes carry interest rates from 5.0% to 6.05% and were sold on July 26, 2024.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental issued $5 billion of senior unsecured notes across five series.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "aggregate principal amount of $5,000,000,000, consisting of (i) $600,000,000 aggregate principal amount of its 5.000% Senior Notes due 2027"
+  },
+  {
+   "id": "F2",
+   "statement": "Occidental will use approximately $4.945 billion of net proceeds to pay the cash consideration for its CrownRock acquisition.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "to finance (i) the cash consideration for the CrownRock Acquisition"
+  },
+  {
+   "id": "F4",
+   "statement": "The notes carry interest rates ranging from 5.000% for 2027 notes to 5.200% for 2029 notes.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The 2027 Notes will bear interest at a rate of 5.000% per year, the 2029 Notes will bear interest at a rate of 5.200% per year"
+  },
+  {
+   "id": "F5",
+   "statement": "The offering and sale of the notes was completed on July 26, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The offer and sale of the Notes contemplated by the Underwriting Agreement was consummated on July 26, 2024."
+  },
+  {
+   "id": "F6",
+   "statement": "Occidental entered into an underwriting agreement with BofA Securities, J.P. Morgan, MUFG and SMBC as representatives of the underwriters.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "entered into an Underwriting Agreement (the “ Underwriting Agreement ”) with BofA Securities, Inc., J.P. Morgan Securities LLC, MUFG Securities Americas Inc. and SMBC Nikko Securities America, Inc."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "The proceeds will also be used to fund refinancing transactions.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "to finance (ii) the Refinancing Transactions",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "cea7d7cef0b7b340cfee16635b84efd3429834ff0a30bd1046c9a8b26b008151"
+ ]
+}

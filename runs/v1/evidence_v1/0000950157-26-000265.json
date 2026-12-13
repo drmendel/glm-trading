@@ -1,0 +1,78 @@
+{
+ "filing_id": "0000950157-26-000265",
+ "form": "8-K",
+ "accepted_utc": "2026-03-09T20:19:05.000Z",
+ "ok": true,
+ "summary": "Occidental announced an increased aggregate cap for its cash tender offers and provided early tender results and consideration details. The company also executed a supplemental indenture and obtained consent for amendments to certain notes.",
+ "facts": [
+  {
+   "id": "F8",
+   "statement": "The tender offers were fully subscribed up to the $1.2 billion aggregate cap as of the early tender time.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Tender Offers were fully subscribed up to the Aggregate Cap as of the Early Tender Time"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Occidental increased the maximum aggregate principal amount it will purchase from $700 million to $1.2 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "increase the maximum aggregate principal amount of Notes it will accept for purchase ... from the previously announced amount of $700,000,000 to $1,200,000,000",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F2",
+   "statement": "The $58 million sub‑cap for the Zero Coupon Senior Notes due 2036 was not increased.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$58,000,000 maximum aggregate principal amount of the 0.000% 2036 Notes it will accept for purchase ... has not been increased",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Occidental accepted $21.5 million of 0% 2036 notes, $843.3 million of 6.125% 2031 notes and $335.2 million of 6.625% 2030 notes for purchase, reducing its outstanding debt.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Aggregate Principal Amount Accepted for Purchase as of the Early Tender Time ... $21,533,000 ... $843,259,000 ... $335,208,000",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "The total consideration per $1,000 principal is $612.42 for the 0% 2036 notes, $1,069.83 for the 6.125% 2031 notes and $1,086.83 for the 6.625% 2030 notes.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Total Consideration ... $612.42 ... $1,069.83 ... $1,086.83",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Consent to amend the indenture was received for the 6.125% 2031 notes but not for the 6.625% 2030 notes or the 2029 debentures.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Requisite Consent required to approve the Proposed Amendments with respect to the 6.125% 2031 Notes has been received ... was not obtained ... for the 6.625% 2030 Notes, the 7.200% 2029 Debentures and the 7.950% 2029 Debentures",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "The Fifth Supplemental Indenture eliminates certain covenants for the 6.125% 2031 notes and shortens the redemption notice period to five business days.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "eliminates certain of the covenants ... and changes the minimum notice period for notice of redemption ... to 5 business days",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "The early settlement date for notes accepted in the tender offers is set for March 9, 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "early settlement date ... will be March 9, 2026",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "329645f02ede97a16547d38eaa5bd6bbf7e6de5b243e3c93305852943aa886d7"
+ ]
+}

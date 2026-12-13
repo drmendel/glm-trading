@@ -1,0 +1,75 @@
+{
+ "filing_id": "0001628280-26-030584",
+ "form": "10-Q",
+ "accepted_utc": "2026-05-05T20:18:31.000Z",
+ "ok": true,
+ "summary": "The filing reports higher oil prices, a profitable divestiture, significant debt reduction and a sharp rise in net income. It also notes weaker midstream earnings, a share buyback and lower operating cash flow.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The average WTI price for the three months ended March 31, 2026 was $71.93, up from $59.14 in the prior quarter.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "average WTI price per barrel for the three months ended March 31, 2026 was $71.93, compared to $59.14 for the three months ended December 31, 2025"
+  },
+  {
+   "id": "F5",
+   "statement": "Oil and gas segment earnings rose to $1.0 billion in Q1 2026 from $0.7 billion in the prior quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Oil and gas segment earnings were $1.0 billion for the three months ended March 31, 2026, compared with segment earnings of $0.7 billion for the three months ended December 31, 2025"
+  },
+  {
+   "id": "F6",
+   "statement": "Midstream and marketing segment posted a $87 million loss in Q1 2026 versus a $204 million profit in the prior quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Midstream and marketing segment losses for the three months ended March 31, 2026 were $87 million, compared to segment earnings of $204 million for the three months ended December 31, 2025"
+  },
+  {
+   "id": "F8",
+   "statement": "Operating cash flow from continuing operations fell to $1.4 billion in Q1 2026 from $2.0 billion a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating cash flow from continuing operations was $1.4 billion for the three months ended March 31, 2026, compared to $2.0 billion for the three months ended March 31, 2025"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Occidental completed the sale of OxyChem on January 2, 2026 for $9.5 billion, generating a net gain of $3.1 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "completed the sale of OxyChem on January 2, 2026 ... for an adjusted purchase price of $9.5 billion ... resulting in a gain of $3.1 billion, net of taxes",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "The company used OxyChem proceeds to repay about $6.7 billion of debt in Q1 2026 and an additional $0.4 billion thereafter.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "In the three months ended March 31, 2026, the Company used proceeds from the OxyChem Transaction to repay approximately $6.7 billion of debt. Subsequent to March 31, 2026, ... repaid an additional $0.4 billion of debt.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income for the quarter ended March 31, 2026 was $3.359 billion, far above $0.114 billion in the prior quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $3.359 billion for the three months ended March 31, 2026, compared to $0.114 billion for the three months ended December 31, 2025",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Occidental repurchased 1,382,767 shares in Q1 2026 at an average price of $56.81 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "First Quarter 2026 1,382,767 shares at an average price of $56.81",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "4f39e8bba3b3180a733678b59d291709e484341c279704d17552fc8e68b68440"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000797468-25-000029",
+ "form": "10-K",
+ "accepted_utc": "2025-02-18T21:22:05.000Z",
+ "ok": true,
+ "summary": "The filing provides updates on oil price declines, dividend and share repurchase activity, debt levels, reserve growth, capital spending and the CrownRock acquisition. These items may influence Occidental’s share price in the near term.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The average annual WTI price per barrel fell to $75.72 in 2024 from $77.64 in 2023.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "average annual WTI price per barrel decreased to $75.72 from $77.64"
+  },
+  {
+   "id": "F2",
+   "statement": "The average annual Brent price per barrel fell to $79.79 in 2024 from $82.25 in 2023.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "average annual Brent price per barrel decreased to $79.79 from $82.25"
+  },
+  {
+   "id": "F3",
+   "statement": "Occidental declared a dividend of $814 million, or $0.88 per share, for 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Occidental declared dividends to common shareholders of $814 million, or $0.88 per share."
+  },
+  {
+   "id": "F4",
+   "statement": "As of December 31 2024, $1.2 billion remained of the $3.0 billion share‑repurchase program.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "As of December 31, 2024, $1.2 billion remained of Occidental’s $3.0 billion share repurchase program"
+  },
+  {
+   "id": "F5",
+   "statement": "Principal debt outstanding was $24.4 billion at year‑end 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "principal debt outstanding was $24.4 billion"
+  },
+  {
+   "id": "F6",
+   "statement": "Proved reserves grew to 4,612 MMboe at year‑end 2024, up from 3,982 MMboe at year‑end 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Occidental had proved reserves from continuing operations at year-end 2024 of 4,612 MMboe, compared to the year-end 2023 proved reserves of 3,982 MMboe."
+  },
+  {
+   "id": "F7",
+   "statement": "Occidental invested $7.0 billion in high‑return assets during 2024.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "In 2024, Occidental invested $7.0 billion in high-return assets"
+  },
+  {
+   "id": "F8",
+   "statement": "Occidental completed its $12.4 billion acquisition of CrownRock in 2024.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "Occidental completed its $12.4 billion acquisition of CrownRock"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d008f6c2197c98fa001c8ccc374bf30d4fcf0f020d3b26e66bc94b089720a0ee"
+ ]
+}

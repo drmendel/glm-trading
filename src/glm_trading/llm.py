@@ -44,13 +44,24 @@ def openai_transport(cfg: Config) -> Transport:
 
     client = OpenAI(base_url=cfg.llm_base_url, api_key=os.environ["OE_GENAI_API_KEY"], timeout=300, max_retries=3)
 
+    import openai
+
     def call(model: str, temperature: float, messages: list[dict], schema: dict) -> dict:
-        r = client.chat.completions.create(
-            model=model,
-            temperature=temperature,
-            messages=messages,
-            response_format={"type": "json_schema", "json_schema": {"name": "output", "strict": True, "schema": schema}},
-        )
+        # The university endpoint occasionally answers a valid request with a bare HTTP 400 or 5xx;
+        # the same request succeeds moments later, so retry server-side failures with backoff.
+        for attempt in range(5):
+            try:
+                r = client.chat.completions.create(
+                    model=model,
+                    temperature=temperature,
+                    messages=messages,
+                    response_format={"type": "json_schema", "json_schema": {"name": "output", "strict": True, "schema": schema}},
+                )
+                break
+            except (openai.BadRequestError, openai.InternalServerError, openai.APIConnectionError):
+                if attempt == 4:
+                    raise
+                time.sleep(15 * (attempt + 1))
         msg = r.choices[0].message
         extra = msg.model_extra or {}
         return {
@@ -79,7 +90,7 @@ class LLMClient:
         self.cfg = cfg
         self.mode = mode
         self._transport = transport
-        self.cache_dir = cfg.runs_dir / "llm_cache"
+        self.cache_dir = cfg.llm_cache_dir
         self.log_path = log_path
 
     @property

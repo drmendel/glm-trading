@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001628280-26-072193",
+ "form": "8-K",
+ "accepted_utc": "2026-11-09T21:13:54.000Z",
+ "ok": true,
+ "summary": "Occidental reported strong third‑quarter 2026 results with higher cash generation, production above guidance and a reduced debt load. Some commodity price pressure was noted with lower realized crude oil prices.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental reduced its principal debt to $10.0 billion after retiring $10.4 billion of debt since the beginning of the year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "reducing principal debt to $10.0 billion after retiring $10.4 billion of debt since the beginning of this year"
+  },
+  {
+   "id": "F2",
+   "statement": "The company generated $4.1 billion of operating cash flow from continuing operations in the quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Generated $4.1 billion of operating cash flow from continuing operations"
+  },
+  {
+   "id": "F3",
+   "statement": "Occidental delivered $2.8 billion of free cash flow before working capital from continuing operations with capital expenditures of $1.3 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Delivered $2.8 billion of free cash flow before working capital from continuing operations with capital expenditures of $1.3 billion"
+  },
+  {
+   "id": "F4",
+   "statement": "Production reached 1,427 Mboed globally, exceeding the mid‑point of guidance.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Produced 1,427 Mboed globally, exceeding the mid-point of guidance"
+  },
+  {
+   "id": "F6",
+   "statement": "Reported EPS of $1.61; adjusted EPS from continuing operations of $1.91.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported EPS of $1.61; adjusted EPS from continuing operations of $1.91"
+  },
+  {
+   "id": "F7",
+   "statement": "Average worldwide realized crude oil prices decreased 11% from the previous quarter to $85.91 per barrel.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Average worldwide realized crude oil prices decreased 11% from the previous quarter to $85.91 per barrel"
+  },
+  {
+   "id": "F8",
+   "statement": "Net income attributable to common stockholders was $1.6 billion, or earnings per diluted share (EPS) of $1.61.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net income attributable to common stockholders of $1.6 billion, or earnings per diluted share (EPS) of $1.61"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "Midstream and marketing pre‑tax adjusted income exceeded the high end of guidance.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Midstream and marketing pre‑tax adjusted income exceeded the high end of guidance",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "f7e130f3630cb1b46134d06883f9d100450bcc3904cd07e1c3f20e4212d0d8b1"
+ ]
+}

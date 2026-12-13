@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001140361-24-035206",
+ "form": "8-K",
+ "accepted_utc": "2024-08-01T11:01:56.000Z",
+ "ok": true,
+ "summary": "Occidental disclosed that Ecopetrol will not acquire any interest in the CrownRock assets. The termination of the potential transaction may affect future growth expectations.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On July 31, 2024, Ecopetrol informed Occidental that it will not acquire any interest in the CrownRock assets.",
+   "category": "acquisitions_divestitures",
+   "direction": "negative",
+   "quote": "On July 31, 2024, Ecopetrol informed Occidental that it has decided not to acquire any interest in the CrownRock assets."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "11cda58ba1e9d8e711cecaa5b5da0be185e719cbfdcdcd5acbd335eb262aecf3"
+ ]
+}

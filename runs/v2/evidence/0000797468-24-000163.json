@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000797468-24-000163",
+ "form": "8-K",
+ "accepted_utc": "2024-11-12T21:13:21.000Z",
+ "ok": true,
+ "summary": "The filing reports third‑quarter 2024 results showing higher earnings, strong cash flow and production, while commodity prices fell. It also notes significant debt repayment and capital spending.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net income attributable to common stockholders was $964 million, or $0.98 per diluted share for Q3 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net income attributable to common stockholders of $964 million, or $0.98 per diluted share"
+  },
+  {
+   "id": "F2",
+   "statement": "Adjusted earnings per diluted share were $1.00 for the quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "adjusted earnings per diluted share of $1.00"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating cash flow reached $3.8 billion in the quarter.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "operating cash flow of $3.8 billion"
+  },
+  {
+   "id": "F4",
+   "statement": "Capital spending for the quarter was $1.7 billion.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital spending of $1.7 billion"
+  },
+  {
+   "id": "F5",
+   "statement": "Total company production of 1,412 Mboed exceeded the mid‑point of guidance by 22 Mboed.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Total company production of 1,412 Mboed exceeded the mid-point of guidance by 22 Mboed"
+  },
+  {
+   "id": "F6",
+   "statement": "The company repaid $4.0 billion of debt, achieving nearly 90% of its short‑term debt reduction target.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Repaid $4.0 billion of debt, achieving nearly 90% of Occidental's short-term debt reduction target"
+  },
+  {
+   "id": "F7",
+   "statement": "Average worldwide realized crude oil prices fell 6% to $75.33 per barrel from the prior quarter.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Average worldwide realized crude oil prices decreased by 6% from the prior quarter to $75.33 per barrel"
+  },
+  {
+   "id": "F8",
+   "statement": "Midstream and marketing pre‑tax adjusted income beat guidance by $145 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Midstream and marketing exceeded the mid-point of guidance for pre-tax adjusted income by $145 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "990ef8ac2a3c80e1e5819e3e26aefed27437a6e3bf0db30d66b1b21e35cb3ac9"
+ ]
+}

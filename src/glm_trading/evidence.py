@@ -86,18 +86,9 @@ def load_or_extract(filing: Filing, text: str, client: LLMClient, cfg: Config) -
     return ev
 
 
-def evidence_catalog(snapshot: dict, filings: list[tuple[Filing, FilingEvidence]], day: date, cfg: Config) -> dict[str, dict]:
-    """Every item a Decision on `day` may cite, keyed by its evidence id."""
-    cat: dict[str, dict] = {
-        "M:CLOSE": {"kind": "market", "text": f"OXY close {snapshot['close']} on {snapshot['price_date']}"},
-        "M:WEEK_RETURN": {"kind": "market", "text": f"OXY 1-week return {_pct(snapshot['week_return'])}"},
-        "M:SMA20": {"kind": "market", "text": f"20-day SMA {snapshot['sma20']} (close is {_rel(snapshot['close'], snapshot['sma20'])})"},
-        "M:SMA50": {"kind": "market", "text": f"50-day SMA {snapshot['sma50']} (close is {_rel(snapshot['close'], snapshot['sma50'])})"},
-        "M:RSI14": {"kind": "market", "text": f"RSI(14) {snapshot['rsi14']}"},
-        "M:ATR14": {"kind": "market", "text": f"ATR(14) {snapshot['atr14']} = {_pct(snapshot['atr_pct'])} of price"},
-        "O:WTI_1W": {"kind": "oil", "text": f"WTI crude {snapshot['oil_close']} on {snapshot['oil_date']}, 1-week change {_pct(snapshot['oil_change_1w'])}"},
-        "O:WTI_4W": {"kind": "oil", "text": f"WTI crude 4-week change {_pct(snapshot['oil_change_4w'])}"},
-    }
+def evidence_catalog(filings: list[tuple[Filing, FilingEvidence]], day: date, cfg: Config) -> dict[str, dict]:
+    """Every verified filing fact a Decision on `day` may cite, keyed by its evidence id."""
+    cat: dict[str, dict] = {}
     for filing, ev in filings:
         if not ev.ok:
             continue
@@ -105,7 +96,6 @@ def evidence_catalog(snapshot: dict, filings: list[tuple[Filing, FilingEvidence]
         header = f"{filing.form} accepted {filing.accepted_local(cfg.market_tz):%Y-%m-%d %H:%M} New York ({age} days before decision)"
         for fact in ev.facts:
             cat[f"{filing.accession}:{fact['id']}"] = {
-                "kind": "filing",
                 "filing_id": filing.accession,
                 "accepted_utc": filing.accepted_utc,
                 "text": f"{header}: {fact['statement']} [{fact['category']}, {fact['direction']}]",
@@ -115,11 +105,3 @@ def evidence_catalog(snapshot: dict, filings: list[tuple[Filing, FilingEvidence]
 
 def render_catalog(cat: dict[str, dict]) -> str:
     return "\n".join(f"- [{k}] {v['text']}" for k, v in cat.items())
-
-
-def _pct(x: float | None) -> str:
-    return "n/a" if x is None else f"{x:+.1%}"
-
-
-def _rel(a: float, b: float) -> str:
-    return "above" if a > b else "below" if a < b else "equal to"

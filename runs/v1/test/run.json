@@ -1,0 +1,93 @@
+{
+  "period": "test",
+  "decision_dates": [
+    "2026-07-02",
+    "2026-07-10",
+    "2026-07-17",
+    "2026-07-24",
+    "2026-07-31",
+    "2026-08-07",
+    "2026-08-14",
+    "2026-08-21",
+    "2026-08-28",
+    "2026-09-04",
+    "2026-09-11",
+    "2026-09-18",
+    "2026-09-25",
+    "2026-10-02",
+    "2026-10-09",
+    "2026-10-16",
+    "2026-10-23",
+    "2026-10-30",
+    "2026-11-06",
+    "2026-11-13",
+    "2026-11-20"
+  ],
+  "evaluation_start": "2026-07-06",
+  "evaluation_end": "2026-11-30",
+  "mode": "replay",
+  "model": "gpt-oss:120b",
+  "prompt_fingerprint": {
+    "evidence_system": "f98bde3aa60370b175885caa48617b3017a7fbc8f2f4af6e77b756efe5ba1134",
+    "evidence_user": "df63da64c4f4b2e40484c56a7c767785e02bec936f8bddd5a4d7a0aa4bdcd1c2",
+    "decision_system": "dbc205943b67dc7a967a0d1e778dc03a19b4b7bae4c71ba7cc1712b1922e3a1a",
+    "decision_user": "3e1b42d3c0da0a1e29207bb8cb1d1f7b1406938c035c22ba056d2ef24471fbef"
+  },
+  "filings_extracted": {
+    "0001628280-26-024581": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0
+    },
+    "0000950157-26-000569": {
+      "ok": true,
+      "facts": 5,
+      "rejected": 1
+    },
+    "0001628280-26-030567": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0
+    },
+    "0001628280-26-030584": {
+      "ok": true,
+      "facts": 5,
+      "rejected": 3
+    },
+    "0001628280-26-047886": {
+      "ok": true,
+      "facts": 4,
+      "rejected": 0
+    },
+    "0001628280-26-053377": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0
+    },
+    "0001628280-26-053388": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0
+    },
+    "0001628280-26-065586": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 1
+    },
+    "0001628280-26-072193": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1
+    },
+    "0001628280-26-072198": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 0
+    },
+    "0000950157-26-001273": {
+      "ok": true,
+      "facts": 5,
+      "rejected": 1
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000797468-24-000158",
+ "form": "8-K",
+ "accepted_utc": "2024-10-09T20:30:21.000Z",
+ "ok": true,
+ "summary": "The filing provides Occidental's third‑quarter 2024 earnings considerations, including realized price data and a recent acquisition. No definitive financial results are disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Average diluted shares outstanding for the third quarter of 2024 were 975.7 million shares.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Average diluted shares outstanding for the third quarter of 2024 were 975.7 million shares."
+  },
+  {
+   "id": "F2",
+   "statement": "Average realized price for United States oil was $74.81 per barrel.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "United States $ 74.81 International $ 78.54 Total Worldwide $ 75.33"
+  },
+  {
+   "id": "F3",
+   "statement": "Worldwide oil realized price was 96% of the average Brent index price.",
+   "category": "prices_realized",
+   "direction": "neutral",
+   "quote": "Worldwide oil as a percentage of average Brent 96 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Average realized price for United States natural gas was $0.40 per Mcf.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "United States $ 0.40 International $ 1.90 Total Worldwide $ 0.76"
+  },
+  {
+   "id": "F5",
+   "statement": "Domestic natural gas realized price was 17% of the average NYMEX price.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Domestic natural gas as a percentage of average NYMEX 17 %"
+  },
+  {
+   "id": "F6",
+   "statement": "Occidental recently completed the acquisition of CrownRock, L.P.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "risks associated with acquisitions (including our recently completed acquisition of CrownRock, L.P.)"
+  },
+  {
+   "id": "F7",
+   "statement": "Worldwide NGL realized price was 27% of the average WTI price.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Worldwide NGL as a percentage of average WTI 27 %"
+  },
+  {
+   "id": "F8",
+   "statement": "Worldwide oil realized price matched the average WTI index price at 100%.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "Worldwide oil as a percentage of average WTI 100 %"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "75036d38deafbb7d6858d219388b3ef0e62fe8a7a3e03b2cda817fa074d78d41"
+ ]
+}

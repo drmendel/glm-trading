@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-25-036189",
+ "form": "8-K",
+ "accepted_utc": "2025-07-28T20:14:15.000Z",
+ "ok": true,
+ "summary": "Occidental provided pro forma financial results reflecting its CrownRock acquisition, including revenue, earnings per share and debt metrics. The filing details acquisition costs, new debt issuance and debt reduction actions.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental completed the CrownRock acquisition for total consideration of about $12.4 billion, including roughly $9.4 billion in cash.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "total consideration of approximately $12.4 billion (“the acquisition”) consisting of approximately $9.4 billion of cash consideration"
+  },
+  {
+   "id": "F2",
+   "statement": "Occidental issued approximately $9.7 billion of new debt to finance the acquisition.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Occidental issued approximately $9.7 billion aggregate principal amount of new debt."
+  },
+  {
+   "id": "F3",
+   "statement": "Occidental redeemed about $868 million of CrownRock’s assumed debt, reducing its post‑acquisition debt load.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Occidental elected to redeem approximately $868 million of the $1.2 billion of assumed debt of CrownRock after the closing of the acquisition."
+  },
+  {
+   "id": "F4",
+   "statement": "Pro forma basic earnings per share rose to $2.58 from $2.39 in the prior period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income from continuing operations attributable to common stockholders—basic $ 2.39 $ 2.58"
+  },
+  {
+   "id": "F5",
+   "statement": "Pro forma diluted earnings per share increased to $2.44 from $2.26 previously.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income from continuing operations attributable to common stockholders—diluted $ 2.26 $ 2.44"
+  },
+  {
+   "id": "F6",
+   "statement": "Pro forma combined revenues for 2024 totalled $28,347 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Total 26,880 1,271 196 — 28,347"
+  },
+  {
+   "id": "F7",
+   "statement": "Pro forma interest and debt expense for 2024 was $1,550 million.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Interest and debt expense, net 1,175 39 6 330 (a) 1,550"
+  },
+  {
+   "id": "F8",
+   "statement": "The acquisition incurred $84 million of related costs.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "Acquisition-related costs 84 — — — 84"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "cfcfb02c173cdbdf3f85d54876a5bf1f659c6425c2461ce6e62963602f596847"
+ ]
+}

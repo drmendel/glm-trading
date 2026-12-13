@@ -1,0 +1,60 @@
+{
+ "filing_id": "0000950157-24-001005",
+ "form": "8-K",
+ "accepted_utc": "2024-07-19T13:13:35.000Z",
+ "ok": true,
+ "summary": "Occidental announced a private exchange offer for CrownRock senior notes and related consent solicitation, contingent on the pending acquisition of CrownRock interests. The offer includes specific cash and note premiums and seeks to amend restrictive covenants in the existing indenture.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Occidental commenced a private exchange offer to swap all outstanding 5.000% Senior Notes due 2029 for up to $376.084 million of new Occidental notes and cash.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "for up to $376,084,000 aggregate principal amount of new notes to be issued by Occidental (the “Occidental Notes”) and cash."
+  },
+  {
+   "id": "F4",
+   "statement": "Holders tendering by the early participation date will receive a total consideration that includes a $2.50 cash consent payment and a $30 early participation premium in Occidental notes per $1,000 of CrownRock notes.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "which includes a consent payment of $2.50 in cash (the “Consent Payment”) and an early participation premium, payable in principal amount of Occidental Notes, of $30 (the “Early Participation Premium”)."
+  },
+  {
+   "id": "F6",
+   "statement": "No accrued and unpaid interest will be payable upon acceptance of CrownRock notes in the exchange offer.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "No accrued and unpaid interest is payable upon acceptance of any CrownRock Notes in the Exchange Offer and Consent Solicitation."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "The exchange offer and consent solicitation are conditioned on the closing of the acquisition of 100% of CrownRock partner interests, expected in August 2024.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "Subject to the terms and conditions of the Purchase Agreement, the Purchasers will purchase 100% of the issued and outstanding partner interests of CrownRock, from the Sellers",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Occidental is seeking consent to amend the CrownRock Indenture to eliminate most restrictive covenants and events of default.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "to adopt certain proposed amendments to the indenture governing the CrownRock Notes ... to, among other things, eliminate from the CrownRock Indenture (i) substantially all of the restrictive covenants",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "The exchange offer is scheduled to expire at 5:00 p.m. New York time on August 16, 2024 unless extended or terminated by Occidental.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Exchange Offer will expire at 5:00 p.m., New York City time, on August 16, 2024, unless extended or terminated by Occidental.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "6b68e08fcc019f4a485da1beee690e6501f0d24246373531c60e092df5172524"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "filing_id": "0001628280-26-030584",
+ "form": "10-Q",
+ "accepted_utc": "2026-05-05T20:18:31.000Z",
+ "ok": true,
+ "summary": "The filing reports higher oil prices, a large gain from the OxyChem divestiture, strong earnings and debt reduction, but a decline in operating cash flow. Share repurchases and ample liquidity also support the outlook.",
+ "facts": [
+  {
+   "id": "F3",
+   "statement": "The company repaid approximately $6.7 billion of debt in the three months ended March 31 2026 using OxyChem proceeds.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "In the three months ended March 31, 2026, the Company used proceeds from the OxyChem Transaction to repay approximately $6.7 billion of debt."
+  },
+  {
+   "id": "F4",
+   "statement": "An additional $0.4 billion of debt was repaid after March 31 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Subsequent to March 31, 2026, through the date of this filing, the Company repaid an additional $0.4 billion of debt."
+  },
+  {
+   "id": "F5",
+   "statement": "Net income for Q1 2026 was $3.359 billion, far above $0.114 billion in Q4 2025 and $0.945 billion in Q1 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 3,359 $ 114 945"
+  },
+  {
+   "id": "F6",
+   "statement": "In Q1 2026 the company repurchased 1,382,767 shares at an average price of $56.81.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "First Quarter 2026 1,382,767 $ 56.81"
+  },
+  {
+   "id": "F7",
+   "statement": "Operating cash flow from continuing operations fell to $1.4 billion in Q1 2026 from $2.0 billion a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Operating cash flow from continuing operations was $1.4 billion for the three months ended March 31, 2026, compared to $2.0 billion for the three months ended March 31, 2025."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Average WTI price rose to $71.93 in Q1 2026, up from $59.14 in Q4 2025.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "The average WTI price per barrel for the three months ended March 31, 2026 was $71.93, compared to $59.14 for the three months ended December 31, 2025.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F2",
+   "statement": "The OxyChem sale closed on January 2, 2026 for $9.5 billion, generating a $3.1 billion after‑tax gain.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "The Company completed the sale of OxyChem on January 2, 2026 ... resulting in a gain of $3.1 billion, net of taxes.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "As of March 31 2026 the company had $3.8 billion of cash and $4.15 billion of borrowing capacity under its RCF.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "As of March 31, 2026, the Company's sources of liquidity included $3.8 billion of cash and cash equivalents and $4.15 billion of borrowing capacity under its RCF.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "7dfd0a71e79c55bb39935eacfb1decffa0d11c5e222e6df775ae9e36d6fcce46"
+ ]
+}

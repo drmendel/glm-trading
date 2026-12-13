@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-26-009059",
+ "form": "10-K",
+ "accepted_utc": "2026-02-18T21:17:36.000Z",
+ "ok": true,
+ "summary": "The filing reports lower oil prices, higher natural gas prices, a large gain from the OxyChem sale, and significant debt reduction. It also notes dividend payments, remaining share repurchase capacity, and production levels in the Permian Basin.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The average annual WTI price per barrel fell to $64.81 in 2025 from $75.72 in 2024.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "average annual WTI price per barrel decreased to $64.81 from $75.72"
+  },
+  {
+   "id": "F2",
+   "statement": "The average annual Brent price per barrel declined to $68.18 in 2025 from $79.79 in 2024.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "average annual Brent price per barrel decreased to $68.18 from $79.79"
+  },
+  {
+   "id": "F3",
+   "statement": "The average daily NYMEX natural gas price rose to $3.55 per MCF in 2025 from $2.34 in 2024.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "average daily NYMEX natural gas price per MMcf increased to $3.55 from $2.34"
+  },
+  {
+   "id": "F4",
+   "statement": "The OxyChem sale generated an estimated after‑tax gain of $3.2 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "resulting in an estimated gain of $3.2 billion, net of taxes"
+  },
+  {
+   "id": "F5",
+   "statement": "Proceeds from the OxyChem transaction were used to pay or discharge an additional $5.4 billion of debt.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "used proceeds from the OxyChem Transaction to pay or satisfy and discharge an additional $5.4 billion of debt"
+  },
+  {
+   "id": "F6",
+   "statement": "The company declared a dividend of $945 million, or $0.96 per share, for 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "declared dividends to common shareholders of $945 million, or $0.96 per share"
+  },
+  {
+   "id": "F7",
+   "statement": "As of December 31 2025, $1.2 billion remained available under the $3.0 billion share‑repurchase program.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "As of December 31, 2025, $1.2 billion remained of the Company’s $3.0 billion share repurchase program"
+  },
+  {
+   "id": "F8",
+   "statement": "Permian Basin production in 2025 was 786 Mboe per day.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "The Company’s 2025 production in the Permian Basin was 786 Mboe/d"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ec1347ea74d02ae0c3fb5ca453a99b2f05f47f626dea83d33fcded4ccfda3b22"
+ ]
+}
