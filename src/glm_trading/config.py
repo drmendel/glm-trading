@@ -21,7 +21,8 @@ class Period:
 
 # Workflow v3 (Coca-Cola Consolidated, COKE). The Design Period is 2026 up to the last Decision Date whose full horizon is
 # observable on 2026-11-30. The Test Period is a window after the model's June 2024 knowledge cutoff
-# whose COKE returns were never inspected before prompts and rules were frozen.
+# on which no rule was evaluated before prompts and rules were frozen (one disclosed look at COKE's
+# buy-and-hold figures: see docs/adr/20261213-2300-v3-coke-volatility-sizing-llm-veto.md).
 DESIGN = Period("design", date(2026, 4, 1), date(2026, 11, 20))
 TEST = Period("test", date(2024, 7, 1), date(2025, 12, 31))
 PERIODS = {p.name: p for p in (DESIGN, TEST)}
@@ -58,8 +59,14 @@ class Config:
     evidence_max_age_days: int = 100
     filing_text_max_chars: int = 60_000
 
-    # Decision and risk rules
+    # Decision and risk rules (chosen on 2000 - Jun 2024 price history of COKE and 11 staples peers,
+    # see research/rules_research.py and the ADR; never on the Test Period)
+    vol_window: int = 60  # trading days of daily returns behind the realised volatility
+    vol_target: float = 0.20  # R2: exposure = min(1, vol_target / realised volatility)
+    rebalance_band: float = 0.10  # orders only when the target moves this far from the current exposure
+    red_flag_exposure: float = 0.0  # R1: exposure while a confident fundamental red flag stands (a veto)
     min_confidence: float = 0.6  # R1: an LLM red flag counts only at this confidence
+    red_flag_fresh_days: int = 7  # R1: and only if it cites a filing accepted within the decision horizon
     max_price_staleness_days: int = 3  # R3 (stale market data)
 
     # Backtest

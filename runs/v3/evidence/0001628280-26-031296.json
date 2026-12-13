@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001628280-26-031296",
+ "form": "8-K",
+ "accepted_utc": "2026-05-06T20:17:59.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported strong first‑quarter growth in sales, profit and operating margin, while gross margin slipped and cash fell. The company also announced $300 million of FY‑2026 capex, repaid $150 million of term‑loan debt and reduced its quarterly dividend.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales rose 16.9% to $1.8467 billion in Q1 2026 versus Q1 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 16.9% to $1.8 billion in the first quarter of 2026, or 8.5% on an adjusted (a) basis."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit increased 15.9% to $727.1 million, up $100.0 million year‑over‑year in Q1 2026.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the first quarter of 2026 was $727.1 million, an increase of $100.0 million, or 15.9%."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating margin improved to 12.9% in Q1 2026, up 90 basis points from 12.0% in Q1 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the first quarter of 2026 was 12.9% as compared to 12.0% for the first quarter of 2025, an increase of 90 basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "Gross margin fell 30 basis points to 39.4% in Q1 2026.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross margin in the first quarter of 2026 decreased 30 basis points to 39.4%."
+  },
+  {
+   "id": "F5",
+   "statement": "The company expects FY 2026 capital expenditures of approximately $300 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In fiscal year 2026, we expect capital expenditures to be approximately $300 million."
+  },
+  {
+   "id": "F6",
+   "statement": "In Q1 2026 the company repaid $150.0 million of principal on a term loan.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the first quarter of 2026, we repaid $150.0 million of principal on one of our term loans."
+  },
+  {
+   "id": "F8",
+   "statement": "Cash dividends paid were $16.641 million in Q1 2026, down from $21.794 million in Q1 2025.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "Cash dividends paid (16,641) (21,794)"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "Cash and cash equivalents declined to $232.9 million at quarter end from $281.9 million at the start of the quarter.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents at beginning of period 281,918  Cash and cash equivalents at end of period $ 232,947",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "5a09302f2087095c7317203802134348c4707a62c32ec34d265af093e5c2dca4"
+ ]
+}

@@ -45,7 +45,7 @@ class ScriptedLLM:
 def world(cfg, july_filing, monkeypatch):
     cache = cfg.cache_dir
     cache.mkdir(parents=True)
-    # OXY falls steadily (below SMA200); the market is strong, so only a red flag can trigger risk-off.
+    # OXY falls steadily with low volatility (full exposure by R2), so only a red flag can trigger an exit.
     make_prices("2025-06-02", [80 - 0.08 * i for i in range(320)]).to_csv(cache / "OXY.csv")
     make_prices("2025-06-02", [400 + 0.5 * i for i in range(320)]).to_csv(cache / "SPY.csv")
     (cfg.edgar_dir / "text").mkdir(parents=True)
@@ -71,13 +71,14 @@ def test_end_to_end_default_long_then_red_flag_exit(world):
     assert [r["decision_date"] for r in recs] == ["2026-07-10", "2026-07-17", "2026-07-24"]
     # 16:15 filing is invisible on 2026-07-10: no facts, no LLM call, default long (BUY).
     assert recs[0]["filings_visible"] == [] and not recs[0]["llm_called"] and recs[0]["final"] == "BUY"
-    # Visible a week later: confident red flag in a downtrend -> SELL; then stay flat.
-    assert recs[1]["final"] == "SELL" and recs[1]["rules_fired"] == ["R1", "R2"]
-    assert recs[2]["final"] == "HOLD"
+    # Visible a week later: a confident red flag on a fresh filing vetoes the exposure -> SELL.
+    assert recs[1]["final"] == "SELL" and recs[1]["rules_fired"] == ["R1"] and recs[1]["target_exposure"] == 0.0
+    # Two weeks after the filing the flag is stale (already priced): back to the volatility-sized exposure.
+    assert recs[2]["final"] == "BUY" and recs[2]["llm"]["material_negative"] and recs[2]["rules_fired"] == []
     assert llm.fundamental_calls == 2
     assert lookahead_audit(recs, cfg) == []
     s = summarize(cfg, "test")
-    assert s["trades"]["n_trades"] == 1 and s["decisions"]["red_flags_raised"] == 2
+    assert s["trades"]["n_trades"] == 2 and s["decisions"]["red_flags_raised"] == 2 and s["decisions"]["red_flag_veto_weeks"] == 1
 
 
 def test_stale_market_prices_trigger_r3(world):

@@ -1,57 +1,80 @@
-"""Decision synthesis (code), workflow v3: invested by default, slow 200-day exit and re-entry.
+"""Decision synthesis (code), workflow v3: always invested, sized by volatility, with an LLM veto.
 
-    red_flag = LLM says a material negative fundamental development exists, citing a filing fact,
-               with confidence >= 0.6                                                        (R1)
-    while LONG: go FLAT only if close < SMA200 and (market < its SMA200 or red_flag)         (R2)
-    while FLAT: go LONG again only when close > SMA200
-The Decision is the move from the current position to the target: BUY, SELL or HOLD.
-R3 replaces it with NO_TRADE (position unchanged) when the inputs cannot be trusted.
+    R2  exposure target = min(1, vol_target / 60-day realised volatility)      (volatility cap)
+    R1  a confident LLM red flag (material negative fundamental development citing a filing
+        fact, confidence >= 0.6) that cites a filing accepted in the past 7 days (new information
+        within the one-week decision horizon) overrides the target with red_flag_exposure
+                                                                                (fundamental veto)
+    R3  untrustworthy inputs -> NO_TRADE, exposure unchanged                    (data veto)
+
+The Decision is the move from the current exposure to the target: BUY (raise), SELL (cut) or HOLD
+(target within rebalance_band of the current exposure, so no order).
 """
 
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 
 from .config import Config
 from .edgar import decision_cutoff
 
 
 @dataclass
-class Signals:
+class Target:
+    exposure: float
     red_flag: bool
-    risk_off: bool
-    target_long: bool
     reasons: list[str] = field(default_factory=list)
 
 
-def signals(is_long: bool, snap: dict, llm: dict | None, cfg: Config) -> Signals:
+def cites_fresh_filing(llm: dict | None, catalog: dict[str, dict], day: date, cfg: Config) -> bool:
+    """True if a cited filing fact was accepted within `red_flag_fresh_days` before the decision cut-off.
+    Older facts are context the market has already had time to price."""
+    if not llm:
+        return False
+    cutoff = decision_cutoff(day, cfg)
+    for e in llm["evidence_ids"]:
+        item = catalog.get(e, {})
+        if item.get("kind") == "filing":
+            accepted = datetime.fromisoformat(item["accepted_utc"].replace("Z", "+00:00"))
+            if cutoff - timedelta(days=cfg.red_flag_fresh_days) < accepted <= cutoff:
+                return True
+    return False
+
+
+def target_exposure(snap: dict, llm: dict | None, cfg: Config, fresh: bool = True) -> Target:
     reasons = []
+    vol = snap.get("vol60")
+    if vol and vol > 0:
+        base = min(1.0, cfg.vol_target / vol)
+        if base < 1.0:
+            reasons.append(f"R2 volatility cap: {cfg.vol_target:.0%} target / {vol:.0%} realised volatility = {base:.0%} exposure")
+        else:
+            reasons.append(f"volatility {vol:.0%} is below the {cfg.vol_target:.0%} target: full exposure")
+    else:
+        base = 1.0
+        reasons.append("volatility not yet defined: full exposure")
     red_flag = False
     if llm and llm["material_negative"]:
-        if llm["confidence"] >= cfg.min_confidence:
+        if llm["confidence"] >= cfg.min_confidence and not fresh:
+            reasons.append(f"R1 red flag ignored: it cites no filing from the past {cfg.red_flag_fresh_days} days (already priced)")
+        elif llm["confidence"] >= cfg.min_confidence:
             red_flag = True
-            reasons.append(f"R1 red flag accepted (confidence {llm['confidence']:.2f})")
+            reasons.append(f"R1 red flag accepted (confidence {llm['confidence']:.2f}): exposure {cfg.red_flag_exposure:.0%}")
         else:
             reasons.append(f"R1 red flag ignored (confidence {llm['confidence']:.2f} < {cfg.min_confidence})")
-    close, sma200 = snap["close"], snap["sma200"]
-    below = sma200 is not None and close < sma200
-    market_weak = snap["market_sma200"] is not None and snap["market_close"] < snap["market_sma200"]
-    risk_off = below and (market_weak or red_flag)
-    if is_long:
-        target_long = not risk_off
-        if risk_off:
-            reasons.append("R2 risk-off: close below SMA200, " + ("market below its SMA200" if market_weak else "confirmed by a fundamental red flag"))
-    else:
-        target_long = sma200 is not None and close > sma200
-        reasons.append("re-entry: close above SMA200" if target_long else "stay in cash until close is above SMA200")
-    return Signals(red_flag, risk_off, target_long, reasons)
+    exposure = cfg.red_flag_exposure if red_flag else base
+    return Target(round(exposure, 4), red_flag, reasons)
 
 
-def move(is_long: bool, target_long: bool) -> str:
-    if target_long and not is_long:
+def move(current: float, target: float, band: float) -> str:
+    if target <= 0 < current:
+        return "SELL"
+    if current <= 0 < target:
         return "BUY"
-    if is_long and not target_long:
+    if target - current > band:
+        return "BUY"
+    if current - target > band:
         return "SELL"
     return "HOLD"
 
@@ -88,13 +111,15 @@ class Decision:
     final: str
     fired: list[str]
     reasons: list[str]
+    target: float  # exposure after execution (the current one for HOLD and NO_TRADE)
 
 
-def decide(is_long: bool, snap: dict, llm: dict | None, problems: list[str], cfg: Config, first_week: bool = False) -> Decision:
-    """`first_week`: the strategy starts invested by default, so the first week applies the exit rule, not the re-entry rule."""
-    sig = signals(is_long or first_week, snap, llm if not problems else None, cfg)
-    proposed = move(is_long, sig.target_long)
-    fired = [r.split()[0] for r in sig.reasons if r.startswith(("R1", "R2"))]
+def decide(current: float, snap: dict, llm: dict | None, problems: list[str], cfg: Config, fresh: bool = True) -> Decision:
+    """`current`: the exposure (share of equity in the stock) at the decision close.
+    `fresh`: whether the LLM's answer cites a filing inside the decision horizon (see cites_fresh_filing)."""
+    t = target_exposure(snap, llm if not problems else None, cfg, fresh)
+    proposed = move(current, t.exposure, cfg.rebalance_band)
+    fired = [r.split()[0] for r in t.reasons if r.startswith(("R1 red flag accepted", "R2"))]
     if problems:
-        return Decision(proposed, "NO_TRADE", fired + ["R3"], sig.reasons + problems)
-    return Decision(proposed, proposed, fired, sig.reasons)
+        return Decision(proposed, "NO_TRADE", fired + ["R3"], t.reasons + problems, current)
+    return Decision(proposed, proposed, fired, t.reasons, t.exposure if proposed != "HOLD" else current)

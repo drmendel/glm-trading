@@ -1,4 +1,4 @@
-"""Simulator: execution timing, costs, NO_TRADE semantics, buy-and-hold."""
+"""Simulator: execution timing, costs, fractional rebalancing, NO_TRADE semantics, buy-and-hold."""
 
 from datetime import date
 
@@ -71,7 +71,7 @@ def test_costs_are_charged_on_both_sides():
     s.submit("BUY")
     s.advance_to(df.index[0].date())
     s.close_out(df.index[1].date())
-    assert s.cash == pytest.approx(10_000 * 0.999 * 0.999)
+    assert s.cash == pytest.approx(10_000 / 1.001 * 0.999)  # buy: all cash incl. cost; sell: proceeds less cost
 
 
 def test_buy_and_hold_includes_costs():
@@ -80,3 +80,28 @@ def test_buy_and_hold_includes_costs():
     eq = buy_and_hold(df, df.index[0].date(), df.index[-1].date(), cfg)
     assert eq.iloc[-1] == pytest.approx(10_000 * 0.999 / 50 * 55 * 0.999)
     assert list(eq.index)[0] == date(2026, 7, 6)
+
+
+def test_rebalance_hits_target_exposure_after_costs():
+    cfg = Config(llm_base_url="x", llm_model="m", cost_per_side=0.001)
+    df = bars([(50, 51, 49, 50), (50, 51, 49, 50), (50, 51, 49, 50)])
+    s = Simulator(df, cfg)
+    s.submit("BUY", 0.6)
+    s.advance_to(df.index[0].date())
+    assert s.exposure == pytest.approx(0.6)
+    s.submit("SELL", 0.25)
+    s.advance_to(df.index[1].date())
+    assert s.exposure == pytest.approx(0.25) and s.orders == 2 and s.trades == []
+    s.submit("SELL", 0.0)
+    s.advance_to(df.index[2].date())
+    assert not s.is_long and len(s.trades) == 1 and s.trades[0].exit_reason == "SELL"
+
+
+def test_order_in_the_wrong_direction_is_ignored():
+    df = bars([(50, 51, 49, 50), (50, 51, 49, 50)])
+    s = Simulator(df, CFG)
+    s.submit("BUY", 0.5)
+    s.advance_to(df.index[0].date())
+    s.submit("BUY", 0.3)  # a BUY never reduces the holding
+    s.advance_to(df.index[1].date())
+    assert s.exposure == pytest.approx(0.5) and s.orders == 1

@@ -19,3 +19,6 @@ data/cache/
 
 # claude code worktrees
 .claude/
+
+# research price cache (Yahoo terms: personal use) - regenerate locally
+research/cache/

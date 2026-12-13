@@ -22,7 +22,7 @@ def load_run(cfg: Config, period: str) -> tuple[list[dict], pd.DataFrame, pd.Dat
     return records, eq, trades, meta
 
 
-def equity_metrics(eq: pd.Series, long_mask: pd.Series | None = None) -> dict:
+def equity_metrics(eq: pd.Series, exposure: pd.Series | None = None) -> dict:
     rets = eq.pct_change().dropna()
     total = eq.iloc[-1] / eq.iloc[0] - 1
     vol = rets.std() * math.sqrt(252)
@@ -31,8 +31,9 @@ def equity_metrics(eq: pd.Series, long_mask: pd.Series | None = None) -> dict:
     years = (pd.Timestamp(eq.index[-1]) - pd.Timestamp(eq.index[0])).days / 365.25
     ann = (1 + total) ** (1 / years) - 1 if years > 0 else float("nan")
     out = {"total_return": total, "ann_return": ann, "ann_volatility": vol, "sharpe": sharpe, "max_drawdown": dd}
-    if long_mask is not None:
-        out["time_in_market"] = float(long_mask.mean())
+    if exposure is not None:
+        out["time_in_market"] = float((exposure > 0).mean())
+        out["avg_exposure"] = float(exposure.mean())
     return out
 
 
@@ -50,7 +51,9 @@ def decision_stats(records: list[dict]) -> dict:
         "llm_calls": sum(r["llm_called"] for r in records),
         "llm_valid_rate": sum(r["llm_ok"] for r in records if r["llm_called"]) / max(1, sum(r["llm_called"] for r in records)),
         "red_flags_raised": sum(bool(r["llm"] and r["llm"]["material_negative"]) for r in records),
-        "risk_off_weeks": sum("R2" in r["rules_fired"] for r in records),
+        "red_flag_veto_weeks": sum("R1" in r["rules_fired"] for r in records),
+        "volatility_cap_weeks": sum("R2" in r["rules_fired"] for r in records),
+        "mean_target_exposure": float(pd.Series([r.get("target_exposure", 1.0 if r["final"] != "SELL" else 0.0) for r in records]).mean()),
         "buy_sell_directional_hits": f"{len(correct)}/{len(acted)}",
         "mean_confidence": float(pd.Series([r["llm"]["confidence"] for r in records if r["llm"]]).mean()),
     }
@@ -82,19 +85,21 @@ def lookahead_audit(records: list[dict], cfg: Config) -> list[str]:
 
 def summarize(cfg: Config, period: str) -> dict:
     records, eq, trades, meta = load_run(cfg, period)
-    strat = equity_metrics(eq["strategy"], eq["long"].astype(bool))
+    exposure = eq["exposure"] if "exposure" in eq else eq["long"].astype(float)  # v1/v2 runs stored a long flag
+    strat = equity_metrics(eq["strategy"], exposure)
     bh = equity_metrics(eq["buy_and_hold"].dropna())
     trade_stats = {}
     if not trades.empty:
         net = (trades["exit_price"] / trades["entry_price"]) * (1 - cfg.cost_per_side) ** 2 - 1
         trade_stats = {
-            "n_trades": int(len(trades)),
+            "n_trades": int(len(trades)),  # round trips from all cash to invested and back
+            "orders": meta.get("orders"),
             "win_rate": float((net > 0).mean()),
             "avg_trade_net": float(net.mean()),
             "exit_reasons": trades["exit_reason"].value_counts().to_dict(),
         }
     else:
-        trade_stats = {"n_trades": 0}
+        trade_stats = {"n_trades": 0, "orders": meta.get("orders")}
     audit = lookahead_audit(records, cfg)
     summary = {
         "period": period,
@@ -120,7 +125,7 @@ def figures(cfg: Config, period: str, out_dir: Path) -> list[Path]:
     records, eq, trades, _ = load_run(cfg, period)
     out_dir.mkdir(parents=True, exist_ok=True)
     fig, ax = plt.subplots(figsize=(7.2, 2.8), dpi=200)
-    ax.plot(eq.index, eq["strategy"], label="LLM workflow (long/flat)", color="#1f5fa8", lw=1.6)
+    ax.plot(eq.index, eq["strategy"], label="LLM workflow", color="#1f5fa8", lw=1.6)
     ax.plot(eq.index, eq["buy_and_hold"], label="Buy-and-hold", color="#8a8a8a", lw=1.2, ls="--")
     marks = {"BUY": ("^", "#1a8f3c"), "SELL": ("v", "#c0392b"), "NO_TRADE": ("x", "#7f7f7f"), "HOLD": (".", "#1f5fa8")}
     for r in records:

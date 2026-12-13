@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-26-009048",
+ "form": "8-K",
+ "accepted_utc": "2026-02-18T21:14:04.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated reported higher sales and operating income for Q4 and FY 2025, while net income declined and debt increased. The company also announced capital spending and significant share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 9.0% to $1.9 billion in the fourth quarter of 2025 versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 9.0% to $1.9 billion in the fourth quarter of 2025"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit in the fourth quarter of 2025 was $754.2 million, an 8.1% increase over the same quarter last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the fourth quarter of 2025 was $754.2 million, an increase of $56.4 million, or 8.1%."
+  },
+  {
+   "id": "F3",
+   "statement": "Income from operations rose 10.7% to $242.1 million in Q4 2025 compared with Q4 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in the fourth quarter of 2025 was $242.1 million, compared to $218.7 million in the fourth quarter of 2024, an increase of 10.7%."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income fell 23.3% to $137.3 million in the fourth quarter of 2025 versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income in the fourth quarter of 2025 was $137.3 million, compared to $178.9 million in the fourth quarter of 2024, a decline of $41.7 million, or 23.3%."
+  },
+  {
+   "id": "F5",
+   "statement": "Fiscal year 2025 net sales grew 4.8% to $7.2 billion compared with fiscal 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 9.0% to $1.9 billion in the fourth quarter of 2025 and increased 4.8% to $7.2 billion in fiscal year 2025."
+  },
+  {
+   "id": "F6",
+   "statement": "The company invested approximately $312 million in capital expenditures in fiscal 2025 and expects about $300 million in fiscal 2026.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In fiscal year 2025, we invested approximately $312 million in capital expenditures as we continue to optimize our supply chain and invest for future growth."
+  },
+  {
+   "id": "F7",
+   "statement": "Coca‑Cola Consolidated repurchased roughly $2.4 billion of its common stock in Q4 2025 and returned about $2.7 billion to shareholders in FY 2025 through buybacks and dividends.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "In the fourth quarter of 2025, we repurchased all of the remaining shares of our common stock previously owned by The Coca-Cola Company for approximately $2.4 billion."
+  },
+  {
+   "id": "F8",
+   "statement": "Total debt rose, with the current portion of debt increasing to $100 million from $349.7 million a year earlier and long‑term debt climbing to $2.686 billion from $1.437 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Current portion of debt $ 100,000 $ 349,699"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d783ff7fea962af887e417868d2756e8fa5247e69ba4a3b22a4573d91955c10f"
+ ]
+}

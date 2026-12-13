@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001628280-26-070164",
+ "form": "8-K",
+ "accepted_utc": "2026-11-04T21:15:39.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported several positive operating results, including higher net sales, operating margin and net income, while also reducing debt. The company disclosed cash dividends, share repurchases, capital spending and a rise in cash balances.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 5.4% to $2.0 billion in the third quarter of 2026 versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 5.4% to $2.0 billion in the third quarter of 2026."
+  },
+  {
+   "id": "F3",
+   "statement": "The company reduced its debt by $450 million during the period.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "we have reduced our debt by $450 million."
+  },
+  {
+   "id": "F4",
+   "statement": "During the first nine months of 2026, the company invested approximately $219 million in capital expenditures.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "During the first nine months of 2026, we invested approximately $219 million in capital expenditures."
+  },
+  {
+   "id": "F5",
+   "statement": "Cash dividends of $49.9 million were paid in the first nine months of 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash dividends paid (49,923) (65,310)"
+  },
+  {
+   "id": "F6",
+   "statement": "The company repurchased shares costing $27.9 million during the first nine months of 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Payments related to share repurchases (27,972) (145,698)"
+  },
+  {
+   "id": "F7",
+   "statement": "Net income in the third quarter of 2026 rose 23.6% to $175.9 million versus $142.3 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the third quarter of 2026 was $175.9 million, compared to $142.3 million in the third quarter of 2025, an increase of $33.5 million, or 23.6%."
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents increased to $311.9 million from $281.9 million at year‑end 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 311,914 $ 281,918"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Operating margin for the third quarter of 2026 increased 60 basis points to 13.7% compared with 13.1% a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the third quarter of 2026 increased 60 basis points to 13.7%.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "a16308ec346a4abc17e4b7fcd610f2ba9c9694f7ee0a396f49f052f25f55fe4b"
+ ]
+}

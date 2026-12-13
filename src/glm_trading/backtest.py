@@ -1,9 +1,10 @@
-"""Daily long/flat simulation of weekly Decisions with transaction costs.
+"""Daily simulation of weekly Decisions with fractional exposure and transaction costs.
 
 Conventions (all stated in the report):
 - A Decision made on day D is executed at the open of the next trading day.
-- BUY when FLAT invests 100 % of equity; SELL when LONG moves everything to cash; HOLD and NO_TRADE place no order.
-- Each buy and each sell pays `cost_per_side` of the traded value.
+- BUY and SELL rebalance the holding to the Decision's target exposure (share of equity in the stock);
+  HOLD and NO_TRADE place no order.
+- Each order pays `cost_per_side` of the traded value.
 - Equity is marked at every close. Prices are not dividend-adjusted, for both the strategy and buy-and-hold.
 """
 
@@ -19,6 +20,8 @@ from .config import Config
 
 @dataclass
 class Trade:
+    """One round trip: from all cash into the stock and back to all cash."""
+
     entry_day: date
     entry_price: float
     exit_day: date | None = None
@@ -34,43 +37,70 @@ class Simulator:
     shares: float = 0.0
     trade: Trade | None = None
     trades: list[Trade] = field(default_factory=list)
-    pending: str | None = None
+    orders: int = 0
+    pending: tuple[str, float] | None = None
     equity: dict[date, float] = field(default_factory=dict)
-    long_days: dict[date, bool] = field(default_factory=dict)
+    exposure_days: dict[date, float] = field(default_factory=dict)
     last_day: date | None = None
+    last_close: float | None = None
 
     def __post_init__(self) -> None:
         self.cash = self.cfg.initial_capital
 
     @property
     def is_long(self) -> bool:
-        return self.trade is not None
+        return self.shares > 0
+
+    @property
+    def exposure(self) -> float:
+        """Share of equity held in the stock at the last processed close."""
+        if not self.is_long or self.last_close is None:
+            return 0.0
+        held = self.shares * self.last_close
+        return held / (self.cash + held)
 
     def position_text(self) -> str:
-        return f"LONG since {self.trade.entry_day} at {self.trade.entry_price:.2f}" if self.trade else "FLAT (all cash)"
+        if not self.is_long:
+            return "FLAT (all cash)"
+        return f"LONG {self.exposure:.0%} of equity (invested since {self.trade.entry_day})"
 
-    def submit(self, decision: str) -> None:
-        """Queue the final Decision for execution at the next open."""
-        self.pending = decision
+    def submit(self, decision: str, target: float | None = None) -> None:
+        """Queue the final Decision and its target exposure for execution at the next open.
+        Without a target, BUY means fully invested and SELL means all cash."""
+        if target is None:
+            target = 0.0 if decision == "SELL" else 1.0
+        self.pending = (decision, target)
 
-    def _buy(self, day: date, price: float) -> None:
-        self.shares = self.cash * (1 - self.cfg.cost_per_side) / price
-        self.cash = 0.0
-        self.trade = Trade(day, price)
-
-    def _sell(self, day: date, price: float, reason: str) -> None:
-        self.cash = self.shares * price * (1 - self.cfg.cost_per_side)
-        self.shares = 0.0
-        self.trade.exit_day, self.trade.exit_price, self.trade.exit_reason = day, price, reason
-        self.trades.append(self.trade)
-        self.trade = None
+    def _rebalance(self, day: date, price: float, target: float, reason: str) -> None:
+        """Trade so the holding is exactly `target` of equity after costs:
+        delta = (target * V - shares * p) / (p * (1 + target * c)) for a buy, (1 - target * c) for a sell."""
+        target = min(max(target, 0.0), 1.0)
+        c = self.cfg.cost_per_side
+        gap = target * (self.cash + self.shares * price) - self.shares * price
+        if abs(gap) < 1e-9:
+            return
+        delta = -self.shares if target == 0 else gap / (price * (1 + target * c if gap > 0 else 1 - target * c))
+        self.cash -= delta * price + abs(delta) * price * c
+        was_long = self.is_long
+        self.shares = 0.0 if target == 0 else self.shares + delta
+        self.orders += 1
+        if not was_long and self.is_long:
+            self.trade = Trade(day, price)
+        elif was_long and not self.is_long:
+            self.trade.exit_day, self.trade.exit_price, self.trade.exit_reason = day, price, reason
+            self.trades.append(self.trade)
+            self.trade = None
 
     def _execute(self, day: date, open_price: float) -> None:
-        if self.pending == "BUY" and not self.is_long:
-            self._buy(day, open_price)
-        elif self.pending == "SELL" and self.is_long:
-            self._sell(day, open_price, "SELL")
+        if self.pending and self.pending[0] in ("BUY", "SELL"):
+            decision, target = self.pending
+            if (decision == "BUY" and target > self.exposure_at(open_price)) or (decision == "SELL" and target < self.exposure_at(open_price)):
+                self._rebalance(day, open_price, target, decision)
         self.pending = None
+
+    def exposure_at(self, price: float) -> float:
+        held = self.shares * price
+        return held / (self.cash + held) if held > 0 else 0.0
 
     def advance_to(self, day: date) -> None:
         """Process every trading day after the last processed one, up to and including `day`."""
@@ -78,20 +108,19 @@ class Simulator:
         for ts, bar in self.prices.loc[start : pd.Timestamp(day)].iterrows():
             d = ts.date()
             self._execute(d, float(bar["Open"]))
-            self.long_days[d] = self.is_long
-            self.equity[d] = self.cash + self.shares * float(bar["Close"])
-            self.last_day = d
+            close = float(bar["Close"])
+            self.equity[d] = self.cash + self.shares * close
+            self.last_day, self.last_close = d, close
+            self.exposure_days[d] = round(self.exposure, 4)
 
     def close_out(self, day: date) -> None:
-        """End of evaluation: execute any pending SELL, then liquidate at `day`'s open."""
+        """End of evaluation: liquidate at `day`'s open (a pending order is superseded)."""
         o = float(self.prices.loc[pd.Timestamp(day), "Open"])
-        if self.pending == "SELL" and self.is_long:
-            self._sell(day, o, "SELL")
         self.pending = None
         if self.is_long:
-            self._sell(day, o, "end of evaluation")
+            self._rebalance(day, o, 0.0, "end of evaluation")
         self.equity[day] = self.cash
-        self.long_days[day] = False
+        self.exposure_days[day] = 0.0
         self.last_day = day
 
 

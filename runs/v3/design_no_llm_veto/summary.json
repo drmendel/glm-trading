@@ -1,0 +1,104 @@
+{
+  "period": "design_no_llm_veto",
+  "evaluation": [
+    "2026-04-06",
+    "2026-11-30"
+  ],
+  "strategy": {
+    "total_return": 0.05958342459154875,
+    "ann_return": 0.09288386813754634,
+    "ann_volatility": 0.2180301052929112,
+    "sharpe": 0.515744902255897,
+    "max_drawdown": -0.13487197240636917,
+    "time_in_market": 0.9939759036144579,
+    "avg_exposure": 0.5181072289156626
+  },
+  "buy_and_hold": {
+    "total_return": 0.11016820045872722,
+    "ann_return": 0.17396872048113154,
+    "ann_volatility": 0.4000753552282918,
+    "sharpe": 0.603288910484338,
+    "max_drawdown": -0.24127206450005068
+  },
+  "trades": {
+    "n_trades": 1,
+    "orders": 5,
+    "win_rate": 1.0,
+    "avg_trade_net": 0.1355583815314283,
+    "exit_reasons": {
+      "end of evaluation": 1
+    }
+  },
+  "decisions": {
+    "n_decisions": 34,
+    "final_counts": {
+      "HOLD": 30,
+      "BUY": 3,
+      "SELL": 1
+    },
+    "proposed_counts": {
+      "HOLD": 30,
+      "BUY": 3,
+      "SELL": 1
+    },
+    "rules_fired_counts": {
+      "R2": 34
+    },
+    "llm_calls": 34,
+    "llm_valid_rate": 1.0,
+    "red_flags_raised": 29,
+    "red_flag_veto_weeks": 0,
+    "volatility_cap_weeks": 34,
+    "mean_target_exposure": 0.5201823529411764,
+    "buy_sell_directional_hits": "3/4",
+    "mean_confidence": 0.7952941176470587
+  },
+  "lookahead_audit_problems": [],
+  "filings_extracted": {
+    "0001628280-26-009048": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0
+    },
+    "0001628280-26-009057": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0
+    },
+    "0001628280-26-031296": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1
+    },
+    "0001628280-26-031302": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0
+    },
+    "0001628280-26-034592": {
+      "ok": true,
+      "facts": 5,
+      "rejected": 0
+    },
+    "0001628280-26-053365": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0
+    },
+    "0001628280-26-053370": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0
+    },
+    "0001628280-26-070164": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1
+    },
+    "0001628280-26-070175": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1
+    }
+  }
+}

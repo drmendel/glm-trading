@@ -1,4 +1,4 @@
-"""Runs one period end to end and writes the decision log, trades and equity curves to runs/v2/<period>/."""
+"""Runs one period end to end and writes the decision log, trades and equity curves to runs/v3/<period>/."""
 
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from .evidence import evidence_catalog, load_or_extract, market_catalog, render_
 from .indicators import technical_snapshot
 from .llm import LLMClient, LLMResult
 from .prices import data_as_of, decision_dates, fetch_prices, next_trading_day, staleness_days, validate_prices
-from .risk import decide, validation_problems
+from .risk import cites_fresh_filing, decide, validation_problems
 from .schemas import FUNDAMENTAL_SCHEMA
 
 
@@ -99,8 +99,9 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
         if res and not res.ok:
             problems.append(f"LLM output invalid after retry: {res.error}")
         position = sim.position_text()
-        d = decide(sim.is_long, snap, llm, problems, cfg, first_week=(i == 0))
-        sim.submit(d.final)
+        exposure = round(sim.exposure, 4)
+        d = decide(exposure, snap, llm, problems, cfg, fresh=cites_fresh_filing(llm, catalog, day, cfg))
+        sim.submit(d.final, d.target)
 
         exec_day = next_trading_day(stock.index, day)
         next_exec = next_trading_day(stock.index, dates[i + 1]) if i + 1 < len(dates) else end
@@ -109,6 +110,7 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
             {
                 "decision_date": day.isoformat(),
                 "position_before": position,
+                "exposure_before": exposure,
                 "snapshot": snap,
                 "filings_visible": [f.accession for f in visible],
                 "facts_visible": len(facts),
@@ -119,6 +121,7 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
                 "evidence_ids_raw": raw_ids,
                 "proposed": d.proposed,
                 "final": d.final,
+                "target_exposure": round(d.target, 4),
                 "rules_fired": d.fired,
                 "reasons": d.reasons,
                 "execution_day": exec_day.isoformat(),
@@ -137,7 +140,7 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
     pd.DataFrame([asdict(t) for t in sim.trades], columns=["entry_day", "entry_price", "exit_day", "exit_price", "exit_reason"]).to_csv(
         out_dir / "trades.csv", index=False
     )
-    eq = pd.DataFrame({"strategy": pd.Series(sim.equity), "buy_and_hold": bh, "long": pd.Series(sim.long_days)})
+    eq = pd.DataFrame({"strategy": pd.Series(sim.equity), "buy_and_hold": bh, "exposure": pd.Series(sim.exposure_days)})
     eq.index.name = "date"
     eq.to_csv(out_dir / "equity.csv")
     meta = {
@@ -146,6 +149,7 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
         "evaluation_start": start.isoformat(),
         "evaluation_end": end.isoformat(),
         "mode": mode,
+        "orders": sim.orders,
         "model": cfg.llm_model,
         "prompt_fingerprint": promptlib.fingerprint(),
         "filings_extracted": {k: {"ok": v.ok, "facts": len(v.facts), "rejected": len(v.rejected)} for k, v in extracted.items()},

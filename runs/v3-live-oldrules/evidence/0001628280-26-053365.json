@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-26-053365",
+ "form": "8-K",
+ "accepted_utc": "2026-08-05T20:13:40.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported solid second‑quarter sales growth but a decline in net income and operating margin. The company generated higher operating cash flow, invested $147 million in capex and repaid $125 million of term‑loan principal.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Second‑quarter 2026 net sales increased 11% versus the second quarter of 2025, reaching $2.052 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Second quarter of 2026 net sales increased 11% versus the second quarter of 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit in the second quarter of 2026 was $778 million, a 5% increase from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the second quarter of 2026 was $778 million, an increase of 5% versus the second quarter of 2025."
+  },
+  {
+   "id": "F3",
+   "statement": "Income from operations for the second quarter of 2026 was $271 million, essentially flat compared with the same quarter in 2025.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Income from operations for the second quarter of 2026 was $271 million, which was flat compared to the second quarter of 2025."
+  },
+  {
+   "id": "F4",
+   "statement": "Operating margin fell to 13.2% in Q2 2026 from 14.7% a year earlier, a decline of 150 basis points.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating margin for the second quarter of 2026 was 13.2% as compared to 14.7% for the second quarter of 2025, a decrease of 150 basis points."
+  },
+  {
+   "id": "F5",
+   "statement": "Net income dropped 15.2% to $158.8 million in the second quarter of 2026 versus $187.4 million a year ago.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income in the second quarter of 2026 was $158.8 million, compared to $187.4 million in the second quarter of 2025, a decline of $28.6 million, or 15.2%."
+  },
+  {
+   "id": "F6",
+   "statement": "Operating cash flow increased to $420.6 million in the first half of 2026, up from $406.2 million in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net cash provided by operating activities $ 420,647 $ 406,221"
+  },
+  {
+   "id": "F7",
+   "statement": "The company invested approximately $147 million in capital expenditures during the first half of 2026.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "During the first half of 2026, we invested approximately $147 million in capital expenditures."
+  },
+  {
+   "id": "F8",
+   "statement": "Early repayments of $125 million of principal were made on a term loan in Q2 2026, bringing year‑to‑date repayments to $275 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "early repayments of $125 million of principal on one of our term loans, for total year-to-date early term loan repayments of $275 million."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "54f8df3ed4591e70b8636532f834a4aef444d6ac3ac7bc6c20f59d0bd858ce60"
+ ]
+}

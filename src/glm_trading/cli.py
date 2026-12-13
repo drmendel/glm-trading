@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from dataclasses import replace
 import json
 
 from . import edgar, evaluate, promptlib
@@ -19,9 +20,10 @@ def main(argv: list[str] | None = None) -> None:
     r = sub.add_parser("run", help="run one period end to end")
     r.add_argument("--period", choices=PERIODS, required=True)
     r.add_argument("--replay", action="store_true", help="use only cached LLM responses (no network, no API key)")
+    r.add_argument("--no-llm-veto", action="store_true", help="ablation: ignore LLM red flags (R1); writes <period>_no_llm_veto")
     sub.add_parser("freeze", help="lock the prompts after the Design Period")
     e = sub.add_parser("evaluate", help="metrics, look-ahead audit and figures for a finished run")
-    e.add_argument("--period", choices=PERIODS, required=True)
+    e.add_argument("--period", required=True, help="a finished run under runs/<version>/, e.g. design or test_no_llm_veto")
     args = p.parse_args(argv)
     cfg = load_config()
     lock = cfg.runs_dir / "prompts.lock.json"
@@ -40,7 +42,11 @@ def main(argv: list[str] | None = None) -> None:
     elif args.cmd == "run":
         if args.period == "test":
             promptlib.check_lock(lock)
-        meta = run_period(PERIODS[args.period], cfg, mode="replay" if args.replay else "live")
+        period = PERIODS[args.period]
+        if args.no_llm_veto:
+            cfg = replace(cfg, min_confidence=float("inf"))
+            period = replace(period, name=f"{period.name}_no_llm_veto")
+        meta = run_period(period, cfg, mode="replay" if args.replay else "live")
         print(json.dumps(meta, indent=2))
     elif args.cmd == "freeze":
         print(json.dumps(promptlib.write_lock(lock), indent=2))

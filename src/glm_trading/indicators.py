@@ -1,8 +1,8 @@
 """Technical indicators, computed only from data visible on a Decision Date.
 
-The stock's and the market's SMA(200) drive the decision rules. RSI, MACD, distance from the
-52-week high, the 1-month return and relative volume are well-known indicators shown to the LLM as
-context for its red-flag judgement.
+The stock's realised volatility sizes the position (R2). SMA(200), RSI, MACD, distance from the
+52-week high, the 1-month return, relative volume and the market trend are well-known indicators
+shown to the LLM as context for its red-flag judgement.
 """
 
 from __future__ import annotations
@@ -38,6 +38,11 @@ def macd_histogram(close: pd.Series, fast: int = 12, slow: int = 26, signal: int
     return hist.where(pd.Series(range(len(close)), index=close.index) >= slow + signal)
 
 
+def realised_vol(close: pd.Series, window: int) -> pd.Series:
+    """Annualised standard deviation of daily close-to-close returns over `window` days."""
+    return close.pct_change().rolling(window, min_periods=window).std() * (252**0.5)
+
+
 def _last(series: pd.Series, nd: int = 2) -> float | None:
     v = series.iloc[-1] if len(series) else float("nan")
     return None if pd.isna(v) else round(float(v), nd)
@@ -55,6 +60,7 @@ def technical_snapshot(stock: pd.DataFrame, market: pd.DataFrame, day: date, cfg
         "price_date": close.index[-1].date().isoformat(),
         "close": _last(close),
         "sma200": _last(sma(close, cfg.sma_trend)),
+        "vol60": _last(realised_vol(close, cfg.vol_window), 4),
         "return_1m": round(float(close.iloc[-1] / close.iloc[-22] - 1), 4) if len(close) > 21 else None,
         "rsi14": _last(rsi(close, cfg.rsi_window), 1),
         "macd_hist": _last(macd_histogram(close, cfg.macd_fast, cfg.macd_slow, cfg.macd_signal), 3),

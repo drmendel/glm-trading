@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-26-053370",
+ "form": "10-Q",
+ "accepted_utc": "2026-08-05T20:16:10.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported solid top‑line growth but margin pressure and higher interest costs in the second quarter of 2026. The company also reduced debt, continued capital spending and has limited share repurchase activity.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 10.6% to $2.1 billion in the second quarter of 2026 versus the same quarter in 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 10.6% to $2.1 billion in the second quarter of 2026."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross margin fell 210 basis points to 37.9% in the second quarter of 2026 compared with the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross margin in the second quarter of 2026 decreased 210 basis points to 37.9%."
+  },
+  {
+   "id": "F3",
+   "statement": "Net interest expense rose sharply, increasing $24.5 million to $30.5 million in Q2 2026 versus $5.9 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Interest expense, net increased $24.5 million to $30.5 million in the second quarter of 2026, as compared to $5.9 million in the second quarter of 2025."
+  },
+  {
+   "id": "F4",
+   "statement": "The company invested approximately $147 million in capital expenditures during the first half of 2026.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "During the first half of 2026, we invested approximately $147 million in capital expenditures."
+  },
+  {
+   "id": "F5",
+   "statement": "Early repayments of $125 million of term‑loan principal were made in Q2 2026, bringing year‑to‑date repayments to $275 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the second quarter of 2026, we made early repayments of $125 million of principal on one of our term loans, for total year-to-date early term loan repayments of $275 million."
+  },
+  {
+   "id": "F6",
+   "statement": "No shares were repurchased in the second quarter of 2026 and the remaining share‑repurchase authorization stood at $136.3 million.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "During the second quarter of 2026, the Company did not repurchase any shares of Common Stock under the Share Repurchase Program. As of July 3, 2026, the total remaining authorization under the Share Repurchase Program was $136.3 million."
+  },
+  {
+   "id": "F7",
+   "statement": "Cash and cash equivalents fell by $110.2 million, leaving a balance of $171.7 million as of July 3 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "As of July 3, 2026, the Company had $171.7 million in cash and cash equivalents."
+  },
+  {
+   "id": "F8",
+   "statement": "Net income declined 15.2% to $158.8 million in the second quarter of 2026 versus $187.4 million a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income in the second quarter of 2026 was $158.8 million, compared to $187.4 million in the second quarter of 2025, a decline of $28.6 million, or 15.2%."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e7f0aea4d566a42f1b8f2380665b0b38acb4875f7524c50999a82bb096a9b050"
+ ]
+}
