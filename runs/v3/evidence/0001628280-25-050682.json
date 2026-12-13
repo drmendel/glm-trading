@@ -1,0 +1,63 @@
+{
+ "filing_id": "0001628280-25-050682",
+ "form": "8-K",
+ "accepted_utc": "2025-11-07T21:32:52.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated completed a $2.4 billion share repurchase funded by a $1.2 billion bridge loan at a 1.0% interest rate and amended its credit agreements to avoid default. The company also saw a board resignation, termination of a stock rights agreement, and reaffirmed its debt covenants.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company repurchased all of the Seller’s shares for an aggregate cash payment of approximately $2.4 billion on November 7, 2025.",
+   "category": "acquisitions_divestitures",
+   "direction": "negative",
+   "quote": "for a cash payment in the aggregate amount of approximately $2.4 billion (the “Repurchase”)."
+  },
+  {
+   "id": "F2",
+   "statement": "On the Repurchase Closing Date the Company borrowed $1.2 billion under the Bridge Facility, the full amount available.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Also on November 7, 2025, the Company borrowed $1.2 billion under the Bridge Facility, the full amount available under the Bridge Facility."
+  },
+  {
+   "id": "F3",
+   "statement": "The bridge loan bears interest at a rate of 1.000% based on the Company’s current debt rating.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Based on the Company’s current Debt Rating, the applicable rate for Term SOFR rate loans will be 1.000%."
+  },
+  {
+   "id": "F4",
+   "statement": "The Bridge Credit Agreement requires the Company to keep a funded indebtedness to operating cash flow ratio of 6.0 to 1.0 or lower.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "requires the Company to maintain a consolidated adjusted funded indebtedness to consolidated adjusted operating cash flow ratio of 6.0 to 1.0 or lower."
+  },
+  {
+   "id": "F5",
+   "statement": "Elaine Bowers Coventry provided notice of her resignation from the Board, effective as of the Repurchase Closing Date.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On November 7, 2025, Elaine Bowers Coventry provided notice of her decision to resign from the Board, effective as of the Repurchase Closing Date."
+  },
+  {
+   "id": "F6",
+   "statement": "The Amended and Restated Stock Rights and Restrictions Agreement (SRRA) was terminated effective as of the Repurchase Closing Date.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "In connection with the Repurchase, the SRRA was terminated, effective as of the Repurchase Closing Date."
+  },
+  {
+   "id": "F7",
+   "statement": "An amendment to the Credit Agreement changed the definition of “Change in Control” so the Repurchase will not trigger an Event of Default.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "to change the definition of “Change in Control” such that consummation of the Repurchase will not result in an “Event of Default” pursuant to the Credit Agreement."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "1b5b9aa6389d7bc318561c37fcf78681bec28973ed558ada58b5b01b67dfa53c"
+ ]
+}

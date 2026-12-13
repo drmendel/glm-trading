@@ -1,10 +1,47 @@
 # glm-trading
 
-An LLM-assisted, weekly long/flat decision workflow for **Occidental Petroleum (NYSE: OXY)**. It combines SEC filings, two technical indicators, the WTI oil price and explicit risk rules. It was built for the final project of *Generative Language Models in Stock Trading* (Óbuda University, MSc Business Informatics, Pathway C).
+An LLM-assisted, weekly decision workflow for a single stock. It combines SEC filings, technical indicators, explicit risk rules and an LLM that reads verified filing facts. It was built for the final project of *Generative Language Models in Stock Trading* (Óbuda University, MSc Business Informatics, Pathway C).
 
-The full method, results and limitations are in the report: [`report/report.pdf`](report/report.pdf). Domain terms are defined in [`GLOSSARY.md`](GLOSSARY.md). The key design decision is recorded in [`docs/adr/`](docs/adr/).
+The current version is **workflow v3 on Coca-Cola Consolidated (Nasdaq: COKE)**. Versions v1 and v2 (Occidental Petroleum, OXY) are kept below and in `runs/` for the record. The PDF report, [`report/report.pdf`](report/report.pdf), still describes v2. Domain terms are in [`GLOSSARY.md`](GLOSSARY.md), and design decisions in [`docs/adr/`](docs/adr/).
 
-## Result in one paragraph
+## Workflow v3 (COKE): result
+
+The rules and prompts were frozen and committed before the Test Period was run once. The look-ahead audit found no violations, and all LLM answers were valid.
+
+| Run | Weeks | Return | Max drawdown | Sharpe | Volatility | Avg. exposure |
+|---|---|---|---|---|---|---|
+| **Test, Jul 2024 – Dec 2025: v3 as frozen** | 78 | **+20.7%** | −19.6% | 0.73 | 20% | 60% |
+| Test: ablation without the LLM veto | 78 | +27.6% | −17.0% | 0.91 | 20% | 65% |
+| Test: buy-and-hold | | +36.4% | −27.5% | 0.83 | 31% | 100% |
+| Design, Apr – Nov 2026: v3 | 34 | +6.3% | −11.5% | 0.56 | 20% | 47% |
+| Design: buy-and-hold | | +11.0% | −24.1% | 0.60 | 40% | 100% |
+
+- **v3 is profitable on unseen data, with lower risk than buy-and-hold.** It made +20.7% (+13.4% a year) with two-thirds of the volatility and a smaller drawdown. It earned less than buy-and-hold's +36.4% because it held on average 60% of capital in a rising stock.
+- **The volatility rule is what works.** Without the LLM veto it beat buy-and-hold on risk-adjusted terms (Sharpe 0.91 vs 0.83). This matches the 2000 – June 2024 research on COKE and 11 staples peers.
+- **The LLM veto hurt on the test.** It fired 6 times, and 5 were followed by a rising week. It read capital-structure events as bad news: new debt, a lower total dividend payout after a special dividend, and a debt-financed $2.4 billion share buyback. This is reported as found, not tuned away: changing the rules after seeing the test would be data snooping.
+
+### v3 rules (code, `src/glm_trading/risk.py`)
+
+- **R2 volatility cap:** exposure = min(100%, 20% / realised 60-day volatility), rebalanced weekly when the target moves more than 10 points.
+- **R1 fundamental veto:** exposure 0% when the LLM raises a red flag with confidence ≥ 0.6 that cites a verified filing fact accepted in the past 7 days.
+- **R3 data veto:** NO_TRADE (exposure unchanged) when prices are stale or invalid, or the LLM output fails validation.
+
+Why these rules: `research/rules_research.py` and `research/signal_importance.py` test candidates on 2000 – June 2024 price history, before the model's knowledge cutoff and the Test Period. Trend timing lost to buy-and-hold on staples; volatility sizing improved Sharpe and drawdown. See [the v3 ADR](docs/adr/20261213-2300-v3-coke-volatility-sizing-llm-veto.md), which also discloses one look at COKE's buy-and-hold figures for the test window before the rules were chosen.
+
+### Reproduce v3 without an API key
+
+```bash
+glm-trading fetch                                   # Yahoo prices into data/cache/ (not committed)
+glm-trading run --period design --replay
+glm-trading run --period test --replay
+glm-trading run --period test --replay --no-llm-veto   # ablation
+glm-trading evaluate --period test                  # metrics, look-ahead audit, figure -> runs/v3/test/
+python research/rules_research.py                   # needs research/cache/ (see the script's docstring)
+```
+
+## Workflows v1 and v2 (OXY)
+
+This section and the ones below describe v2, the version in the PDF report. The current code is v3, so v2's replay commands need v2's code: run them after `git checkout 49a16c0`.
 
 Neither version beat buy-and-hold on its frozen test. The look-ahead audit found no violations in either.
 

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-25-000070",
+ "form": "10-Q",
+ "accepted_utc": "2025-07-24T20:13:26.000Z",
+ "ok": true,
+ "summary": "The filing reports modest declines in volume but increases in sales, profit and earnings for the second quarter of 2025. It also notes a share repurchase and a reduction in dividend payments.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Volume was down 0.8% in the second quarter of 2025 compared with the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Executive Summary Volume was down 0.8% in the second quarter of 2025"
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales increased 3.3% to $1.9 billion in the second quarter of 2025 versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 3.3% to $1.9 billion in the second quarter of 2025"
+  },
+  {
+   "id": "F3",
+   "statement": "Gross profit rose $25.8 million, or 3.6%, to $742.5 million in the second quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the second quarter of 2025 was $742.5 million, an increase of $25.8 million, or 3.6%"
+  },
+  {
+   "id": "F4",
+   "statement": "Selling, delivery and administrative (SD&A) expenses increased $12.8 million, or 2.8%, in the second quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Selling, delivery and administrative (“SD&A”) expenses in the second quarter of 2025 increased $12.8 million, or 2.8%"
+  },
+  {
+   "id": "F5",
+   "statement": "Income from operations grew 5.0% to $272.1 million in the second quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in the second quarter of 2025 was $272.1 million, compared to $259.1 million in the second quarter of 2024, an increase of 5.0%"
+  },
+  {
+   "id": "F6",
+   "statement": "Net income increased 8.4% to $187.4 million in the second quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the second quarter of 2025 was $187.4 million, compared to $172.8 million in the second quarter of 2024, an increase of $14.6 million, or 8.4%"
+  },
+  {
+   "id": "F7",
+   "statement": "The company repurchased 291,930 split‑adjusted shares for $34.4 million during the second quarter of 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "During the second quarter of 2025, the Company repurchased 291,930 split-adjusted shares of Common Stock under the share repurchase program for an aggregate purchase price of $34.4 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Dividend payments fell to $43.6 million in the first half of 2025 from $159.4 million in the first half of 2024.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "Dividend payments decreased from $159.4 million during the first half of 2024 to $43.6 million during the first half of 2025."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a3c0273b605a315f3918e3cb2e64df97789aa57aa73b7a1130a2acd42bcadf56"
+ ]
+}

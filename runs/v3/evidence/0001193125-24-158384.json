@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-24-158384",
+ "form": "8-K",
+ "accepted_utc": "2024-06-10T20:36:55.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated entered into new term loan and revolving credit facilities on June 10, 2024, providing up to $1.8 billion of additional borrowing capacity. The agreements include low interest rates, covenant requirements and allow for potential stock repurchases and dividend payments.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On June 10, 2024, Coca‑Cola Consolidated entered into a three‑year term loan facility with a principal amount of up to $800 million, maturing on June 10, 2027.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "senior unsecured term loan facility in the aggregate principal amount of up to $800 million, maturing on June 10, 2027"
+  },
+  {
+   "id": "F2",
+   "statement": "The company also secured a five‑year term loan facility for up to $500 million, maturing on June 10, 2029.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "senior unsecured term loan facility in the aggregate principal amount of up to $500 million maturing on June 10, 2029"
+  },
+  {
+   "id": "F3",
+   "statement": "Additionally, a five‑year revolving credit facility with a maximum borrowing capacity of $500 million was established, maturing on June 10, 2029.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "providing for a five-year unsecured revolving credit facility with an aggregate maximum borrowing capacity of $500 million (the “Revolving Credit Facility”), maturing on June 10, 2029"
+  },
+  {
+   "id": "F4",
+   "statement": "For the three‑year term loan, the applicable Term SOFR rate is set at 1.000% with a base‑rate of 0.000% and a ticking fee of 0.100%.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "the applicable rate for Term SOFR rate loans will be 1.000%, the applicable rate for base rate loans will be 0.000% and the applicable ticking fee will be 0.100%"
+  },
+  {
+   "id": "F5",
+   "statement": "For the five‑year term loan, the applicable Term SOFR rate is 1.250% with a base‑rate of 0.250% and a ticking fee of 0.100%.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "the applicable rate for Term SOFR rate loans will be 1.250%, the applicable rate for base rate loans will be 0.250% and the applicable ticking fee will be 0.100%"
+  },
+  {
+   "id": "F6",
+   "statement": "The revolving credit facility carries a Term SOFR rate of 0.900% and a base‑rate of 0.000%, with a facility fee of 0.100%.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "the applicable rate for Term SOFR rate loans and swingline loans will be 0.900%, the applicable rate for Base Rate loans will be 0.000%"
+  },
+  {
+   "id": "F7",
+   "statement": "The credit agreements require a cash‑flow‑to‑fixed‑charges ratio of at least 1.5 to 1.0 and a funded‑indebtedness‑to‑cash‑flow ratio of no more than 6.0 to 1.0.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "requires the Company to maintain a consolidated adjusted operating cash flow to consolidated adjusted fixed charges ratio of 1.5 to 1.0 or higher"
+  },
+  {
+   "id": "F8",
+   "statement": "Proceeds from the facilities may be used for general corporate purposes, including repurchases of the company’s common stock, dividend payments and capital expenditures.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "may be used for general corporate purposes, which may include repurchases of the Company’s common stock, funding for working capital, payment of dividends and capital expenditures"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "79745ccf0277bda6633820defd9b8126a826215cc6fdf17763355dec5b42b768"
+ ]
+}

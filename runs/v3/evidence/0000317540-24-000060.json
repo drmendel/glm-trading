@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-24-000060",
+ "form": "8-K",
+ "accepted_utc": "2024-10-30T20:12:36.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported modest sales growth, higher margins and increased cash, while case volumes fell and debt rose. Capital spending and a facility purchase were also disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 3.1% to $1.8 billion in Q3 and 2.6% to $5.2 billion in the first nine months of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 3.1% to $1.8 billion in the third quarter of 2024 and increased 2.6% to $5.2 billion in the first nine months of 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit rose 5.5% in the third quarter of 2024 to $698.0 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the third quarter of 2024 was $698.0 million, an increase of $36.5 million or 5.5%."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating margin for the first nine months of 2024 improved to 13.6% from 13.1% a year earlier, a 50‑basis‑point increase.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the first nine months of 2024 was 13.6% as compared to 13.1% for the first nine months of 2023, an increase of 50 basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "Standard physical case volume declined 2.1% in Q3 and 1.3% for the first nine months of 2024.",
+   "category": "production",
+   "direction": "negative",
+   "quote": "Standard physical case volume was down 2.1% in the third quarter of 2024 and down 1.3% in the first nine months of the year."
+  },
+  {
+   "id": "F5",
+   "statement": "Long‑term debt increased to $1.785 billion from $599 million at the end of 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-term debt 1,785,782 599,159 Total liabilities 3,987,737 2,853,344"
+  },
+  {
+   "id": "F6",
+   "statement": "Cash and cash equivalents grew to $1.236 billion from $0.635 billion a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 1,236,006 $ 635,269"
+  },
+  {
+   "id": "F7",
+   "statement": "The company invested $287 million in capital expenditures during the first nine months of 2024 and expects about $350 million for the full year.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In the first nine months of 2024, we invested $287 million in capital expenditures as we continue to enhance our supply chain and invest for future growth."
+  },
+  {
+   "id": "F8",
+   "statement": "During the quarter, Coca‑Cola Consolidated purchased its leased Nashville, Tennessee production facility for approximately $56 million.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "During the quarter, we purchased our leased Nashville, Tennessee production facility for approximately $56.0 million."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "fa13f0cb66deded1f37079b165bf8ca71b9eab8ecbbb0d6514ff4a20b36e03a5"
+ ]
+}

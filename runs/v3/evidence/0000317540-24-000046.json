@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000317540-24-000046",
+ "form": "10-Q",
+ "accepted_utc": "2024-07-31T20:13:47.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported higher sales, profit and cash flow in Q2 and the first half of 2024, while increasing debt and expanding its share‑repurchase program. Capital spending and a special dividend were also raised.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 3.3% to $1.80 billion in the second quarter of 2024 versus $1.74 billion in the second quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $57.1 million, or 3.3%, to $1.80 billion in the second quarter of 2024, as compared to $1.74 billion in the second quarter of 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit rose 7% to $716.7 million in the second quarter of 2024, an increase of $45.1 million over the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the second quarter of 2024 was $716.7 million, an increase of $45.1 million, or 7%."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating margin for the first half of 2024 improved to 14.0% from 13.3% in the first half of 2023, a gain of 70 basis points.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the first half of 2024 was 14.0% as compared to 13.3% for the first half of 2023, an increase of 70 basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "Cash provided by operating activities increased by $53.8 million to $437.1 million in the first half of 2024 versus the first half of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Cash Flows From Operating Activities During the first half of 2024, cash provided by operating activities was $437.1 million, which was an increase of $53.8 million as compared to the first half of 2023."
+  },
+  {
+   "id": "F6",
+   "statement": "The company repurchased 598,619 shares from CCCBI at $925 per share for an aggregate $553.7 million as part of its share‑repurchase program.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Based on the fully diluted calculation following the expiration of the Tender Offer, the Company announced on June 21, 2024 its intention to purchase 598,619 shares of its Common Stock from CCCBI in the Share Repurchase at a price of $925 per share, for an aggregate purchase price of $553.7 million."
+  },
+  {
+   "id": "F7",
+   "statement": "Total long‑term debt rose to $1.785 billion as of June 28 2024 from $599.2 million at year‑end 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Total long-term debt $ 1,785,102 $ 599,159"
+  },
+  {
+   "id": "F8",
+   "statement": "The dividend payout included a special cash dividend of $16.00 per share in the first half of 2024, up from $3.00 per share in the first half of 2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "The dividend payments of $159.4 million included a special cash dividend of $16.00 per share, as compared to dividend payments of $37.5 million during the first half of 2023, which included a special cash dividend of $3.00 per share."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "Capital expenditures were $159 million in the first half of 2024 and the company expects full‑year 2024 capex of $300‑$350 million.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "In the first half of 2024, we invested approximately $159 million in capital expenditures ... For the full year of 2024, we expect our capital expenditures to be between approximately $300 million and $350 million.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "23ae75fca46c753f69c92a43faa60afdbe729cc6e15870e44f954c159bccf6e2"
+ ]
+}

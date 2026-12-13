@@ -1,0 +1,49 @@
+{
+ "filing_id": "0000317540-25-000030",
+ "form": "8-K",
+ "accepted_utc": "2025-03-04T21:14:09.000Z",
+ "ok": true,
+ "summary": "The filing announces a 10‑for‑1 stock split and related corporate actions requiring shareholder approval. Trading of the split‑adjusted shares is expected in late May 2025.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board approved a 10-for-1 split of the company's common and Class B common stock on March 4, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "approved a 10-for-1 split of the Company’s Common Stock and Class B Common Stock"
+  },
+  {
+   "id": "F2",
+   "statement": "The amendment will proportionally increase the authorized shares of common and Class B common stock.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Amendment will also effect a proportionate increase in the number of shares of authorized Common Stock and Class B Common Stock."
+  },
+  {
+   "id": "F3",
+   "statement": "The stock split and share increase require stockholder approval at the annual meeting scheduled for May 13, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "subject to stockholder approval of the Amendment at the 2025 Annual Meeting of Stockholders"
+  },
+  {
+   "id": "F4",
+   "statement": "Subject to approval, each stockholder of record on May 16, 2025 will receive nine additional shares for each share held.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "will have 9 additional shares for each share of Common Stock or Class B Common Stock"
+  },
+  {
+   "id": "F5",
+   "statement": "Trading of the split-adjusted shares is expected to begin on or about May 27, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Trading is expected to begin on a split-adjusted basis on or about May 27, 2025."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "834808ed40e3829241e288a133c77bbc97f600c782847965935acf03c153e6dd"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000317540-25-000072",
+ "form": "8-K",
+ "accepted_utc": "2025-09-04T20:06:33.000Z",
+ "ok": true,
+ "summary": "The filing reports the planned retirement of Executive Vice President Robert G. Chambless and his transition to a senior advisory role. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Executive Vice President Robert G. Chambless announced he will retire in 2027 and will become Senior Advisor on January 1, 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Robert G. Chambless, Executive Vice President, Franchise Beverage Operations of Coca-Cola Consolidated, Inc. (the “Company”), notified the Company of his intention to retire from the Company in 2027"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "156b83f859dc81f0431bfada989a7d721c9e28878c4b1e946a2e5370af5f3357"
+ ]
+}

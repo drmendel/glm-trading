@@ -1,0 +1,35 @@
+{
+ "filing_id": "0000317540-25-000020",
+ "form": "8-K/A",
+ "accepted_utc": "2025-02-20T21:07:48.000Z",
+ "ok": true,
+ "summary": "The filing reports the resignation of CFO F. Scott Anthony and his transition to a consulting role, as well as the appointment of a new CFO, Matthew J. Blickley, with specified compensation. These changes involve additional compensation commitments for the company.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Former CFO F. Scott Anthony will be paid $20,833.33 per month under a consulting agreement that runs from April 1, 2025 through December 31, 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "During the Term of the Consulting Agreement, the Company shall pay Mr. Anthony $20,833.33 per month."
+  },
+  {
+   "id": "F2",
+   "statement": "The consulting agreement with Mr. Anthony will automatically renew each year unless either party provides written notice of termination.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Consulting Agreement will automatically renew at the end of each Term for a further period of one year, unless Mr. Anthony or the Company provides written notice of termination."
+  },
+  {
+   "id": "F3",
+   "statement": "Matthew J. Blickley will become CFO on April 1, 2025 with a base salary of $500,000 and a target annual bonus equal to 75% of his salary.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "his base salary will be $500,000, (ii) he will continue to participate in the Company’s Annual Bonus Plan with a new target bonus award of 75% of his base salary"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "bcdf9051740430e3f313f997bf7548f0924fcb15ffd042b60db3a676619a7937"
+ ]
+}

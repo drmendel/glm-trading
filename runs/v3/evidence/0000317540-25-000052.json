@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-25-000052",
+ "form": "8-K",
+ "accepted_utc": "2025-04-30T20:12:11.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated reported declines in volume, sales, margins and earnings for Q1 2025 versus the prior year, while operating cash flow modestly increased. The company also disclosed capital spending and its current debt and liquidity position.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Volume was down 6.6% in the first quarter of 2025 compared to the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Volume was down 6.6% in the first quarter of 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales decreased 0.7% to $1.6 billion in the first quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales decreased 0.7% to $1.6 billion in the first quarter of 2025."
+  },
+  {
+   "id": "F3",
+   "statement": "Gross margin fell 50 basis points to 39.7% in Q1 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "gross margin decreased 50 basis points to 39.7%."
+  },
+  {
+   "id": "F4",
+   "statement": "Income from operations declined 11.9% to $189.8 million in Q1 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Income from operations in the first quarter of 2025 was $189.8 million, compared to $215.4 million in the first quarter of 2024, a decrease of 11.9%."
+  },
+  {
+   "id": "F5",
+   "statement": "Net income dropped $62.1 million to $103.6 million in the first quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income in the first quarter of 2025 was $103.6 million, compared to $165.7 million in the first quarter of 2024, a decline of $62.1 million."
+  },
+  {
+   "id": "F6",
+   "statement": "Cash flow from operating activities increased to $198.2 million in Q1 2025 from $194.3 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Cash flows from operations for the first quarter of 2025 were $198.2 million, compared to $194.3 million for the first quarter of 2024."
+  },
+  {
+   "id": "F7",
+   "statement": "The company invested approximately $98 million in capital expenditures during the first quarter of 2025.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In the first quarter of 2025, we invested approximately $98 million in capital expenditures as we continue to optimize our supply chain and invest for future growth."
+  },
+  {
+   "id": "F8",
+   "statement": "Current portion of debt was $349.8 million at the end of Q1 2025, essentially unchanged from the prior period.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Current portion of debt $ 349,781 $ 349,699"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "fcb98e1761323c8678e09fb6e1431e22515ca84aa7ef38b6f6ba68c4748f9eda"
+ ]
+}
