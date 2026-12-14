@@ -23,6 +23,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+report = ["python-docx>=1.1"]
 
 [project.scripts]
 glm-trading = "glm_trading.cli:main"

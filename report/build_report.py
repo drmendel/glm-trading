@@ -1,19 +1,22 @@
-"""Builds report/report.docx (editable) and report/report.pdf from the committed run outputs.
+"""Builds report/report.docx (editable) and report/report.pdf, the 3-5 page project report, from the committed run outputs.
 
-Usage:  python report/build_report.py      (needs LibreOffice `soffice` on PATH for the PDF)
+Usage:  pip install -e '.[report]' && python report/build_report.py      (needs LibreOffice `soffice` on PATH for the PDF)
+
+Every result is read from runs/ and data/. The research tables (2003 - June 2024) are printed by research/v5_research.py and
+research/v6_research.py and documented in docs/WORKFLOW.md section 8; the memorization probe by research/memorization_probe.py
+(docs/WORKFLOW.md section 4). Their numbers are copied into RESEARCH and PROBE below.
 """
 
 from __future__ import annotations
 
 import json
+import statistics as st
 import subprocess
 import sys
 from pathlib import Path
 
-import pandas as pd
 from docx import Document
 from docx.enum.table import WD_TABLE_ALIGNMENT
-from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
@@ -22,118 +25,163 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 RUNS = ROOT / "runs"
 sys.path.insert(0, str(HERE))
-from figures import equity_figure, workflow_diagram  # noqa: E402
+from figures import holdout_figure, workflow_diagram  # noqa: E402
 
 REPO_URL = "https://github.com/drmendel/glm-trading"
+HOLDOUT = ["PG", "CL", "KMB", "GIS", "HSY", "MO", "MNST", "WMT", "COST"]
+DEV = ["COKE", "KO", "PEP"]
+
+# research/v6_research.py, median of 12 staples, 2003 - June 2024 (docs/WORKFLOW.md 8.1 and 8.2)
+RESEARCH = [
+    ["v5: market volatility, up to 150 % (Moreira & Muir 2017)", "10.4 %", "0.60", "−44 %", "0 %"],
+    ["Buy-and-hold", "8.9 %", "0.55", "−43 %", "1 %"],
+    ["Leverage only above the 200-day average (Gayed & Bilello 2016)", "8.4 %", "0.52", "−46 %", "–"],
+    ["Downside volatility (Wang & Yan 2021)", "8.8 %", "0.52", "−47 %", "–"],
+    ["Drawdown control, 10 % floor (Grossman & Zhou 1993)", "1.5 %", "0.30", "−13 %", "71 %"],
+    ["Volatility target 8 %", "5.5 %", "0.65", "−17 %", "45 %"],
+    ["**v6: volatility target 5 % (chosen)**", "**4.1 %**", "**0.74**", "**−11 %**", "**86 %**"],
+]
+# research/memorization_probe.py (docs/WORKFLOW.md 4)
+PROBE = [
+    ["COKE close on 2023-12-29 (control, before the cutoff)", "$928.40", "$30.45"],
+    ["COKE close on 2025-12-31", "$153.30", "$34.56"],
+    ["COKE price return in 2025", "+21.7 %", "about +4.5 %"],
+    ["10-for-1 stock split, March 2025", "yes", "\"no record\""],
+]
 
 
 # ---------------------------------------------------------------- data
-def load(version: str, period: str):
-    d = RUNS / version / period
-    s = json.loads((d / "summary.json").read_text())
-    recs = [json.loads(l) for l in (d / "decisions.jsonl").read_text().splitlines()]
-    eq = pd.read_csv(d / "equity.csv", index_col="date", parse_dates=["date"])
-    return s, recs, eq
+def summary(workflow: str, ticker: str, period: str = "test") -> dict:
+    return json.loads((RUNS / workflow / ticker / period / "summary.json").read_text())
 
 
-def pct(x, d=1):
-    return f"{x * 100:+.{d}f}%"
+def decisions(workflow: str, ticker: str, period: str = "test") -> list[dict]:
+    return [json.loads(l) for l in (RUNS / workflow / ticker / period / "decisions.jsonl").read_text().splitlines()]
 
 
-def evidence_stats(folder: Path, accessions=None):
-    facts = rejected = n = 0
-    for p in sorted(folder.glob("*.json")):
-        e = json.loads(p.read_text())
-        if accessions is not None and e["filing_id"] not in accessions:
-            continue
-        n += 1
-        facts += len(e["facts"])
-        rejected += len(e["rejected"])
-    return n, facts, rejected
+def fact(workflow: str, ticker: str, fact_id: str) -> tuple[dict, dict]:
+    acc, fid = fact_id.split(":")
+    ev = json.loads((RUNS / workflow / ticker / "evidence" / f"{acc}.json").read_text())
+    return ev, next(f for f in ev["facts"] if f["id"] == fid)
 
 
-def trend_agreement_v1(recs):
-    """v1: weeks with the close clearly above/below SMA20 and SMA50, and how often the position followed that trend."""
-    agree = clear = cited = 0
-    for r in recs:
-        s = r["snapshot"]
-        above = s["close"] > s["sma20"] and s["close"] > s["sma50"]
-        below = s["close"] < s["sma20"] and s["close"] < s["sma50"]
-        long_after = {"BUY": True, "SELL": False}.get(r["final"], r["position_before"].startswith("LONG"))
-        if above or below:
-            clear += 1
-            agree += long_after == above
-        cited += any(not i.startswith(("M:", "O:")) for i in (r["llm"] or {}).get("evidence_ids", []))
-    return agree, clear, cited
+def pct(x, d=1, sign=True):
+    return f"{x * 100:{'+' if sign else ''}.{d}f} %".replace("-", "−")
 
 
-def influence_v2(recs):
-    joined = [" | ".join(r["reasons"]) for r in recs]
-    return {
-        "flags": sum(bool(r["llm"] and r["llm"]["material_negative"]) for r in recs),
-        "flags_ignored_r1": sum("ignored" in j for j in joined),
-        "flag_caused_risk_off": sum("plus fundamental red flag" in j for j in joined),
-        "risk_off": sum("R2 risk-off" in j for j in joined),
-        "dip_override": sum("overrides risk-off" in j for j in joined),
-        "r3": sum("R3" in r["rules_fired"] for r in recs),
-        "calls": sum(r["llm_called"] for r in recs),
+def holdout_stats() -> dict:
+    v6 = {t: summary("v6", t) for t in HOLDOUT}
+    nv = {t: summary("v6", t, "test_no_llm_veto") for t in HOLDOUT}
+    v5 = {t: summary("v5", t) for t in HOLDOUT}
+    cal = lambda x: x["ann_return"] / abs(x["max_drawdown"])
+    m = lambda d, f: st.mean(f(s) for s in d.values())
+    out = {
+        "v6": v6, "nv": nv, "v5": v5,
+        "ret": m(v6, lambda s: s["strategy"]["total_return"]), "bh_ret": m(v6, lambda s: s["buy_and_hold"]["total_return"]),
+        "nv_ret": m(nv, lambda s: s["strategy"]["total_return"]), "v5_ret": m(v5, lambda s: s["strategy"]["total_return"]),
+        "sharpe": m(v6, lambda s: s["strategy"]["sharpe"]), "bh_sharpe": m(v6, lambda s: s["buy_and_hold"]["sharpe"]),
+        "nv_sharpe": m(nv, lambda s: s["strategy"]["sharpe"]), "v5_sharpe": m(v5, lambda s: s["strategy"]["sharpe"]),
+        "dd": m(v6, lambda s: s["strategy"]["max_drawdown"]), "bh_dd": m(v6, lambda s: s["buy_and_hold"]["max_drawdown"]),
+        "nv_dd": m(nv, lambda s: s["strategy"]["max_drawdown"]), "v5_dd": m(v5, lambda s: s["strategy"]["max_drawdown"]),
+        "calmar": m(v6, lambda s: cal(s["strategy"])), "bh_calmar": m(v6, lambda s: cal(s["buy_and_hold"])),
+        "nv_calmar": m(nv, lambda s: cal(s["strategy"])), "v5_calmar": m(v5, lambda s: cal(s["strategy"])),
+        "exposure": m(v6, lambda s: s["strategy"]["avg_exposure"]),
+        "wins": sum(v6[t]["strategy"]["total_return"] > v6[t]["buy_and_hold"]["total_return"] for t in HOLDOUT),
+        "v5_wins": sum(v5[t]["strategy"]["total_return"] > v5[t]["buy_and_hold"]["total_return"] for t in HOLDOUT),
+        "within10": sum(v6[t]["strategy"]["max_drawdown"] >= -0.10 for t in HOLDOUT),
+        "worst": min(HOLDOUT, key=lambda t: v6[t]["strategy"]["max_drawdown"]),
+        "bh_worst": min(HOLDOUT, key=lambda t: v6[t]["buy_and_hold"]["max_drawdown"]),
+        "nv_worst": min(HOLDOUT, key=lambda t: nv[t]["strategy"]["max_drawdown"]),
+        "audit": sum(len(v6[t]["lookahead_audit_problems"]) for t in HOLDOUT),
     }
+    calls = assess = None
+    calls, nt, vetoes = 0, 0, []
+    assess = {}
+    for t in HOLDOUT:
+        d = v6[t]["decisions"]
+        calls += d["llm_calls"]
+        nt += d["final_counts"].get("NO_TRADE", 0)
+        for k, v in d["assessments"].items():
+            assess[k] = assess.get(k, 0) + v
+        vetoes += [r for r in decisions("v6", t) if any("R1 red flag accepted" in x for x in r["reasons"])]
+    out.update(calls=calls, no_trade=nt, assess=assess, vetoes=vetoes)
+    return out
+
+
+def evidence_counts() -> tuple[int, int, int]:
+    n = [len(json.loads((ROOT / "data" / "edgar" / t / "filings.json").read_text())["filings"]) for t in DEV + HOLDOUT]
+    return min(n), max(n), sum(n)
+
+
+def n_tests() -> int:
+    """Number of tests pytest collects (parametrised cases included)."""
+    out = subprocess.run([sys.executable, "-m", "pytest", "--collect-only", "-q"], cwd=ROOT, capture_output=True, text=True).stdout
+    return int(out.strip().splitlines()[-1].split()[0])
+
+
+def prompt_line(name: str, start: str) -> str:
+    """The first line of a prompt file that starts with `start` (after indentation), verbatim."""
+    text = (ROOT / "src" / "glm_trading" / "prompts" / name).read_text()
+    return next(l.strip() for l in text.splitlines() if l.strip().startswith(start))
 
 
 # ---------------------------------------------------------------- docx helpers
 def set_cell_bg(cell, hex_color):
-    tc_pr = cell._tc.get_or_add_tcPr()
     shd = OxmlElement("w:shd")
     shd.set(qn("w:val"), "clear")
     shd.set(qn("w:color"), "auto")
     shd.set(qn("w:fill"), hex_color)
-    tc_pr.append(shd)
+    cell._tc.get_or_add_tcPr().append(shd)
 
 
-def _runs(p, text, size, bold=False, italic=False, color=None):
-    """Supports **bold** segments inside text."""
+def _runs(p, text, size, bold=False, italic=False, color=None, mono=False):
+    """Supports **bold** and `code` segments inside text."""
     for i, part in enumerate(text.split("**")):
-        if not part:
-            continue
-        r = p.add_run(part)
-        r.font.size = Pt(size)
-        r.bold = bold or (i % 2 == 1)
-        r.italic = italic
-        if color:
-            r.font.color.rgb = RGBColor.from_string(color)
+        for j, seg in enumerate(part.split("`")):
+            if not seg:
+                continue
+            code = mono or j % 2 == 1
+            r = p.add_run(seg)
+            r.font.size = Pt(size - (1.5 if code and not mono else 0))
+            r.bold = bold or (i % 2 == 1)
+            r.italic = italic
+            if code:
+                r.font.name = "Consolas"
+            if color:
+                r.font.color.rgb = RGBColor.from_string(color)
 
 
-def para(doc, text="", size=9.5, bold=False, italic=False, space_after=3, align=None, color=None):
+def para(doc, text="", size=9.5, bold=False, italic=False, space_after=3, color=None, mono=False, indent=None):
     p = doc.add_paragraph()
     p.paragraph_format.space_after = Pt(space_after)
     p.paragraph_format.space_before = Pt(0)
-    p.paragraph_format.line_spacing = 1.05
-    if align:
-        p.alignment = align
-    _runs(p, text, size, bold, italic, color)
+    p.paragraph_format.line_spacing = 1.0
+    if indent:
+        p.paragraph_format.left_indent = Cm(indent)
+    _runs(p, text, size, bold, italic, color, mono)
     return p
 
 
 def heading(doc, text):
     p = doc.add_paragraph()
-    p.paragraph_format.space_before = Pt(6)
-    p.paragraph_format.space_after = Pt(2)
+    p.paragraph_format.space_before = Pt(5)
+    p.paragraph_format.space_after = Pt(1.5)
     p.paragraph_format.keep_with_next = True
     r = p.add_run(text)
     r.bold = True
-    r.font.size = Pt(11)
+    r.font.size = Pt(10.5)
     r.font.color.rgb = RGBColor(0x1F, 0x5F, 0xA8)
 
 
 def bullets(doc, items, size=9.5):
     for it in items:
         p = doc.add_paragraph(style="List Bullet")
-        p.paragraph_format.space_after = Pt(1)
-        p.paragraph_format.line_spacing = 1.05
+        p.paragraph_format.space_after = Pt(0.5)
+        p.paragraph_format.line_spacing = 1.0
         _runs(p, it, size)
 
 
-def table(doc, header, rows, widths, size=8):
+def table(doc, header, rows, widths, size=7.5):
     t = doc.add_table(rows=1, cols=len(header))
     t.style = "Table Grid"
     t.alignment = WD_TABLE_ALIGNMENT.CENTER
@@ -153,357 +201,254 @@ def table(doc, header, rows, widths, size=8):
     t._tbl.tblPr.append(layout)
     for i, w in enumerate(widths):
         t.columns[i].width = Cm(w)
-    for row in t.rows:
+    for k, row in enumerate(t.rows):
         for i, w in enumerate(widths):
             row.cells[i].width = Cm(w)
             for p in row.cells[i].paragraphs:
                 p.paragraph_format.space_after = Pt(0)
-    doc.add_paragraph().paragraph_format.space_after = Pt(1)
+                p.paragraph_format.line_spacing = 1.0
+                p.paragraph_format.keep_with_next = k < len(t.rows) - 1  # keep a short table on one page
+    doc.add_paragraph().paragraph_format.space_after = Pt(0)
     return t
 
 
 def caption(doc, text):
-    para(doc, text, size=8, italic=True, space_after=4, color="444444")
+    para(doc, text, size=7.5, italic=True, space_after=3, color="444444")
 
 
-def short(text, n=300):
-    text = " ".join(text.split())
-    return text if len(text) <= n else text[: n - 1].rsplit(" ", 1)[0] + " …"
+def excerpt(doc, *lines):
+    for i, line in enumerate(lines):
+        para(doc, line, size=7.5, mono=True, indent=0.5, space_after=3 if i == len(lines) - 1 else 1.5, color="333333")
+
+
+def picture(doc, path, width_cm):
+    p = doc.add_paragraph()
+    p.paragraph_format.space_after = Pt(0)
+    p.add_run().add_picture(str(path), width=Cm(width_cm))
 
 
 # ---------------------------------------------------------------- build
 def build() -> Path:
-    s1, recs1, eq1 = load("v1", "test")
-    s1d = json.loads((RUNS / "v1" / "design_v1" / "summary.json").read_text())
-    s2d, recs2d, eq2d = load("v2", "design")
-    s2t, recs2t, eq2t = load("v2", "test")
-    filings = json.loads((ROOT / "data" / "edgar" / "filings.json").read_text())["filings"]
-    run2t = json.loads((RUNS / "v2" / "test" / "run.json").read_text())
-    n_ev, facts, rej = evidence_stats(RUNS / "v2" / "evidence", set(run2t["filings_extracted"]))
-    n_ev1, facts1, rej1 = evidence_stats(RUNS / "v1" / "evidence_v1")
-    agree1, clear1, cited1 = trend_agreement_v1(recs1)
-    inf = influence_v2(recs2t)
-    n_tests = sum(p.read_text().count("\ndef test_") for p in (ROOT / "tests").glob("test_*.py"))
-    cache = ROOT / "data" / "cache" / "OXY.csv"
-    n_bars = len(pd.read_csv(cache)) if cache.exists() else None
-
+    H = holdout_stats()
+    fmin, fmax, ftotal = evidence_counts()
+    tests = n_tests()
     figdir = HERE / "figures"
     figdir.mkdir(exist_ok=True)
+    for old in figdir.glob("*.png"):
+        old.unlink()
     wf = workflow_diagram(figdir / "workflow.png")
-    # 2026 comparison on v1's frozen test window: v2 (in-sample) and v1 against buy-and-hold.
-    w = eq2d.loc[eq1.index[0] : eq1.index[-1]]
-    eqf = equity_figure(
-        figdir / "equity.png",
+    hf = holdout_figure(
+        figdir / "holdout.png",
         [
-            {"title": "Untouched Test Period, Jul 2024 – Dec 2025 (v2 frozen)", "eq": eq2t, "records": recs2t},
-            {"title": "2026: v1 test vs v2", "eq": w, "records": [r for r in recs2d if r["decision_date"] >= str(w.index[0].date())], "extra": eq1["strategy"]},
+            {"t": t, "v6Ret": H["v6"][t]["strategy"]["total_return"] * 100, "bhRet": H["v6"][t]["buy_and_hold"]["total_return"] * 100,
+             "v6Dd": H["v6"][t]["strategy"]["max_drawdown"] * 100, "bhDd": H["v6"][t]["buy_and_hold"]["max_drawdown"] * 100}
+            for t in HOLDOUT
         ],
     )
 
     doc = Document()
     sec = doc.sections[0]
     sec.page_height, sec.page_width = Cm(29.7), Cm(21.0)
-    sec.left_margin = sec.right_margin = Cm(1.8)
-    sec.top_margin = sec.bottom_margin = Cm(1.5)
+    sec.left_margin = sec.right_margin = Cm(1.7)
+    sec.top_margin = sec.bottom_margin = Cm(1.4)
     doc.styles["Normal"].font.name = "Calibri"
     doc.styles["Normal"].font.size = Pt(9.5)
+    W = 17.6  # text width, cm
 
-    st, bh = s2t["strategy"], s2t["buy_and_hold"]
-    beat = st["total_return"] > bh["total_return"]
-    para(doc, "An LLM-Assisted Weekly Decision Workflow for Occidental Petroleum (OXY)", size=15, bold=True, space_after=1, color="1F5FA8")
-    para(
-        doc,
-        "Final semester project · Generative Language Models in Stock Trading · MSc Business Informatics, Óbuda University · "
-        f"Pathway C (Programming) · Code, data and full prompts: {REPO_URL}",
-        size=8.5,
-        italic=True,
-        space_after=6,
-        color="444444",
-    )
+    para(doc, "An LLM-Assisted Weekly Workflow for Consumer-Staples Stocks: Filing-Based Veto and Volatility Targeting", size=14, bold=True, space_after=1, color="1F5FA8")
+    para(doc, "Final semester project · Generative Language Models in Stock Trading · MSc Business Informatics, Óbuda University · Pathway C (Programming) · "
+              f"Code, data, run logs and full prompts: {REPO_URL}", size=8, italic=True, space_after=5, color="444444")
 
     heading(doc, "Summary")
-    para(
-        doc,
-        "This project builds and critically examines a repeatable workflow in which a large language model reads Occidental Petroleum's SEC filings and, together with "
-        "price trends, the WTI oil price and explicit rules, makes one invested-or-cash decision per week. A first version, in which the LLM chose the trade itself, "
-        f"returned {pct(s1['strategy']['total_return'])} against {pct(s1['buy_and_hold']['total_return'])} for buy-and-hold on its frozen test (July–November 2026): "
-        "the model acted like a timid moving-average rule. The second version, redesigned from published evidence, stays invested by default, lets rules handle timing "
-        "and uses the LLM only to raise verified fundamental red flags. "
-        f"On an untouched test window of {s2t['decisions']['n_decisions']} weekly decisions (July 2024 – December 2025) it returned **{pct(st['total_return'])}** "
-        f"against **{pct(bh['total_return'])}** for buy-and-hold (maximum drawdown {pct(st['max_drawdown'])} versus {pct(bh['max_drawdown'])}), "
-        f"{'beating' if beat else 'trailing'} the baseline. Every input is timestamped, every decision is logged with its evidence, and an automated audit found "
-        f"{len(s2t['lookahead_audit_problems'])} look-ahead violations.",
-    )
+    para(doc,
+         "A large language model (LLM) reads a company's own SEC filings, extracts quoted facts that code verifies, and once a week judges whether a new filing is a "
+         "severe negative surprise. Coded rules decide the position: a 5 % volatility target sizes the stock, a confident LLM red flag vetoes it for a week, and "
+         "untrustworthy inputs give NO_TRADE. The main asset is Coca-Cola Consolidated (COKE). The rules were chosen on 2003 – June 2024 prices, the success tests "
+         "were committed in advance, and the frozen workflow ran once on nine consumer-staples stocks never used in development, July 2024 – December 2025, with a "
+         f"model whose training data ends in June 2024. Result: maximum drawdown within 10 % on **{H['within10']} of 9** stocks (mean {pct(H['dd'])} vs "
+         f"{pct(H['bh_dd'])} for buy-and-hold), mean return **{pct(H['ret'])}** vs {pct(H['bh_ret'])}, Sharpe {H['sharpe']:.2f} vs {H['bh_sharpe']:.2f}. "
+         "The return edge comes from a window in which most staples fell; in strong rises v6 earns much less than buy-and-hold, and the LLM veto had no measurable "
+         "effect on return.")
 
     heading(doc, "1  Objective, asset and decision horizon")
-    para(
-        doc,
-        "**Purpose.** Assess whether an LLM reading OXY's SEC filings, combined with price trends, the oil price and explicit risk rules, makes better weekly long/flat "
-        "decisions than buy-and-hold, without look-ahead bias. Nothing is traded live; the emphasis is on traceable, testable decisions. "
-        "**Asset.** Occidental Petroleum (NYSE: OXY, SEC CIK 797468), an oil producer whose share price is driven mainly by crude oil. "
-        "**Decisions.** BUY, SELL, HOLD or NO_TRADE, made after the 16:00 New York close on the last trading day of each week and executed at the next open. "
-        "The strategy is long-only and holds either 100% OXY or 100% cash; NO_TRADE leaves the position unchanged. The decision horizon is one week.",
-    )
+    para(doc,
+         "**Purpose.** Hold a single stock with a better risk-adjusted return than buy-and-hold and a maximum drawdown of about 5–10 %, using an LLM only where it "
+         "can add verified information: reading dated company filings. Nothing is traded live. **Asset.** Coca-Cola Consolidated, Inc. (Nasdaq: COKE, SEC CIK 317540), "
+         "the largest US Coca-Cola bottler; The Coca-Cola Company (KO) and PepsiCo (PEP) served as further development stocks, and nine other staples "
+         f"({', '.join(HOLDOUT)}) as the untouched holdout. **Decisions.** BUY (raise exposure), SELL (cut it), HOLD (no order) or NO_TRADE (inputs untrustworthy, "
+         "position unchanged), made after the 16:00 New York close on the last trading day of each week and executed at the next open; horizon one week. "
+         "The position is long-only, 0–100 % of equity in the stock, the rest in 13-week T-bills; no shorting, no borrowing.")
 
     heading(doc, "2  Data and source dates")
-    table(
-        doc,
-        ["Source", "Content used", "Point-in-time rule", "Coverage"],
-        [
-            ["Yahoo Finance, OXY", "Daily open, high, low, close", "Bars dated ≤ Decision Date (its 16:00 close is known)", f"2023-07-03 → 2026-11-30{f', {n_bars} validated bars' if n_bars else ''}"],
-            ["Yahoo Finance, CL=F", "WTI front-month futures, daily close", "Bars dated < Decision Date (Yahoo's close may be set after 16:00 NY)", "Same window"],
-            ["SEC EDGAR", "8-K with EX-99 press releases; MD&A of 10-Q / 10-K (≤ 60,000 characters)", "acceptanceDateTime (UTC, to the second) ≤ 16:00 NY on the Decision Date; ≤ 100 days old", f"{len(filings)} filings, {filings[0]['accepted_utc'][:10]} → {filings[-1]['accepted_utc'][:10]}"],
-        ],
-        [3.0, 4.4, 5.8, 4.2],
-    )
-    para(
-        doc,
-        "Prices are validated on download (missing values, inconsistent high/low, gaps, outliers) and again before every decision (data older than three days is stale). "
-        "Filings are accepted only if CIK, ticker and company name match. No news API is used: the brief's requirement for financial text is met by filings, whose "
-        "SEC acceptance time proves when they became public. Yahoo data are not committed (licence); SEC texts and all model inputs and outputs are.",
-    )
+    table(doc, ["Source", "Content used", "Availability time (point-in-time rule)", "Coverage"], [
+        ["Yahoo Finance (yfinance): stock, SPY", "Daily open, high, low, close, volume (split-adjusted)", "the 16:00 close of that day; bars dated ≤ decision date", "2021-01-04 → 2026-11-30"],
+        ["Yahoo Finance: ^IRX", "13-week T-bill yield", "same", "same"],
+        ["SEC EDGAR API", "8-K/8-K/A main document + every Exhibit 99; MD&A of 10-Q and 10-K (≤ 60,000 characters)",
+         "acceptanceDateTime to the second ≤ 16:00 New York on the decision date; ≤ 100 days old", f"from 2023-07-01; {fmin}–{fmax} filings per company, {ftotal} in all"],
+    ], [3.3, 4.6, 5.6, 4.1])
+    para(doc,
+         "Prices are validated before use (no gaps over 4 days, no missing or non-positive values, High/Low consistent, latest bar ≤ 3 days old); a failure gives NO_TRADE. "
+         "The SEC record must carry the configured CIK, ticker and company name. News, transcripts and analyst estimates were deliberately not used: their publication "
+         "time cannot be verified to the second for free. Filings are committed to the repository (public domain); prices are downloaded by `glm-trading fetch`.")
 
     heading(doc, "3  Workflow and tools")
-    doc.add_picture(str(wf), width=Cm(17.3))
-    doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
-    caption(doc, "Figure 1. Weekly workflow (version 2). Stages 3 and 4 are LLM calls; every other stage, including all checks, is deterministic Python code.")
-    para(
-        doc,
-        "The workflow is a Python package (pandas, yfinance, requests, BeautifulSoup, openai client, jsonschema) with a command-line interface. The LLM is "
-        "**gpt-oss:120b** on Óbuda University's OE GenAI platform (OpenAI-compatible API, temperature 0, strict JSON schema). Its knowledge cutoff, June 2024, precedes "
-        "every decision date used, so the model cannot remember later prices or events. Every request and response is stored under a hash of its content; replay mode "
-        "re-runs a whole period from this cache without network access and reproduces the logs byte for byte. This matters because the endpoint is **not deterministic** "
-        f"even at temperature 0. {n_tests} automated tests cover indicators, the 16:00 cut-off, holiday weeks, stale data, identity checks, every rule, costs, the LLM "
-        "retry logic and an end-to-end run with a scripted fake model.",
-    )
+    picture(doc, wf, W)
+    caption(doc, "Figure 1. Weekly workflow v6. Prices and filings meet only in the coded risk rules; the LLM never sets a position.")
+    para(doc,
+         "**Tools.** Python 3.11+, pandas/NumPy (indicators, simulation), yfinance, requests + Beautiful Soup/lxml (EDGAR), the openai client against the Óbuda "
+         "University OE GenAI platform (OpenAI-compatible API, model `gpt-oss:120b`, knowledge cutoff June 2024), jsonschema, matplotlib, pytest. Separate modules for "
+         "ingestion (`prices.py`, `edgar.py`), validation, indicators, evidence, LLM interface, risk rules, simulation and evaluation; one command line, `glm-trading`.")
 
-    heading(doc, "4  Prompt design")
-    para(
-        doc,
-        "**Stage 3, evidence extraction (one call per filing).** The prompt restricts the model to one company and one filing, declares the filing text to be data, not "
-        "instructions (a prompt-injection guard), forbids knowledge from memory and asks for at most eight price-relevant facts, each with a category, a direction and a "
-        "contiguous **verbatim quote**. Code searches the filing for every quote and discards facts whose quote is not found, separating verified source facts from "
-        f"model interpretation. In the Test Period {rej} of {facts + rej} extracted facts from {n_ev} filings failed this check.",
-    )
-    para(
-        doc,
-        "**Stage 4, fundamental check (one call per week with visible facts).** The prompt explains that the workflow stays invested by default and asks a single question: "
-        "do the listed facts show a material negative fundamental development (guidance or dividend cut, impairment, liquidity stress, legal blow, value-destroying deal)? "
-        "It lists what does not count (routine items, results in line, prices that merely follow oil), asks for a probability-style confidence (0.5 = cannot tell) and "
-        "requires the cited fact ids, which code validates. All prompts are versioned files, hashed and frozen before each test run.",
-    )
+    heading(doc, "4  Indicators")
+    para(doc,
+         "Code computes from bars up to the decision close: **60-day volatility** (annualised standard deviation of daily returns; drives rule R2), **200-day average** "
+         "(close above/below), **RSI(14)**, **MACD histogram**, 1-month return, distance from the 52-week high, relative volume, and SPY versus its 200-day average. "
+         "All but volatility are context for the LLM only: on 2000 – June 2024 data for 12 staples, the rank correlation of RSI, Bollinger z-score, momentum and "
+         "distance from the 200-day average with next week's return was about −0.06, too weak to pay 10 bp per trade, while volatility predicted next month's "
+         "volatility with +0.50. The 200-day average and RSI were verified by hand in unit tests.")
 
-    heading(doc, "5  First iteration and what it taught")
-    para(
-        doc,
-        "In version 1 the LLM saw indicators (RSI, SMA20/50, ATR, oil changes) and facts and chose BUY/SELL/HOLD/NO_TRADE itself; a stop-loss at 2×ATR and a 5:1 target "
-        "limited each trade. Two prompt revisions on its design period fixed real failures: quote verification first rejected "
-        f"{rej1} of {facts1 + rej1} facts because the model joined passages with “…”, and an id format instruction once made the model wrap ids in brackets, so that the "
-        f"validation veto blocked most decisions. On its frozen test (21 weeks, July–November 2026) it returned {pct(s1['strategy']['total_return'])} versus "
-        f"{pct(s1['buy_and_hold']['total_return'])} for buy-and-hold, invested only {s1['strategy']['time_in_market']:.0%} of the time. In {agree1} of {clear1} clear-trend "
-        f"weeks its position simply followed the moving averages, although {cited1} of 21 rationales cited filing facts: fluent text, no independent signal.",
-    )
-    para(
-        doc,
-        "This matches the literature. Fast moving-average timing on a single stock lags buy-and-hold in rising markets (Zakamulin 2017; Faber 2007 needs slow filters); "
-        "LLM trading agents are “too cautious when risk is rewarded” and do not beat buy-and-hold in bull regimes (FINSABER, Li et al., KDD 2026); fixed stop-losses "
-        "lower expected returns without momentum (Kaminski & Lo 2014); and weekly losers tend to rebound, especially without fundamental news (Lehmann 1990; "
-        "Da, Liu & Schaumburg 2014). Version 2 applies these findings and keeps the workflow simple.",
-    )
+    heading(doc, "5  Prompt design")
+    para(doc,
+         "Two LLM stages with fixed, versioned prompts (`src/glm_trading/prompts/`, full text in the repository), temperature 0, a JSON schema enforced by the API and "
+         "validated again by code, one corrective retry, then failure without a crash (→ R3). Every call is cached by a SHA-256 of model, messages and schema, so each "
+         "run replays exactly; prompts were frozen by hash before the holdout run.")
+    para(doc,
+         "**Stage A, evidence extraction (one call per filing).** The filing text is wrapped in `<filing>` tags and declared DATA, not instructions (prompt-injection "
+         "boundary). The model returns at most 8 price-relevant facts, each with an id, a one-sentence statement with its number and period (figures of an earlier "
+         "period must start with \"Earlier period:\"), a category, a direction, and a **verbatim quote of 5–30 words**. Code searches the filing for every quote and "
+         "discards facts it cannot find, so each usable fact is a verified source fact, cited as `<SEC accession>:<id>`. Verbatim excerpt:")
+    excerpt(doc, prompt_line("evidence_system.md", "1. The filing text"), prompt_line("evidence_system.md", '- "quote"'))
+    para(doc,
+         "**Stage B, fundamental veto (one call per week).** The model receives seven market-context lines computed by code (each with an id such as `M:RSI14`) and "
+         "every verified fact visible at the decision time; code marks facts from filings of the last 7 days as NEW, and a NEW fact as REPEAT when all its dollar "
+         "amounts already appeared in an earlier filing. The system prompt works in three steps: (1) relevance: only NEW, non-REPEAT facts can support a red flag; "
+         "(2) one event type (operating results, guidance, capital return, financing, M&A, legal/regulatory, accounting, management, other, none); (3) one of four "
+         "states, YES / NO / UNCERTAIN / NOT_RELEVANT, with YES restricted to a closed list (guidance cut, a decline the company calls significant, large impairment or "
+         "restatement, major legal blow, loss of a major customer or territory, going-concern or liquidity doubt, a per-share dividend cut, abrupt CEO/CFO exit) and "
+         "buybacks, debt-financed payouts and ordinary variation explicitly excluded. Confidence is defined as the probability that an analyst would call it a severe "
+         "negative surprise; the model must not use memory, must cite exact ids, and writes at most three sentences of rationale. Verbatim excerpts of the system "
+         "prompt and the last line of the user message:")
+    excerpt(doc, prompt_line("fundamental_system.md", '- "YES"'), prompt_line("fundamental_system.md", "- capital_return events"),
+            prompt_line("fundamental_user.md", "Facts marked NEW"))
+    para(doc, "Output: {ticker, decision_date, event_type, assessment, confidence, evidence_ids, rationale}. Code checks ticker, date and every cited id before use.")
 
-    heading(doc, "6  Version 2: indicators and decision rules")
-    table(
-        doc,
-        ["Rule", "Definition", "Purpose"],
-        [
-            ["Default", "Target position is LONG unless Risk-off holds", "Earn the equity premium; avoid the timid-agent trap"],
-            ["R1 confidence gate", "An LLM Red Flag counts only with confidence ≥ 0.6", "Ignore weak or uncertain text signals"],
-            ["R2 Risk-off", "Close < SMA200 and close < SMA20, confirmed by WTI < its own SMA200 or by a Red Flag → FLAT", "Exit only confirmed, sustained downtrends"],
-            ["Oversold dip", "RSI14 ≤ 35 and no Red Flag overrides Risk-off → stay or become LONG", "A fall without fundamental cause tends to rebound"],
-            ["Re-entry", "Risk-off ends when the close regains SMA20 or the confirmation disappears", "Exit slowly, re-enter fast"],
-            ["R3 validation veto", "Invalid JSON after one retry, wrong ticker or date, unknown or post-cut-off fact id, Red Flag without evidence, stale or invalid prices → NO_TRADE", "Never act on unverifiable inputs"],
-        ],
-        [3.0, 8.9, 5.5],
-    )
-    para(
-        doc,
-        "Indicators: RSI(14) (Wilder), SMA(20) and SMA(200) of OXY, and WTI relative to its own SMA(200) using the previous day's close. Indicator code is checked "
-        "against hand calculations in the tests. Orders fill at the next open with 0.10% cost per side; equity is marked at each close; dividends are ignored for both "
-        "strategy and buy-and-hold. The design period for version 2 was April–November 2026, the data already inspected while building version 1; no rule was tuned to its returns.",
-    )
+    heading(doc, "6  Risk rules and decision synthesis")
+    table(doc, ["Rule", "Definition (code, `risk.py`)"], [
+        ["**R2** volatility target (sizing)", "target exposure = min(100 %, 5 % ÷ stock's 60-day volatility); rest in T-bills. Example: volatility 20 % → 25 % in the stock."],
+        ["**R1** fundamental veto", "target = 0 % for the week if the LLM answers YES with confidence ≥ 0.6 and cites a NEW, non-REPEAT filing fact; otherwise logged as ignored."],
+        ["**R3** data veto → NO_TRADE", "stale or invalid prices; no valid LLM answer after the retry; wrong ticker or date; an invented id; a red flag without a filing fact; evidence accepted after the cut-off."],
+        ["Order band", "BUY or SELL only if the target differs from the current exposure by more than 10 points (or to enter/exit fully); otherwise HOLD."],
+    ], [3.8, 13.8])
+    para(doc,
+         "**Uncertainty** is reported three ways: the four-state assessment, the defined confidence, and NO_TRADE. **Simulation and costs:** $10,000; fills at the next "
+         "open; **10 bp transaction cost on every traded dollar, both ways**; cash earns the T-bill yield. **Baseline:** buy-and-hold from the first to the last "
+         "execution open with the same costs. Prices are not dividend-adjusted for either side.")
 
-    heading(doc, "7  Example decisions (Test Period)")
-    rows = []
-    for r in pick_examples(recs2t):
-        llm = r["llm"] or {}
-        sn = r["snapshot"]
-        flag = "–" if not r["llm_called"] else f"{'yes' if llm.get('material_negative') else 'no'} ({llm.get('confidence', 0):.2f})"
-        rows.append(
-            [
-                r["decision_date"],
-                f"{sn['close']} / {sn['sma20']} / {sn['sma200']}",
-                f"{sn['rsi14']}",
-                "weak" if sn["oil_sma200"] and sn["oil_close"] < sn["oil_sma200"] else "strong",
-                flag,
-                r["final"],
-                short("; ".join(r["reasons"]) or "default: stay invested", 150),
-                pct(r["outcome_open_to_open"]),
-            ]
-        )
-    table(doc, ["Date", "Close / SMA20 / SMA200", "RSI", "WTI", "Red flag (conf.)", "Final", "Rules applied", "Next week"], rows, [1.7, 2.6, 1.0, 1.1, 1.8, 1.5, 6.3, 1.4], size=7.2)
-    caption(doc, "Table 1. Test Period weeks chosen to show an exit, a re-entry and the rules at work. The full log, with the facts and rationales the model produced, is runs/v2/test/decisions.jsonl.")
+    heading(doc, "7  Point-in-time controls and look-ahead bias")
+    para(doc,
+         "Only information public at 16:00 New York on the decision date is visible; execution is at the next open. An automated audit checks every logged decision "
+         f"(no bar after the decision date, no visible or cited filing accepted after the cut-off, no execution on or before it): {H['audit']} violations on the holdout. "
+         "The model cannot remember the outcome: every LLM decision falls after its June 2024 cutoff, and the pipeline refuses decision dates on or before "
+         "2024-06-30. A probe forcing best guesses about COKE confirmed it knows neither the prices nor the 2025 events:")
+    table(doc, ["Question to the model", "Truth", "Model's forced guess"], PROBE, [9.0, 3.6, 5.0])
 
-    heading(doc, "8  Historical evaluation and results")
-    rows = []
-    for label, s in (
-        ("v1 design, Apr–Jun 2026 (first prompts)", s1d),
-        ("v1 frozen test, Jul–Nov 2026", s1),
-        ("v2 design, Apr–Nov 2026 (in-sample)", s2d),
-        ("v2 frozen test, Jul 2024 – Dec 2025", s2t),
-    ):
-        a, b, tr = s["strategy"], s["buy_and_hold"], s["trades"]
-        rows.append(
-            [
-                label,
-                str(s["decisions"]["n_decisions"]),
-                f"{pct(a['total_return'])} / {pct(b['total_return'])}",
-                f"{pct(a['max_drawdown'])} / {pct(b['max_drawdown'])}",
-                f"{a['sharpe']:.2f} / {b['sharpe']:.2f}",
-                f"{a['time_in_market']:.0%}",
-                str(tr["n_trades"]),
-            ]
-        )
-    table(doc, ["Run", "Weeks", "Return: workflow / B&H", "Max drawdown", "Sharpe (ann.)", "Invested", "Round trips"], rows, [5.3, 1.2, 3.0, 3.0, 2.2, 1.4, 1.4], size=7.6)
-    caption(doc, "Table 2. Workflow versus buy-and-hold (B&H) over identical windows, after 0.10% costs per side. Only the two frozen tests are out-of-sample evidence.")
-    doc.add_picture(str(eqf), width=Cm(17.3))
-    doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
-    caption(doc, "Figure 2. Equity (start = 100). Left: version 2 on the untouched Test Period, with its trades. Right: July–November 2026, where version 1 was tested and version 2 is in-sample.")
-    for text in results_text(s2t, recs2t, inf):
-        para(doc, text)
-    trades2t = pd.read_csv(RUNS / "v2" / "test" / "trades.csv")
-    if not (s2t["strategy"]["total_return"] > s2t["buy_and_hold"]["total_return"]):
-        para(doc, whipsaw_text(recs2t, trades2t))
+    heading(doc, "8  Example decisions with supporting evidence")
+    _examples(doc)
 
-    heading(doc, "9  Look-ahead bias and other threats")
-    bullets(
-        doc,
-        [
-            "**Model memory:** gpt-oss:120b's knowledge ends in June 2024; the version 2 test starts in July 2024 and the version 1 test in July 2026.",
-            "**Unseen test data:** the 2024–2025 window was not inspected while designing either version; its prompts and rules were hashed and frozen first, then it was run once. The July–November 2026 window was inspected and is labelled in-sample for version 2.",
-            "**Text timing:** filings are timed by SEC acceptance to the second. A filing accepted at 16:15 on a Friday (10 July 2026) was invisible that day and first used a week later; a unit test pins this case.",
-            "**Price timing:** OXY's close is used only on its own date, oil's close is lagged one day, and orders fill at the next open.",
-            f"**Audit:** an independent check re-reads every logged decision and verifies that no bar, filing or cited fact post-dates its cut-off: {len(s2t['lookahead_audit_problems'])} problems in the version 2 test, {len(s2d['lookahead_audit_problems'])} in its design run.",
-        ],
-    )
+    heading(doc, "9  Historical evaluation")
+    para(doc,
+         "(1) **Research, prices only, no LLM:** 20 candidate rules from the literature on 12 staples, 2003 – June 2024, with costs, over the whole period and "
+         "non-overlapping 3-year blocks. (2) **Development** on COKE, KO and PEP (July 2024 – December 2025) and COKE April – November 2026, where LLM errors were found "
+         "and fixed. (3) **Freeze:** code, prompts and pass/fail tests committed before the holdout. (4) **Holdout** on nine unseen staples, run once. "
+         "(5) **Ablation:** every run repeated without the LLM veto. Selected research results (median of 12 stocks, 2003 – June 2024):")
+    table(doc, ["Rule (source)", "CAGR", "Sharpe", "Max drawdown", "3-year blocks with drawdown ≤ 10 %"],
+          RESEARCH, [8.6, 1.7, 1.7, 2.3, 3.3])
+    para(doc,
+         "v5, the best rule for return, was tested first and **failed** its pre-registered holdout test (mean return "
+         f"{pct(H['v5_ret'])} vs {pct(H['bh_ret'])}, {H['v5_wins']} wins of 9, mean drawdown {pct(H['v5_dd'])}): leverage did not survive falling staples and "
+         "expensive borrowing. v6 was then chosen for the 5–10 % drawdown goal, with its own pre-registered test: drawdown ≤ 10 % on at least 7 of 9 stocks and a mean "
+         "Calmar ratio above buy-and-hold.")
 
-    heading(doc, "10  Limitations")
-    bullets(
-        doc,
-        [
-            f"{s2t['decisions']['n_decisions']} weekly decisions and {s2t['trades']['n_trades']} round trips are still a small sample; one oil cycle cannot represent other regimes, and the result is not statistically significant.",
-            "The redesign used published evidence and the inspected 2026 data; the 2024–2025 result is the only clean test of version 2.",
-            "Filings are sparse; market news between filings is invisible. Long documents are truncated, and facts with non-verbatim quotes are dropped.",
-            "The LLM is not deterministic; results are reproducible only through the stored responses. One model only. Its confidence values are not calibrated: it often reported high confidence together with “no red flag”, i.e. confidence in its answer rather than the requested probability.",
-            "The continuous CL=F series jumps at contract rolls; dividends, taxes and slippage beyond 10 basis points are ignored.",
-        ],
-    )
+    heading(doc, "10  Results")
+    picture(doc, hf, W)
+    caption(doc, "Figure 2. Holdout, 78 weekly decisions per stock, net of costs (runs/v6/<ticker>/test/summary.json). Stocks sorted by buy-and-hold return.")
+    s = lambda k, d=1: pct(H[k], d)
+    table(doc, ["Mean of 9 holdout stocks", "v6", "v6 without LLM veto", "v5 (failed)", "Buy-and-hold"], [
+        ["Total return", s("ret", 2), s("nv_ret", 2), s("v5_ret", 2), s("bh_ret", 2)],
+        ["Sharpe ratio (annual)", f"{H['sharpe']:.2f}", f"{H['nv_sharpe']:.2f}", f"{H['v5_sharpe']:.2f}", f"{H['bh_sharpe']:.2f}"],
+        ["Max drawdown (worst stock)", f"{s('dd')} ({pct(H['v6'][H['worst']]['strategy']['max_drawdown'])})",
+         f"{s('nv_dd')} ({pct(H['nv'][H['nv_worst']]['strategy']['max_drawdown'])})", s("v5_dd"),
+         f"{s('bh_dd')} ({pct(H['v6'][H['bh_worst']]['buy_and_hold']['max_drawdown'])})"],
+        ["Calmar ratio (annual return ÷ max drawdown)", f"{H['calmar']:.2f}", f"{H['nv_calmar']:.2f}", f"{H['v5_calmar']:.2f}", f"{H['bh_calmar']:.2f}"],
+        ["Stocks where return beat buy-and-hold", f"{H['wins']} of 9", "", f"{H['v5_wins']} of 9", ""],
+    ], [6.0, 2.9, 3.0, 2.6, 3.1])
+    a = H["assess"]
+    after = [r["outcome_open_to_open"] for r in H["vetoes"]]
+    dev = {t: summary("v6", t) for t in DEV}
+    para(doc,
+         f"**v6 passed both tests** (drawdown ≤ 10 % on {H['within10']} of 9, Calmar {H['calmar']:.2f} vs {H['bh_calmar']:.2f}). It beat buy-and-hold on every stock "
+         "that fell or stayed flat and lost on the three that rose strongly (MO, MNST, WMT), holding on average "
+         f"{H['exposure'] * 100:.0f} % of equity in the stock. **The LLM:** {H['calls']} weekly checks gave {a.get('NOT_RELEVANT', 0)} NOT_RELEVANT, "
+         f"{a.get('NO', 0)} NO, {a.get('UNCERTAIN', 0)} UNCERTAIN and {a.get('YES', 0)} YES; {len(H['vetoes'])} vetoes (five guidance cuts, one impairment, one "
+         f"sales decline), {sum(x < 0 for x in after)} followed by a falling week; {H['no_trade']} NO_TRADE weeks. With versus without the veto the mean return "
+         f"differs by {abs(H['ret'] - H['nv_ret']) * 100:.2f} points: the result comes from the sizing rule. On the development stocks v6 trailed buy-and-hold when "
+         f"they rose (COKE {pct(dev['COKE']['strategy']['total_return'])} vs {pct(dev['COKE']['buy_and_hold']['total_return'])}, KO "
+         f"{pct(dev['KO']['strategy']['total_return'])} vs {pct(dev['KO']['buy_and_hold']['total_return'])}) and beat it when they fell (PEP "
+         f"{pct(dev['PEP']['strategy']['total_return'])} vs {pct(dev['PEP']['buy_and_hold']['total_return'])}).")
 
-    heading(doc, "11  Conclusions")
-    para(doc, conclusion_text(s1, s2t, inf, agree1, clear1))
+    heading(doc, "11  Tests")
+    para(doc,
+         f"**{tests} automated tests** pass in under a second without network access: data validation (missing values, gaps, staleness, wrong company, a filing "
+         "accepted after 16:00 on a Friday belongs to the next week), indicators against hand calculations, no future bar in a snapshot, LLM caching, retry and "
+         "failure without a crash, quote verification, repeat marking, prompt-lock changes, execution at the next open and costs on both sides, every branch of R1–R3 "
+         "including NO_TRADE on stale data and invalid LLM output, and an end-to-end run with a scripted LLM. Replaying a frozen run from the cache reproduces its "
+         "decision log byte for byte.")
+
+    heading(doc, "12  Limitations")
+    bullets(doc, [
+        "One 18-month holdout in a falling staples market; over 2003 – June 2024 v6 earned about half of buy-and-hold's return (4.1 % vs 8.9 % a year).",
+        "Two workflows (v5, v6) were judged on the same holdout, which raises the chance that one passes by luck; v6 was nevertheless frozen before its results were read.",
+        "Cash earned 4–5 % in T-bills; at near-zero rates the cash share would earn almost nothing. Dividends are ignored for both sides (2–3 % a year for buy-and-hold); "
+        "10 bp understates the spread of a thinly traded stock such as COKE.",
+        "The LLM sees only SEC filings; news between filings is invisible. Extraction can misread periods: code catches repeated dollar amounts, not every error "
+        "(one KMB veto compared a nine-month figure with a full-year one). COKE, KO and PEP are development stocks, not out-of-sample.",
+    ])
+
+    heading(doc, "13  Conclusions")
+    para(doc,
+         "The LLM is useful here as a disciplined reader of dated filings, not as a forecaster: after fixes it produced no invalid answer in "
+         f"{H['calls']} holdout weeks, ignored buybacks, debt and repeated figures, and flagged genuine guidance cuts, but a weekly reader acts after the market's first "
+         "reaction, so its effect on return was nil. The drawdown goal was met out of sample by a simple coded volatility target; beating buy-and-hold on return was "
+         "not robust (v5 failed). Verified source facts (quotes found by code) and model interpretations (assessment, confidence, rationale) are logged separately "
+         "for every decision. **Reproduce:** `pip install -e .`, then `glm-trading --ticker PG run --period test --replay` (replays the frozen run from "
+         "`runs/llm_cache/`), `python research/holdout_verdict.py v6`, `pytest`. Full specification: `docs/WORKFLOW.md`; design decisions: `docs/adr/`.")
 
     out = HERE / "report.docx"
     doc.save(out)
     return out
 
 
-def pick_examples(recs):
-    """An exit, a re-entry, a dip override and a red flag, as available (at most four, in date order)."""
-    chosen = []
-
-    def first(pred):
-        for r in recs:
-            if pred(r) and r not in chosen:
-                chosen.append(r)
-                return
-
-    first(lambda r: r["final"] == "SELL")
-    first(lambda r: r["final"] == "BUY" and r["decision_date"] > recs[0]["decision_date"])
-    first(lambda r: any("overrides" in x for x in r["reasons"]))
-    first(lambda r: r["llm"] and r["llm"]["material_negative"])
-    first(lambda r: r["final"] == "NO_TRADE")
-    return sorted(chosen[:4], key=lambda r: r["decision_date"])
-
-
-def whipsaw_text(recs, trades):
-    if trades.empty:
-        return ""
-    net = trades["exit_price"] / trades["entry_price"] * 0.999**2 - 1
-    days = (pd.to_datetime(trades["exit_day"]) - pd.to_datetime(trades["entry_day"])).dt.days
-    below = sum(r["snapshot"]["sma200"] is not None and r["snapshot"]["close"] < r["snapshot"]["sma200"] for r in recs)
-    oil_weak = sum(r["snapshot"]["oil_sma200"] is not None and r["snapshot"]["oil_close"] < r["snapshot"]["oil_sma200"] for r in recs)
-    dip_buys = sum(r["final"] == "BUY" and any("overrides" in x for x in r["reasons"]) for r in recs)
-    return (
-        f"**Where the gap came from.** OXY closed below its 200-day average in {below} of {len(recs)} weeks and WTI was below its own in {oil_weak}: a persistent downtrend "
-        "in which a slow rule should have stayed in cash. Instead the fast re-entry (close back above SMA20) and the oversold-dip override kept buying back in: "
-        f"{len(trades)} round trips with a median holding time of {days.median():.0f} days, {dip_buys} of them opened by the dip rule, an average result of "
-        f"{pct(net.mean())} per trade after costs and {(net > 0).mean():.0%} winners. These whipsaws, the false alarms of fast signals that Goulding, Harvey and "
-        "Mazzoleni (2023) warn about, cost more than the downtrend protection saved. The rules were fixed before the test, so this is an honest negative result, "
-        "not something to tune away on the same data."
-    )
-
-
-def results_text(s, recs, inf):
-    st, bh, dec, tr = s["strategy"], s["buy_and_hold"], s["decisions"], s["trades"]
-    diff = st["total_return"] - bh["total_return"]
-    exits = ", ".join(f"{k} {v}" for k, v in tr.get("exit_reasons", {}).items()) or "none"
-    first = (
-        f"**Version 2 on the untouched Test Period.** The workflow {'outperformed' if diff > 0 else 'underperformed'} buy-and-hold by {abs(diff) * 100:.1f} percentage points "
-        f"({pct(st['total_return'])} versus {pct(bh['total_return'])}; annualised {pct(st['ann_return'])} versus {pct(bh['ann_return'])}), with "
-        f"{'lower' if st['ann_volatility'] < bh['ann_volatility'] else 'higher'} volatility ({st['ann_volatility']:.0%} versus {bh['ann_volatility']:.0%}) and a "
-        f"{'smaller' if st['max_drawdown'] > bh['max_drawdown'] else 'larger'} maximum drawdown ({pct(st['max_drawdown'])} versus {pct(bh['max_drawdown'])}). "
-        f"It was invested {st['time_in_market']:.0%} of the time and made {tr['n_trades']} round trips (exits: {exits}). "
-        f"BUY and SELL decisions pointed the right way for the following week in {dec['buy_sell_directional_hits']} cases."
-    )
-    second = (
-        f"**What the LLM contributed.** It was called in {inf['calls']} of {len(recs)} weeks and returned schema-valid output for {dec['llm_valid_rate']:.0%} of them. "
-        f"It raised a red flag in {inf['flags']} weeks; R1 discarded {inf['flags_ignored_r1']} of them for low confidence. Risk-off held in {inf['risk_off']} weeks, "
-        f"{inf['flag_caused_risk_off']} of them confirmed only by a red flag (the rest by weak oil), and the oversold-dip rule overrode risk-off {inf['dip_override']} times, "
-        f"a decision that depends on the LLM finding no fundamental cause. The validation veto (R3) fired {inf['r3']} times. "
-        + (
-            "No exit depended on the LLM alone, so the performance difference comes from the trend and oil rules; the LLM's role is a narrow, auditable veto."
-            if inf["flag_caused_risk_off"] == 0
-            else f"In {inf['flag_caused_risk_off']} week(s) the LLM's red flag was the deciding confirmation for being in cash, so its contribution is visible but small next to the trend and oil rules."
-        )
-    )
-    return first, second
-
-
-def conclusion_text(s1, s2t, inf, agree1, clear1):
-    st, bh = s2t["strategy"], s2t["buy_and_hold"]
-    beat = st["total_return"] > bh["total_return"]
-    lower_dd = st["max_drawdown"] > bh["max_drawdown"]
-    v1_beat = s1["strategy"]["total_return"] > s1["buy_and_hold"]["total_return"]
-    if not beat and not v1_beat:
-        verdict = (
-            f"Neither version beat buy-and-hold on its frozen test (v1 {pct(s1['strategy']['total_return'])} versus {pct(s1['buy_and_hold']['total_return'])}; "
-            f"v2 {pct(st['total_return'])} versus {pct(bh['total_return'])}). Version 1 was too timid in a rising market; version 2's fast re-entry rules whipsawed in a "
-            "falling one. Both outcomes match published base rates: simple single-stock timing rarely beats buy-and-hold over short windows, and LLM agents have not shown "
-            "robust alpha (FINSABER). "
-        )
-    else:
-        verdict = (
-            f"On the untouched 2024–2025 window version 2 {'beat' if beat else 'did not beat'} buy-and-hold ({pct(st['total_return'])} versus {pct(bh['total_return'])}) "
-            f"and {'reduced' if lower_dd else 'did not reduce'} the maximum drawdown. "
-        )
-    return (
-        "An LLM can be placed inside a trading workflow so that every weekly decision is reproducible, traceable to timestamped sources and vetoable by code. "
-        f"Letting the model choose trades directly produced a timid trend follower (agreement with a moving-average rule in {agree1} of {clear1} clear-trend weeks). "
-        "Restricting it to reading filings for fundamental red flags made its role narrow and measurable, while simple rules handled timing. "
-        + verdict
-        + "The most valuable components were the least glamorous: SEC acceptance times with a 16:00 cut-off, verbatim quote checks, cited evidence ids, the validation "
-        "veto, frozen prompts and a test window nobody had looked at. They turned two disappointing results into trustworthy ones. Next steps: slower re-entry "
-        "rules validated on other stocks before any new test, more stocks and longer windows, a second model, a timestamped news source, and an ablation without the LLM."
-    )
+def _examples(doc):
+    pg = next(r for r in decisions("v6", "PG") if r["decision_date"] == "2024-07-05")
+    pep = next(r for r in decisions("v6", "PEP") if r["decision_date"] == "2024-10-11")
+    ko = next(r for r in decisions("v6", "KO") if r["decision_date"] == "2025-10-24")
+    coke4 = next(r for r in decisions("v4", "COKE") if r["decision_date"] == "2024-10-11")
+    ev, f = fact("v6", "PEP", pep["llm"]["evidence_ids"][0])
+    rows = [
+        ["PG 2024-07-05", f"R2: {pg['reasons'][0].split(': ', 1)[1]}. No filing in the last 7 days; LLM: {pg['llm']['assessment']}.",
+         f"BUY {pg['exposure_before'] * 100:.0f} → {pg['target_exposure'] * 100:.0f} %", pct(pg["outcome_open_to_open"])],
+        ["PEP 2024-10-11", f"Source fact ({ev['form']} accepted {ev['accepted_utc'][:10]}, `{pep['llm']['evidence_ids'][0]}`): \"{f['quote']}\" "
+         f"Model interpretation: {pep['llm']['assessment']}, {pep['llm']['event_type']}, confidence {pep['llm']['confidence']:.2f}, \"a cut in its own guidance\". "
+         "R1 overrides R2.",
+         f"SELL {pep['exposure_before'] * 100:.0f} → 0 %", pct(pep["outcome_open_to_open"])],
+        ["KO 2025-10-24", "A new 10-Q repeats a $760 million trademark impairment booked in 2024; code marks it REPEAT. "
+         f"LLM: {ko['llm']['assessment']} ({ko['llm']['event_type']}, citing a rise in gross margin). Before the REPEAT rule this filing caused a wrong veto.",
+         f"HOLD {ko['target_exposure'] * 100:.0f} %", pct(ko["outcome_open_to_open"])],
+        ["COKE 2024-10-11 (v4)", "The LLM answer left a required field empty twice (schema validation failed after the retry); R3 kept the position unchanged. "
+         "This led to the empty-field repair in v5/v6: 0 invalid answers on the holdout.",
+         f"NO_TRADE ({coke4['exposure_before'] * 100:.0f} % kept)", "–"],
+    ]
+    table(doc, ["Stock, date", "Evidence and reasoning (source facts vs model interpretation)", "Decision", "Next week"], rows, [2.5, 10.9, 2.6, 1.6], size=7.2)
 
 
 def to_pdf(docx: Path) -> Path:

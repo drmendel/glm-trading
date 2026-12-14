@@ -2,7 +2,7 @@
 
 An LLM-assisted, weekly decision workflow for a single stock. It combines SEC filings, technical indicators, explicit risk rules and an LLM that reads verified filing facts. It was built for the final project of *Generative Language Models in Stock Trading* (Óbuda University, MSc Business Informatics, Pathway C).
 
-The current version is **workflow v6**, built on Coca-Cola Consolidated (Nasdaq: COKE) and judged once on nine consumer-staples stocks it had never seen (PG, CL, KMB, GIS, HSY, MO, MNST, WMT, COST). **The full specification, with every piece of information collected, every LLM rule and every decision rule, is [`docs/WORKFLOW.md`](docs/WORKFLOW.md).** Versions v1–v5 are kept below and in `runs/` for the record. The PDF report, [`report/report.pdf`](report/report.pdf), still describes v2. Domain terms are in [`GLOSSARY.md`](GLOSSARY.md), and design decisions in [`docs/adr/`](docs/adr/).
+The current version is **workflow v6**, built on Coca-Cola Consolidated (Nasdaq: COKE) and judged once on nine consumer-staples stocks it had never seen (PG, CL, KMB, GIS, HSY, MO, MNST, WMT, COST). **The full specification, with every piece of information collected, every LLM rule and every decision rule, is [`docs/WORKFLOW.md`](docs/WORKFLOW.md).** Versions v1–v5 are kept below and in `runs/` for the record. The 4-page project report, [`report/report.pdf`](report/report.pdf) (editable: [`report/report.docx`](report/report.docx)), describes v6; rebuild it from the committed runs with `pip install -e '.[report]'` and `python report/build_report.py` (needs LibreOffice). Domain terms are in [`GLOSSARY.md`](GLOSSARY.md), and design decisions in [`docs/adr/`](docs/adr/).
 
 ## Workflow v6: result
 
@@ -100,7 +100,7 @@ python research/rules_research.py                   # needs research/cache/ (see
 
 ## Workflows v1 and v2 (OXY)
 
-This section and the ones below describe v2, the version in the PDF report. The current code is v3, so v2's replay commands need v2's code: run them after `git checkout 49a16c0`.
+This section and the ones below describe v2, the version in the earlier PDF report (`git show 2fd4eb3:report/report.pdf`). The current code is v3, so v2's replay commands need v2's code: run them after `git checkout 49a16c0`.
 
 Neither version beat buy-and-hold on its frozen test. The look-ahead audit found no violations in either.
 
@@ -112,7 +112,7 @@ Neither version beat buy-and-hold on its frozen test. The look-ahead audit found
 - **v1 failed because it was too timid in a rising market.** Its positions matched a plain moving-average rule in all 19 clear-trend weeks, although 19 of 21 rationales cited filing facts.
 - **v2 failed because it whipsawed in a falling market.** Its fast re-entry and dip-buying rules kept buying back into a persistent downtrend.
 
-The report explains both results and why they are honest results rather than something to tune away.
+The earlier v2 report explains both results and why they are honest results rather than something to tune away.
 
 ## What it does
 
@@ -148,7 +148,7 @@ SEC EDGAR filings ────────┘                                   
 - **Design Period:** April–November 2026. This data was already inspected while building v1.
 - **Test Period:** July 2024 – December 2025, about 78 weekly decisions. It was never inspected during design and was run once with frozen prompts.
 - **Model:** `gpt-oss:120b` on the OE GenAI platform. Its knowledge cutoff is June 2024, before every decision date used.
-- **v1 (first iteration):** the LLM chose the trades itself and a stop-loss limited each trade. It is kept for the record in `runs/v1/`: outputs, plus a patch of its final code relative to commit `0d679bf`. The report explains why it was replaced.
+- **v1 (first iteration):** the LLM chose the trades itself and a stop-loss limited each trade. It is kept for the record in `runs/v1/`: outputs, plus a patch of its final code relative to commit `0d679bf`. The earlier v2 report explains why it was replaced.
 
 ## Setup
 
