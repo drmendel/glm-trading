@@ -66,6 +66,8 @@ class Config:
     vol_window: int = 60  # trading days of SPY daily returns behind the market's current realised volatility
     vol_long_window: int = 756  # three years: the market's normal risk level
     max_exposure: float = 1.5  # R2: exposure = min(max_exposure, SPY long-run volatility / SPY current volatility)
+    sizing: str = "market_vol"  # R2 rule: "market_vol" (v5) or "vol_target" (v6, drawdown limit)
+    vol_target: float = 0.05  # v6 R2: exposure = min(max_exposure, vol_target / the stock's 60-day volatility)
     rebalance_band: float = 0.10  # orders only when the target moves this far from the current exposure
     red_flag_exposure: float = 0.0  # R1: exposure while a confident fundamental red flag stands (a veto)
     min_confidence: float = 0.6  # R1: an LLM red flag counts only at this confidence
@@ -123,6 +125,13 @@ COMPANIES = {
 HOLDOUT_V5 = ("PG", "CL", "KMB", "GIS", "HSY", "MO", "MNST", "WMT", "COST")
 
 
-def load_config(ticker: str = "COKE") -> Config:
+# v6 (research/v5_protocol.md round 3): the user's 5 - 10 % drawdown limit; 5 % volatility target, never levered.
+WORKFLOWS = {
+    "v5": {},
+    "v6": {"sizing": "vol_target", "vol_target": 0.05, "max_exposure": 1.0},
+}
+
+
+def load_config(ticker: str = "COKE", workflow: str = "v5") -> Config:
     load_dotenv(find_dotenv(usecwd=True))
-    return Config(ticker=ticker, runs_dir=REPO_ROOT / "runs" / "v5" / ticker, **COMPANIES[ticker])
+    return Config(ticker=ticker, runs_dir=REPO_ROOT / "runs" / workflow / ticker, **COMPANIES[ticker], **WORKFLOWS[workflow])

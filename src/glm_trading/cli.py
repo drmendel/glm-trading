@@ -7,7 +7,7 @@ from dataclasses import replace
 import json
 
 from . import edgar, evaluate, promptlib
-from .config import COMPANIES, PERIODS, load_config
+from .config import COMPANIES, PERIODS, WORKFLOWS, load_config
 from .pipeline import run_period
 from .prices import fetch_prices, fetch_rates, validate_prices
 
@@ -15,6 +15,7 @@ from .prices import fetch_prices, fetch_rates, validate_prices
 def main(argv: list[str] | None = None) -> None:
     p = argparse.ArgumentParser(prog="glm-trading", description=__doc__)
     p.add_argument("--ticker", default="COKE", choices=COMPANIES, help="the workflow's stock (COKE) or a holdout stock")
+    p.add_argument("--workflow", default="v5", choices=WORKFLOWS, help="v5: market volatility sizing; v6: 5 %% volatility target (drawdown limit)")
     sub = p.add_subparsers(dest="cmd", required=True)
     f = sub.add_parser("fetch", help="download prices and SEC filings into data/")
     f.add_argument("--refresh", action="store_true", help="re-download even if cached")
@@ -26,7 +27,7 @@ def main(argv: list[str] | None = None) -> None:
     e = sub.add_parser("evaluate", help="metrics, look-ahead audit and figures for a finished run")
     e.add_argument("--period", required=True, help="a finished run under runs/<version>/, e.g. design or test_no_llm_veto")
     args = p.parse_args(argv)
-    cfg = load_config(args.ticker)
+    cfg = load_config(args.ticker, args.workflow)
     lock = cfg.runs_dir / "prompts.lock.json"
 
     if args.cmd == "fetch":

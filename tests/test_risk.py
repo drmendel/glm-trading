@@ -113,3 +113,15 @@ def test_bracketed_ids_are_normalised_but_invented_ids_still_vetoed():
     assert ids == ["0001628280-26-047886:F1", "M:RSI14"]
     assert run(CALM, flag(ids=ids)).final == "SELL"
     assert run(CALM, flag(ids=[canonical_id("[0000950157-26-047886:F1]")])).final == "NO_TRADE"
+
+
+def test_v6_volatility_target_sizes_by_the_stock_and_never_levers():
+    from dataclasses import replace
+
+    v6 = replace(CFG, sizing="vol_target", vol_target=0.05, max_exposure=1.0)
+    snap = {"vol60": 0.20, "market_vol60": 0.10, "market_vol_long": 0.30}  # the market's calm must not matter
+    d = decide(0.0, snap, None, [], v6)
+    assert d.final == "BUY" and d.target == pytest.approx(0.25) and "R2" in d.fired
+    assert decide(0.0, {"vol60": 0.02}, None, [], v6).target == 1.0  # 5 % / 2 % capped at 100 %: no borrowing
+    assert decide(0.25, {"vol60": None}, None, [], v6).target == 0.0  # volatility undefined: stay out
+    assert decide(0.25, snap, flag(), [], v6, fresh=True).final == "SELL"  # the LLM veto still applies
