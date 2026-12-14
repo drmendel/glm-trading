@@ -47,3 +47,17 @@ v5 is "better than buy-and-hold" if, over the nine holdout stocks, **all three**
 - v5 beats buy-and-hold's return on at least 5 of the 9 stocks.
 
 The LLM veto (four-state, v4 prompt, unchanged) is kept on top of whichever rule is chosen, and its contribution is measured by ablation on every stock.
+
+## Round 2, added after round 1 and before running it
+
+Round 1 result: `vm_rev` and `vm` tied (median Sharpe 0.552 vs 0.551), so the tie rule keeps `vm`; trend and downside-volatility rules were not eligible. Round 2 tests finer members of the volatility-managed family, with the same criterion, cap 1.5 and data. More candidates raise the chance of a lucky winner, so a round-2 rule must also beat `vm` itself on median Sharpe by at least 0.01 to replace it.
+
+| Name | Rule | Source |
+|---|---|---|
+| vm20 | min(1.5, vol3y / vol20) | Moreira & Muir use the previous month |
+| vm_var | min(1.5, (vol3y / vol60)²), scaling by variance | Moreira & Muir (2017) scale by 1 / variance |
+| vm_ewma | min(1.5, vol3y / EWMA vol, λ = 0.94) | RiskMetrics (1996) |
+| vm_spy | min(1.5, SPY vol3y / SPY vol60), the market's calm | Moreira & Muir apply it to the market factor |
+| vm_mix | min(1.5, average of the stock's and SPY's ratios) | combination |
+
+Earnings-reaction drift (Brandt et al. 2008) is not tested: the recent evidence finds it gone in large caps since about 2006 (Martineau 2022), and it needs earnings dates back to 2003.
