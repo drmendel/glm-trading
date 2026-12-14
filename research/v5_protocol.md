@@ -61,3 +61,22 @@ Round 1 result: `vm_rev` and `vm` tied (median Sharpe 0.552 vs 0.551), so the ti
 | vm_mix | min(1.5, average of the stock's and SPY's ratios) | combination |
 
 Earnings-reaction drift (Brandt et al. 2008) is not tested: the recent evidence finds it gone in large caps since about 2006 (Martineau 2022), and it needs earnings dates back to 2003.
+
+## Round 3 (v6): drawdown limit, added while the v5 holdout was running and before any holdout result was read
+
+The user set a new goal: maximum drawdown of about 5–10 %. Buy-and-hold on a single staples stock has drawdowns of 20–50 %, so a 10 % limit needs far less stock most of the time; it is expected to cost return against buy-and-hold. Round 3 measures that trade-off on 2003 – June 2024 data only (12 staples, 3-year blocks) and picks the rule that meets the limit with the highest return.
+
+Drawdown control (Grossman & Zhou 1993): exposure = min(v5 base, m × cushion), cushion = 1 − floor / equity, floor = (1 − L) × peak equity, m = 1 / L (100 % at the peak). The peak is the strategy's own equity high-water mark; with decay d the peak used for the floor falls by d per week toward current equity, so a stopped-out strategy can re-enter (Grossman & Zhou's "forgiven" drawdown).
+
+| Name | Rule |
+|---|---|
+| gz10 | L = 10 %, no decay (strict floor) |
+| gz10_d1 | L = 10 %, peak decays 1 % a week |
+| gz5 | L = 5 %, no decay |
+| gz5_d1 | L = 5 %, peak decays 1 % a week |
+| vt8 | min(1, 8 % / stock vol60): a low fixed volatility target |
+| vt5 | min(1, 5 % / stock vol60) |
+
+Selection: among the rules whose maximum drawdown is at most 10 % in at least 80 % of the 3-year blocks × stocks, the highest median CAGR (2003 – June 2024). If none qualifies, the rule with the highest share of blocks within 10 %.
+
+Holdout test for v6 (same nine stocks, run once after the freeze): (1) drawdown: max drawdown ≤ 10 % on at least 7 of 9; (2) risk-adjusted: mean Calmar ratio (annual return / max drawdown) above buy-and-hold's; (3) return: mean total return above buy-and-hold's. (3) is reported but is not expected to hold.
