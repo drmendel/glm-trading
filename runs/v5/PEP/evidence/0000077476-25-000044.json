@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000077476-25-000044",
+ "form": "10-Q",
+ "accepted_utc": "2025-07-16T22:05:55.000Z",
+ "ok": true,
+ "summary": "The filing reports effective disclosure controls, ongoing ERP implementation without adverse effects, updates on legal matters, share repurchases, and new credit agreements. No material changes to risk factors were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "As of the end of the period covered by this report, PepsiCo's disclosure controls and procedures were effective to ensure that information required to be disclosed.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "our disclosure controls and procedures were effective to ensure that information required to be disclosed"
+  },
+  {
+   "id": "F2",
+   "statement": "During the 12 weeks ended June 14, 2025, these system implementations did not have an adverse effect, nor do we expect will have an adverse effect, on our internal control over financial reporting.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "These system implementations did not have an adverse effect, nor do we expect will have an adverse effect, on our internal control over financial reporting"
+  },
+  {
+   "id": "F3",
+   "statement": "On May 21, 2025, Pepsi Bottling Ventures LLC was dismissed from the Los Angeles lawsuit.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "On May 21, 2025, Pepsi Bottling Ventures LLC was dismissed from the suit"
+  },
+  {
+   "id": "F4",
+   "statement": "On June 18, 2025, the Government of the United States Virgin Islands filed a motion to remand the case back to the Superior Court, and that motion is pending.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "On June 18, 2025, the Government of the United States Virgin Islands filed a motion to remand the case back to the Superior Court. That motion is pending"
+  },
+  {
+   "id": "F5",
+   "statement": "During the 12 weeks ended June 14, 2025, PepsiCo repurchased 2.2 million shares of common stock at an average price of $136.60 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total 2.2 $ 136.60 2.2 $ 6,003"
+  },
+  {
+   "id": "F6",
+   "statement": "PepsiCo entered into a 364-Day Credit Agreement dated May 23, 2025 with Citibank, N.A. as administrative agent.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "364-Day Credit Agreement, dated as of May 23, 2025, among PepsiCo, as borrower, the lenders named therein, and Citibank, N.A., as administrative agent"
+  },
+  {
+   "id": "F7",
+   "statement": "PepsiCo entered into a Five-Year Credit Agreement dated May 23, 2025 with Citibank, N.A. as administrative agent.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Five-Year Credit Agreement, dated as of May 23, 2025, among PepsiCo, as borrower, the lenders named therein, and Citibank, N.A., as administrative agent"
+  },
+  {
+   "id": "F8",
+   "statement": "There have been no material changes with respect to the risk factors disclosed in PepsiCo's 2024 Form 10-K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There have been no material changes with respect to the risk factors disclosed in our 2024 Form 10-K"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0d16112d30265c8106b98fae0987944e4e1a8b4d57e2acd770a901efa00e027b"
+ ]
+}

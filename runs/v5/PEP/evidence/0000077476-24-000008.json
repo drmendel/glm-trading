@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000077476-24-000008",
+ "form": "10-K",
+ "accepted_utc": "2024-02-08T22:58:51.000Z",
+ "ok": true,
+ "summary": "The filing consists mainly of table of contents, exhibit listings, and references without any disclosed financial results, guidance, or other price‑relevant information. Consequently, no extractable facts affecting PepsiCo shareholders were identified.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "24bd57b9581d03ab4c789d86a1d17f222cfc2a6e53c7f19541ec398bc5d2b349"
+ ]
+}

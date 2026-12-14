@@ -1,0 +1,66 @@
+{
+ "filing_id": "0001628280-25-047124",
+ "form": "10-Q",
+ "accepted_utc": "2025-10-29T20:16:36.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported solid top‑line growth and improved margins in the third quarter of 2025, while expenses and debt remained broadly stable. The company also returned capital to shareholders and continued investing in its supply chain.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "Gross profit rose $50.5 million, a 7.2% increase, to $748.5 million in the third quarter of 2025 versus the third quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the third quarter of 2025 was $748.5 million, an increase of $50.5 million, or 7.2%."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating margin improved to 13.1% in the third quarter of 2025 from 12.9% in the third quarter of 2024, up 20 basis points.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the third quarter of 2025 was 13.1% as compared to 12.9% for the third quarter of 2024, an increase of 20 basis points."
+  },
+  {
+   "id": "F5",
+   "statement": "The company returned over $133 million to shareholders in the third quarter of 2025, including $111 million of share repurchases and $22 million of dividends.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "In the third quarter of 2025, we returned over $133 million to stockholders through approximately $111 million of share repurchases and approximately $22 million of dividends."
+  },
+  {
+   "id": "F6",
+   "statement": "Capital expenditures were approximately $210 million in the first nine months of 2025, with fiscal‑year 2025 capex expected to be about $300 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In the first nine months of 2025, we invested approximately $210 million in capital expenditures as we continue to optimize our supply chain and invest for future growth."
+  },
+  {
+   "id": "F7",
+   "statement": "Total debt was $1.788 billion as of September 26 2025, essentially unchanged from $1.786 billion at year‑end 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Total debt 1,788,384 1,786,348"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 6.9% to $1.9 billion in the third quarter of 2025 versus the third quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $122.7 million, or 6.9%, to $1.9 billion in the third quarter of 2025, as compared to $1.77 billion in the third quarter of 2024.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Selling, delivery and administrative expenses increased $30.9 million, or 6.6%, in the third quarter of 2025 versus the third quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses increased $30.9 million, or 6.6%.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "21584cad77df2dd977aeef657219870bc572253092135b2520a3975ebf24c1dd"
+ ]
+}

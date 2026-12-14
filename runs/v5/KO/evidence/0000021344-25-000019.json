@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000021344-25-000019",
+ "form": "8-K",
+ "accepted_utc": "2025-03-27T20:09:06.000Z",
+ "ok": true,
+ "summary": "The company sunset its Global Ventures operating segment effective January 1, 2025 and reallocated its businesses within existing geographic segments. The restructuring does not restate any previously reported consolidated financial results.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Effective January 1, 2025, The Coca-Cola Company sunset its Global Ventures operating segment, moving Costa’s non‑ready‑to‑drink businesses into the Europe, Middle East and Africa segment and reporting Costa’s ready‑to‑drink business and Monster fees within the appropriate geographic segments.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "effective January 1, 2025, The Coca-Cola Company (“company”) sunset its Global Ventures operating segment to streamline and simplify the company’s operating structure."
+  },
+  {
+   "id": "F2",
+   "statement": "The operating segment restructuring does not reclassify or restate any previously reported consolidated financial results for any period.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The changes in the operating segment structure discussed above do not reclassify nor restate the company’s previously reported consolidated financial results for any period."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7c20e82811affac24551a79b590a44f00da2769fc5538adc9ea94db727ce0560"
+ ]
+}

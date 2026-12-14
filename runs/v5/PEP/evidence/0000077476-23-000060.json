@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000077476-23-000060",
+ "form": "8-K",
+ "accepted_utc": "2023-10-10T10:05:29.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported Q3 2023 results showing revenue and earnings growth and raised its full‑year EPS guidance. The company also disclosed higher cash balances, increased short‑term debt, and changes to its dividend and share‑repurchase payouts.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Q3 2023 net revenue was $23,453 million, up from $21,971 million in the prior year, a 6.7% increase.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Revenue $ 23,453 $ 21,971"
+  },
+  {
+   "id": "F2",
+   "statement": "Q3 2023 diluted earnings per share were $2.24, compared with $1.95 in the prior year, a 15% increase.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 2.24 $ 1.95"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo now expects its full‑year 2023 core constant currency EPS to increase 13 percent, up from the previously forecast 12 percent.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "we now expect our full-year 2023 core constant currency EPS to increase 13 percent (previously 12 percent)"
+  },
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents rose to $10,017 million as of September 9, 2023, from $4,954 million at year‑end 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 10,017 $ 4,954"
+  },
+  {
+   "id": "F6",
+   "statement": "Short‑term debt obligations increased to $8,937 million, up from $3,414 million at year‑end 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Short-term debt obligations $ 8,937 $ 3,414"
+  },
+  {
+   "id": "F7",
+   "statement": "Cash dividends paid were $4,941 million, higher than $4,586 million in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash dividends paid (4,941) (4,586)"
+  },
+  {
+   "id": "F8",
+   "statement": "Share repurchases of common stock were $751 million, down from $1,156 million in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Share repurchases - common (751) (1,156)"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "The company continues to expect 10 percent organic revenue growth for fiscal year 2023.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "continue to expect: • 10 percent organic revenue growth",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "50c740b423abf5f5d3567174fa3bd2687119a861f0ac56132c21cb09b88920f6"
+ ]
+}

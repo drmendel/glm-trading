@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000077476-24-000003",
+ "form": "8-K",
+ "accepted_utc": "2024-01-18T21:32:53.000Z",
+ "ok": true,
+ "summary": "The filing reports the resignation of Kirk Tanner, CEO of PepsiCo Beverages North America, effective February 2, 2024. This management change may affect shareholder sentiment.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Kirk Tanner, Chief Executive Officer of PepsiCo Beverages North America, announced his resignation effective February 2, 2024.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "On January 16, 2024, Kirk Tanner, Chief Executive Officer, PepsiCo Beverages North America, notified PepsiCo, Inc. (the “Company”) of his intent to resign from the Company, effective February 2, 2024."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "352fb506ff61b56477d22b924ad73baa9bcc3573efbf5d3d49145acfd2c68448"
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "filing_id": "0001552781-24-000325",
+ "form": "8-K",
+ "accepted_utc": "2024-05-14T20:08:20.000Z",
+ "ok": true,
+ "summary": "The filing reports the completion of a €1 billion Euro‑denominated notes offering consisting of two tranches. It also outlines the intended use of the net proceeds for corporate purposes, debt repayment and tax litigation. ",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company completed a public offering of €500,000,000 aggregate principal amount of its 3.125% Notes due 2032.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "completed its previously announced public offering of €500,000,000 aggregate principal amount of its 3.125% Notes due 2032"
+  },
+  {
+   "id": "F3",
+   "statement": "The net proceeds of €1,000,000,000 will be used for general corporate purposes, including working capital, capital expenditures, and acquisitions.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Company intends to use the net proceeds from the offering of the Euro Notes for general corporate purposes, which may include working capital, capital expenditures, acquisitions"
+  },
+  {
+   "id": "F4",
+   "statement": "The proceeds may also be used to redeem or repay short- and long-term borrowings and to make payments related to ongoing U.S. tax litigation.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "and redemption and repayment of short-term or long-term borrowings, as well as for making any potential payments in connection with the Company’s ongoing tax litigation"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "The Company completed a public offering of €500,000,000 aggregate principal amount of its 3.500% Notes due 2044.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "completed its previously announced public offering of €500,000,000 aggregate principal amount of its 3.500% Notes due 2044",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "a8e2b95472423b74eac71d5417439ba103350ed179af7de921ad6bba5be4909d"
+ ]
+}

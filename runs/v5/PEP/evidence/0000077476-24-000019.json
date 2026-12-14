@@ -1,0 +1,65 @@
+{
+ "filing_id": "0000077476-24-000019",
+ "form": "8-K",
+ "accepted_utc": "2024-04-22T21:59:24.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported modest growth in Q1 2024, with net revenue of $18.25 billion, EPS of $1.48 and operating profit of $2.72 billion, all up versus the prior year. The company also reaffirmed its 2024 guidance, announced a 7% dividend increase and expects $8.2 billion in total cash returns to shareholders.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net revenue for the 12 weeks ended March 23, 2024 was $18,250 million, up from $17,846 million in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Revenue $ 18,250 $ 17,846"
+  },
+  {
+   "id": "F2",
+   "statement": "Diluted earnings per share for the 12 weeks ended March 23, 2024 were $1.48, compared with $1.40 in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 1.48 $ 1.40"
+  },
+  {
+   "id": "F4",
+   "statement": "Cash and cash equivalents at the end of the period were $8,130 million, up from $4,837 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and Cash Equivalents and Restricted Cash, End of Period $ 8,130 $ 4,837"
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo announced a 7 percent annualized dividend increase that will begin with the June 2024 payment.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "our previously announced 7 percent annualized dividend increase is expected to begin with our June 2024 payment"
+  },
+  {
+   "id": "F6",
+   "statement": "The company expects total cash returns to shareholders of approximately $8.2 billion in 2024, comprising $7.2 billion in dividends and $1.0 billion in share repurchases.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total cash returns to shareholders of approximately $8.2 billion, comprised of dividends of $7.2 billion and share repurchases of $1.0 billion."
+  },
+  {
+   "id": "F7",
+   "statement": "Long‑term debt obligations were $37,707 million at the end of the period, slightly higher than $37,595 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Long-Term Debt Obligations 37,707 37,595"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Operating profit for the 12 weeks ended March 23, 2024 was $2,717 million, versus $2,629 million in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating Profit $ 2,717 $ 2,629",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "10f4d5e637beb3c485081dffaed5510c86a8cb0bd1e4febc948b7160ec87aaf9"
+ ]
+}

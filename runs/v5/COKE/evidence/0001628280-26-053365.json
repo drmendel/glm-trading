@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001628280-26-053365",
+ "form": "8-K",
+ "accepted_utc": "2026-08-05T20:13:40.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated reported higher second‑quarter sales and gross profit but lower operating margin and net income. The company also repaid debt, invested in capital projects and generated stronger operating cash flow.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 10.6% to $2.1 billion in the second quarter of 2026.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 10.6% to $2.1 billion in the second quarter of 2026."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit in the second quarter of 2026 was $778.4 million, an increase of $35.9 million, or 4.8%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the second quarter of 2026 was $778.4 million, an increase of $35.9 million, or 4.8%."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating margin for the second quarter of 2026 was 13.2% as compared to 14.7% for the second quarter of 2025, a decrease of 150 basis points.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating margin for the second quarter of 2026 was 13.2% as compared to 14.7% for the second quarter of 2025, a decrease of 150 basis points."
+  },
+  {
+   "id": "F6",
+   "statement": "During the first half of 2026, the company invested approximately $147 million in capital expenditures.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "During the first half of 2026, we invested approximately $147 million in capital expenditures."
+  },
+  {
+   "id": "F7",
+   "statement": "Net income in the second quarter of 2026 was $158.8 million, compared to $187.4 million in the second quarter of 2025, a decline of $28.6 million, or 15.2%.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income in the second quarter of 2026 was $158.8 million, compared to $187.4 million in the second quarter of 2025, a decline of $28.6 million, or 15.2%."
+  },
+  {
+   "id": "F8",
+   "statement": "Net cash provided by operating activities was $420,647 thousand in the first half of 2026, up from $406,221 thousand in the first half of 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Net cash provided by operating activities $ 420,647 $ 406,221"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "SD&A expenses in the second quarter of 2026 increased $36.7 million, or 7.8%.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses in the second quarter of 2026 increased $36.7 million, or 7.8%.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "During the second quarter of 2026, the company made early repayments of $125 million of principal on one of its term loans.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the second quarter of 2026, we made early repayments of $125 million of principal on one of our term loans.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "00811f39c302c72ba945395b597000fd916801b15702ebb66d4cd2d5b8005756"
+ ]
+}

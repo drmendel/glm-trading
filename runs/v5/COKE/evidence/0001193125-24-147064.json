@@ -1,0 +1,53 @@
+{
+ "filing_id": "0001193125-24-147064",
+ "form": "8-K",
+ "accepted_utc": "2024-05-24T20:16:07.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated entered into agreements to issue new senior notes, generating approximately $1.188 billion in net proceeds. The company also updated its trustee arrangement for existing debt.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "The Company expects to receive approximately $1.188 billion in net proceeds from the issuance after expenses and the underwriting discount.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "receive net proceeds, after expenses and the underwriting discount, of approximately $1,188 million."
+  },
+  {
+   "id": "F4",
+   "statement": "The Company entered into a Supplemental Indenture appointing Truist Bank as successor trustee for its debt securities.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "the Company entered into a Supplemental Indenture (the “Supplemental Indenture”) with U.S. Bank Trust Company, National Association (the “Prior Trustee”) and Truist Bank (the “Successor Trustee”), which supplements the Indenture"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "The Company entered into an underwriting agreement to sell $700 million of 5.250% notes due 2029 and $500 million of 5.450% notes due 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "sale of $700,000,000 aggregate principal amount of the Company’s 5.250% Notes due 2029 and $500,000,000 aggregate principal amount of the Company’s 5.450% Notes due 2034",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "The notes are being issued under the Company’s registration statement on Form S-3 filed on December 14, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "registered under the Securities Act of 1933, as amended, pursuant to the Company’s registration statement on Form S-3 (Registration No. 333-276049) filed ... on December 14, 2023.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "The underwriting agreement lists Wells Fargo Securities, BofA Securities, PNC Capital Markets and Truist Securities as the underwriters.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "entered into an underwriting agreement ... with Wells Fargo Securities, LLC, BofA Securities, Inc., PNC Capital Markets LLC and Truist Securities, Inc., as representatives of the several underwriters",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "9f818ed8759246f024990413f9db55d8dfc00490d1dd453f9323d254cb71cd03"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000021344-24-000047",
+ "form": "8-K",
+ "accepted_utc": "2024-08-21T21:21:35.000Z",
+ "ok": true,
+ "summary": "The filing reports that the Talent and Compensation Committee approved supplemental award notifications for certain 2022 and 2023 restricted stock unit and performance share unit agreements. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Talent and Compensation Committee approved the adoption of supplement award notifications for certain 2022 and 2023 restricted stock unit and performance share unit agreements.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "approved the adoption of supplement award notifications (the “Supplements”) applicable to certain 2022 and 2023 restricted stock unit agreements and performance share unit agreements"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ccef7b4053d45aa282bccd23e9a017671a27e03052f138176794b38f439221b7"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "filing_id": "0000077476-24-000058",
+ "form": "8-K",
+ "accepted_utc": "2024-12-11T21:34:10.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced a senior finance leadership transition, appointing Christine E. Tammara as the new Controller effective after the current Controller's retirement. No compensation arrangement has been made for the appointee at this time.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "Marie T. Gallagher will retire as Senior Vice President and Controller (Principal Accounting Officer) on May 3, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "effective upon the previously announced retirement of Marie T. Gallagher, the Company’s current Senior Vice President and Controller (Principal Accounting Officer), on May 3, 2025"
+  },
+  {
+   "id": "F3",
+   "statement": "The Company has not entered into any compensation arrangements with Ms. Tammara at the time of this report.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "At the time of this report, the Company has not entered into any compensation arrangements with Ms. Tammara"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Christine E. Tammara was appointed on November 20, 2024 as Senior Vice President and Controller (Principal Accounting Officer) of PepsiCo, effective upon the retirement of the current controller.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointment on November 20, 2024, of Christine E. Tammara to the role of Senior Vice President and Controller (Principal Accounting Officer)",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "d3dd0cd7c0606b7970a9974bb726bf532e0b00a25ddb94a3c148b9a07aa92efc"
+ ]
+}

@@ -16,9 +16,9 @@ CATALOG = {
     "FUTURE:F1": {"kind": "filing", "accepted_utc": "2026-07-17T20:30:00.000Z", "text": "after 16:00"},
     "OLD:F1": {"kind": "filing", "accepted_utc": "2026-06-01T20:10:00.000Z", "text": "net income down"},
 }
-CALM = {"vol60": 0.15, "vol_long": 0.15}  # as volatile as usual: 100 % exposure
-VOLATILE = {"vol60": 0.40, "vol_long": 0.20}  # twice the usual volatility: 50 % exposure
-QUIET = {"vol60": 0.10, "vol_long": 0.30}  # a third of the usual volatility: 300 %, capped at 150 %
+CALM = {"market_vol60": 0.15, "market_vol_long": 0.15}  # as volatile as usual: 100 % exposure
+VOLATILE = {"market_vol60": 0.40, "market_vol_long": 0.20}  # twice the usual volatility: 50 % exposure
+QUIET = {"market_vol60": 0.10, "market_vol_long": 0.30}  # a third of the usual volatility: 300 %, capped at 150 %
 
 
 def flag(neg=True, conf=0.8, ids=("0001628280-26-047886:F1",)):
@@ -49,14 +49,14 @@ def test_r2_volatility_caps_exposure():
 
 
 def test_small_target_changes_are_held_without_an_order():
-    d = run({"vol60": 0.22, "vol_long": 0.20}, current=0.95)  # target 0.909, within the 10-point band
+    d = run({"market_vol60": 0.22, "market_vol_long": 0.20}, current=0.95)  # target 0.909, within the 10-point band
     assert (d.final, d.target) == ("HOLD", 0.95)
-    assert run({"vol60": 0.30, "vol_long": 0.20}, current=0.80).final == "SELL"  # target 0.667
+    assert run({"market_vol60": 0.30, "market_vol_long": 0.20}, current=0.80).final == "SELL"  # target 0.667
 
 
 def test_undefined_volatility_means_full_exposure():
-    assert run({"vol60": None, "vol_long": None}, current=0.0).target == 1.0
-    assert run({"vol60": 0.2, "vol_long": None}, current=0.0).target == 1.0  # 3-year history still warming up
+    assert run({"market_vol60": None, "market_vol_long": None}, current=0.0).target == 1.0
+    assert run({"market_vol60": 0.2, "market_vol_long": None}, current=0.0).target == 1.0  # 3-year history still warming up
 
 
 @pytest.mark.parametrize("cur,tgt,expected", [(0.0, 0.05, "BUY"), (0.05, 0.0, "SELL"), (0.5, 0.55, "HOLD"), (0.5, 0.65, "BUY"), (0.5, 0.35, "SELL")])

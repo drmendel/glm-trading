@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000317540-25-000070",
+ "form": "10-Q",
+ "accepted_utc": "2025-07-24T20:13:26.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported modest sales growth and higher profitability in Q2 2025, while first‑half net income fell due to lower volume and fewer selling days. The company also continued its share repurchase program.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 3.3% to $1.9 billion in the second quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 3.3% to $1.9 billion in the second quarter of 2025"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit in the second quarter of 2025 was $742.5 million, an increase of $25.8 million, or 3.6%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the second quarter of 2025 was $742.5 million, an increase of $25.8 million, or 3.6%"
+  },
+  {
+   "id": "F4",
+   "statement": "Income from operations in the second quarter of 2025 was $272.1 million, compared to $259.1 million in the second quarter of 2024, an increase of 5.0%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in the second quarter of 2025 was $272.1 million, compared to $259.1 million in the second quarter of 2024, an increase of 5.0%"
+  },
+  {
+   "id": "F5",
+   "statement": "Net income in the second quarter of 2025 was $187.4 million, compared to $172.8 million in the second quarter of 2024, an increase of $14.6 million, or 8.4%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the second quarter of 2025 was $187.4 million, compared to $172.8 million in the second quarter of 2024, an increase of $14.6 million, or 8.4%"
+  },
+  {
+   "id": "F7",
+   "statement": "Net income in the first half of 2025 was $291.0 million, compared to $338.6 million in the first half of 2024, a decline of $47.6 million, or 14.0%.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income in the first half of 2025 was $291.0 million, compared to $338.6 million in the first half of 2024, a decline of $47.6 million, or 14.0%"
+  },
+  {
+   "id": "F8",
+   "statement": "During the second quarter of 2025, the Company repurchased 291,930 split-adjusted shares of Common Stock for an aggregate purchase price of $34.4 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "During the second quarter of 2025, the Company repurchased 291,930 split-adjusted shares of Common Stock under the share repurchase program for an aggregate purchase price of $34.4 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "SD&A expenses in the second quarter of 2025 increased $12.8 million, or 2.8%.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses in the second quarter of 2025 increased $12.8 million, or 2.8%",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "Net sales increased 1.4% to $3.4 billion in the first half of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 1.4% to $3.4 billion in the first half of 2025",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "520cff48b9e87183bdbef732d2009a687146095e389cf6236679b4066472622e"
+ ]
+}

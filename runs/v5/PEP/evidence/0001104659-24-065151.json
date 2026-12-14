@@ -1,0 +1,46 @@
+{
+ "filing_id": "0001104659-24-065151",
+ "form": "8-K",
+ "accepted_utc": "2024-05-24T20:32:17.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported the termination of its prior $4.2 billion revolving credit facilities and entered into new $5 billion 364‑day and five‑year facilities, each with optional increases to $5.75 billion. The new facilities provide additional liquidity for general corporate purposes.",
+ "facts": [],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo terminated its $4.2 billion 364‑day unsecured revolving credit agreement with no outstanding borrowings at the time of termination.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Effective May 24, 2024, PepsiCo terminated the $4,200,000,000 364 day unsecured revolving credit agreement; there were no outstanding borrowings at termination.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo entered into a new $5 billion 364‑day unsecured revolving credit agreement that expires on May 23, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "On May 24, 2024, PepsiCo entered into a new $5,000,000,000 364 day unsecured revolving credit agreement that expires on May 23, 2025.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo entered into a new $5 billion five‑year unsecured revolving credit agreement that expires on May 24, 2029 and includes a $750 million swing line sub‑facility.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "On May 24, 2024, PepsiCo entered into a new $5,000,000,000 five year unsecured revolving credit agreement that expires on May 24, 2029.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "The new credit facilities allow PepsiCo to borrow up to $5 billion for general corporate purposes, including working capital, capital investments and acquisitions.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Company has requested that the Lenders agree to extend credit ... up to $5,000,000,000 for general corporate purposes, including working capital, capital investments and acquisitions.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "ebb72a6dd8f94ecdfb6c1b87a6633e6fa634cdd57508d9800bc89531c21f1d4e"
+ ]
+}

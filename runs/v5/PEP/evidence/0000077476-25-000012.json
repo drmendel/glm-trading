@@ -1,0 +1,42 @@
+{
+ "filing_id": "0000077476-25-000012",
+ "form": "8-K/A",
+ "accepted_utc": "2025-02-07T22:16:40.000Z",
+ "ok": true,
+ "summary": "The filing reports the appointment of Christine Tammara as Senior Vice President and Controller, effective May 3, 2025, along with details of her compensation. The disclosed salary, incentive target, and promotion award values represent new cost commitments for the company.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Christine Tammara was appointed Senior Vice President and Controller, effective May 3, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointed Christine Tammara to the role of Senior Vice President and Controller (Principal Accounting Officer) of the Company, effective May 3, 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "Ms. Tammara’s annual base salary for her new role is $450,000, effective May 3, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "set Ms. Tammara’s annual base salary for her new role at $450,000"
+  },
+  {
+   "id": "F3",
+   "statement": "Ms. Tammara’s annual incentive target is 95% of her base salary, effective May 3, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "annual incentive target at 95% of base salary"
+  },
+  {
+   "id": "F4",
+   "statement": "Ms. Tammara is expected to receive a promotion award on July 1, 2025 with a target grant date value of $225,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "expected to receive a promotion award on July 1, 2025 with a target grant date value of $225,000"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "66fdb8df69ecdb36d7d6b21a3cb9d879066187ff735ea7bbbebb31123c7a425d"
+ ]
+}

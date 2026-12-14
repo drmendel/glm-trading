@@ -1,0 +1,76 @@
+{
+ "filing_id": "0000021344-25-000029",
+ "form": "10-Q",
+ "accepted_utc": "2025-05-01T19:38:52.000Z",
+ "ok": true,
+ "summary": "The filing reports a $760 million impairment charge on the BodyArmor trademark and a 2% decline in net operating revenues for Q1 2025. Operating income, margin and gross profit margin improved, while dividends fell and debt issuances rose.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company recorded an impairment charge of $760 million on the BodyArmor trademark in the three months ended March 28, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded an impairment charge of $760 million."
+  },
+  {
+   "id": "F3",
+   "statement": "Gross profit margin increased to 62.6% for the three months ended March 28, 2025, up from 62.5% in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Our gross profit margin increased to 62.6% for the three months ended March 28, 2025, compared to 62.5% for the three months ended March 29, 2024."
+  },
+  {
+   "id": "F6",
+   "statement": "Dividends paid in the three months ended March 28, 2025 were $89 million, down from $99 million in the same period of 2024.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "During the three months ended March 28, 2025 and March 29, 2024, the Company paid dividends of $89 million and $99 million, respectively."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Net operating revenues for the three months ended March 28, 2025 were $11,129 million, a decrease of $171 million (2%) versus the same period in 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "During the three months ended March 28, 2025, net operating revenues were $11,129 million, compared to $11,300 million during the three months ended March 29, 2024, a decrease of $171 million.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Operating income rose to $3,659 million in the three months ended March 28, 2025, an increase of $1,518 million (71%) versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "During the three months ended March 28, 2025, operating income was $3,659 million, compared to $2,141 million in the prior year, an increase of $1,518 million, or 71%.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Consolidated operating margin improved to 32.9% for the three months ended March 28, 2025, up from 18.9% in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin is a ratio calculated by dividing operating income by net operating revenues. Consolidated 32.9 % 18.9 %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "The Company repurchased 4.3 million shares for a total cost of $279 million at an average price of $65.04 per share in the three months ended March 28, 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "The Company repurchased 4.3 million shares ... at an average cost of $65.04 per share, for a total cost of $279 million.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "The Company issued $5,436 million of debt during the three months ended March 28, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "The Company had issuances of debt of $5,436 million during the three months ended March 28, 2025.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "b154339825701480bb8edfae89db799c2b6d87417bfacf0bc7c465f446f4390b"
+ ]
+}

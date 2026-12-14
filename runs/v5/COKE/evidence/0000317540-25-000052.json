@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-25-000052",
+ "form": "8-K",
+ "accepted_utc": "2025-04-30T20:12:11.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported declines in sales, profit and margins for Q1 2025 versus the prior year, while cash balances rose and capital spending continued. Operating expenses also increased, adding pressure on earnings.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales decreased 0.7% to $1.6 billion in the first quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales decreased 0.7% to $1.6 billion in the first quarter of 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit in the first quarter of 2025 was $627.1 million, a decrease of $13.5 million, or 2.1%.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross profit in the first quarter of 2025 was $627.1 million, a decrease of $13.5 million, or 2.1%"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating margin for the first quarter of 2025 was 12.0% as compared to 13.5% for the first quarter of 2024, a decrease of 150 basis points.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating margin for the first quarter of 2025 was 12.0% as compared to 13.5% for the first quarter of 2024, a decrease of 150 basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "Income from operations in the first quarter of 2025 was $189.8 million, compared to $215.4 million in the first quarter of 2024, a decrease of 11.9%.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Income from operations in the first quarter of 2025 was $189.8 million, compared to $215.4 million in the first quarter of 2024, a decrease of 11.9%."
+  },
+  {
+   "id": "F5",
+   "statement": "Net income in the first quarter of 2025 was $103.6 million, compared to $165.7 million in the first quarter of 2024, a decline of $62.1 million.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income in the first quarter of 2025 was $103.6 million, compared to $165.7 million in the first quarter of 2024, a decline of $62.1 million."
+  },
+  {
+   "id": "F6",
+   "statement": "Cash and cash equivalents increased to $1.152 billion at March 28, 2025 from $1.136 billion at December 31, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 1,151,805 $ 1,135,824"
+  },
+  {
+   "id": "F7",
+   "statement": "In the first quarter of 2025, we invested approximately $98 million in capital expenditures as we continue to optimize our supply chain and invest for future growth.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "In the first quarter of 2025, we invested approximately $98 million in capital expenditures as we continue to optimize our supply chain and invest for future growth."
+  },
+  {
+   "id": "F8",
+   "statement": "Selling, delivery and administrative (“SD&A”) expenses in the first quarter of 2025 increased $12.1 million, or 2.9%.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Selling, delivery and administrative (“SD&A”) expenses in the first quarter of 2025 increased $12.1 million, or 2.9%."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "16900118bb5aa04a42f253d8ecf6545f7a2b4b008f95edc2c750ae6fb06f8cf8"
+ ]
+}

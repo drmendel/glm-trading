@@ -19,7 +19,7 @@ class Period:
     last_decision: date
 
 
-# Workflow v4 (Coca-Cola Consolidated, COKE; holdout stocks KO and PEP). The Design Period is 2026 up to the last Decision Date whose full horizon is
+# Workflow v5 (Coca-Cola Consolidated, COKE; v4 holdout KO and PEP, v5 holdout: nine staples). The Design Period is 2026 up to the last Decision Date whose full horizon is
 # observable on 2026-11-30. The Test Period is a window after the model's June 2024 knowledge cutoff
 # on which no rule was evaluated before prompts and rules were frozen (one disclosed look at COKE's
 # buy-and-hold figures: see docs/adr/20261213-2300-v3-coke-volatility-sizing-llm-veto.md).
@@ -61,11 +61,11 @@ class Config:
     evidence_max_age_days: int = 100
     filing_text_max_chars: int = 60_000
 
-    # Decision and risk rules (chosen on 2000 - Jun 2024 price history of COKE and 11 staples peers,
-    # see research/leverage_research.py and the v4 ADR; never on the Test Period)
-    vol_window: int = 60  # trading days of daily returns behind the current realised volatility
-    vol_long_window: int = 756  # three years: the stock's own normal risk level
-    max_exposure: float = 1.5  # R2: exposure = min(max_exposure, long-run volatility / current volatility)
+    # Decision and risk rules (chosen on 2000 - Jun 2024 price history of COKE and 11 staples peers by the
+    # criterion in research/v5_protocol.md, see research/v5_research.py; never on a holdout)
+    vol_window: int = 60  # trading days of SPY daily returns behind the market's current realised volatility
+    vol_long_window: int = 756  # three years: the market's normal risk level
+    max_exposure: float = 1.5  # R2: exposure = min(max_exposure, SPY long-run volatility / SPY current volatility)
     rebalance_band: float = 0.10  # orders only when the target moves this far from the current exposure
     red_flag_exposure: float = 0.0  # R1: exposure while a confident fundamental red flag stands (a veto)
     min_confidence: float = 0.6  # R1: an LLM red flag counts only at this confidence
@@ -91,7 +91,7 @@ class Config:
     )
 
     data_dir: Path = REPO_ROOT / "data"
-    runs_dir: Path = REPO_ROOT / "runs" / "v4" / "COKE"
+    runs_dir: Path = REPO_ROOT / "runs" / "v5" / "COKE"
     llm_cache_dir: Path = REPO_ROOT / "runs" / "llm_cache"  # shared by all workflow versions
 
     @property
@@ -103,15 +103,26 @@ class Config:
         return self.data_dir / "edgar" / self.ticker
 
 
-# The workflow's stock and the holdout stocks. KO and PEP were fixed as the holdout before any of their
-# prices after June 2024 were looked at; they test the frozen v4 workflow on stocks it was not designed on.
+# The workflow's stock and the holdout stocks. KO and PEP were the v4 holdout and are now seen. The nine
+# v5 holdout stocks were fixed in research/v5_protocol.md before any of their prices after June 2024 were
+# downloaded; they test the frozen v5 workflow once. Names and exchanges as the SEC lists them (Dec 2026).
 COMPANIES = {
     "COKE": {"company": "Coca-Cola Consolidated, Inc.", "exchange": "Nasdaq", "company_name": "COCA-COLA CONSOLIDATED", "cik": 317540},
     "KO": {"company": "The Coca-Cola Company", "exchange": "NYSE", "company_name": "COCA COLA CO", "cik": 21344},
     "PEP": {"company": "PepsiCo, Inc.", "exchange": "Nasdaq", "company_name": "PEPSICO", "cik": 77476},
+    "PG": {"company": "The Procter & Gamble Company", "exchange": "NYSE", "company_name": "PROCTER & GAMBLE", "cik": 80424},
+    "CL": {"company": "Colgate-Palmolive Company", "exchange": "NYSE", "company_name": "COLGATE PALMOLIVE", "cik": 21665},
+    "KMB": {"company": "Kimberly-Clark Corporation", "exchange": "Nasdaq", "company_name": "KIMBERLY CLARK", "cik": 55785},
+    "GIS": {"company": "General Mills, Inc.", "exchange": "NYSE", "company_name": "GENERAL MILLS", "cik": 40704},
+    "HSY": {"company": "The Hershey Company", "exchange": "NYSE", "company_name": "HERSHEY", "cik": 47111},
+    "MO": {"company": "Altria Group, Inc.", "exchange": "NYSE", "company_name": "ALTRIA GROUP", "cik": 764180},
+    "MNST": {"company": "Monster Beverage Corporation", "exchange": "Nasdaq", "company_name": "MONSTER BEVERAGE", "cik": 865752},
+    "WMT": {"company": "Walmart Inc.", "exchange": "Nasdaq", "company_name": "WALMART", "cik": 104169},
+    "COST": {"company": "Costco Wholesale Corporation", "exchange": "Nasdaq", "company_name": "COSTCO WHOLESALE", "cik": 909832},
 }
+HOLDOUT_V5 = ("PG", "CL", "KMB", "GIS", "HSY", "MO", "MNST", "WMT", "COST")
 
 
 def load_config(ticker: str = "COKE") -> Config:
     load_dotenv(find_dotenv(usecwd=True))
-    return Config(ticker=ticker, runs_dir=REPO_ROOT / "runs" / "v4" / ticker, **COMPANIES[ticker])
+    return Config(ticker=ticker, runs_dir=REPO_ROOT / "runs" / "v5" / ticker, **COMPANIES[ticker])

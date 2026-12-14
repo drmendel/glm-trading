@@ -126,8 +126,9 @@ class LLMClient:
         rec["cached"] = False
         return rec
 
-    def complete_json(self, stage: str, messages: list[dict], schema: dict, meta: dict | None = None) -> LLMResult:
-        """Ask for JSON matching `schema`; one corrective retry; never raises on bad model output."""
+    def complete_json(self, stage: str, messages: list[dict], schema: dict, meta: dict | None = None, repair=None) -> LLMResult:
+        """Ask for JSON matching `schema`; one corrective retry; never raises on bad model output.
+        `repair` may mend known harmless slips before validation (see schemas.repair_fundamental)."""
         attempts = []
         msgs = list(messages)
         error = None
@@ -137,6 +138,8 @@ class LLMClient:
             self._log(stage, meta, rec)
             try:
                 data = json.loads(rec["content"])
+                if repair is not None:
+                    data = repair(data)
                 jsonschema.validate(data, schema)
                 return LLMResult(True, data, None, attempts)
             except (json.JSONDecodeError, jsonschema.ValidationError) as e:

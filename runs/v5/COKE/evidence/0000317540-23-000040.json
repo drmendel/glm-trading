@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-23-000040",
+ "form": "8-K",
+ "accepted_utc": "2023-08-02T20:13:42.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated reported strong second‑quarter results with higher sales, profit and operating margin, while case volume fell. Liquidity improved and capital spending continued in the first half of 2023.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 9% to $1.74 billion in Q2 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 9% to $1.74 billion in the second quarter of 2023"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit rose 22% to $671.6 million in Q2 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the second quarter of 2023 was $671.6 million, an increase of $120.9 million, or 22%"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating margin reached a record 13.4% in Q2 2023, up 420 basis points from Q2 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the second quarter of 2023 was 13.4% as compared to 9.2% in the second quarter of 2022, an increase of 420 basis points"
+  },
+  {
+   "id": "F4",
+   "statement": "Standard physical case volume declined 4.0% in Q2 2023.",
+   "category": "production",
+   "direction": "negative",
+   "quote": "Standard physical case volume declined 4.0% in the second quarter of 2023"
+  },
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents were $430.2 million at June 30 2023, up from $197.6 million at December 31 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 430,172 $ 197,648"
+  },
+  {
+   "id": "F6",
+   "statement": "The company invested $92.9 million in capital expenditures in the first half of 2023.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "we invested $92.9 million in capital expenditures"
+  },
+  {
+   "id": "F7",
+   "statement": "Income from operations increased 59% to $233.7 million in Q2 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in the second quarter of 2023 was $233.7 million, compared to $147.3 million in the second quarter of 2022, an increase of 59%"
+  },
+  {
+   "id": "F8",
+   "statement": "Net income rose $22.8 million to $122.3 million in Q2 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the second quarter of 2023 was $122.3 million, compared to $99.6 million in the second quarter of 2022, an improvement of $22.8 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "c771d27280437a336ea2defb3a0a349c63bf36648c1129a56cb9de5b7d79cb08"
+ ]
+}

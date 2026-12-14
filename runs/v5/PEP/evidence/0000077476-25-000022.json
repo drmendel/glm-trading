@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000077476-25-000022",
+ "form": "8-K",
+ "accepted_utc": "2025-04-23T22:13:29.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported a decline in Q1 2025 revenue and earnings, while raising its dividend and outlining lower EPS growth expectations. The company also increased debt and restructuring charges, and used more cash in operations.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net revenue for the 12 weeks ended March 22, 2025 was $17,919 million, down from $18,250 million in the prior year, a 1.8% decline.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net Revenue $ 17,919 $ 18,250"
+  },
+  {
+   "id": "F2",
+   "statement": "Diluted earnings per share for the quarter were $1.33, compared with $1.48 in the prior year, a 10% decrease.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 1.33 $ 1.48"
+  },
+  {
+   "id": "F4",
+   "statement": "The company announced a 5% increase in its annualized dividend per share beginning with the June 2025 payment, marking its 53rd consecutive annual increase.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "we also previously announced a 5 percent increase in our annualized dividend per share beginning with the June 2025 payment, representing our 53rd consecutive annual increase."
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo targets total cash returns to shareholders of approximately $8.6 billion in 2025, comprising $7.6 billion in dividends and $1.0 billion in share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total cash returns to shareholders of approximately $8.6 billion, comprised of dividends of $7.6 billion and share repurchases of $1.0 billion."
+  },
+  {
+   "id": "F6",
+   "statement": "Proceeds from issuances of long‑term debt were $3,505 million in the quarter, up from $1,761 million in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Proceeds from issuances of long-term debt 3,505 1,761"
+  },
+  {
+   "id": "F7",
+   "statement": "Restructuring and impairment charges rose to $213 million in the quarter, compared with $96 million in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Restructuring and impairment charges 213 96"
+  },
+  {
+   "id": "F8",
+   "statement": "Net cash used for operating activities was $973 million, higher than the $1,041 million used in the comparable prior‑year period.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net Cash Used for Operating Activities (973) (1,041)"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "PepsiCo now expects core constant‑currency EPS for 2025 to be approximately even with the prior year, down from a prior expectation of mid‑single‑digit growth.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "we now expect core constant currency EPS to be approximately even with the prior year (previously expected mid-single-digit growth)",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "71bfb13c0b15246d294b739e2929bda07369d80d257b032ba41add5c89e4f95d"
+ ]
+}

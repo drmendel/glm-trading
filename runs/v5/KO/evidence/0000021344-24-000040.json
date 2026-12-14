@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000021344-24-000040",
+ "form": "8-K",
+ "accepted_utc": "2024-07-23T20:15:42.000Z",
+ "ok": true,
+ "summary": "The filing announces the retirement of three long‑time directors effective August 1, 2024, and notes their combined 48 years of board service. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Three longtime board members – Barry Diller, Alexis Herman and Marc Bolland – are retiring from the Board, effective August 1, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "each notified the Company of his or her decision to retire from the Board, effective August 1, 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "The three directors have served a combined 48 years on The Coca‑Cola Company board.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The three directors have served a combined 48 years on The Coca-Cola Company board."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "96d478a41af67aa5b43629594758e78d685e59abffb0fc57a2c6c2185db2600b"
+ ]
+}

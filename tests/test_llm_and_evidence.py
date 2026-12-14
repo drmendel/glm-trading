@@ -7,7 +7,7 @@ import pytest
 from glm_trading import promptlib
 from glm_trading.evidence import extract, quote_in_text
 from glm_trading.llm import LLMClient, ReplayMissError
-from glm_trading.schemas import FUNDAMENTAL_SCHEMA
+from glm_trading.schemas import FUNDAMENTAL_SCHEMA, repair_fundamental
 
 
 class FakeTransport:
@@ -49,6 +49,18 @@ def test_schema_violation_twice_fails_without_raising(cfg):
     bad = {**GOOD, "assessment": "MAYBE"}  # not one of the four states
     r = LLMClient(cfg, transport=FakeTransport([bad, bad])).complete_json("decision", MSGS, FUNDAMENTAL_SCHEMA)
     assert not r.ok and "ValidationError" in r.error
+
+
+def test_repair_mends_only_empty_fields_of_not_relevant_answers(cfg):
+    slip = {**GOOD, "assessment": "NOT_RELEVANT", "event_type": None, "evidence_ids": ""}
+    t = FakeTransport([slip])
+    r = LLMClient(cfg, transport=t).complete_json("decision", MSGS, FUNDAMENTAL_SCHEMA, repair=repair_fundamental)
+    assert r.ok and t.calls == 1 and r.data["event_type"] == "none" and r.data["evidence_ids"] == []
+    # a YES with a missing event type is not mended: it must be valid on its own
+    yes = {**GOOD, "assessment": "YES", "event_type": None}
+    other = [{"role": "user", "content": "decide again"}]
+    r = LLMClient(cfg, transport=FakeTransport([yes, yes])).complete_json("decision", other, FUNDAMENTAL_SCHEMA, repair=repair_fundamental)
+    assert not r.ok
 
 
 def test_calls_are_logged(cfg, tmp_path):
@@ -99,3 +111,38 @@ def test_prompt_lock_detects_changes(tmp_path, monkeypatch):
     lock.write_text(json.dumps(data))
     with pytest.raises(promptlib.PromptsChangedError):
         promptlib.check_lock(lock)
+
+
+def _filing(acc, accepted_utc, form="10-Q"):
+    from glm_trading.edgar import Filing
+    return Filing(accession=acc, form=form, items="", accepted_utc=accepted_utc, primary_document="d.htm", url="u")
+
+
+def _ev(f, *statements):
+    from glm_trading.evidence import FilingEvidence
+    facts = [{"id": f"F{i + 1}", "statement": s, "category": "other", "direction": "negative", "quote": "q"} for i, s in enumerate(statements)]
+    return FilingEvidence(filing_id=f.accession, form=f.form, accepted_utc=f.accepted_utc, ok=True, facts=facts)
+
+
+def test_money_amounts_are_normalised():
+    from glm_trading.evidence import money_amounts
+    assert money_amounts("an impairment of $760 million and $ 1,200 Million") == {"760 million", "1200 million"}
+    assert money_amounts("revenue grew 5%") == frozenset()
+
+
+def test_new_fact_repeating_an_earlier_amount_is_marked_and_cannot_back_a_red_flag(cfg):
+    from datetime import date
+    from glm_trading.evidence import evidence_catalog
+    from glm_trading.risk import cites_fresh_filing
+    old = _filing("OLD-24", "2024-07-25T20:00:00.000Z")
+    new = _filing("NEW-25", "2025-10-23T20:00:00.000Z")
+    later = _filing("LATER-25", "2025-11-30T20:00:00.000Z")  # accepted after the decision: not history
+    hist = [(old, _ev(old, "The Company recorded a $760 million impairment of the BodyArmor trademark.")),
+            (new, _ev(new, "Impairment charge of $760 million on the BodyArmor trademark.", "A new $45 million recall charge.")),
+            (later, _ev(later, "A new $45 million recall charge."))]
+    day = date(2025, 10, 24)
+    cat = evidence_catalog([hist[1]], day, cfg, hist)
+    assert cat["NEW-25:F1"]["repeat_of"] == "OLD-24" and "REPEAT" in cat["NEW-25:F1"]["text"]
+    assert cat["NEW-25:F2"]["repeat_of"] is None
+    assert not cites_fresh_filing({"evidence_ids": ["NEW-25:F1"]}, cat, day, cfg)
+    assert cites_fresh_filing({"evidence_ids": ["NEW-25:F2"]}, cat, day, cfg)

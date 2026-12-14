@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001104659-23-117278",
+ "form": "8-K",
+ "accepted_utc": "2023-11-13T21:36:55.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced a multi‑note offering raising about $2.5 billion in net proceeds. The proceeds will be used for general corporate purposes, including repaying commercial paper.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo announced an offering of $1,000,000,000 of its Floating Rate Notes due 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "announced an offering of $1,000,000,000 of its Floating Rate Notes due 2024"
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo announced an offering of $800,000,000 of its 5.250% Senior Notes due 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$800,000,000 of its 5.250% Senior Notes due 2025"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo announced an offering of $700,000,000 of its 5.125% Senior Notes due 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$700,000,000 of its 5.125% Senior Notes due 2026"
+  },
+  {
+   "id": "F4",
+   "statement": "PepsiCo received net proceeds of approximately $2,495 million after underwriting discounts and offering expenses.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "PepsiCo received net proceeds of approximately $2,495 million, after deducting underwriting discounts and estimated offering expenses payable by PepsiCo."
+  },
+  {
+   "id": "F5",
+   "statement": "The net proceeds will be used for general corporate purposes, including repayment of commercial paper.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The net proceeds will be used for general corporate purposes, including the repayment of commercial paper."
+  },
+  {
+   "id": "F6",
+   "statement": "The notes were priced to the public at 100.000% for the floating notes, 99.933% for the 2025 notes, and 99.973% for the 2026 notes.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Price to Public: 100.000% 99.933% 99.973%"
+  },
+  {
+   "id": "F7",
+   "statement": "Maturity dates are November 12, 2024 for the floating notes, November 10, 2025 for the 2025 notes, and November 10, 2026 for the 2026 notes.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Maturity Date: November 12, 2024 November 10, 2025 November 10, 2026"
+  },
+  {
+   "id": "F8",
+   "statement": "Prior to November 10, 2025, the 2025 notes may be called at Treasury Rate plus 10 basis points.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Prior to November 10, 2025, make-whole call at Treasury Rate plus 10 basis points"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "1801a8c8a541f7f5419acd5f78d93acb5a55c36e1460aa76c41a380400c48cf8"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "filing_id": "0000021344-23-000041",
+ "form": "8-K",
+ "accepted_utc": "2023-07-19T21:09:43.000Z",
+ "ok": true,
+ "summary": "The filing reports a board expansion and the election of a new director with associated compensation details. No conflicts of interest or undisclosed arrangements were identified.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "Thomas S. Gayner was appointed to the Board’s Finance Committee.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Gayner was also appointed to the Board’s Finance Committee."
+  },
+  {
+   "id": "F3",
+   "statement": "Under the Directors’ Plan, Mr. Gayner will receive $90,000 in cash paid quarterly and $200,000 in deferred share units for 2023.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "consisting of $90,000 to be paid in quarterly installments in cash and $200,000 to be paid in deferred share units."
+  },
+  {
+   "id": "F4",
+   "statement": "Earlier period: There are no transactions in which Mr. Gayner has an interest requiring disclosure under Item 404(a) of Regulation S‑K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There are no transactions in which Mr. Gayner has an interest requiring disclosure under Item 404(a) of Regulation S-K."
+  },
+  {
+   "id": "F5",
+   "statement": "Earlier period: There is no arrangement or understanding between Mr. Gayner and any other persons pursuant to which he was selected as a director.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There is no arrangement or understanding between Mr. Gayner and any other persons pursuant to which he was selected as a director."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "In 2023, the Board increased its size to 14 members and elected Thomas S. Gayner as a Director, effective immediately.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On July 19, 2023, the Board of Directors of The Coca-Cola Company increased the size of the Board to 14 members and elected Thomas S. Gayner as a Director.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "c6f5171be46af3819a5fb62540267e8ebf76b25549370d546b7fe35122c6839e"
+ ]
+}

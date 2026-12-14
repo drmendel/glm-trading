@@ -1,0 +1,66 @@
+{
+ "filing_id": "0001193125-24-149170",
+ "form": "8-K",
+ "accepted_utc": "2024-05-29T20:16:01.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated issued $1.2 billion of senior unsecured notes with maturities in 2029 and 2034. The notes carry fixed interest rates and include redemption features.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company issued $700,000,000 aggregate principal amount of the 5.250% Notes due 2029.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "completed the issuance and sale of $700,000,000 aggregate principal amount of the Company’s 5.250% Notes due 2029"
+  },
+  {
+   "id": "F4",
+   "statement": "The Notes are senior unsecured obligations and rank equally with the Company’s existing and future senior unsecured indebtedness.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Notes are the Company’s senior unsecured obligations and rank equally with the Company’s existing and future senior unsecured and unsubordinated indebtedness."
+  },
+  {
+   "id": "F5",
+   "statement": "The Company does not intend to list any series of the Notes on a securities exchange.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Company does not intend to apply for the listing of any series of the Notes on any securities exchange"
+  },
+  {
+   "id": "F6",
+   "statement": "The 2029 Notes bear interest at 5.250% per annum and the 2034 Notes bear interest at 5.450% per annum.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The 2029 Notes will bear interest at a rate of 5.250% per annum and the 2034 Notes will bear interest at a rate of 5.450% per annum."
+  },
+  {
+   "id": "F7",
+   "statement": "Prior to the Par Call Dates, the Notes are redeemable at the Company’s option at a price equal to the greater of specified amounts.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "the Notes will be redeemable, at the Company’s option, at a redemption price equal to the greater of"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "The Company issued $500,000,000 aggregate principal amount of the 5.450% Notes due 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "completed the issuance and sale of $500,000,000 aggregate principal amount of the Company’s 5.450% Notes due 2034",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "The total aggregate principal amount of the Notes issued is $1,200,000,000.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "aggregate principal amount of $700,000,000 ... and $500,000,000 ... together with the 2029 Notes, the “Notes”",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "e66402c7eababebba00f49f2451c7f1698f9c448d7b72f9d67e74a3f43680e6b"
+ ]
+}

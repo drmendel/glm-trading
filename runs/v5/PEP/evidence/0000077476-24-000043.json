@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000077476-24-000043",
+ "form": "8-K",
+ "accepted_utc": "2024-07-10T21:53:51.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported modest revenue and earnings improvements in Q2 2024 and updated its 2024 guidance. The company also highlighted cash returns, debt reduction, and a product recall impact.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net revenue for the 12 weeks ended June 15, 2024 was $22,501 million, up from $22,322 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Revenue $ 22,501 $ 22,322"
+  },
+  {
+   "id": "F2",
+   "statement": "Diluted earnings per share for the 12 weeks ended June 15, 2024 were $2.23, compared with $1.99 in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 2.23 $ 1.99"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo now expects to deliver approximately 4 percent organic revenue growth for 2024 (previously at least 4 percent).",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "we now expect to deliver approximately 4 percent organic revenue growth (previously at least 4 percent)"
+  },
+  {
+   "id": "F4",
+   "statement": "The company reaffirmed its target of at least 8 percent core constant‑currency EPS growth for the full‑year 2024.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "have a high degree of confidence in delivering at least 8 percent core constant currency EPS growth for full-year 2024."
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo plans total cash returns to shareholders of about $8.2 billion in 2024, including $7.2 billion in dividends and $1.0 billion in share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total cash returns to shareholders of approximately $8.2 billion, comprised of dividends of $7.2 billion and share repurchases of $1.0 billion"
+  },
+  {
+   "id": "F6",
+   "statement": "Capital spending for the 24‑week period ended June 15, 2024 was $1,701 million, higher than $1,513 million a year earlier.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Investing Activities Capital spending (1,701) (1,513)"
+  },
+  {
+   "id": "F7",
+   "statement": "Long‑term debt obligations decreased to $36,638 million at June 15, 2024 from $37,595 million at the same point last year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Long-Term Debt Obligations 36,638 37,595"
+  },
+  {
+   "id": "F8",
+   "statement": "Net revenue was negatively impacted by a voluntary recall of certain bars and cereals in the Quaker Foods North America division.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Net revenue decline was impacted by a previously announced voluntary recall of certain bars and cereals in our Quaker Foods North America division (Quaker Recall)."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "6f9cc39f6e11a8d5ed79e8b2d3f3256e7c7c86bd12c3a07831387d25c7e6262e"
+ ]
+}

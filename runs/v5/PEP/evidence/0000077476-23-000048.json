@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000077476-23-000048",
+ "form": "8-K",
+ "accepted_utc": "2023-07-12T22:12:15.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported strong second‑quarter results and raised its full‑year organic revenue and core EPS guidance. The company also outlined cash returns, debt position and capital spending for the period.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net revenue for the 12 weeks ended June 17, 2023 was $22,322 million, up from $20,225 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Revenue $ 22,322 $ 20,225 $ 40,168 $ 36,425"
+  },
+  {
+   "id": "F2",
+   "statement": "Diluted earnings per share for the 12 weeks ended June 17, 2023 were $1.99, compared with $1.03 a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 1.99 $ 1.03"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo now expects full‑year organic revenue growth of 10 percent, up from its prior guidance of 8 percent.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "we now expect our full-year organic revenue to increase 10 percent (previously 8 percent)"
+  },
+  {
+   "id": "F4",
+   "statement": "PepsiCo now expects full‑year core constant currency EPS growth of 12 percent, up from 9 percent previously.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "our core constant currency EPS to increase 12 percent (previously 9 percent)"
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo expects total cash returns to shareholders of about $7.7 billion for 2023, including $6.7 billion in dividends and $1.0 billion in share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total cash returns to shareholders of approximately $7.7 billion, comprised of dividends of $6.7 billion and share repurchases of $1.0 billion"
+  },
+  {
+   "id": "F6",
+   "statement": "Cash and cash equivalents were $6,116 million at period end, up from $4,954 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 6,116 $ 4,954"
+  },
+  {
+   "id": "F7",
+   "statement": "Capital spending for the 24 weeks ended June 17, 2023 was $1,513 million, compared with $1,499 million in the prior year.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Investing Activities Capital spending (1,513) (1,499)"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "PepsiCo recorded no gain from the Juice Transaction in the 24 weeks ended June 17, 2023, versus a $13 million gain in the same period a year earlier.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "Gain associated with the Juice Transaction — (13)",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "8c19ab270be1797b1260d1645cc7c1a5944dee07a20306b2f51083316f98d081"
+ ]
+}

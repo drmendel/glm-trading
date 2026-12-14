@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000317540-23-000052",
+ "form": "8-K",
+ "accepted_utc": "2023-12-05T21:26:06.000Z",
+ "ok": true,
+ "summary": "The company announced a regular quarterly dividend of $0.50 per share and a special dividend of $16.00 per share, both payable in February 2024. These dividend declarations are likely positive for shareholders in the short term.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On December 5, 2023, the Company declared a regular quarterly cash dividend of $0.50 per share, payable on February 9, 2024 to shareholders of record as of January 26, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "regular quarterly cash dividend of $0.50 per share on the Common Stock and the Class B Common Stock of the Company"
+  },
+  {
+   "id": "F2",
+   "statement": "On December 5, 2023, the Company declared a special cash dividend of $16.00 per share, payable on February 9, 2024 to shareholders of record as of January 26, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "special cash dividend of $16.00 per share on the Common Stock and the Class B Common Stock of the Company"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d7f5a164c733608bb281dc59bd128ceacc981ac650086e158dc68f9e17cf90f2"
+ ]
+}

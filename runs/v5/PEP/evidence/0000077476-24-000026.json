@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000077476-24-000026",
+ "form": "8-K",
+ "accepted_utc": "2024-05-03T20:22:18.000Z",
+ "ok": true,
+ "summary": "PepsiCo’s 2024 Annual Meeting resulted in several governance actions, including approval of a new long‑term incentive plan and ratification of its auditor. Shareholders also elected directors and rejected a series of shareholder proposals.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "At the 2024 Annual Meeting on May 1, 2024, shareholders elected 15 directors to PepsiCo’s board.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "(1) The following 15 persons were elected to serve as directors of PepsiCo:"
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholders ratified KPMG LLP as the independent registered public accounting firm for fiscal year 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The shareholders ratified the appointment of KPMG LLP as the independent registered public accounting firm for PepsiCo for fiscal year 2024:"
+  },
+  {
+   "id": "F4",
+   "statement": "Shareholders approved, on an advisory basis, PepsiCo’s executive compensation.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "The shareholders approved, on an advisory basis, PepsiCo’s executive compensation:"
+  },
+  {
+   "id": "F5",
+   "statement": "Shareholders voted against the proposal to ratify excessive golden parachutes.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The shareholders voted against a shareholder proposal regarding shareholder ratification of excessive golden parachutes:"
+  },
+  {
+   "id": "F6",
+   "statement": "Shareholders voted against a proposal on gender‑based compensation gaps and associated risks.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The shareholders voted against a shareholder proposal regarding a report on gender-based compensation gaps and associated risks:"
+  },
+  {
+   "id": "F7",
+   "statement": "Shareholders voted against a proposal on a director election resignation bylaw.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The shareholders voted against a shareholder proposal regarding a director election resignation bylaw:"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "At the 2024 Annual Meeting on May 1, 2024, shareholders approved the amendment and restatement of PepsiCo’s Long‑Term Incentive Plan.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "The shareholders approved an amendment and restatement of the PepsiCo, Inc. Long-Term Incentive Plan (the “Plan”).",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Shareholders voted against a proposal on a third‑party assessment of non‑sugar sweetener risks.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The shareholders voted against a shareholder proposal regarding a third‑party assessment on non‑sugar sweetener risks:",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "d7fdbe096e45ff6bce3e1884b250187972e98f00af3391fae1e5c91d1cce50a4"
+ ]
+}

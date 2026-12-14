@@ -1,0 +1,641 @@
+{
+  "company": "PROCTER & GAMBLE Co",
+  "cik": 80424,
+  "tickers": [
+    "PG"
+  ],
+  "filings": [
+    {
+      "accession": "0000080424-23-000056",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2023-07-11T20:21:13.000Z",
+      "primary_document": "july2023dividend.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042423000056/july2023dividend.htm"
+    },
+    {
+      "accession": "0000080424-23-000059",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2023-07-28T11:02:06.000Z",
+      "primary_document": "pg-20230728.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042423000059/pg-20230728.htm"
+    },
+    {
+      "accession": "0000080424-23-000061",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2023-07-28T14:38:56.000Z",
+      "primary_document": "amjq4fy23earningsslides.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042423000061/amjq4fy23earningsslides.htm"
+    },
+    {
+      "accession": "0000080424-23-000073",
+      "form": "10-K",
+      "items": "",
+      "accepted_utc": "2023-08-04T20:16:13.000Z",
+      "primary_document": "pg-20230630.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042423000073/pg-20230630.htm"
+    },
+    {
+      "accession": "0000080424-23-000088",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2023-10-10T20:16:52.000Z",
+      "primary_document": "oct23dividendbiggs.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042423000088/oct23dividendbiggs.htm"
+    },
+    {
+      "accession": "0000080424-23-000090",
+      "form": "8-K",
+      "items": "5.07,9.01",
+      "accepted_utc": "2023-10-13T20:28:05.000Z",
+      "primary_document": "annualmtgvote2023.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042423000090/annualmtgvote2023.htm"
+    },
+    {
+      "accession": "0000080424-23-000094",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2023-10-18T10:58:25.000Z",
+      "primary_document": "pg-20231018.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042423000094/pg-20231018.htm"
+    },
+    {
+      "accession": "0000080424-23-000096",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2023-10-18T13:50:54.000Z",
+      "primary_document": "jasq1fy24earningsslides.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042423000096/jasq1fy24earningsslides.htm"
+    },
+    {
+      "accession": "0000080424-23-000103",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2023-10-18T20:07:40.000Z",
+      "primary_document": "pg-20230930.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042423000103/pg-20230930.htm"
+    },
+    {
+      "accession": "0001193125-23-268205",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2023-11-01T20:12:57.000Z",
+      "primary_document": "d573847d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312523268205/d573847d8k.htm"
+    },
+    {
+      "accession": "0000080424-23-000107",
+      "form": "8-K",
+      "items": "2.06,7.01",
+      "accepted_utc": "2023-12-05T14:00:45.000Z",
+      "primary_document": "emrestructureannouncemnt.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042423000107/emrestructureannouncemnt.htm"
+    },
+    {
+      "accession": "0000080424-23-000114",
+      "form": "8-K",
+      "items": "5.02,7.01,9.01",
+      "accepted_utc": "2023-12-13T14:17:27.000Z",
+      "primary_document": "mcevoyannouncement.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042423000114/mcevoyannouncement.htm"
+    },
+    {
+      "accession": "0000080424-24-000004",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2024-01-09T21:16:25.000Z",
+      "primary_document": "january2024dividend.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000004/january2024dividend.htm"
+    },
+    {
+      "accession": "0000080424-24-000013",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2024-01-23T12:02:16.000Z",
+      "primary_document": "pg-20240123.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000013/pg-20240123.htm"
+    },
+    {
+      "accession": "0000080424-24-000015",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2024-01-23T15:01:34.000Z",
+      "primary_document": "ondq2fy24earningsslides.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000015/ondq2fy24earningsslides.htm"
+    },
+    {
+      "accession": "0000080424-24-000018",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2024-01-23T21:11:37.000Z",
+      "primary_document": "pg-20231231.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000018/pg-20231231.htm"
+    },
+    {
+      "accession": "0001193125-24-018146",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2024-01-29T21:20:13.000Z",
+      "primary_document": "d680446d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312524018146/d680446d8k.htm"
+    },
+    {
+      "accession": "0000080424-24-000029",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2024-04-09T20:20:23.000Z",
+      "primary_document": "april2024dividend.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000029/april2024dividend.htm"
+    },
+    {
+      "accession": "0000080424-24-000030",
+      "form": "8-K",
+      "items": "5.02",
+      "accepted_utc": "2024-04-09T20:32:28.000Z",
+      "primary_document": "bralyretirement.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000030/bralyretirement.htm"
+    },
+    {
+      "accession": "0000080424-24-000046",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2024-04-19T10:59:33.000Z",
+      "primary_document": "pg-20240419.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000046/pg-20240419.htm"
+    },
+    {
+      "accession": "0000080424-24-000048",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2024-04-19T13:59:10.000Z",
+      "primary_document": "jfmq3fy24earningsslides.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000048/jfmq3fy24earningsslides.htm"
+    },
+    {
+      "accession": "0000080424-24-000051",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2024-04-19T20:17:56.000Z",
+      "primary_document": "pg-20240331.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000051/pg-20240331.htm"
+    },
+    {
+      "accession": "0001193125-24-122626",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2024-04-29T20:40:58.000Z",
+      "primary_document": "d794816d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312524122626/d794816d8k.htm"
+    },
+    {
+      "accession": "0000080424-24-000063",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2024-07-09T20:28:38.000Z",
+      "primary_document": "july2024dividends.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000063/july2024dividends.htm"
+    },
+    {
+      "accession": "0000080424-24-000071",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2024-07-30T11:01:57.000Z",
+      "primary_document": "pg-20240730.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000071/pg-20240730.htm"
+    },
+    {
+      "accession": "0000080424-24-000073",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2024-07-30T14:20:29.000Z",
+      "primary_document": "amjq4fy2324earningsslides.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000073/amjq4fy2324earningsslides.htm"
+    },
+    {
+      "accession": "0000080424-24-000083",
+      "form": "10-K",
+      "items": "",
+      "accepted_utc": "2024-08-05T20:16:53.000Z",
+      "primary_document": "pg-20240630.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000083/pg-20240630.htm"
+    },
+    {
+      "accession": "0000080424-24-000098",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2024-10-08T17:27:40.000Z",
+      "primary_document": "october202424dividends.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000098/october202424dividends.htm"
+    },
+    {
+      "accession": "0000080424-24-000100",
+      "form": "8-K",
+      "items": "5.07",
+      "accepted_utc": "2024-10-10T20:27:24.000Z",
+      "primary_document": "annlmtgvote2024.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000100/annlmtgvote2024.htm"
+    },
+    {
+      "accession": "0000080424-24-000108",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2024-10-18T11:02:32.000Z",
+      "primary_document": "pg-20241018.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000108/pg-20241018.htm"
+    },
+    {
+      "accession": "0000080424-24-000110",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2024-10-18T14:08:15.000Z",
+      "primary_document": "jasq1fy25earningsslides.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000110/jasq1fy25earningsslides.htm"
+    },
+    {
+      "accession": "0000080424-24-000113",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2024-10-18T20:15:59.000Z",
+      "primary_document": "pg-20240930.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000113/pg-20240930.htm"
+    },
+    {
+      "accession": "0001193125-24-242887",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2024-10-24T20:34:32.000Z",
+      "primary_document": "d849483d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312524242887/d849483d8k.htm"
+    },
+    {
+      "accession": "0000080424-25-000003",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2025-01-14T21:17:58.000Z",
+      "primary_document": "january2025dividend.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000003/january2025dividend.htm"
+    },
+    {
+      "accession": "0000080424-25-000009",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2025-01-22T12:06:32.000Z",
+      "primary_document": "pg-20250122.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000009/pg-20250122.htm"
+    },
+    {
+      "accession": "0000080424-25-000011",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2025-01-22T15:11:24.000Z",
+      "primary_document": "ondq2fy25earningsslides.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000011/ondq2fy25earningsslides.htm"
+    },
+    {
+      "accession": "0000080424-25-000013",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2025-01-22T21:16:26.000Z",
+      "primary_document": "pg-20241231.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000013/pg-20241231.htm"
+    },
+    {
+      "accession": "0000080424-25-000025",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2025-04-08T20:22:38.000Z",
+      "primary_document": "april2025dividend.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000025/april2025dividend.htm"
+    },
+    {
+      "accession": "0000080424-25-000032",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2025-04-24T11:02:49.000Z",
+      "primary_document": "pg-20250424.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000032/pg-20250424.htm"
+    },
+    {
+      "accession": "0000080424-25-000035",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2025-04-24T15:06:18.000Z",
+      "primary_document": "jfmq3fy25earningsslides.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000035/jfmq3fy25earningsslides.htm"
+    },
+    {
+      "accession": "0000080424-25-000037",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2025-04-24T20:20:00.000Z",
+      "primary_document": "pg-20250331.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000037/pg-20250331.htm"
+    },
+    {
+      "accession": "0001193125-25-110040",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2025-05-01T20:35:08.000Z",
+      "primary_document": "d946236d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312525110040/d946236d8k.htm"
+    },
+    {
+      "accession": "0000080424-25-000050",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2025-06-05T10:03:25.000Z",
+      "primary_document": "deutschebankpresentation.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000050/deutschebankpresentation.htm"
+    },
+    {
+      "accession": "0000080424-25-000052",
+      "form": "8-K",
+      "items": "5.02,7.01,9.01",
+      "accepted_utc": "2025-06-09T20:19:17.000Z",
+      "primary_document": "arnoldannouncement.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000052/arnoldannouncement.htm"
+    },
+    {
+      "accession": "0000080424-25-000057",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2025-07-08T20:20:53.000Z",
+      "primary_document": "july2025dividend.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000057/july2025dividend.htm"
+    },
+    {
+      "accession": "0000080424-25-000061",
+      "form": "8-K",
+      "items": "5.02,7.01,9.01",
+      "accepted_utc": "2025-07-28T21:03:12.000Z",
+      "primary_document": "ceotransition.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000061/ceotransition.htm"
+    },
+    {
+      "accession": "0000080424-25-000067",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2025-07-29T11:03:15.000Z",
+      "primary_document": "pg-20250729.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000067/pg-20250729.htm"
+    },
+    {
+      "accession": "0000080424-25-000069",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2025-07-29T14:51:39.000Z",
+      "primary_document": "pg-20250729.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000069/pg-20250729.htm"
+    },
+    {
+      "accession": "0000080424-25-000076",
+      "form": "10-K",
+      "items": "",
+      "accepted_utc": "2025-08-04T20:20:16.000Z",
+      "primary_document": "pg-20250630.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000076/pg-20250630.htm"
+    },
+    {
+      "accession": "0000080424-25-000111",
+      "form": "8-K",
+      "items": "5.02",
+      "accepted_utc": "2025-08-14T14:00:31.000Z",
+      "primary_document": "pg-20250814.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000111/pg-20250814.htm"
+    },
+    {
+      "accession": "0000080424-25-000217",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2025-10-14T14:55:51.000Z",
+      "primary_document": "pg-20251014.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000217/pg-20251014.htm"
+    },
+    {
+      "accession": "0000080424-25-000235",
+      "form": "8-K",
+      "items": "5.02,5.07,9.01",
+      "accepted_utc": "2025-10-16T20:25:14.000Z",
+      "primary_document": "pg-20251016.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000235/pg-20251016.htm"
+    },
+    {
+      "accession": "0000080424-25-000240",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2025-10-24T11:04:27.000Z",
+      "primary_document": "pg-20251024.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000240/pg-20251024.htm"
+    },
+    {
+      "accession": "0000080424-25-000243",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2025-10-24T14:10:46.000Z",
+      "primary_document": "pg-20251024.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000243/pg-20251024.htm"
+    },
+    {
+      "accession": "0000080424-25-000245",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2025-10-24T20:24:02.000Z",
+      "primary_document": "pg-20250930.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000245/pg-20250930.htm"
+    },
+    {
+      "accession": "0001193125-25-262609",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2025-11-03T21:23:10.000Z",
+      "primary_document": "d35820d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312525262609/d35820d8k.htm"
+    },
+    {
+      "accession": "0001193125-25-264728",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2025-11-04T21:16:00.000Z",
+      "primary_document": "d47629d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312525264728/d47629d8k.htm"
+    },
+    {
+      "accession": "0000080424-25-000287",
+      "form": "8-K",
+      "items": "5.02",
+      "accepted_utc": "2025-12-15T14:15:22.000Z",
+      "primary_document": "pg-20251215.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000287/pg-20251215.htm"
+    },
+    {
+      "accession": "0000080424-26-000002",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2026-01-13T21:27:59.000Z",
+      "primary_document": "pg-20260113.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000002/pg-20260113.htm"
+    },
+    {
+      "accession": "0000080424-26-000006",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-01-22T12:02:05.000Z",
+      "primary_document": "pg-20260122.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000006/pg-20260122.htm"
+    },
+    {
+      "accession": "0000080424-26-000009",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2026-01-22T16:53:22.000Z",
+      "primary_document": "pg-20260122.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000009/pg-20260122.htm"
+    },
+    {
+      "accession": "0000080424-26-000011",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2026-01-23T02:51:22.000Z",
+      "primary_document": "pg-20251231.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000011/pg-20251231.htm"
+    },
+    {
+      "accession": "0000080424-26-000048",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2026-04-14T20:17:07.000Z",
+      "primary_document": "pg-20260414.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000048/pg-20260414.htm"
+    },
+    {
+      "accession": "0000080424-26-000056",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-04-24T11:01:47.000Z",
+      "primary_document": "pg-20260424.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000056/pg-20260424.htm"
+    },
+    {
+      "accession": "0000080424-26-000057",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2026-04-24T14:02:12.000Z",
+      "primary_document": "pg-20260424.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000057/pg-20260424.htm"
+    },
+    {
+      "accession": "0000080424-26-000060",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2026-04-24T20:14:30.000Z",
+      "primary_document": "pg-20260331.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000060/pg-20260331.htm"
+    },
+    {
+      "accession": "0000080424-26-000082",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2026-07-14T20:19:08.000Z",
+      "primary_document": "pg-20260714.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000082/pg-20260714.htm"
+    },
+    {
+      "accession": "0000080424-26-000093",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-07-29T11:03:12.000Z",
+      "primary_document": "pg-20260729.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000093/pg-20260729.htm"
+    },
+    {
+      "accession": "0000080424-26-000094",
+      "form": "8-K",
+      "items": "5.02,7.01,9.01",
+      "accepted_utc": "2026-07-29T11:05:06.000Z",
+      "primary_document": "pg-20260729.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000094/pg-20260729.htm"
+    },
+    {
+      "accession": "0000080424-26-000097",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2026-07-29T14:38:23.000Z",
+      "primary_document": "pg-20260729.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000097/pg-20260729.htm"
+    },
+    {
+      "accession": "0000080424-26-000103",
+      "form": "10-K",
+      "items": "",
+      "accepted_utc": "2026-08-04T20:11:35.000Z",
+      "primary_document": "pg-20260630.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+      "accession": "0000080424-26-000214",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2026-10-13T14:01:56.000Z",
+      "primary_document": "pg-20261013.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000214/pg-20261013.htm"
+    },
+    {
+      "accession": "0000080424-26-000245",
+      "form": "8-K",
+      "items": "5.07",
+      "accepted_utc": "2026-10-16T20:25:47.000Z",
+      "primary_document": "pg-20261016.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000245/pg-20261016.htm"
+    },
+    {
+      "accession": "0000080424-26-000250",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-10-22T11:02:49.000Z",
+      "primary_document": "pg-20261022.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000250/pg-20261022.htm"
+    },
+    {
+      "accession": "0000080424-26-000252",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2026-10-22T14:29:34.000Z",
+      "primary_document": "pg-20261022.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000252/pg-20261022.htm"
+    },
+    {
+      "accession": "0000080424-26-000256",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2026-10-22T20:10:33.000Z",
+      "primary_document": "pg-20260930.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000256/pg-20260930.htm"
+    },
+    {
+      "accession": "0001628280-26-068591",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2026-10-30T20:23:07.000Z",
+      "primary_document": "pg-20261030.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000162828026068591/pg-20261030.htm"
+    },
+    {
+      "accession": "0001628280-26-068909",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2026-11-02T21:33:15.000Z",
+      "primary_document": "pg-20261102.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000162828026068909/pg-20261102.htm"
+    },
+    {
+      "accession": "0001628280-26-069608",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2026-11-03T21:42:13.000Z",
+      "primary_document": "pg-20261103.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000162828026069608/pg-20261103.htm"
+    }
+  ]
+}

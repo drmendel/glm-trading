@@ -1,0 +1,35 @@
+{
+ "filing_id": "0000077476-24-000017",
+ "form": "10-Q",
+ "accepted_utc": "2024-04-22T21:54:46.000Z",
+ "ok": true,
+ "summary": "The filing reports ongoing share repurchases and confirms that litigation and risk factors are not expected to materially affect the company. No material changes to risk disclosures or adverse impacts from ERP implementations were noted.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "During the 12 weeks ended March 23, 2024, PepsiCo repurchased 1.0 million shares of common stock at an average price of $166.71.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total 1.0 $ 166.71 1.0 $ 7,342 (a) All shares were repurchased in open market transactions pursuant to the $10 billion share repurchase program"
+  },
+  {
+   "id": "F2",
+   "statement": "Management believes ongoing litigation will not have a material adverse effect on PepsiCo's financial condition, results of operations, or cash flows.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "management believes that the final outcome of the foregoing will not have a material adverse effect on our financial condition, results of operations or cash flows."
+  },
+  {
+   "id": "F3",
+   "statement": "There have been no material changes to the risk factors disclosed in PepsiCo's 2023 Form 10-K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There have been no material changes with respect to the risk factors disclosed in our 2023 Form 10-K."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "81185f6fb962d38b4946fed273192c4c3c104258e0c09d0dc6c1d53d64d3d5e0"
+ ]
+}

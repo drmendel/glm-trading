@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001104659-25-052457",
+ "form": "8-K",
+ "accepted_utc": "2025-05-23T20:30:34.000Z",
+ "ok": true,
+ "summary": "PepsiCo terminated its prior $5 billion revolving credit facilities and entered into new $5 billion facilities with options to increase commitments. The new agreements provide liquidity for general corporate purposes and include a swing line for Euro borrowings.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo terminated its $5,000,000,000 364‑day unsecured revolving credit agreement with no outstanding borrowings at termination.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "There were no outstanding borrowings under the 2024 364 Day Credit Agreement at the time of its termination."
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo entered into a new $5,000,000,000 364‑day unsecured revolving credit agreement on May 23, 2025 that expires on May 22, 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "On May 23, 2025, PepsiCo entered into a new $5,000,000,000 364 day unsecured revolving credit agreement (the “ 2025 364 Day Credit Agreement ”)"
+  },
+  {
+   "id": "F3",
+   "statement": "The 2025 364‑day credit agreement allows PepsiCo to increase commitments up to $5,750,000,000 in U.S. Dollars and/or Euros.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "increase the commitments under the 2025 364 Day Credit Agreement to up to an aggregate amount of $5,750,000,000 in U.S. Dollars and/or Euros."
+  },
+  {
+   "id": "F4",
+   "statement": "Funds borrowed under the 2025 364‑day credit agreement may be used for general corporate purposes of PepsiCo and its subsidiaries.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Funds borrowed under the 2025 364 Day Credit Agreement may be used for general corporate purposes of PepsiCo and its subsidiaries."
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo terminated its $5,000,000,000 five‑year unsecured revolving credit agreement with no outstanding borrowings at termination.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "There were no outstanding borrowings under the 2024 Five Year Credit Agreement at the time of its termination."
+  },
+  {
+   "id": "F7",
+   "statement": "The 2025 five‑year credit agreement allows PepsiCo to increase commitments up to $5,750,000,000 in U.S. Dollars and/or Euros.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "increase the commitments under the 2025 Five Year Credit Agreement to up to an aggregate amount of $5,750,000,000 in U.S. Dollars and/or Euros."
+  },
+  {
+   "id": "F8",
+   "statement": "Funds borrowed under the 2025 five‑year credit agreement may be used for general corporate purposes of PepsiCo and its subsidiaries.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Funds borrowed under the 2025 Five Year Credit Agreement may be used for general corporate purposes of PepsiCo and its subsidiaries."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "PepsiCo entered into a new $5,000,000,000 five‑year unsecured revolving credit agreement on May 23, 2025 that includes a $750,000,000 swing line for Euro‑denominated borrowings and expires on May 23, 2030.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "including a $750,000,000 swing line subfacility for Euro-denominated borrowings permitted to be borrowed on a same day basis, and expires on May 23, 2030.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "a73e90a7a0d5caa7560ec0bab3b3d9f464a90a23c0f9e9b404af0104cd78d8e1"
+ ]
+}

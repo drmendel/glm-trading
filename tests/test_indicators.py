@@ -54,3 +54,18 @@ def test_snapshot_trend_undefined_during_warmup(cfg):
     market = make_prices("2025-01-01", [400.0] * 100)
     snap = technical_snapshot(stock, market, stock.index[-1].date(), cfg)
     assert snap["sma200"] is None and snap["market_sma200"] is None and snap["from_52w_high"] is None
+
+
+def test_r2_volatility_comes_from_the_market_not_the_stock(cfg):
+    calm_stock = [50.0 + 0.01 * i for i in range(900)]
+    wild_market = [400.0 * (1.02 if i % 2 else 0.98) ** (i % 7) for i in range(900)]
+    stock, market = make_prices("2022-01-03", calm_stock), make_prices("2022-01-03", wild_market)
+    day = stock.index[-1].date()
+    snap = technical_snapshot(stock, market, day, cfg)
+    m = market["Close"].pct_change()
+    assert snap["market_vol60"] == pytest.approx(round(m.iloc[-60:].std() * 252 ** 0.5, 4))
+    assert snap["market_vol_long"] == pytest.approx(round(m.iloc[-756:].std() * 252 ** 0.5, 4))
+    assert snap["market_vol60"] > 10 * snap["vol60"]  # the stock's own calm does not enter R2
+    market.iloc[-1:, :4] = 1.0  # a crash after the decision date's bar would change nothing before it
+    assert technical_snapshot(stock, market, stock.index[-2].date(), cfg)["market_vol60"] == technical_snapshot(
+        make_prices("2022-01-03", calm_stock), make_prices("2022-01-03", wild_market), stock.index[-2].date(), cfg)["market_vol60"]

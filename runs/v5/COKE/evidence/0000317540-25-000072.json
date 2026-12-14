@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000317540-25-000072",
+ "form": "8-K",
+ "accepted_utc": "2025-09-04T20:06:33.000Z",
+ "ok": true,
+ "summary": "The filing reports the planned retirement and transition of Executive Vice President Robert G. Chambless. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Robert G. Chambless, Executive Vice President of Franchise Beverage Operations, will retire in 2027 and become Executive Vice President, Senior Advisor to the Chairman and CEO effective January 1, 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "retire from the Company in 2027 and his plan to transition to the position of Executive Vice President, Senior Advisor to the Chairman and CEO, effective as of January 1, 2026."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a2d80d19857e82468d323eaa02c4b8de1f98fac9ce1f667d1b8dff88841f1024"
+ ]
+}

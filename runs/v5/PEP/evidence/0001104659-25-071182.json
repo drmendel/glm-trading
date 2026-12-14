@@ -1,0 +1,63 @@
+{
+ "filing_id": "0001104659-25-071182",
+ "form": "8-K",
+ "accepted_utc": "2025-07-28T20:30:34.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced a senior notes offering that raised approximately €989 million in net proceeds. The proceeds will be used for general corporate purposes, including repayment of commercial paper.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo offered €500,000,000 aggregate principal amount of its 3.450% Senior Notes due 2037.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "€500,000,000 aggregate principal amount of its 3.450% Senior Notes due 2037"
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo offered €500,000,000 aggregate principal amount of its 4.050% Senior Notes due 2055.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "€500,000,000 aggregate principal amount of its 4.050% Senior Notes due 2055"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo received net proceeds of approximately €989 million, after deducting underwriting discounts and estimated offering expenses payable by PepsiCo.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "PepsiCo received net proceeds of approximately €989 million, after deducting underwriting discounts and estimated offering expenses payable by PepsiCo."
+  },
+  {
+   "id": "F4",
+   "statement": "The net proceeds will be used for general corporate purposes, including the repayment of commercial paper.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The net proceeds will be used for general corporate purposes, including the repayment of commercial paper."
+  },
+  {
+   "id": "F5",
+   "statement": "The 3.450% Senior Notes were priced to the public at 99.546% and the 4.050% Senior Notes at 99.674%.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Price to Public: 99.546% 99.674%"
+  },
+  {
+   "id": "F6",
+   "statement": "Both notes pay interest annually on July 28, commencing July 28, 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Interest Payment Dates: Annually on July 28, commencing July 28, 2026"
+  },
+  {
+   "id": "F7",
+   "statement": "The 3.450% Notes may be called prior to April 28, 2037 at a make‑whole rate plus 15 basis points, with a par call thereafter; the 4.050% Notes have similar terms prior to January 28, 2055.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Optional Redemption: Prior to April 28, 2037, make-whole call at comparable government bond rate plus 15 basis points; par call at any time on or after April 28, 2037"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "24bbdcafbccf246ae7328f989fecc4e1cf7409e81d9aeff809bec995e2126e28"
+ ]
+}

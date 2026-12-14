@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000077476-25-000042",
+ "form": "8-K",
+ "accepted_utc": "2025-07-16T21:57:33.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced a realignment of its reportable segments effective in the first quarter of 2025 and confirmed that no consolidated financial statements have been restated. Both items are presented as neutral developments for shareholders.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Effective beginning with the first quarter of 2025, PepsiCo realigned certain of its reportable segments to conform with changes to its organizational structure.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "effective beginning with our first quarter of 2025, we realigned certain of our reportable segments to conform with changes to our organizational structure"
+  },
+  {
+   "id": "F2",
+   "statement": "The current report does not revise or restate PepsiCo’s previously reported consolidated financial statements for any period.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "This Current Report on Form 8-K does not revise nor restate PepsiCo’s previously reported consolidated financial statements for any period"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ee42586eef48febcc81922b05a1f161e8ea54f03f8b63c53b635d0c12b8fd717"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "filing_id": "0000317540-25-000062",
+ "form": "8-K",
+ "accepted_utc": "2025-05-16T20:12:59.000Z",
+ "ok": true,
+ "summary": "The company approved a 10-for-1 forward stock split that will become effective in mid‑May and begin trading on a split‑adjusted basis in late May. The annual meeting also resulted in the election of all twelve directors and the ratification of the auditor for fiscal 2025.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The stockholders approved an amendment to effect a 10-for-1 stock split of the Company’s Common Stock and Class B Common Stock.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "effect a 10-for-1 stock split of the Company’s Common Stock and Class B Common Stock"
+  },
+  {
+   "id": "F2",
+   "statement": "Trading of the split‑adjusted shares is expected to begin on or about May 27, 2025.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Trading is expected to begin on a split-adjusted basis on or about May 27, 2025."
+  },
+  {
+   "id": "F3",
+   "statement": "Each stockholder of record on May 16, 2025 will receive nine additional shares for each share held, reflected in accounts on or about May 23, 2025.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "each stockholder of record at the close of business on May 16, 2025 will have 9 additional shares for each share of the Company’s Common Stock or Class B Common Stock held as of such date reflected in their accounts on or about May 23, 2025."
+  },
+  {
+   "id": "F4",
+   "statement": "The stockholders elected all twelve nominees to the Board of Directors at the Annual Meeting.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "elected all 12 of the Company’s nominees for director to serve until their terms expire"
+  },
+  {
+   "id": "F5",
+   "statement": "The stockholders ratified the appointment of PricewaterhouseCoopers LLP as the Company’s independent registered public accounting firm for fiscal 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "ratified the appointment of PricewaterhouseCoopers LLP to serve as the Company’s independent registered public accounting firm for fiscal 2025"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "acde791a26115cbbc89a813f61e9b92edde331157b3c7702bc2b6a8f57edb138"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000021344-25-000024",
+ "form": "8-K",
+ "accepted_utc": "2025-04-29T10:58:41.000Z",
+ "ok": true,
+ "summary": "The filing references a press release reporting first‑quarter 2025 results and lists the company’s outstanding senior notes with their rates and maturities. No quantitative operating or financial results are disclosed in the filing text.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company issued a press release on April 29, 2025 reporting its first quarter 2025 financial results.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Attached as Exhibit 99.1 is a copy of a press release of The Coca-Cola Company (“company”), dated April 29, 2025 , reporting the Company’s financial results for the first quarter 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "The company has registered multiple senior notes with various interest rates and maturities, including 1.875% notes due 2026 and 0.750% notes due 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "1.875% Notes Due 2026 KO26 New York Stock Exchange 0.750% Notes Due 2026 KO26C"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "cfae3a292d3f96ad5a2b2647d3fed5779e76e26d2b48439a653331bea4b7d350"
+ ]
+}

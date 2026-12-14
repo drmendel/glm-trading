@@ -1,0 +1,65 @@
+{
+ "filing_id": "0001552781-24-000465",
+ "form": "8-K",
+ "accepted_utc": "2024-08-09T20:24:49.000Z",
+ "ok": true,
+ "summary": "The Coca-Cola Company announced multiple public note offerings totaling $4.0 billion in aggregate principal amount. Proceeds are earmarked for general corporate purposes, including capital spending and debt repayment.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "On August 8, 2024 the Company entered into an underwriting agreement to issue €500 million of 3.375% notes due 2037 and €500 million of 3.750% notes due 2053.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "€500,000,000 aggregate principal amount of its 3.375% Notes due 2037 and €500,000,000 aggregate principal amount of its 3.750% Notes due 2053"
+  },
+  {
+   "id": "F3",
+   "statement": "The Dollar Notes Offering is expected to close on or about August 14, 2024, subject to customary closing conditions.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Dollar Notes Offering is expected to close on or about August 14, 2024, subject to customary closing conditions."
+  },
+  {
+   "id": "F4",
+   "statement": "The Euro Notes Offering is expected to close on or about August 15, 2024, subject to customary closing conditions.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Euro Notes Offering is expected to close on or about August 15, 2024, subject to customary closing conditions."
+  },
+  {
+   "id": "F5",
+   "statement": "The Company intends to use the net proceeds from the note offerings for working capital, capital expenditures, acquisitions or investments, debt repayment, tax litigation payments, and the final contingent consideration payment for its 2025 acquisition of fairlife, LLC.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "The Company intends to use the net proceeds from the offerings of the Notes for general corporate purposes, which may include working capital, capital expenditures, acquisitions of or investments in businesses or assets and redemption and repayment of short-term or long-term borrowings, as well as for making any potential payments in connection with the Company’s ongoing tax litigation with the United States Internal Revenue Service and the Company’s final contingent consideration payment in 2025 in connection with its acquisition of fairlife, LLC."
+  },
+  {
+   "id": "F6",
+   "statement": "The 2064 notes constitute a further issuance of the Company’s 5.400% notes due 2064, of which $900 million was issued on May 13, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The 2064 notes constitute a further issuance of the Company’s 5.400% Notes due 2064, of which $900,000,000 aggregate principal amount was issued on May 13, 2024 (the “existing 2064 notes”)."
+  },
+  {
+   "id": "F7",
+   "statement": "The note offerings were made pursuant to the Company’s shelf registration statement on Form S‑3 filed with the SEC on October 28, 2022.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The offerings of the Notes were made pursuant to the Company’s shelf registration statement on Form S-3 (Registration No. 333-268053) filed with the Securities and Exchange Commission (the “SEC”) on October 28, 2022."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "The Company entered into an underwriting agreement on August 7, 2024 to issue $750 million of 4.650% notes due 2034, $1.5 billion of 5.200% notes due 2055, and $750 million of 5.400% notes due 2064.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "$750,000,000 aggregate principal amount of its 4.650% Notes due 2034, $1,500,000,000 aggregate principal amount of its 5.200% Notes due 2055 and $750,000,000 aggregate principal amount of its 5.400% Notes due 2064",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "528bbb60810c1be1bf755910c7e8b1c590fcbc8873e23044ae29303c86fd03de"
+ ]
+}

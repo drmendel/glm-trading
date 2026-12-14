@@ -1,0 +1,13 @@
+{
+ "filing_id": "0001628280-25-045577",
+ "form": "8-K",
+ "accepted_utc": "2025-10-21T10:59:07.000Z",
+ "ok": true,
+ "summary": "The 8‑K filing only announces a press release of third‑quarter 2025 results without providing any financial figures or other price‑relevant information. Consequently, no extractable facts for shareholders are present in the filing.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "f70129fffab9f3fb740a33f75b26f3d192b34a0ab206ccd7d465c663aafa0952"
+ ]
+}

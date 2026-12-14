@@ -1,0 +1,1402 @@
+UNITED STATES
+SECURITIES AND EXCHANGE
+COMMISSION
+Washington, D.C. 20549
+FORM 8-K
+CURRENT REPORT
+Pursuant to Section 13
+or 15(d)
+of the Securities Exchange Act of 1934
+Date of Report (Date
+of earliest event reported) : September 28, 2026
+KIMBERLY-CLARK CORPORATION
+(Exact name of registrant
+as specified in its charter)
+Delaware
+1-225
+39-0394230
+(State or other jurisdiction of
+incorporation)
+(Commission File Number)
+(I.R.S. Employer Identification
+No.)
+P.O.
+Box 619100
+Dallas , Texas   75261-9100
+(Address of Principal Executive Offices) (Zip Code)
+( 972 )
+281-1200
+(Registrant’s telephone number, including area code)
+Check the appropriate
+box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the
+following provisions:
+¨
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+¨
+Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+¨
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+¨
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+Securities registered pursuant to Section 12(b)
+of the Act:
+Title of each class
+Trading Symbol(s)
+Name of each exchange on which
+registered
+Common Stock, $1.25 Par Value
+KMB
+The Nasdaq Stock Market LLC
+Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).
+¨ Emerging
+growth company
+If
+an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period
+for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ¨
+Item 8.01 Other Events.
+Exchange Offers and Consent Solicitations
+As previously announced, on November 2, 2025,
+Kimberly-Clark Corporation, a Delaware corporation (“Kimberly-Clark”), entered into an Agreement and Plan of Merger (the “Merger
+Agreement”), with Kenvue Inc., a Delaware corporation (“Kenvue”), Vesta Sub I, Inc., a Delaware corporation and
+a direct wholly owned subsidiary of Kimberly-Clark (“First Merger Sub”), and Vesta Sub II, LLC, a Delaware limited liability
+company and a direct wholly owned subsidiary of Kimberly-Clark (“Second Merger Sub”). The Merger Agreement provides that,
+among other things, (i) First Merger Sub will merge with and into Kenvue (the “First Merger”), with Kenvue surviving
+as a direct wholly owned subsidiary of Kimberly-Clark (the “Initial Surviving Company”), and (ii) immediately following
+the First Merger, and as part of the same overall transaction as the First Merger, the Initial Surviving Company will merge with and into
+Second Merger Sub (the “Second Merger” and, together with the First Merger, the “Mergers”), with Second Merger
+Sub surviving the Second Merger as a direct wholly owned subsidiary of Kimberly-Clark.
+On September 28, 2026, Kimberly-Clark announced
+the commencement, in connection with the Mergers, of an exchange offer for any and all outstanding notes (the “Kenvue Notes”)
+issued by Kenvue, for up to $7.0 billion aggregate principal amount of new notes issued by Kimberly-Clark and cash. In conjunction with
+the offers to exchange (each, an “Exchange Offer” and, collectively, the “Exchange Offers”) the Kenvue Notes,
+Kimberly-Clark is concurrently soliciting consents (each, a “Consent Solicitation” and, collectively, the “Consent Solicitations”)
+with respect to each series of Kenvue Notes to adopt certain proposed amendments to the indenture (the “Kenvue Indenture”)
+governing the Kenvue Notes to (1) eliminate substantially all of the restrictive covenants in the Kenvue Indenture with respect to
+each series of Kenvue Notes, (2) eliminate certain of the events which may lead to an “Event of Default” in the Kenvue
+Indenture with respect to each series of Kenvue Notes (other than for the failure to pay principal, premium or interest), (3) eliminate
+the Securities and Exchange Commission (the “SEC”) reporting covenant in the Kenvue Indenture with respect to each series
+of Kenvue Notes and (4) eliminate certain restrictions on Kenvue in the Kenvue Indenture with respect to each series of Kenvue Notes
+from consolidating with or merging into any other person or conveying, transferring or leasing all or any of its properties and assets
+to any person.
+The Exchange Offers and Consent Solicitations
+are being made solely pursuant to the conditions set forth in the confidential offering memorandum and consent solicitation statement
+dated September 28, 2026 in a private offering exempt from, or not subject to, registration under the Securities Act of 1933, as
+amended, and are conditioned, among other things, upon the consummation of the First Merger, which is expected to occur in the fourth
+quarter of calendar year 2026.
+A copy of the press release issued by Kimberly-Clark
+is attached as Exhibit 99.1 to this Current Report on Form 8-K and incorporated herein in its entirety.
+Financial Information Related to Mergers
+Included in this Current Report on Form 8-K
+are (a) Kenvue’s audited consolidated financial statements and related notes as of December 28, 2025 and December 29,
+2024 and for each of the years in the three-year period ended December 28, 2025 and the related report of PricewaterhouseCoopers
+LLP, Kenvue’s independent registered public accounting firm, (b) Kenvue’s unaudited consolidated financial statements
+and related notes for the three and six months ended June 28, 2026 and June 29, 2025, and (c) Kimberly Clark’s unaudited
+pro forma condensed combined financial information (“pro forma financial information”), giving effect to the Mergers and certain
+related transactions as set forth therein, for the year ended December 31, 2025 and as of and for the six months ended June 30,
+2026, and the related notes to the pro forma combined financial information.
+Also included in this Current Report on Form 8-K
+is the consent of PricewaterhouseCoopers LLP consenting to the incorporation by reference in certain of Kimberly Clark’s Registration
+Statements of its report included in Exhibit 99.2, which is included as Exhibit 23.1.
+The pro forma financial information
+included in this Current Report on Form 8-K has been presented for informational purposes only and is not necessarily indicative
+of the combined financial position or results of operations that would have been realized had the Mergers and related transactions occurred
+as of the dates indicated, nor is it meant to be indicative of any anticipated combined financial position or future results of operations
+that Kimberly-Clark will experience after the Mergers.
+Item 9.01. Financial Statements and Exhibits.
+(a) Financial Statements of Kenvue
+Kenvue’s audited consolidated financial
+statements and related notes as of December 28, 2025 and December 29, 2024 and for each of the years in the three-year period
+ended December 28, 2025 and the related report of PricewaterhouseCoopers LLP, Kenvue’s independent registered public accounting
+firm, are filed herewith as Exhibit 99.2 and included herein.
+Kenvue’s unaudited consolidated financial statements and related
+notes for the three and six months ended June 28, 2026 and June 29, 2025, are filed herewith as Exhibit 99.3 and included
+herein.
+(b) Pro Forma Financial Information.
+The unaudited pro forma condensed combined financial
+information of Kimberly-Clark, giving effect to the Mergers and certain related transactions as set forth therein, for the year ended
+December 31, 2025 and as of and for the six months ended June 30, 2026, and the related notes to the pro forma combined financial
+information, are filed as Exhibit 99.4 and included herein.
+(d) Exhibits.
+Exhibit No.
+Description
+23.1
+Consent of PricewaterhouseCoopers LLP.
+99.1
+Press Release issued by Kimberly-Clark Corporation on September 28, 2026.
+99.2
+Kenvue’s audited consolidated financial statements and related notes as of December 28, 2025 and December 29, 2024 and for each of the years in the three-year period ended December 28, 2025 and the related report of PricewaterhouseCoopers LLP, Kenvue’s independent registered public accounting firm.
+99.3
+Kenvue’s unaudited consolidated financial statements and related notes for the three and six months ended June 28, 2026 and June 29, 2025.
+99.4
+Kimberly-Clark’s unaudited pro forma condensed combined financial information, giving effect to the Mergers and certain related transactions as set forth therein, for the year ended December 31, 2025 and as of and for the six months ended June 30, 2026, and the related notes.
+104
+The cover page from Kimberly-Clark Corporation’s Current Report on Form 8-K, formatted in Inline XBRL.
+SIGNATURES
+Pursuant to the requirements of the Securities Exchange Act of 1934,
+the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.
+KIMBERLY-CLARK CORPORATION
+Date: September 28, 2026
+By:
+/s/ Nelson Urdaneta
+Name:
+Nelson Urdaneta
+Title:
+Senior Vice President and Chief Financial Officer
+
+=== EXHIBIT tm2625576d1_ex99-1.htm ===
+EX-99.1
+3
+tm2625576d1_ex99-1.htm
+EXHIBIT 99.1
+Exhibit 99.1
+Kimberly-Clark Corporation Announces Commencement of Exchange Offers
+and Consent Solicitations for Kenvue Notes
+DALLAS, September 28, 2026 – Kimberly-Clark Corporation
+(NASDAQ: KMB) (“ Kimberly-Clark ”) announced today the commencement, in connection with its previously announced pending
+acquisition (“ Acquisition ”) of Kenvue Inc. (NYSE: KVUE) (“ Kenvue ”), of an exchange offer (each an
+“ Exchange Offer ” and, collectively, the “ Exchange Offers ”) for any and all outstanding notes (the
+“ Kenvue Notes ”) issued by Kenvue for up to $7,000,000,000 aggregate principal amount of new notes to be issued by Kimberly-Clark
+(the “ Kimberly-Clark Notes ”) and cash.
+The following table sets forth the Exchange Consideration, Early Participation
+Premium, Cash Payment and Total Consideration for each series of Kenvue Notes as set forth in the table below:
+Early
+Participation
+Total
+Consideration (2)(3)(4)(5)(6)
+Title
+of Series of Kenvue Notes
+CUSIP/ISIN
+No. of Kenvue
+Notes (1)
+Principal
+Amount Outstanding of Kenvue Notes
+Kimberly-Clark
+Notes to be Issued in Exchange for Kenvue Notes
+Cash
+Payment (2)(3)
+Exchange
+Consideration – Principal Amount of Kimberly-Clark Notes (2)(4)
+Premium
+– Principal Amount of Kimberly-Clark Notes (2)(4)(5)
+Principal
+Amount of Kimberly-Clark Notes
+Cash
+5.050% Senior Notes due 2028
+49177JAF9 / US49177JAF93
+$ 1,000,000,000
+5.050% Senior Notes due 2028
+$ 1.00
+$ 970
+$ 30
+$ 1,000
+$ 1.00
+5.000% Senior Notes due 2030
+49177JAH5 / US49177JAH59
+$ 1,000,000,000
+5.000% Senior Notes due 2030
+$ 1.00
+$ 970
+$ 30
+$ 1,000
+$ 1.00
+4.850% Senior Notes due 2032
+49177JAS1 / US49177JAS15
+$ 750,000,000
+4.850% Senior Notes due 2032
+$ 1.00
+$ 970
+$ 30
+$ 1,000
+$ 1.00
+4.900% Senior Notes due 2033
+49177JAK8 / US49177JAK88
+$ 1,250,000,000
+4.900% Senior Notes due 2033
+$ 1.00
+$ 970
+$ 30
+$ 1,000
+$ 1.00
+5.100% Senior Notes due 2043
+49177JAM4 / US49177JAM45
+$ 750,000,000
+5.100% Senior Notes due 2043
+$ 1.00
+$ 970
+$ 30
+$ 1,000
+$ 1.00
+5.050% Senior Notes due 2053
+49177JAP7 / US49177JAP75
+$ 1,500,000,000
+5.050% Senior Notes due 2053
+$ 1.00
+$ 970
+$ 30
+$ 1,000
+$ 1.00
+5.200% Senior Notes due 2063
+49177JAR3 / US49177JAR32
+$ 750,000,000
+5.200% Senior Notes due 2063
+$ 1.00
+$ 970
+$ 30
+$ 1,000
+$ 1.00
+(1) No
+representation is made as to the correctness or accuracy of the CUSIP numbers listed in this
+press release or printed on the Kenvue Notes. Such CUSIP numbers are provided solely for
+the convenience of the holders of Kenvue Notes.
+(2) For
+each $1,000 principal amount of Kenvue Notes accepted for exchange.
+(3) The
+Cash Payment (as defined herein) will be paid to Eligible Holders (as defined herein) on
+the Settlement Date. In order to be eligible to receive the Cash Payment with respect to
+a particular series of Kenvue Notes, Eligible Holders of such series of Kenvue Notes must,
+at or prior to the Early Participation Date (as defined herein), validly tender (and not
+validly withdraw) their Kenvue Notes of such series. Eligible Holders of Kenvue Notes that
+tender such Kenvue Notes will be deemed to have given consent to the Proposed Amendments
+(as defined herein) in respect of the applicable series of Kenvue Notes tendered.
+(4) The
+Kimberly-Clark Notes (as defined herein) will accrue interest from (and including) the most
+recent date on which interest has been paid on the corresponding series of Kenvue Notes accepted
+in the Exchange Offers; provided that the amount of accrued and unpaid interest shall
+only be equal to the accrued and unpaid interest on the principal amount of Kenvue Notes
+equal to the aggregate principal amount of Kimberly-Clark Notes an Eligible Holder receives,
+which may be less than the principal amount of corresponding Kenvue Notes tendered for exchange
+if such holder does not receive the Early Participation Premium (as defined herein).
+(5) The
+Early Participation Premium will be paid to Eligible Holders on the Settlement Date. In order
+to be eligible to receive the Early Participation Premium with respect to a particular series
+of Kenvue Notes, Eligible Holders of such series of Kenvue Notes must, at or prior to the
+Early Participation Date, validly tender (and not validly withdraw) their Kenvue Notes of
+such series.
+(6) Includes
+the Cash Payment and the Early Participation Premium.
+1
+Concurrently with the Exchange Offers, Kimberly-Clark (on behalf of
+Kenvue) is soliciting consents (each, a “ Consent Solicitation ” and, collectively, the “ Consent Solicitations ”)
+from Eligible Holders (as defined herein) to adopt certain proposed amendments to the indenture (the “ Kenvue Indenture ”)
+governing the Kenvue Notes with respect to a particular series of Kenvue Notes to (i) eliminate substantially all of the restrictive
+covenants in the Kenvue Indenture, (ii) eliminate certain of the events which may lead to an “Event of Default” in the
+Kenvue Indenture (other than for the failure to pay principal, premium or interest), (iii) eliminate the SEC reporting covenant in
+the Kenvue Indenture, and (iv) eliminate certain restrictions on Kenvue in the Kenvue Indenture from consolidating with or merging
+into any other person or conveying, transferring or leasing all or any of its properties and assets to any person (collectively, the “ Proposed
+Amendments ”). The Proposed Amendments to the Kenvue Indenture with respect to a particular series of Kenvue Notes require the
+consent of the holders of at least a majority in principal amount of such series of the Kenvue Notes then outstanding under the Kenvue
+Indenture each voting as a separate class (the “ Requisite Consents ”). If the Requisite Consents are obtained for a
+particular series of Kenvue Notes, any remaining Kenvue Notes of such series not tendered and exchanged for Kimberly-Clark Notes will
+be governed by the Kenvue Indenture as amended by the Proposed Amendments. If an Eligible Holder tenders Kenvue Notes in an Exchange Offer,
+such Eligible Holder will be deemed to deliver its consent to the Proposed Amendments with respect to the principal amount of such tendered
+Kenvue Notes.
+The Exchange Offers and Consent Solicitations are being made pursuant
+to the terms and subject to the conditions set forth in the confidential offering memorandum and consent solicitation statement dated
+September 28, 2026, and are conditioned upon the consummation of the Acquisition, which condition may not be waived by Kimberly-Clark,
+and certain other conditions that may be waived by Kimberly-Clark. The completion of the Acquisition is expected to take place in the
+fourth quarter of 2026, subject to the satisfaction of certain customary closing conditions.
+Each Exchange Offer will expire at 5:00 p.m., New York City time, on
+October 27, 2026, unless extended or terminated (such date and time with respect to an Exchange Offer, as may be extended, the “ Expiration
+Date ”). Each Consent Solicitation will expire at the Expiration Date. The settlement date (the “ Settlement Date ”)
+for the Exchange Offers is expected to occur promptly after the Expiration Date.
+For each $1,000 principal amount of Kenvue Notes
+validly tendered (and not validly withdrawn before the Early Participation Date) and accepted by Kimberly-Clark (i) at or prior to
+5:00 p.m., New York City time, on October 9, 2026, unless extended or terminated (the “ Early Participation Date ”),
+participating holders of such Kenvue Notes will be eligible to receive $970 in principal amount of Kimberly-Clark Notes (the “ Exchange
+Consideration ”), an early participation premium, payable in principal amount of Kimberly-Clark Notes, of $30 (the “ Early
+Participation Premium ”), and $1.00 in cash (the “ Cash Payment ” and together with the Exchange Consideration
+and the Early Participation Premium, the “ Total Consideration ”) and (ii) after the Early Participation Date but
+at any time at or prior to the Expiration Date, participating holders of such Kenvue Notes will be eligible receive the Exchange Consideration
+(the “ Expiration Date Exchange Consideration ”), subject to rounding as described herein. Tenders of Kenvue Notes may
+not be withdrawn after 5:00 p.m., New York City time, on October 9, 2026 (the “ Withdrawal Deadline ”), except in
+the limited circumstances where additional withdrawal rights are required by law. In addition, consents to the Proposed Amendments for
+any particular series of Kenvue Notes may not be withdrawn or revoked after the Withdrawal Deadline. Consents may be revoked only by validly
+withdrawing the associated tendered Kenvue Notes. Eligible Holders who validly tender at or prior to the Withdrawal Deadline and have
+not validly withdrawn the tender of their Kenvue Notes of the applicable series before the Withdrawal Deadline will not be able to withdraw
+their Kenvue Notes or revoke their consents after the Withdrawal Deadline. As used herein, a “valid withdrawal” means valid
+withdrawal prior to the Withdrawal Deadline.
+To be eligible to receive the Early Participation Premium and the Cash
+Payment, Eligible Holders must (i) have validly tendered and not have validly withdrawn their Kenvue Notes of the applicable series
+at or prior to the Early Participation Date and (ii) beneficially own such Kenvue Notes at the Expiration Date. The Early Participation
+Premium and the Cash Payment will be paid on the Settlement Date to the noteholder of record on the Expiration Date. To be eligible to
+receive the Expiration Date Exchange Consideration, Eligible Holders must validly tender (and not validly withdraw) their Kenvue Notes
+after the Early Participation Date and at or prior to the Expiration Date. Because each Exchange Offer and Consent Solicitation is subject
+to the satisfaction of certain conditions as described herein, including, among other things, the consummation of the Acquisition, Eligible
+Holders of Kenvue Notes will not receive the Early Participation Premium, the Cash Payment, the Exchange Consideration or the Total Consideration,
+as applicable, unless the Acquisition is consummated.
+2
+The Kimberly-Clark Notes will be issued in minimum denominations of
+$2,000 and integral multiples of $1,000 in excess thereof. Kimberly-Clark will not accept any tender that would result in the issuance
+of less than $2,000 principal amount of any series of Kimberly-Clark Notes. The aggregate principal amount of each series of Kimberly-Clark
+Notes issued to each participating holder for each series of Kenvue Notes validly tendered (and not validly withdrawn) and accepted by
+Kimberly-Clark will be rounded down, if necessary, to the nearest whole multiple of $1,000 in excess of $2,000. This rounded amount will
+be the principal amount of Kimberly-Clark Notes you will receive, and Kimberly-Clark will pay a cash amount equal to the difference between
+the principal amount of the Kimberly-Clark Notes to which you would otherwise be entitled and the principal amount of the Kimberly-Clark
+Notes actually issued, plus any accrued and unpaid interest on such principal amount not received as a result of rounding down from the
+last interest payment date and up to (but not including) the Settlement Date.
+Each series of Kimberly-Clark Notes will have the same interest rate,
+interest payment dates, maturity date and optional redemption prices as the corresponding series of Kenvue Notes. No accrued and unpaid
+interest is payable upon acceptance of any Kenvue Notes for exchange in the Exchange Offers and Consent Solicitations. However, the first
+interest payment on any Kimberly-Clark Notes will include the accrued and unpaid interest on the Kenvue Notes tendered in exchange therefor
+so that a tendering Eligible Holder will receive the same interest payment it would have received had its Kenvue Notes not been tendered
+in the Exchange Offers and Consent Solicitations; provided that the amount of accrued and unpaid interest shall only be equal to
+the accrued and unpaid interest on the principal amount of Kenvue Notes equal to the aggregate principal amount of Kimberly-Clark Notes
+an Eligible Holder receives, which may be less than the principal amount of corresponding Kenvue Notes tendered for exchange if such holder
+does not receive the Early Participation Premium. For the avoidance of doubt, Kenvue will remain responsible for paying any interest that
+accrues on any Kenvue Notes and is payable on any interest payment date occurring prior to the Settlement Date, as well as any interest
+that is required to be paid on Kenvue Notes that remain outstanding following the Settlement Date. The Kimberly-Clark Notes will be general,
+unsecured senior obligations of Kimberly-Clark and will rank equally in right of payment with all of Kimberly-Clark’s existing and
+future unsecured senior indebtedness, liabilities and other obligations and will be effectively subordinated to all of Kimberly-Clark’s
+existing and future secured indebtedness to the extent of the value of the assets securing such indebtedness.
+The Kimberly-Clark Notes have not been registered under the U.S. Securities
+Act of 1933, as amended (the “ Securities Act ”), or securities laws of any state or any other jurisdiction. Unless registered,
+the Kimberly-Clark Notes may not be offered or sold within the United States or to, or for the account or benefit of, U.S. persons except
+pursuant to an exemption from, or in a transaction not subject to, the registration requirements of the Securities Act. The Exchange Offers
+and Consent Solicitations will only be made, and the Kimberly-Clark Notes are only being offered and will only be issued, (a) to
+persons reasonably believed to be “qualified institutional buyers” (as defined in Rule 144A under the Securities Act)
+in compliance with Rule 144A under the Securities Act and (b) outside the United States to non-U.S. persons in compliance with
+Regulation S under the Securities Act, and (if a resident in a member state of the European Economic Area) such person is not a “EEA
+retail investor” or (if a resident in the United Kingdom) such person is not a “UK retail investor” (as defined in the
+confidential offering memorandum and consent solicitation statement) or (if resident in Canada) it is a “non-U.S. Canadian qualified
+offeree” (such persons, “Eligible Holders”). Eligible Holders who are located or resident outside of the United States
+may be subject to other eligibility criteria. Only Eligible Holders who properly complete and return the eligibility letter (the “Eligibility
+Letter”), which is available from the Information Agent (as defined below), are authorized to receive and review the confidential
+offering memorandum and consent solicitation statement and to participate in the Exchange Offers and Consent Solicitations.
+3
+Holders who desire to obtain a copy of the Eligibility Letter should
+contact D.F. King & Co., Inc., the information and exchange agent for the Exchange Offers and Consent Solicitations (the
+“ Information Agent ”), at: (800) 967-7635 (banks and brokers) or (646) 602-4897 (all others), at www.dfking.com/kmb-kvue
+or by email at kmb-kvue@dfking.com. D.F. King & Co., Inc. will also provide copies of the confidential offering memorandum
+and consent solicitation statement to Eligible Holders.
+The Exchange Offers and Consent Solicitations are being made only pursuant
+to the confidential offering memorandum and consent solicitation statement. The confidential offering memorandum and consent solicitation
+statement and other documents relating to the Exchange Offers and Consent Solicitations will be distributed only to Eligible Holders.
+The Exchange Offers are not being made to holders of Kenvue Notes in any jurisdiction in which the making or acceptance thereof would
+not be in compliance with the securities, blue sky or other laws of such jurisdiction. The Kimberly-Clark Notes have not been approved
+or disapproved by any regulatory authority, nor has any such authority passed upon the accuracy or adequacy of the confidential offering
+memorandum and consent solicitation statement.
+None of Kimberly-Clark, Kimberly-Clark’s subsidiaries, its and
+their respective directors or officers, the dealer managers and solicitation agents, the exchange agent, the information agent, any trustee
+for the Kimberly-Clark Notes or the Kenvue Notes, their respective affiliates, or any other person is making any recommendation as to
+whether holders should tender their Kenvue Notes in the Exchange Offers or deliver consents to the Proposed Amendments.
+This press release does not constitute an offer to sell or purchase,
+or a solicitation of an offer to sell or purchase, or the solicitation of tenders or consents with respect to, any security in any jurisdiction
+in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such
+jurisdiction.
+The Kimberly-Clark Notes offered in the Exchange Offers have not
+been registered under the Securities Act or any state securities laws. Therefore, the Kimberly-Clark Notes may not be offered or sold
+in the United States absent registration or an applicable exemption from the registration requirements of the Securities Act and any applicable
+state securities laws.
+About Kimberly-Clark
+Kimberly-Clark (NASDAQ: KMB) and its trusted brands are an indispensable
+part of life for people in more than 175 countries and territories. Our portfolio of brands, including Huggies, Kleenex, Scott, Kotex,
+Cottonelle, Poise, Depend, Pull-Ups, Goodnites, Intimus, Plenitud, Sweety, Softex, Viva and WypAll, hold No. 1 or No. 2
+share positions in approximately 70 countries. Our company’s purpose is to deliver Better Care for a Better World. We are committed
+to using sustainable practices designed to support a healthy planet, build strong communities, and enable our business to thrive for decades
+to come.
+4
+Forward Looking Statements
+Certain statements contained in this press release, including the expected
+timing of completion of the Acquisition and the Exchange Offers and receipt of Requisite Consents in the Consent Solicitations, constitute
+“forward-looking statements” within the meaning of Section 27A of the Securities Act and Section 21E of the Securities
+Exchange Act of 1934, as amended, and are qualified by the inherent risks and uncertainties surrounding future expectations generally.
+There can be no assurance that these future events will occur as anticipated or that our results will be as estimated. Actual results
+could differ materially from those currently anticipated due to a number of risks and uncertainties, many of which are beyond our control.
+Forward-looking statements are based upon the expectations and beliefs of the management of Kimberly-Clark as of the date they were made
+and speak only as of the date they were made. We undertake no obligation to publicly update any forward-looking statements. Some of these
+forward-looking statements can be identified by words like “anticipate,” “approximately,” “believe,”
+“continue,” “could,” “estimate,” “expect,” “forecast,” “intend,”
+“may,” “outlook,” “plan,” “possible,” “potential,” “predict,”
+“project,” “seek,” “should,” “target,” “will” or “would,” the
+negative of these words, other terms of similar meaning or the use of future dates.
+The assumptions used as a basis for the forward-looking statements
+include many estimates. Many factors outside our control, including risks and uncertainties around the Acquisition, could affect the realization
+of these estimates. Additional information and factors concerning these risks, uncertainties and assumptions can be found in Kimberly-Clark’s
+filings with the U.S. Securities and Exchange Commission (“ SEC ”), including the risk factors discussed in Kimberly-Clark’s
+most recent Annual Report on Form 10-K, as updated by its Quarterly Reports on Form 10-Q and future filings with the SEC. Forward-looking
+statements included herein are made only as of the date hereof and Kimberly-Clark undertakes no obligation to update any forward-looking
+statements, or any other information in this press release, as a result of new information, future developments or otherwise, or to correct
+any inaccuracies or omissions in them which become apparent. All forward-looking statements in this press release are qualified in their
+entirety by this cautionary statement.
+5
+
+=== EXHIBIT tm2625576d1_ex99-2.htm ===
+EX-99.2
+4
+tm2625576d1_ex99-2.htm
+EXHIBIT 99.2
+Exhibit 99.2
+Index
+to Audited Consolidated Financial Statements
+Page
+No.
+Report
+of Independent Registered Public Accounting Firm PCAOB ID 238
+2
+Consolidated
+Balance Sheets
+4
+Consolidated
+Statements of Operations
+5
+Consolidated
+Statements of Comprehensive Income
+6
+Consolidated
+Statements of Stockholders’ Equity
+7
+Consolidated
+Statements of Cash Flows
+8
+Notes
+to Consolidated Financial Statements
+9
+1
+Report of Independent Registered
+Public Accounting Firm
+To the Board of Directors and Stockholders of Kenvue Inc.
+Opinion on the Financial Statements
+We have audited the accompanying consolidated balance sheets of Kenvue
+Inc. and its subsidiaries (the "Company") as of December 28, 2025 and December 29, 2024, and the related
+consolidated statements of operations, of comprehensive income, of stockholders’ equity and of cash flows for each of the three
+fiscal years in the period ended December 28, 2025, including the related notes (collectively referred to as the "consolidated
+financial statements"). In our opinion, the consolidated financial statements present fairly, in all material respects, the financial
+position of the Company as of December 28, 2025 and December 29, 2024, and the results of its operations and its cash
+flows for each of the three fiscal years in the period ended December 28, 2025 in conformity with accounting principles generally
+accepted in the United States of America.
+Basis for Opinion
+These consolidated financial statements are the responsibility of the
+Company’s management. Our responsibility is to express an opinion on the Company’s consolidated financial statements based
+on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (PCAOB) and
+are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules
+and regulations of the Securities and Exchange Commission and the PCAOB.
+We conducted our audits of these consolidated financial statements
+in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audits to obtain reasonable assurance
+about whether the consolidated financial statements are free of material misstatement, whether due to error or fraud.
+Our audits included performing procedures to assess the risks of material
+misstatement of the consolidated financial statements, whether due to error or fraud, and performing procedures that respond to those
+risks. Such procedures included examining, on a test basis, evidence regarding the amounts and disclosures in the consolidated financial
+statements. Our audits also included evaluating the accounting principles used and significant estimates made by management, as well as
+evaluating the overall presentation of the consolidated financial statements. We believe that our audits provide a reasonable basis for
+our opinion.
+Critical Audit Matters
+The critical audit matter communicated below is a matter arising from
+the current period audit of the consolidated financial statements that was communicated or required to be communicated to the audit committee
+and that (i) relates to accounts or disclosures that are material to the consolidated financial statements and (ii) involved our especially
+challenging, subjective, or complex judgments. The communication of critical audit matters does not alter in any way our opinion on the
+consolidated financial statements, taken as a whole, and we are not, by communicating the critical audit matter below, providing a separate
+opinion on the critical audit matter or on the accounts or disclosures to which it relates.
+PricewaterhouseCoopers LLP
+400 Campus Drive
+Florham Park, New Jersey 07932
+www.pwc.com/us
+(973) 236 4000
+2
+Revenue Recognition—U.S. Net Sales
+As described in Notes 1 and 18 to the consolidated financial statements,
+the Company’s net sales were $15.1 billion for the fiscal year ended December 28, 2025, of which, $6.5 billion is related to U.S.
+net sales. Management recognizes the revenue from these sales at a single point in time when obligations under the terms of a contract
+with the customer are satisfied; generally, this occurs with the transfer of control of the goods to customers, which can be on the date
+of shipment or the date of receipt by the customer depending on the terms of the contract. Trade promotions, comprised of coupons, product
+listing allowances, cooperative advertising arrangements, volume-based incentive programs, as well as discounts to customers, rebates,
+sales incentives, and product returns, are accounted for as variable consideration and recorded as a reduction in sales in the same period
+as the related sale.
+The principal consideration for our determination that performing procedures
+relating to U.S. net sales revenue recognition is a critical audit matter is a high degree of auditor effort in performing procedures
+related to the Company’s U.S. net sales revenue recognition.
+Addressing the matter involved performing procedures and evaluating
+audit evidence in connection with forming our overall opinion on the consolidated financial statements. These procedures included testing
+the effectiveness of controls relating to the revenue recognition process, including controls over the recording of U.S. net sales upon
+transfer of control to the customer, and controls over the recording of trade promotions. These procedures also included, among others,
+(i) evaluating U.S. net sales revenue transactions by testing the issuance and settlement of invoices and credit memos, (ii) tracing transactions
+not settled to a detailed listing of accounts receivable, (iii) confirming a sample of outstanding customer invoice balances at fiscal
+year end, and obtaining and inspecting source documents, including invoices, sales contracts, shipping documents, proof of delivery, and
+subsequent cash receipts, where applicable, for confirmations not returned, (iv) testing the completeness and accuracy of data provided
+by management, (v) testing trade promotions processed by the Company, on a sample basis, including evaluating those discounts for consistency
+with contractual terms of the Company’s programs, (vi) testing credit memos on a sample basis and (vii) testing a sample of unsettled
+trade promotions for completeness and accuracy.
+/s/ PricewaterhouseCoopers LLP
+Florham Park, New Jersey
+February 20, 2026
+We have served as the Company’s auditor since 2021.
+3
+KENVUE INC.
+CONSOLIDATED BALANCE SHEETS
+(Dollars in Millions, Except Per Share Data; Shares
+in Thousands)
+December 28, 2025
+December 29, 2024
+Assets
+Current assets
+Cash and cash equivalents
+$ 1,062
+$ 1,070
+Trade receivables, less allowances for credit losses ($26 as of both December 28, 2025 and December 29, 2024)
+2,382
+2,165
+Inventories
+1,666
+1,591
+Prepaid expenses and other receivables
+432
+494
+Other current assets
+155
+205
+Total current assets
+5,697
+5,525
+Property, plant, and equipment, net
+2,212
+1,849
+Intangible assets, net
+8,694
+8,474
+Goodwill
+9,509
+8,843
+Deferred taxes on income
+237
+184
+Other assets
+727
+726
+Total Assets
+$ 27,076
+$ 25,601
+Liabilities and Stockholders’ Equity
+Current liabilities
+Loans and notes payable
+$ 1,453
+$ 1,552
+Accounts payable
+2,473
+2,254
+Accrued liabilities
+1,159
+1,132
+Accrued rebates, returns, and promotions
+755
+727
+Accrued taxes on income
+105
+74
+Total current liabilities
+5,945
+5,739
+Long-term debt
+7,071
+7,055
+Deferred taxes on income
+2,354
+2,261
+Employee-related obligations
+340
+342
+Other liabilities
+601
+536
+Total liabilities
+16,311
+15,933
+Commitments and contingencies (Note 17)
+Stockholders’ Equity
+Preferred stock, $0.01 par value, 750,000 shares authorized; no shares issued and outstanding as of December 28, 2025 and December 29, 2024
+—
+—
+Common stock, $0.01 par value, 12,500,000 shares authorized; 1,936,502 and 1,916,115 shares issued and outstanding as of December 28, 2025, respectively; 1,924,977 and 1,913,768 shares issued and outstanding as of December 29, 2024, respectively
+19
+19
+Additional paid-in capital
+16,348
+16,130
+Treasury stock, 20,387 and 11,208 shares at cost as of December 28, 2025 and December 29, 2024, respectively
+(439 )
+(242 )
+Accumulated deficit
+(204 )
+(93 )
+Accumulated other comprehensive loss
+(4,959 )
+(6,146 )
+Total stockholders’ equity
+10,765
+9,668
+Total Liabilities and Stockholders’ Equity
+$ 27,076
+$ 25,601
+See accompanying Notes to Consolidated Financial
+Statements.
+4
+KENVUE INC.
+CONSOLIDATED STATEMENTS OF OPERATIONS
+(Dollars in Millions, Except Per Share Data; Shares
+in Millions)
+Fiscal Twelve Months Ended
+December 28, 2025
+December 29, 2024
+December 31, 2023
+Net sales
+$ 15,124
+$ 15,455
+$ 15,444
+Cost of sales
+6,332
+6,496
+6,801
+Gross profit
+8,792
+8,959
+8,643
+Selling, general, and administrative expenses
+6,088
+6,329
+6,141
+Restructuring expenses
+290
+185
+—
+Impairment charges
+23
+578
+—
+Other operating (income) expense, net
+(23 )
+26
+(10 )
+Operating income
+2,414
+1,841
+2,512
+Other expense, net
+36
+48
+72
+Interest expense, net
+379
+378
+250
+Income before taxes
+1,999
+1,415
+2,190
+Provision for taxes
+529
+385
+526
+Net income
+$ 1,470
+$ 1,030
+$ 1,664
+Net income per share
+Basic
+$ 0.77
+$ 0.54
+$ 0.90
+Diluted
+$ 0.76
+$ 0.54
+$ 0.90
+Weighted-average number of shares outstanding
+Basic
+1,917
+1,915
+1,846
+Diluted
+1,924
+1,923
+1,850
+See accompanying Notes to Consolidated Financial
+Statements.
+5
+KENVUE INC.
+CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME
+(Dollars in Millions)
+Fiscal Twelve Months Ended
+December 28, 2025
+December 29, 2024
+December 31, 2023
+Net income
+$ 1,470
+$ 1,030
+$ 1,664
+Other comprehensive income (loss), net of taxes
+Foreign currency translation
+1,178
+(783 )
+219
+Employee benefit plans:
+Prior service cost, net of amortization
+(4 )
+(2 )
+8
+Gain (loss), net of amortization
+24
+32
+(101 )
+Effect of exchange rates
+(15 )
+7
+(9 )
+Net change
+5
+37
+(102 )
+Derivatives and hedges:
+Other comprehensive income (loss) before reclassifications
+27
+(6 )
+66
+Amounts reclassified to the Consolidated Statements of Operations
+(23 )
+(17 )
+(28 )
+Net change
+4
+(23 )
+38
+Other comprehensive income (loss)
+1,187
+(769 )
+155
+Comprehensive income
+$ 2,657
+$ 261
+$ 1,819
+See accompanying Notes to Consolidated Financial
+Statements.
+6
+KENVUE INC.
+CONSOLIDATED STATEMENTS OF STOCKHOLDERS’
+EQUITY
+(Dollars in Millions, Except Per Share Data; Shares
+in Thousands)
+Fiscal Twelve Months Ended December 28, 2025, December 29, 2024, and
+December 31, 2023(1)
+Retained
+Accumulated
+Additional
+Earnings
+Net
+Other
+Total
+Common Stock
+Paid-In
+Treasury Stock
+(Accumulated
+Investment
+Comprehensive
+Stockholders’
+Shares
+Amount
+Capital
+Shares
+Amount
+Deficit)
+from J&J
+Loss
+Equity
+January 1, 2023
+—
+$ —
+$ —
+—
+$ —
+$ —
+$ 25,425
+$ (5,455 )
+$ 19,970
+Net income
+—
+—
+—
+—
+—
+1,195
+469
+—
+1,664
+Other comprehensive income
+—
+—
+—
+—
+—
+—
+—
+155
+155
+Cash dividends on common stock ($0.40 per share)
+—
+—
+—
+—
+—
+(766 )
+—
+—
+(766 )
+Net transfers to J&J
+—
+—
+—
+—
+—
+—
+(308 )
+—
+(308 )
+Stock-based compensation
+—
+—
+153
+—
+—
+—
+35
+—
+188
+Distribution to J&J in connection with the Separation
+—
+—
+(13,788 )
+—
+—
+—
+—
+—
+(13,788 )
+Issuance of common stock in connection with the Kenvue IPO
+1,914,894
+19
+4,222
+—
+—
+—
+—
+—
+4,241
+Issuance of common stock under the Kenvue 2023 Plan, net
+513
+—
+8
+—
+—
+—
+—
+—
+8
+Purchase of treasury stock
+(350 )
+—
+—
+350
+(7 )
+—
+—
+—
+(7 )
+Reclassification of Net Investment from J&J
+—
+—
+25,712
+—
+—
+—
+(25,712 )
+—
+—
+Separation-related adjustments
+—
+—
+(160 )
+—
+—
+—
+91
+(77 )
+(146 )
+December 31, 2023
+1,915,057
+19
+16,147
+350
+(7 )
+429
+—
+(5,377 )
+11,211
+Net income
+—
+—
+—
+—
+—
+1,030
+—
+—
+1,030
+Other comprehensive loss
+—
+—
+—
+—
+—
+—
+—
+(769 )
+(769 )
+Cash dividends on common stock ($0.81 per share)
+—
+—
+—
+—
+—
+(1,552 )
+—
+—
+(1,552 )
+Stock-based compensation
+—
+—
+254
+—
+—
+—
+—
+—
+254
+Issuance of common stock under the Kenvue 2023 Plan, net
+9,569
+—
+69
+—
+—
+—
+—
+—
+69
+Purchase of treasury stock
+(10,858 )
+—
+—
+10,858
+(235 )
+—
+—
+—
+(235 )
+Separation-related adjustments
+—
+—
+(340 )
+—
+—
+—
+—
+—
+(340 )
+December 29, 2024
+1,913,768
+19
+16,130
+11,208
+(242 )
+(93 )
+—
+(6,146 )
+9,668
+Net income
+—
+—
+—
+—
+—
+1,470
+—
+—
+1,470
+Other comprehensive income
+—
+—
+—
+—
+—
+—
+—
+1,187
+1,187
+Cash dividends on common stock ($0.825 per share)
+—
+—
+—
+—
+—
+(1,581 )
+—
+—
+(1,581 )
+Stock-based compensation
+—
+—
+136
+—
+—
+—
+—
+—
+136
+Issuance of common stock under the Kenvue 2023 Plan, net
+11,526
+—
+82
+—
+—
+—
+—
+—
+82
+Purchase of treasury stock
+(9,179 )
+—
+—
+9,179
+(197 )
+—
+—
+—
+(197 )
+December 28, 2025
+1,916,115
+$ 19
+$ 16,348
+20,387
+$ (439 )
+$ (204 )
+$ —
+$ (4,959 )
+$ 10,765
+(1) Prior to April 4, 2023, the Company operated as a segment
+of J&J and not as a separate entity. The Company’s financial statements prior to April 4, 2023 were prepared on a combined
+basis and were derived from J&J’s historical consolidated financial statements and accounting records as if the Company had
+been operated on a standalone basis. See Note 1, “Description of the Company and Summary of Significant Accounting Policies—Basis
+of Presentation,” for more information.
+See accompanying Notes to Consolidated Financial
+Statements.
+7
+KENVUE INC.
+CONSOLIDATED STATEMENTS OF CASH FLOWS
+(Dollars in Millions)
+Fiscal Twelve Months Ended
+December 28, 2025
+December 29, 2024
+December 31, 2023
+Cash flows from operating activities
+Net income
+$ 1,470
+$ 1,030
+$ 1,664
+Adjustments to reconcile net income to cash flows from operating activities
+Depreciation and amortization
+557
+622
+627
+Stock-based compensation
+136
+254
+188
+Deferred income taxes
+(108 )
+(285 )
+(114 )
+Impairment charges
+23
+578
+—
+Losses on investments
+—
+72
+7
+Other
+67
+69
+(1 )
+Net changes in assets and liabilities
+Trade receivables
+(112 )
+(218 )
+44
+Inventories
+(12 )
+182
+349
+Other current and non-current assets
+122
+(17 )
+(429 )
+Accounts payable and accrued liabilities
+41
+(536 )
+1,454
+Employee-related obligations
+43
+27
+(78 )
+Accrued taxes on income
+(27 )
+(61 )
+(331 )
+Other liabilities
+(3 )
+52
+(212 )
+Net cash flows from operating activities
+2,197
+1,769
+3,168
+Cash flows used in investing activities
+Purchases of property, plant, and equipment
+(475 )
+(434 )
+(469 )
+Transfer of funds to J&J pursuant to the Facility Agreement
+—
+—
+(8,941 )
+Proceeds from J&J upon repayment of the Facility Agreement
+—
+—
+8,941
+Proceeds from (costs associated with) sale of assets
+24
+(6 )
+21
+Other investing activities
+15
+15
+(40 )
+Net cash flows used in investing activities
+(436 )
+(425 )
+(488 )
+Cash flows used in financing activities
+(Repayments of) proceeds from commercial paper program, net of (proceeds) repayments and issuance costs
+(146 )
+157
+574
+Proceeds from issuance of Senior Notes, net of issuance costs
+746
+—
+7,686
+Proceeds from Kenvue IPO, net
+—
+—
+4,241
+Repayment of Senior Notes
+(750 )
+—
+—
+Distribution to J&J in connection with the Separation
+—
+—
+(13,788 )
+Dividends paid
+(1,581 )
+(1,552 )
+(766 )
+Net transfers to J&J
+—
+—
+(274 )
+Purchase of treasury stock
+(197 )
+(235 )
+(7 )
+Other financing activities
+91
+65
+(193 )
+Net cash flows used in financing activities
+(1,837 )
+(1,565 )
+(2,527 )
+Effect of exchange rate changes on cash and cash equivalents
+68
+(91 )
+(2 )
+Cash and cash equivalents, beginning of period
+1,070
+1,382
+1,231
+Net (decrease) increase in cash and cash equivalents
+(8 )
+(312 )
+151
+Cash and cash equivalents, end of period
+$ 1,062
+$ 1,070
+$ 1,382
+Supplemental disclosures of cash flow information
+Net cash paid for income taxes(1)(2)
+$ 595
+$ 810
+$ 699
+Cash paid for interest
+$ 440
+$ 439
+$ 224
+(1) Net cash paid includes payments to J&J under the Tax Matters
+Agreements (as defined in Note 12, “Relationship with J&J”) for income tax liabilities, which J&J has paid on the
+Company’s behalf post-Kenvue IPO to the tax authorities.
+(2) See Note 14, “Income Taxes” for additional information
+on net cash paid for income taxes for the fiscal twelve months ended December 28, 2025 in accordance with ASU 2023-09 (as defined in
+Note 1, “Description of the Company and Summary of Significant Accounting Policies—Recently Adopted Accounting Standards”).
+See accompanying Notes
+to Consolidated Financial Statements.
+8
+KENVUE INC.
+NOTES TO CONSOLIDATED FINANCIAL STATEMENTS
+1. Description of the Company and Summary of Significant Accounting
+Policies
+Description of the Company and Business Segments
+Kenvue Inc. (“Kenvue” or the “Company”) is
+a pure-play consumer health company with iconic brands including Aveeno®, BAND-AID® Brand, Johnson’s®, Listerine®,
+Neutrogena®, Nicorette®, Tylenol®, and Zyrtec®. The Company is organized into three reportable business segments: Self
+Care, Skin Health and Beauty, and Essential Health. The Self Care segment includes a broad product range such as cough, cold, and allergy;
+pain care; digestive health; smoking cessation; eye care; and other products. The Skin Health and Beauty segment is focused on face and
+body care, as well as hair, sun, and other products. The Essential Health segment includes oral care, baby care, women’s health,
+wound care, and other products.
+Kenvue was initially formed as a wholly owned subsidiary of Johnson
+& Johnson (“J&J”). In November 2021, J&J announced its intention to separate its Consumer Health segment (the
+“Consumer Health Business”) into a new, publicly traded company (the “Separation”). On April 4, 2023, in
+connection with the Separation, J&J completed in all material respects the transfer of the assets and liabilities of the Consumer
+Health Business to the Company and its subsidiaries (such transfer, the “Consumer Health Business Transfer”), other than the
+transfer of certain Deferred Local Businesses (as defined below in “—Variable Interest Entities and Net Economic Benefit Arrangements”).
+On May 3, 2023, the registration statement related to the initial
+public offering of Kenvue’s common stock was declared effective, and on May 4, 2023, Kenvue’s common stock began trading
+on the New York Stock Exchange under the ticker symbol “KVUE” (the “Kenvue IPO”).
+On July 24, 2023, J&J announced an exchange offer (the “Exchange
+Offer”) under which its shareholders could exchange shares of J&J common stock for shares of Kenvue common stock owned by J&J.
+On August 23, 2023, J&J completed the Exchange Offer, completing the Separation and Kenvue’s transition to being a fully
+independent company.
+On May 17, 2024, J&J completed an additional exchange offer
+(the “Debt-for-Equity Exchange”) through which J&J exchanged indebtedness of J&J for shares of Kenvue common stock
+owned by J&J. Following the completion of the Debt-for-Equity Exchange, J&J did not own any shares of Kenvue common stock.
+Proposed Transaction with Kimberly-Clark
+On November 2, 2025, the Company entered into an Agreement and Plan
+of Merger (the “Merger Agreement”) with Kimberly-Clark Corporation, a Delaware corporation (“K-C” or, with reference
+to the post-closing period, the “combined company”), Vesta Sub I, Inc., a Delaware corporation and a direct wholly owned subsidiary
+of K-C (“First Merger Sub”), and Vesta Sub II, LLC, a Delaware limited liability company and a direct wholly owned subsidiary
+of K-C (“Second Merger Sub”). Pursuant to the Merger Agreement, among other things, 1) First Merger Sub will merge with and
+into the Company (the “First Merger”), with the Company surviving as a direct wholly owned subsidiary of K-C (the “Initial
+Surviving Company”) (the time the First Merger becomes effective being the “First Effective Time”), and 2) immediately
+following the First Merger, and as part of the same overall transaction as the First Merger, the Initial Surviving Company will merge
+with and into Second Merger Sub (collectively, the “Proposed Transaction”), with the Second Merger Sub surviving as a direct
+wholly owned subsidiary of K-C.
+At the First Effective Time, pursuant to the terms and subject to the
+conditions of the Merger Agreement, each share of Company common stock issued and outstanding immediately prior to the First Effective
+Time (other than shares of Company common stock that (x) are owned by K-C or the Company or any wholly owned subsidiary of K-C or the
+Company (or are held in treasury by the Company) or (y) are held by any Company shareholder who is entitled to demand and properly demands
+appraisal of such shares pursuant to, and who complies in all respects with, Section 262 of the General Corporation Law of the State of
+Delaware) will be converted into the right to receive 1) 0.14625 shares of K-C common stock, par value $1.25 per share (the “K-C
+Common Stock” and the shares of K-C Common Stock to be issued in connection with the First Merger, the “Stock Consideration”),
+plus 2) $3.50 in cash (the “Cash Consideration” and, together with the Stock Consideration, the “Merger Consideration”).
+Upon completion of the Proposed Transaction, current Company shareholders
+are expected to own approximately 46% and current K-C shareholders are expected to own approximately 54% of the combined company on a
+fully diluted basis. K-C has agreed to take all necessary actions to cause, effective as of the First Effective Time, the K-C board of
+directors to consist of three Company designees, with the remainder consisting of existing members of the K-C board of directors as of
+immediately prior to the First Effective Time.
+9
+On January 29, 2026, Company shareholders approved the adoption of
+the Merger Agreement and K-C’s shareholders approved the issuance of K-C common stock in connection with the Proposed Transaction,
+in each case at a special meeting of shareholders held for that purpose. Additionally, the waiting period applicable to the Proposed Transaction
+under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended, expired on February 4, 2026. The Proposed Transaction remains
+subject to the satisfaction or waiver of other customary closing conditions, including the receipt of a number of foreign regulatory approvals.
+Basis of Presentation
+Effective April 4, 2023, the Company’s financial statements
+are presented on a consolidated basis, as J&J completed the Consumer Health Business Transfer on such date. The audited financial
+statements for all periods presented, including the historical results of the Company prior to April 4, 2023, are referred to as
+the “Consolidated Financial Statements.”
+Intercompany balances and transactions have been eliminated. The Consolidated
+Financial Statements include the accounts of the Company and its affiliates and entities consolidated under the variable interest and
+voting models.
+During the fiscal twelve months ended December 29, 2024, the Company
+recorded out-of-period adjustments primarily related to the Separation, which corrected an overstatement in Additional paid-in capital
+of $340 million, including the $84 million ($65 million net of tax) related to certain cloud computing arrangements described
+below. This amount did not have an impact on the operating results for the fiscal twelve months ended December 29, 2024. The Company concluded
+that these adjustments were not material to the Consolidated Financial Statements for the prior period.
+As of December 29, 2024, the Consolidated Balance Sheet reflects an
+adjustment for a change in classification from Property, plant, and equipment, net of $288 million to Other assets and Additional
+paid-in capital of $169 million and $84 million, respectively, related to certain cloud computing arrangements, net of amortization
+of $35 million. The Company concluded that this adjustment was not material to the Consolidated Financial Statements for the prior
+period.
+Correction of Immaterial Prior Period Misstatements
+During the fiscal twelve months ended December 28, 2025, the Company
+identified an immaterial misstatement in its previously issued financial statements related to the amounts disclosed for Advertising expenses,
+which were understated due to inconsistent classification of certain retail media spend within Selling, general, and administrative expenses
+in the Consolidated Statements of Operations. The Advertising expenses disclosures for the fiscal twelve months ended December 29, 2024
+and December 31, 2023 were adjusted to correct understatements of $234 million and $228 million, respectively. The Company concluded that
+these disclosure-only adjustments were not material to the Consolidated Financial Statements for the prior periods and had no effect on
+the Company’s financial position, results of operations, or cash flows. The amount disclosed for the fiscal twelve months ended
+December 28, 2025 also includes certain retail media spend that has been included in the adjusted amounts disclosed for the fiscal twelve
+months ended December 29, 2024 and December 31, 2023; refer to “ — Advertising.”
+During the fiscal twelve months ended December 28, 2025, the Company
+also identified an immaterial misstatement in its previously issued financial statements related to amounts disclosed for foreign currency
+exchange gains and losses on transactions occurring in a currency other than an operation’s functional currency. The misstatement
+overstated the loss disclosed by $19 million for the fiscal twelve months ended December 29, 2024. The disclosure for this period was
+adjusted to correct the overstatement. The Company concluded that this disclosure-only adjustment was not material to the Consolidated
+Financial Statements for the prior period and had no effect on the Company’s financial position, results of operations, or cash
+flow; refer to “ — Foreign Currency.”
+Periods Prior to the Consumer Health Business Transfer
+Prior to April 4, 2023, the Company operated as a segment of J&J
+and not as a separate entity. The Company’s financial statements prior to April 4, 2023 were prepared on a combined basis and
+were derived from J&J’s historical consolidated financial statements and accounting records as if the Company had been operated
+on a standalone basis.
+10
+Prior to the Kenvue IPO, the Company relied on J&J’s corporate
+and other support functions. Therefore, certain corporate and shared costs were allocated to the Company including the assets, liabilities,
+revenues, and expenses that J&J’s management determined were specifically or primarily identifiable to the Company, as well
+as direct and indirect costs that were attributable to the operations of the Company. Indirect costs are the costs of support functions
+that were provided on a centralized or geographic basis by J&J and its affiliates, which included, but were not limited to, facilities,
+insurance, logistics, quality, compliance, finance, human resources, benefits administration, procurement support, information technology,
+legal, corporate strategy, corporate governance, other professional services, and general commercial support functions.
+Indirect costs were allocated to the Company for the purposes of preparing
+the Consolidated Financial Statements prior to the Kenvue IPO, based on a specific identification basis or, when specific identification
+was not practicable, a proportional cost allocation method, primarily based on Net sales, headcount, or other allocation methodologies
+that were considered to be a reasonable reflection of the utilization of services provided or benefit received by the Company during the
+periods presented, depending on the nature of the services received. Management considers that such allocations were made on a reasonable
+basis consistent with benefits received but may not necessarily be indicative of the costs that would have been incurred if the Company
+had been operated on a standalone basis for the periods presented.
+Cash generated from the Company’s operations prior to April 4,
+2023 was generally managed by J&J’s centralized treasury function and was swept into J&J and its affiliates’ bank
+accounts. Cash and cash equivalents on the Consolidated Balance Sheet represented balances in accounts specifically identifiable to the
+Company that were not swept into J&J and its affiliates’ bank accounts. J&J’s third-party interest expense was not
+allocated for any of the periods prior to April 4, 2023 as the Company was not the legal obligor of the debt and the borrowings were
+not directly attributable to the Company’s operations.
+The Company’s equity balance in these financial statements prior
+to April 4, 2023 represents the excess of total assets over total liabilities. Equity was impacted by changes in comprehensive income
+and contributions from or to J&J prior to the Kenvue IPO, which was the result of treasury activities and net funding provided by
+or distributed to J&J.
+J&J calculated foreign currency translation on its consolidated
+assets and liabilities, which included assets and liabilities of the Company prior to April 4, 2023. Foreign currency translation
+recorded during the fiscal twelve months ended December 28, 2025, December 29, 2024, and December 31, 2023 was based on currency movements
+specific to the Consolidated Financial Statements.
+The income tax amounts in the Consolidated Financial Statements prior
+to the Kenvue IPO have been calculated based on a separate return methodology and presented as if the Company’s operations were
+reported by separate taxpayers in the jurisdictions in which the Company operates. See Note 14, “Income Taxes,” for further
+discussion.
+Prior to the Kenvue IPO, all transactions between the Company and J&J
+were considered to be effectively settled for cash in the Consolidated Financial Statements at the time the transaction was recorded.
+The effects of the settlement of these transactions between the Company and J&J were reflected in the Consolidated Statement of Cash
+Flows for the fiscal twelve months ended December 31, 2023 as “Net transfers to J&J” within financing activities, and
+in the Consolidated Statement of Stockholders’ Equity for the fiscal twelve months ended December 31, 2023 as “Net transfers
+to J&J.”
+Reclassifications
+Certain prior period amounts have been reclassified to conform to current
+fiscal year presentation.
+Use of Estimates
+The preparation of the Consolidated Financial Statements in conformity
+with accounting principles generally accepted in the United States of America (“U.S. GAAP”) requires management to make estimates
+and assumptions that affect the reported amounts of assets and liabilities, the disclosure of contingent assets and liabilities at the
+date of the financial statements, and revenue and expenses during the periods reported. Estimates are used when accounting for, among
+other things, sales discounts, trade promotions, rebates, allowances and incentives, product liabilities, income taxes and related valuation

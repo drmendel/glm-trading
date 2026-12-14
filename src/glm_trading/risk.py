@@ -1,8 +1,8 @@
-"""Decision synthesis (code), workflow v4: always invested, volatility-managed, with an LLM veto.
+"""Decision synthesis (code), workflow v5: always invested, sized by the market's calm, with an LLM veto.
 
-    R2  exposure target = min(max_exposure, 3-year volatility / 60-day volatility)
-        (volatility management: more than 100 % when the stock is calmer than usual, less when
-        it is more volatile; on average about the stock's own risk)          (volatility rule)
+    R2  exposure target = min(max_exposure, SPY 3-year volatility / SPY 60-day volatility)
+        (market volatility management, Moreira & Muir 2017: more than 100 % when the market is
+        calmer than usual, less when it is more volatile)                   (market volatility rule)
     R1  a confident LLM red flag (material negative fundamental development citing a filing
         fact, confidence >= 0.6) that cites a filing accepted in the past 7 days (new information
         within the one-week decision horizon) overrides the target with red_flag_exposure
@@ -30,14 +30,14 @@ class Target:
 
 
 def cites_fresh_filing(llm: dict | None, catalog: dict[str, dict], day: date, cfg: Config) -> bool:
-    """True if a cited filing fact was accepted within `red_flag_fresh_days` before the decision cut-off.
-    Older facts are context the market has already had time to price."""
+    """True if a cited filing fact was accepted within `red_flag_fresh_days` before the decision cut-off and
+    does not repeat amounts an earlier filing reported. Older facts are context the market has priced."""
     if not llm:
         return False
     cutoff = decision_cutoff(day, cfg)
     for e in llm["evidence_ids"]:
         item = catalog.get(e, {})
-        if item.get("kind") == "filing":
+        if item.get("kind") == "filing" and not item.get("repeat_of"):  # a repeated amount is not news
             accepted = datetime.fromisoformat(item["accepted_utc"].replace("Z", "+00:00"))
             if cutoff - timedelta(days=cfg.red_flag_fresh_days) < accepted <= cutoff:
                 return True
@@ -46,11 +46,11 @@ def cites_fresh_filing(llm: dict | None, catalog: dict[str, dict], day: date, cf
 
 def target_exposure(snap: dict, llm: dict | None, cfg: Config, fresh: bool = True) -> Target:
     reasons = []
-    vol, vol_long = snap.get("vol60"), snap.get("vol_long")
+    vol, vol_long = snap.get("market_vol60"), snap.get("market_vol_long")
     if vol and vol > 0 and vol_long:
         base = min(cfg.max_exposure, vol_long / vol)
         capped = " (capped)" if base == cfg.max_exposure else ""
-        reasons.append(f"R2 volatility rule: 3-year volatility {vol_long:.0%} / 60-day volatility {vol:.0%} = {base:.0%} exposure{capped}")
+        reasons.append(f"R2 market volatility rule: SPY 3-year volatility {vol_long:.0%} / SPY 60-day volatility {vol:.0%} = {base:.0%} exposure{capped}")
     else:
         base = 1.0
         reasons.append("volatility not yet defined: 100% exposure")

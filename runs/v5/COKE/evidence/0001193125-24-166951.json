@@ -1,0 +1,35 @@
+{
+ "filing_id": "0001193125-24-166951",
+ "form": "8-K",
+ "accepted_utc": "2024-06-24T20:16:01.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated announced the termination of its $1.3 billion term loan commitments, reducing them to zero with no outstanding balances. The reduction eliminates the company’s senior unsecured term loan facilities.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company gave notice on June 20, 2024, effective June 27, 2024, to permanently reduce to zero the commitments under its term loan agreement.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "gave notice, effective as of June 27, 2024, of its permanent reduction to zero of the commitments under its term loan agreement"
+  },
+  {
+   "id": "F2",
+   "statement": "The aggregate commitments under the Term Loan Facilities will be reduced from $1,300 million to zero.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "the aggregate commitments under the Term Loan Facilities will be reduced in accordance with their terms from $1,300 million to zero"
+  },
+  {
+   "id": "F3",
+   "statement": "There are no amounts outstanding under the Term Loan Facilities.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "There are no amounts outstanding under the Term Loan Facilities."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e6b03c3e2d74e5eeacdaf717eb7bdedf40a3db5f735ef10375ed6b34fb7535c5"
+ ]
+}

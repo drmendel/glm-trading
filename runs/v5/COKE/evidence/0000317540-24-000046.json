@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000317540-24-000046",
+ "form": "10-Q",
+ "accepted_utc": "2024-07-31T20:13:47.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated reported higher sales, profit and cash flow in the second quarter and first half of 2024, while expenses and capital spending also rose. The company completed a modest share repurchase and increased its debt financing.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 3.3% to $1.80 billion in the second quarter of 2024 versus $1.74 billion in the second quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $57.1 million, or 3.3%, to $1.80 billion in the second quarter of 2024"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit rose $45.1 million, or 7%, to $716.7 million in the second quarter of 2024 compared with $671.6 million in the prior year quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the second quarter of 2024 was $716.7 million, an increase of $45.1 million, or 7%"
+  },
+  {
+   "id": "F3",
+   "statement": "Gross margin improved 130 basis points to 39.9% in the second quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross margin in the second quarter of 2024 improved 130 basis points to 39.9%"
+  },
+  {
+   "id": "F5",
+   "statement": "Net income rose $50.5 million to $172.8 million in the second quarter of 2024 versus $122.3 million in the same quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the second quarter of 2024 was $172.8 million, compared to $122.3 million in the second quarter of 2023"
+  },
+  {
+   "id": "F6",
+   "statement": "Cash provided by operating activities was $437.1 million, an increase of $53.8 million versus the first half of 2023.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "cash provided by operating activities was $437.1 million, which was an increase of $53.8 million as compared to the first half of 2023"
+  },
+  {
+   "id": "F8",
+   "statement": "The company repurchased 14,391.5 shares at $925 per share for an aggregate purchase price of $13.3 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "the Company repurchased 14,391.5 shares of its Common Stock at a price of $925 per share, for an aggregate purchase price of $13.3 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Selling, delivery and administrative expenses increased $19.7 million, or 5%, to $457.6 million in the second quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses increased $19.7 million, or 5%, to $457.6 million in the second quarter of 2024",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "In the first half of 2024, the company invested approximately $159 million in capital expenditures.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In the first half of 2024, we invested approximately $159 million in capital expenditures",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "975bb462b96f603543846932a898745cf2d2893009c8619958347cc0cc9b4962"
+ ]
+}

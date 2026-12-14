@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001552781-24-000497",
+ "form": "8-K",
+ "accepted_utc": "2024-08-15T20:10:47.000Z",
+ "ok": true,
+ "summary": "The filing reports the completion of a €1 billion Euro-denominated notes offering. It also outlines the intended uses of the net proceeds for corporate purposes.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company completed a public offering of €500,000,000 of 3.375% Notes due 2037 and €500,000,000 of 3.750% Notes due 2053.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "completed its previously announced public offering of €500,000,000 aggregate principal amount of its 3.375% Notes due 2037 and €500,000,000 aggregate principal amount of its 3.750% Notes due 2053"
+  },
+  {
+   "id": "F2",
+   "statement": "The net proceeds from the Euro Notes will be used for general corporate purposes, including working capital, capital expenditures, and acquisitions or investments in businesses or assets.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "use the net proceeds from the offering of the Euro Notes for general corporate purposes, which may include working capital, capital expenditures, acquisitions of or investments in businesses or assets"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "052e2b12214001217ff97a0f62370f7d2bc9fe6b22d17b199821b43144413d82"
+ ]
+}

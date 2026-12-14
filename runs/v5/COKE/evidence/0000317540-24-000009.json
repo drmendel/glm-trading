@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-24-000009",
+ "form": "10-K",
+ "accepted_utc": "2024-02-21T21:19:51.000Z",
+ "ok": true,
+ "summary": "The filing reports higher net sales, gross profit and cash flow in 2023, but net income fell due to pension and contingent consideration charges. The company also declared a regular and special dividend and maintained its debt level.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased $452.9 million, or 7.3%, to $6.65 billion in 2023, as compared to $6.20 billion in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $452.9 million, or 7.3%, to $6.65 billion in 2023, as compared to $6.20 billion in 2022."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit in 2023 increased $320.8 million, or 14%, while gross margin increased 240 basis points to 39.1%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in 2023 increased $320.8 million, or 14%, while gross margin increased 240 basis points to 39.1%."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income decreased $21.8 million in 2023 to $408.4 million as compared to 2022.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income decreased $21.8 million in 2023 to $408.4 million as compared to 2022."
+  },
+  {
+   "id": "F4",
+   "statement": "Cash flows provided by operations in 2023 were $810.7 million, compared to $554.5 million in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Cash flows provided by operations in 2023 were $810.7 million, compared to $554.5 million in 2022."
+  },
+  {
+   "id": "F5",
+   "statement": "During 2023, we invested $282.3 million in capital expenditures as we continued to optimize our supply chain and invest for future growth.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "During 2023, we invested $282.3 million in capital expenditures as we continued to optimize our supply chain and invest for future growth."
+  },
+  {
+   "id": "F6",
+   "statement": "The Board declared a regular quarterly cash dividend of $0.50 per share on the Common Stock and the Class B Common Stock of the Company.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "regular quarterly cash dividend of $0.50 per share on the Common Stock and the Class B Common Stock of the Company"
+  },
+  {
+   "id": "F7",
+   "statement": "Mark-to-market on acquisition related contingent consideration increased $127.1 million to $159.4 million in 2023, as compared to $32.3 million in 2022.",
+   "category": "acquisitions_divestitures",
+   "direction": "negative",
+   "quote": "Mark-to-market on acquisition related contingent consideration increased $127.1 million to $159.4 million in 2023, as compared to $32.3 million in 2022."
+  },
+  {
+   "id": "F8",
+   "statement": "Total long-term debt $ 599,159 $ 598,817.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Total long-term debt $ 599,159 $ 598,817"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "661051da97075c07683062575cbe076be0c4fbe9113ebdc4f45241ca28181f80"
+ ]
+}

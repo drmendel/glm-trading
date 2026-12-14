@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000317540-24-000061",
+ "form": "10-Q",
+ "accepted_utc": "2024-10-30T20:14:29.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported higher sales, profit and cash flow in the third quarter and first nine months of 2024. The company also increased its dividend and continued capital investments.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 3.1% to $1.77 billion in the third quarter of 2024 versus the same quarter in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $53.2 million, or 3.1%, to $1.77 billion in the third quarter of 2024"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit rose 5.5% to $698.0 million in the third quarter of 2024 compared with the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the third quarter of 2024 was $698.0 million, an increase of $36.5 million or 5.5%"
+  },
+  {
+   "id": "F4",
+   "statement": "Income from operations grew 5.0% to $227.1 million in the third quarter of 2024 versus 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in the third quarter of 2024 was $227.1 million, compared to $216.3 million in the third quarter of 2023, an increase of 5.0%"
+  },
+  {
+   "id": "F5",
+   "statement": "Net income improved by $23.5 million to $115.6 million in the third quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the third quarter of 2024 was $115.6 million, compared to $92.1 million in the third quarter of 2023, an improvement of $23.5 million"
+  },
+  {
+   "id": "F6",
+   "statement": "Cash provided by operations for the first nine months of 2024 was $707.9 million, up $63.3 million from the prior year.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Cash flows provided by operations for the first nine months of 2024 were $707.9 million, compared to $644.5 million for the first nine months of 2023"
+  },
+  {
+   "id": "F8",
+   "statement": "The Board declared an increased quarterly cash dividend of $2.50 per share, up from $0.50 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "On August 20, 2024, the Company announced that its Board of Directors had declared an increased quarterly cash dividend of $2.50 per share (up from $0.50 per share)"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Selling, delivery and administrative expenses increased 5.8% to $471.0 million in the third quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses in the third quarter of 2024 increased $25.7 million, or 5.8%",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "The company invested $287.3 million in capital expenditures during the first nine months of 2024 and expects about $350 million for the full year.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In the first nine months of 2024, we invested $287.3 million in capital expenditures as we continue to enhance our supply chain and invest for future growth",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "775a56dd7324b1c4e2a490c174ff27c7525b834d4abafc6511f007a855aec429"
+ ]
+}

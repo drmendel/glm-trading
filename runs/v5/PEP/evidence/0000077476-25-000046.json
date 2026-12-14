@@ -1,0 +1,75 @@
+{
+ "filing_id": "0000077476-25-000046",
+ "form": "8-K",
+ "accepted_utc": "2025-07-16T22:11:14.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported mixed Q2 2025 results, with modest revenue growth but a sharp decline in earnings per share. The company reaffirmed its cash return target and noted a reduced foreign‑exchange headwind.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net revenue for the 12 weeks ended June 14, 2025 was $22,726 million, up from $22,501 million in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Revenue $ 22,726 $ 22,501"
+  },
+  {
+   "id": "F2",
+   "statement": "Diluted earnings per share for the 12 weeks ended June 14, 2025 fell to $0.92, down from $2.23 a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 0.92 $ 2.23"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo reaffirmed its 2025 cash return target of about $8.6 billion, consisting of $7.6 billion in dividends and $1.0 billion in share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total cash returns to shareholders of approximately $8.6 billion, comprised of dividends of $7.6 billion and share repurchases of $1.0 billion."
+  },
+  {
+   "id": "F6",
+   "statement": "Cash and cash equivalents at period end increased to $7,712 million from $6,418 million a year ago, boosting liquidity.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and Cash Equivalents and Restricted Cash, End of Period $ 7,712 $ 6,418"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "The company now expects a foreign‑exchange translation headwind of roughly 1.5 percentage points, less than the previously‑expected 3‑point headwind.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "now expects a foreign exchange translation headwind of approximately 1.5‑percentage‑points",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo recorded an impairment of intangible assets of $1.86 billion in the quarter, primarily for Rockstar and Be & Cheery brands.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Impairment of intangible assets $ 1,860",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Long‑term debt obligations rose to $39,328 million versus $37,224 million in the prior year, increasing leverage.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-Term Debt Obligations $ 39,328 $ 37,224",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Operating profit for the 12‑week period dropped to $1,789 million from $4,048 million a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating Profit $ 1,789 $ 4,048",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "5463bdc52d97ddada47f91c75d9f8f68fef90c6d6ec23c3b7d29bb73f556e836"
+ ]
+}

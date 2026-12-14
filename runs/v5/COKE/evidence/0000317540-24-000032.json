@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-24-000032",
+ "form": "10-Q",
+ "accepted_utc": "2024-05-06T20:18:12.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated reported modest growth in sales, profit and cash flow for Q1 2024, alongside increased capital spending, a large special dividend and a significant share repurchase plan. These results and actions are generally positive for shareholders in the near term.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 1% to $1.6 billion in the first quarter of 2024 versus the first quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 1% to $1.6 billion in the first quarter of 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit rose $16.5 million, or 3%, to $640.6 million in the first quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the first quarter of 2024 was $640.6 million, an increase of $16.5 million, or 3%."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating margin improved to 13.5% from 13.1% in the prior year, a gain of 40 basis points.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the first quarter of 2024 was 13.5% as compared to 13.1% for the first quarter of 2023, an increase of 40 basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income increased $47.6 million to $165.7 million in the first quarter of 2024 versus the first quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the first quarter of 2024 was $165.7 million, compared to $118.1 million in the first quarter of 2023, an improvement of $47.6 million."
+  },
+  {
+   "id": "F5",
+   "statement": "Cash provided by operating activities rose to $194.3 million, up $9.6 million from the prior year quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "During the first quarter of 2024, cash provided by operating activities was $194.3 million, which was an increase of $9.6 million as compared to the first quarter of 2023."
+  },
+  {
+   "id": "F6",
+   "statement": "The company invested $77 million in capital expenditures in Q1 2024 and expects $300‑$350 million for the full year.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "In the first quarter of 2024, we invested $77 million in capital expenditures as we continue to enhance our supply chain and invest for future growth."
+  },
+  {
+   "id": "F7",
+   "statement": "Dividend payments totaled $155 million in Q1 2024, including a $150 million special dividend.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the first quarter of 2024, we made dividend payments of $155 million, which included a special dividend payment of $150 million."
+  },
+  {
+   "id": "F8",
+   "statement": "The company announced a share repurchase program of up to $3.1 billion, combining a $2.0 billion Dutch‑auction tender offer and a separate purchase agreement.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "On May 6, 2024, the Company announced that it intends to purchase up to $3.1 billion in value of its Common Stock through both a modified “Dutch auction” tender offer (the “Tender Offer”) for up to $2.0 billion of its Common Stock and a separate share purchase agreement (the “Purchase Agreement”) with a subsidiary of The Coca‑Cola Company."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7c9d535d51144bc7f8f9f5204c0aa255a6233b64d98bf1d2ce3b5411fcda4ea3"
+ ]
+}

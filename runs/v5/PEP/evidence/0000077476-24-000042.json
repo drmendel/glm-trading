@@ -1,0 +1,42 @@
+{
+ "filing_id": "0000077476-24-000042",
+ "form": "10-Q",
+ "accepted_utc": "2024-07-10T21:52:44.000Z",
+ "ok": true,
+ "summary": "The filing reports ongoing ERP implementation with no adverse effect, a new lawsuit in Baltimore, continued share repurchases, and a new five‑year credit agreement. No material changes to risk factors were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Legal: On June 20, 2024, a lawsuit was filed against PepsiCo in Baltimore alleging packaging littering, but management believes the outcome will not have a material adverse effect on the company’s financial condition, results of operations or cash flows.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "management believes that the final outcome of the foregoing will not have a material adverse effect on our financial condition, results of operations or cash flows."
+  },
+  {
+   "id": "F2",
+   "statement": "Dividends and buybacks: During the 12 weeks ended June 15, 2024, PepsiCo repurchased shares under its $10 billion share repurchase program at an average price of $172.87 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total 1.8 $ 172.87 1.8 $ 7,032"
+  },
+  {
+   "id": "F3",
+   "statement": "Debt and liquidity: PepsiCo entered into a five‑year credit agreement dated May 24, 2024, providing additional borrowing capacity.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Five-Year Credit Agreement, dated as of May 24, 2024, among PepsiCo, as borrower, the lenders named therein"
+  },
+  {
+   "id": "F4",
+   "statement": "Legal: There have been no material changes with respect to the risk factors disclosed in PepsiCo’s 2023 Form 10‑K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There have been no material changes with respect to the risk factors disclosed in our 2023 Form 10-K."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "1d424b85520c4e2c3379bbd45ffa7d5adc7d6e904f91588397497cc233d82ad8"
+ ]
+}

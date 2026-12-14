@@ -1,4 +1,4 @@
-"""Runs one period end to end and writes the decision log, trades and equity curves to runs/v4/<ticker>/<period>/."""
+"""Runs one period end to end and writes the decision log, trades and equity curves to runs/v5/<ticker>/<period>/."""
 
 from __future__ import annotations
 
@@ -16,7 +16,7 @@ from .indicators import technical_snapshot
 from .llm import LLMClient, LLMResult
 from .prices import data_as_of, decision_dates, fetch_prices, fetch_rates, next_trading_day, staleness_days, validate_prices
 from .risk import cites_fresh_filing, decide, validation_problems
-from .schemas import FUNDAMENTAL_SCHEMA
+from .schemas import FUNDAMENTAL_SCHEMA, repair_fundamental
 
 
 def evaluation_window(trading_days: pd.DatetimeIndex, dates: list[date]) -> tuple[date, date]:
@@ -56,7 +56,7 @@ def fundamental_check(day: date, market: dict, facts: dict, client: LLMClient, c
             "content": promptlib.render("fundamental_user", decision_date=day.isoformat(), market=render_catalog(market), facts=render_catalog(facts)),
         },
     ]
-    return client.complete_json("fundamental", messages, FUNDAMENTAL_SCHEMA, meta={"decision_date": day.isoformat()})
+    return client.complete_json("fundamental", messages, FUNDAMENTAL_SCHEMA, meta={"decision_date": day.isoformat()}, repair=repair_fundamental)
 
 
 def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
@@ -84,12 +84,14 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
         sim.advance_to(day)
         snap = technical_snapshot(stock, market, day, cfg)
         visible = edgar.available_filings(filings, day, cfg)
-        pairs = []
-        for f in visible:
+        # every filing accepted by the cut-off, any age: the memory for marking repeated amounts
+        known = [f for f in filings if edgar.is_available(f, day, cfg)]
+        for f in known:
             if f.accession not in extracted:
                 extracted[f.accession] = load_or_extract(f, edgar.filing_text(f, cfg), client, cfg)
-            pairs.append((f, extracted[f.accession]))
-        facts = evidence_catalog(pairs, day, cfg)
+        pairs = [(f, extracted[f.accession]) for f in visible]
+        history = [(f, extracted[f.accession]) for f in known]
+        facts = evidence_catalog(pairs, day, cfg, history)
         market_items = market_catalog(snap, cfg)
         catalog = {**market_items, **facts}
 

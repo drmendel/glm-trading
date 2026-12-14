@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-24-000060",
+ "form": "8-K",
+ "accepted_utc": "2024-10-30T20:12:36.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported solid third‑quarter growth in sales, profit and margins while increasing debt and capital spending. The company also completed a $56 million purchase of its Nashville production facility.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 3.1% to $1.8 billion in the third quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 3.1% to $1.8 billion in the third quarter of 2024"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit in the third quarter of 2024 was $698.0 million, an increase of $36.5 million or 5.5% versus the third quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the third quarter of 2024 was $698.0 million, an increase of $36.5 million or 5.5%"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating margin for the third quarter of 2024 was 12.9% as compared to 12.6% for the third quarter of 2023, an increase of 30 basis points.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the third quarter of 2024 was 12.9% as compared to 12.6% for the third quarter of 2023, an increase of 30 basis points"
+  },
+  {
+   "id": "F4",
+   "statement": "Income from operations in the third quarter of 2024 was $227.1 million, compared to $216.3 million in the third quarter of 2023, an increase of 5.0%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in the third quarter of 2024 was $227.1 million, compared to $216.3 million in the third quarter of 2023, an increase of 5.0%"
+  },
+  {
+   "id": "F5",
+   "statement": "Net income in the third quarter of 2024 was $115.6 million, compared to $92.1 million in the third quarter of 2023, an improvement of $23.5 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the third quarter of 2024 was $115.6 million, compared to $92.1 million in the third quarter of 2023, an improvement of $23.5 million"
+  },
+  {
+   "id": "F6",
+   "statement": "In the first nine months of 2024, the company invested $287 million in capital expenditures.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "In the first nine months of 2024, we invested $287 million in capital expenditures"
+  },
+  {
+   "id": "F7",
+   "statement": "Long‑term debt as of September 27, 2024 was $1.785 billion, up from $0.599 billion at December 31, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-term debt 1,785,782 599,159"
+  },
+  {
+   "id": "F8",
+   "statement": "During the quarter, the company purchased its leased Nashville, Tennessee production facility for approximately $56.0 million.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "During the quarter, we purchased our leased Nashville, Tennessee production facility for approximately $56.0 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "f1ef1c6692fb3948261a2545595845ce90b2911ea178a4434e71436d2c7e2b97"
+ ]
+}

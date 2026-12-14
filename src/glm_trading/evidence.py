@@ -86,8 +86,33 @@ def load_or_extract(filing: Filing, text: str, client: LLMClient, cfg: Config) -
     return ev
 
 
-def evidence_catalog(filings: list[tuple[Filing, FilingEvidence]], day: date, cfg: Config) -> dict[str, dict]:
-    """Every verified filing fact a Decision on `day` may cite, keyed by its evidence id."""
+_MONEY = re.compile(r"\$\s?(\d[\d,]*(?:\.\d+)?)\s*(million|billion|thousand)?", re.I)
+
+
+def money_amounts(text: str) -> frozenset[str]:
+    """Dollar amounts in a fact statement, normalised: "$760 million" and "$ 760 Million" -> "760 million"."""
+    return frozenset(f"{n.replace(',', '')} {(u or '').lower()}".strip() for n, u in _MONEY.findall(text))
+
+
+def repeat_source(fact: dict, filing: Filing, history: list[tuple[Filing, FilingEvidence]]) -> str | None:
+    """The accession of an earlier filing that already reported every dollar amount of `fact`, if any.
+    Filings repeat old charges and comparison figures; such a fact is not news (v5). Only filings accepted
+    before `filing` are searched, so the check never looks ahead. Facts without amounts are never repeats."""
+    amounts = money_amounts(fact["statement"])
+    if not amounts:
+        return None
+    for f, ev in history:
+        if f.accepted >= filing.accepted or not ev.ok:
+            continue
+        if any(amounts <= money_amounts(old["statement"]) for old in ev.facts):
+            return f.accession
+    return None
+
+
+def evidence_catalog(filings: list[tuple[Filing, FilingEvidence]], day: date, cfg: Config,
+                     history: list[tuple[Filing, FilingEvidence]] | None = None) -> dict[str, dict]:
+    """Every verified filing fact a Decision on `day` may cite, keyed by its evidence id.
+    `history`: all earlier filings available on `day` (any age), used to mark repeated NEW facts."""
     cat: dict[str, dict] = {}
     for filing, ev in filings:
         if not ev.ok:
@@ -96,11 +121,14 @@ def evidence_catalog(filings: list[tuple[Filing, FilingEvidence]], day: date, cf
         new = filing.accepted > decision_cutoff(day, cfg) - timedelta(days=cfg.red_flag_fresh_days)
         header = f"{'NEW ' if new else ''}{filing.form} accepted {filing.accepted_local(cfg.market_tz):%Y-%m-%d %H:%M} New York ({age} days before decision)"
         for fact in ev.facts:
+            src = repeat_source(fact, filing, history or []) if new else None
+            tag = f" REPEAT of amounts already reported in {src}" if src else ""
             cat[f"{filing.accession}:{fact['id']}"] = {
                 "kind": "filing",
                 "filing_id": filing.accession,
                 "accepted_utc": filing.accepted_utc,
-                "text": f"{header}: {fact['statement']} [{fact['category']}, {fact['direction']}]",
+                "repeat_of": src,
+                "text": f"{header}{tag}: {fact['statement']} [{fact['category']}, {fact['direction']}]",
             }
     return cat
 

@@ -1,0 +1,37 @@
+{
+ "filing_id": "0000021344-23-000057",
+ "form": "8-K",
+ "accepted_utc": "2023-10-24T10:57:49.000Z",
+ "ok": true,
+ "summary": "The filing announces that Coca‑Cola released its third‑quarter 2023 results via a press release. It also lists outstanding notes and notes the SEC acceptance date.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company reported its third quarter 2023 financial results on October 24, 2023.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Attached as Exhibit 99.1 is a copy of a press release of The Coca-Cola Company (“Company”), dated October 24, 2023, reporting the Company’s financial results for the third quarter 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "As of the filing, the Company has 0.500% notes due 2024 (KO24) outstanding.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "0.500% Notes Due 2024 KO24 New York Stock Exchange"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "The Form 8‑K was accepted by the SEC on October 24, 2023.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Accepted by the SEC: 2023-10-24 06:57 (New York time)",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "b49382aa0f00ebfdc0b69d2bac758c1da1c1cebef380d401317aab95aa45a5ac"
+ ]
+}

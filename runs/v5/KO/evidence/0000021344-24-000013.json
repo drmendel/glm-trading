@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-24-000013",
+ "form": "8-K",
+ "accepted_utc": "2024-04-30T10:58:54.000Z",
+ "ok": true,
+ "summary": "The filing only references a press release of Q1 2024 results without providing any financial figures or other price‑relevant details. Consequently, no extractable facts were found.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "f8e9fe0e1f91e8241e9cbb84680a2cb2d2124cf64505f71792dbc0a9a22171a3"
+ ]
+}

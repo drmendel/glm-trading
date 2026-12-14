@@ -1,0 +1,489 @@
+{
+  "company": "Walmart Inc.",
+  "cik": 104169,
+  "tickers": [
+    "WMT"
+  ],
+  "filings": [
+    {
+      "accession": "0000104169-23-000082",
+      "form": "8-K",
+      "items": "5.02",
+      "accepted_utc": "2023-08-16T20:14:36.000Z",
+      "primary_document": "wmt-20230814.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000082/wmt-20230814.htm"
+    },
+    {
+      "accession": "0000104169-23-000088",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2023-08-17T10:59:53.000Z",
+      "primary_document": "wmt-20230817.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000088/wmt-20230817.htm"
+    },
+    {
+      "accession": "0000104169-23-000091",
+      "form": "8-K",
+      "items": "7.01",
+      "accepted_utc": "2023-08-22T20:54:03.000Z",
+      "primary_document": "wmt-20230822.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000091/wmt-20230822.htm"
+    },
+    {
+      "accession": "0000104169-23-000097",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2023-09-01T20:46:53.000Z",
+      "primary_document": "wmt-20230731.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000097/wmt-20230731.htm"
+    },
+    {
+      "accession": "0000104169-23-000124",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2023-11-16T11:59:45.000Z",
+      "primary_document": "wmt-20231116.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000124/wmt-20231116.htm"
+    },
+    {
+      "accession": "0000104169-23-000132",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2023-11-30T22:21:40.000Z",
+      "primary_document": "wmt-20231031.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000132/wmt-20231031.htm"
+    },
+    {
+      "accession": "0000104169-24-000004",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2024-01-30T22:40:31.000Z",
+      "primary_document": "wmt-20240130.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000004/wmt-20240130.htm"
+    },
+    {
+      "accession": "0000104169-24-000019",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2024-02-20T11:59:55.000Z",
+      "primary_document": "wmt-20240220.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000019/wmt-20240220.htm"
+    },
+    {
+      "accession": "0000104169-24-000033",
+      "form": "8-K",
+      "items": "5.03,9.01",
+      "accepted_utc": "2024-02-23T22:07:45.000Z",
+      "primary_document": "wmt-20240223.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000033/wmt-20240223.htm"
+    },
+    {
+      "accession": "0000104169-24-000039",
+      "form": "8-K",
+      "items": "8.01",
+      "accepted_utc": "2024-02-28T21:35:08.000Z",
+      "primary_document": "wmt-20240228.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000039/wmt-20240228.htm"
+    },
+    {
+      "accession": "0000104169-24-000056",
+      "form": "10-K",
+      "items": "",
+      "accepted_utc": "2024-03-15T20:54:48.000Z",
+      "primary_document": "wmt-20240131.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/wmt-20240131.htm"
+    },
+    {
+      "accession": "0000104169-24-000064",
+      "form": "8-K",
+      "items": "8.01",
+      "accepted_utc": "2024-03-28T21:08:43.000Z",
+      "primary_document": "wmt-20240328.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000064/wmt-20240328.htm"
+    },
+    {
+      "accession": "0000104169-24-000088",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2024-05-16T10:59:59.000Z",
+      "primary_document": "wmt-20240516.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000088/wmt-20240516.htm"
+    },
+    {
+      "accession": "0000104169-24-000103",
+      "form": "8-K",
+      "items": "5.07",
+      "accepted_utc": "2024-06-07T20:39:29.000Z",
+      "primary_document": "wmt-20240605.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000103/wmt-20240605.htm"
+    },
+    {
+      "accession": "0000104169-24-000105",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2024-06-07T20:45:14.000Z",
+      "primary_document": "wmt-20240430.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000105/wmt-20240430.htm"
+    },
+    {
+      "accession": "0000104169-24-000131",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2024-08-15T10:59:32.000Z",
+      "primary_document": "wmt-20240815.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000131/wmt-20240815.htm"
+    },
+    {
+      "accession": "0000104169-24-000132",
+      "form": "8-K",
+      "items": "5.02,9.01",
+      "accepted_utc": "2024-08-15T11:00:35.000Z",
+      "primary_document": "wmt-20240815.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000132/wmt-20240815.htm"
+    },
+    {
+      "accession": "0000104169-24-000141",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2024-08-30T20:50:41.000Z",
+      "primary_document": "wmt-20240731.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000141/wmt-20240731.htm"
+    },
+    {
+      "accession": "0000104169-24-000146",
+      "form": "8-K",
+      "items": "8.01",
+      "accepted_utc": "2024-09-06T20:34:03.000Z",
+      "primary_document": "wmt-20240906.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000146/wmt-20240906.htm"
+    },
+    {
+      "accession": "0000104169-24-000166",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2024-10-18T20:03:50.000Z",
+      "primary_document": "wmt-20241018.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000166/wmt-20241018.htm"
+    },
+    {
+      "accession": "0000104169-24-000170",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2024-11-19T11:59:42.000Z",
+      "primary_document": "wmt-20241119.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000170/wmt-20241119.htm"
+    },
+    {
+      "accession": "0000104169-24-000173",
+      "form": "8-K",
+      "items": "8.01",
+      "accepted_utc": "2024-11-22T22:28:28.000Z",
+      "primary_document": "wmt-20241122.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000173/wmt-20241122.htm"
+    },
+    {
+      "accession": "0000104169-24-000178",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2024-12-06T21:15:42.000Z",
+      "primary_document": "wmt-20241031.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000178/wmt-20241031.htm"
+    },
+    {
+      "accession": "0000104169-25-000010",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2025-02-20T11:57:00.000Z",
+      "primary_document": "wmt-20250220.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000010/wmt-20250220.htm"
+    },
+    {
+      "accession": "0000104169-25-000021",
+      "form": "10-K",
+      "items": "",
+      "accepted_utc": "2025-03-14T20:40:52.000Z",
+      "primary_document": "wmt-20250131.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm"
+    },
+    {
+      "accession": "0000104169-25-000025",
+      "form": "8-K",
+      "items": "8.01",
+      "accepted_utc": "2025-03-17T20:39:56.000Z",
+      "primary_document": "wmt-20250317.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000025/wmt-20250317.htm"
+    },
+    {
+      "accession": "0000104169-25-000027",
+      "form": "8-K",
+      "items": "8.01",
+      "accepted_utc": "2025-03-17T20:43:00.000Z",
+      "primary_document": "wmt-20250317.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000027/wmt-20250317.htm"
+    },
+    {
+      "accession": "0000104169-25-000036",
+      "form": "8-K",
+      "items": "7.01,9.01",
+      "accepted_utc": "2025-04-09T10:57:50.000Z",
+      "primary_document": "wmt-20250409.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000036/wmt-20250409.htm"
+    },
+    {
+      "accession": "0001193125-25-098253",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2025-04-28T10:12:13.000Z",
+      "primary_document": "d926281d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000119312525098253/d926281d8k.htm"
+    },
+    {
+      "accession": "0000104169-25-000069",
+      "form": "8-K",
+      "items": "2.02,8.01,9.01",
+      "accepted_utc": "2025-05-15T10:58:44.000Z",
+      "primary_document": "wmt-20250515.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000069/wmt-20250515.htm"
+    },
+    {
+      "accession": "0000104169-25-000090",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2025-06-06T20:36:50.000Z",
+      "primary_document": "wmt-20250430.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000090/wmt-20250430.htm"
+    },
+    {
+      "accession": "0000104169-25-000092",
+      "form": "8-K",
+      "items": "5.07",
+      "accepted_utc": "2025-06-06T20:43:53.000Z",
+      "primary_document": "wmt-20250605.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000092/wmt-20250605.htm"
+    },
+    {
+      "accession": "0000104169-25-000120",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2025-08-21T10:59:09.000Z",
+      "primary_document": "wmt-20250821.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000120/wmt-20250821.htm"
+    },
+    {
+      "accession": "0000104169-25-000137",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2025-08-29T20:13:07.000Z",
+      "primary_document": "wmt-20250731.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000137/wmt-20250731.htm"
+    },
+    {
+      "accession": "0000104169-25-000143",
+      "form": "8-K",
+      "items": "8.01",
+      "accepted_utc": "2025-09-05T20:07:39.000Z",
+      "primary_document": "wmt-20250905.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000143/wmt-20250905.htm"
+    },
+    {
+      "accession": "0000104169-25-000151",
+      "form": "8-K",
+      "items": "8.01",
+      "accepted_utc": "2025-09-19T20:04:09.000Z",
+      "primary_document": "wmt-20250919.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000151/wmt-20250919.htm"
+    },
+    {
+      "accession": "0000104169-25-000153",
+      "form": "8-K",
+      "items": "8.01",
+      "accepted_utc": "2025-09-22T20:39:22.000Z",
+      "primary_document": "wmt-20250922.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000153/wmt-20250922.htm"
+    },
+    {
+      "accession": "0000104169-25-000168",
+      "form": "8-K",
+      "items": "5.02",
+      "accepted_utc": "2025-10-22T20:20:22.000Z",
+      "primary_document": "wmt-20251022.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000168/wmt-20251022.htm"
+    },
+    {
+      "accession": "0000104169-25-000172",
+      "form": "8-K",
+      "items": "5.02,9.01",
+      "accepted_utc": "2025-11-14T13:00:30.000Z",
+      "primary_document": "wmt-20251111.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000172/wmt-20251111.htm"
+    },
+    {
+      "accession": "0000104169-25-000177",
+      "form": "8-K",
+      "items": "2.02,3.01,7.01,9.01",
+      "accepted_utc": "2025-11-20T11:58:46.000Z",
+      "primary_document": "wmt-20251119.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000177/wmt-20251119.htm"
+    },
+    {
+      "accession": "0000104169-25-000191",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2025-12-03T21:45:34.000Z",
+      "primary_document": "wmt-20251031.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000191/wmt-20251031.htm"
+    },
+    {
+      "accession": "0000104169-25-000238",
+      "form": "8-K",
+      "items": "8.01",
+      "accepted_utc": "2025-12-29T21:40:38.000Z",
+      "primary_document": "wmt-20251224.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000238/wmt-20251224.htm"
+    },
+    {
+      "accession": "0000104169-26-000008",
+      "form": "8-K",
+      "items": "5.02,9.01",
+      "accepted_utc": "2026-01-08T12:59:51.000Z",
+      "primary_document": "wmt-20260108.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000008/wmt-20260108.htm"
+    },
+    {
+      "accession": "0000104169-26-000023",
+      "form": "8-K",
+      "items": "5.02,9.01",
+      "accepted_utc": "2026-01-16T14:01:15.000Z",
+      "primary_document": "wmt-20260115.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000023/wmt-20260115.htm"
+    },
+    {
+      "accession": "0000104169-26-000024",
+      "form": "8-K/A",
+      "items": "5.02",
+      "accepted_utc": "2026-01-16T14:03:05.000Z",
+      "primary_document": "wmt-20251113.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000024/wmt-20251113.htm"
+    },
+    {
+      "accession": "0000104169-26-000028",
+      "form": "8-K/A",
+      "items": "5.02",
+      "accepted_utc": "2026-01-30T21:10:02.000Z",
+      "primary_document": "wmt-20260115.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000028/wmt-20260115.htm"
+    },
+    {
+      "accession": "0000104169-26-000032",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-02-19T11:59:55.000Z",
+      "primary_document": "wmt-20260219.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000032/wmt-20260219.htm"
+    },
+    {
+      "accession": "0000104169-26-000055",
+      "form": "10-K",
+      "items": "",
+      "accepted_utc": "2026-03-13T20:06:24.000Z",
+      "primary_document": "wmt-20260131.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm"
+    },
+    {
+      "accession": "0000104169-26-000057",
+      "form": "8-K",
+      "items": "8.01",
+      "accepted_utc": "2026-03-13T20:10:19.000Z",
+      "primary_document": "wmt-20260310.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000057/wmt-20260310.htm"
+    },
+    {
+      "accession": "0000104169-26-000067",
+      "form": "8-K",
+      "items": "8.01",
+      "accepted_utc": "2026-03-27T20:10:53.000Z",
+      "primary_document": "wmt-20260327.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000067/wmt-20260327.htm"
+    },
+    {
+      "accession": "0001193125-26-194086",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2026-04-30T11:54:16.000Z",
+      "primary_document": "d131601d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526194086/d131601d8k.htm"
+    },
+    {
+      "accession": "0000104169-26-000095",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-05-21T10:59:53.000Z",
+      "primary_document": "wmt-20260521.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000095/wmt-20260521.htm"
+    },
+    {
+      "accession": "0000104169-26-000102",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2026-05-29T20:17:26.000Z",
+      "primary_document": "wmt-20260430.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000102/wmt-20260430.htm"
+    },
+    {
+      "accession": "0000104169-26-000111",
+      "form": "8-K",
+      "items": "5.03,5.07,9.01",
+      "accepted_utc": "2026-06-05T20:07:36.000Z",
+      "primary_document": "wmt-20260604.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000111/wmt-20260604.htm"
+    },
+    {
+      "accession": "0000104169-26-000145",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-08-20T10:59:01.000Z",
+      "primary_document": "wmt-20260820.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000145/wmt-20260820.htm"
+    },
+    {
+      "accession": "0000104169-26-000154",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2026-08-28T20:11:28.000Z",
+      "primary_document": "wmt-20260731.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000154/wmt-20260731.htm"
+    },
+    {
+      "accession": "0001193125-26-429539",
+      "form": "8-K",
+      "items": "8.01,9.01",
+      "accepted_utc": "2026-10-23T13:04:03.000Z",
+      "primary_document": "d184548d8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526429539/d184548d8k.htm"
+    },
+    {
+      "accession": "0000104169-26-000165",
+      "form": "8-K",
+      "items": "5.02,9.01",
+      "accepted_utc": "2026-11-16T12:58:13.000Z",
+      "primary_document": "wmt-20261113.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000165/wmt-20261113.htm"
+    },
+    {
+      "accession": "0000104169-26-000168",
+      "form": "8-K",
+      "items": "2.02,9.01",
+      "accepted_utc": "2026-11-19T11:58:52.000Z",
+      "primary_document": "wmt-20261119.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/wmt-20261119.htm"
+    },
+    {
+      "accession": "0000104169-26-000174",
+      "form": "10-Q",
+      "items": "",
+      "accepted_utc": "2026-11-30T21:08:59.000Z",
+      "primary_document": "wmt-20261031.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-26-031302",
+ "form": "10-Q",
+ "accepted_utc": "2026-05-06T20:20:28.000Z",
+ "ok": true,
+ "summary": "The filing reports solid growth in sales, profit and cash flow for Q1 2026, along with debt repayments and planned capital spending. It also notes a reduced share repurchase authorization and a negative outlook from S&P on its credit rating.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 16.9% to $1.8 billion in the first quarter of 2026, indicating strong top‑line growth.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 16.9% to $1.8 billion in the first quarter of 2026, or 8.5% on an adjusted basis."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit rose $100.0 million, or 15.9%, to $727.1 million in Q1 2026 versus Q1 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the first quarter of 2026 was $727.1 million, an increase of $100.0 million, or 15.9%."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income grew $7.9 million, or 7.7%, to $111.6 million in the first quarter of 2026.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the first quarter of 2026 was $111.6 million, compared to $103.6 million in the first quarter of 2025, an increase of $7.9 million, or 7.7%."
+  },
+  {
+   "id": "F4",
+   "statement": "Cash provided by operating activities increased $7.1 million to $205.3 million in Q1 2026.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "cash provided by operating activities was $205.3 million, which was an increase of $7.1 million as compared to the first quarter of 2025."
+  },
+  {
+   "id": "F5",
+   "statement": "The company repaid $150.0 million of principal on one of its term loans during the first quarter of 2026, reducing debt.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the first quarter of 2026, we repaid $150.0 million of principal on one of our term loans."
+  },
+  {
+   "id": "F6",
+   "statement": "Capital expenditures for fiscal year 2026 are expected to be approximately $300 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In fiscal year 2026, we expect capital expenditures to be approximately $300 million."
+  },
+  {
+   "id": "F7",
+   "statement": "No shares were repurchased under the Share Repurchase Program in Q1 2026, leaving $136.3 million of authorization remaining.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "During the first quarter of 2026, the Company did not repurchase any shares of Common Stock under the Share Repurchase Program."
+  },
+  {
+   "id": "F8",
+   "statement": "Standard & Poor’s assigned a negative outlook to the company’s BBB+ credit rating.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Credit Rating Rating Outlook Moody’s Baa1 Stable Standard & Poor’s BBB+ Negative"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "b7e9c7da5e28378fcd28e2800623062140820ff686e939e02e814675676e654e"
+ ]
+}

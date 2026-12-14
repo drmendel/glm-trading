@@ -70,4 +70,6 @@ def technical_snapshot(stock: pd.DataFrame, market: pd.DataFrame, day: date, cfg
         "market_date": m.index[-1].date().isoformat() if len(m) else None,
         "market_close": _last(m),
         "market_sma200": _last(sma(m, cfg.sma_trend)),
+        "market_vol60": _last(realised_vol(m, cfg.vol_window), 4),
+        "market_vol_long": _last(realised_vol(m, cfg.vol_long_window), 4),
     }

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001552781-24-000261",
+ "form": "8-K",
+ "accepted_utc": "2024-05-02T18:35:41.000Z",
+ "ok": true,
+ "summary": "The filing announces a new chief accounting officer, outlines the 2024 Equity Plan and reports multiple shareholder votes on governance matters. These developments may influence dilution expectations and corporate governance perception.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Erin “Ellie” May was appointed to the additional role of Chief Accounting Officer, effective June 1, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Erin “Ellie” May, currently Senior Vice President and Controller, was appointed to the additional role of Chief Accounting Officer, the Company’s Principal Accounting Officer, effective June 1, 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "Ms. May’s base salary will be $470,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Ms. May’s base salary will be $470,000."
+  },
+  {
+   "id": "F3",
+   "statement": "The 2024 Equity Plan reserves 240,000,000 shares of Common Stock for issuance.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "the aggregate number of shares of Common Stock reserved and available for issuance pursuant to awards granted under the 2024 Plan is 240,000,000"
+  },
+  {
+   "id": "F4",
+   "statement": "Shareholders approved the 2024 Equity Plan with 95.74% voting for it.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Votes Cast For: 2,851,323,033 95.74 %"
+  },
+  {
+   "id": "F5",
+   "statement": "Shareholders approved the Global Employee Stock Purchase Plan with 99.32% voting for it.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Votes Cast For: 2,961,048,409 99.32 %"
+  },
+  {
+   "id": "F6",
+   "statement": "Shareholders approved the advisory executive compensation proposal with 89.11% voting for it.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Votes Cast For: 2,651,576,766 89.11 %"
+  },
+  {
+   "id": "F7",
+   "statement": "Shareholders ratified Ernst & Young LLP as independent auditors with 95.06% voting for it.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Votes Cast For: 3,290,550,913 95.06 %"
+  },
+  {
+   "id": "F8",
+   "statement": "Shareholders rejected the proposal on Diversity, Equity and Inclusion risks, with only 1.57% voting for it.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "Votes Cast For: 46,488,037 1.57 %"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ce0b986dd3e89d60e8039c46b1a7303340dc9a13396c2d4e8596b3bdc4a73978"
+ ]
+}

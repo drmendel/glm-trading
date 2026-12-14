@@ -1,0 +1,44 @@
+{
+ "filing_id": "0001552781-24-000626",
+ "form": "8-K",
+ "accepted_utc": "2024-12-11T21:20:13.000Z",
+ "ok": true,
+ "summary": "The filing reports the appointment of Henrique Braun as Executive Vice President and Chief Operating Officer effective January 1, 2025, along with details of his compensation. It also outlines his expanded responsibilities overseeing all operating units worldwide.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Henrique Braun has been appointed Executive Vice President and Chief Operating Officer, effective January 1, 2025.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "effective January 1, 2025, Henrique Braun, age 56, has been named Executive Vice President and Chief Operating Officer of the Company."
+  },
+  {
+   "id": "F2",
+   "statement": "His base salary will be $1,050,000 effective as of January 1, 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "his base salary will be $1,050,000 effective as of January 1, 2025."
+  },
+  {
+   "id": "F4",
+   "statement": "Braun will be responsible for all of the Company’s operating units worldwide.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Braun will be responsible for all the Company’s operating units worldwide."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "The Compensation Committee set his target annual incentive at 175% of his base salary.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "the Compensation Committee set Mr. Braun’s target annual incentive at 175% of his annual base salary.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "7067abfd8bbf2a8ad3be6033f5bc0c5621f2884f1a39f94002ebbaee0995ff86"
+ ]
+}

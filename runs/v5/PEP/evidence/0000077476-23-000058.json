@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000077476-23-000058",
+ "form": "10-Q",
+ "accepted_utc": "2023-10-10T10:03:12.000Z",
+ "ok": true,
+ "summary": "The filing reports ongoing ERP implementation with no adverse impact and continued share repurchases. It also confirms effective disclosure controls and no material changes to risk factors or trading arrangements.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "During the 12 weeks ended September 9, 2023, PepsiCo repurchased a total of 1.6 million shares at an average price of $183.44.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total 1.6 $ 183.44 1.6 $ 7,741 (a) All shares were repurchased in open market transactions pursuant to the $10 billion share repurchase program"
+  },
+  {
+   "id": "F2",
+   "statement": "Our disclosure controls and procedures were effective to ensure that information required to be disclosed by us.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "our disclosure controls and procedures were effective to ensure that information required to be disclosed by us"
+  },
+  {
+   "id": "F3",
+   "statement": "These system implementations did not have an adverse effect, nor do we expect will have an adverse effect, on our internal control over financial reporting.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "These system implementations did not have an adverse effect, nor do we expect will have an adverse effect, on our internal control over financial reporting."
+  },
+  {
+   "id": "F4",
+   "statement": "Management believes that the final outcome of the foregoing will not have a material adverse effect on our financial condition, results of operations or cash flows.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "management believes that the final outcome of the foregoing will not have a material adverse effect on our financial condition, results of operations or cash flows."
+  },
+  {
+   "id": "F5",
+   "statement": "There have been no material changes with respect to the risk factors disclosed in our 2022 Form 10-K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There have been no material changes with respect to the risk factors disclosed in our 2022 Form 10-K."
+  },
+  {
+   "id": "F6",
+   "statement": "During the 12 weeks ended September 9, 2023, none of our directors or executive officers adopted, modified or terminated a “Rule 10b5-1 trading arrangement”.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "During the 12 weeks ended September 9, 2023, none of our directors or executive officers adopted, modified or terminated a “Rule 10b5-1 trading arrangement”"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5724b3f9c5b387c666d914da4d7c0ee2f0f1e1d47061857f8a600a4a7240f247"
+ ]
+}
