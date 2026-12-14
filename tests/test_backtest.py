@@ -105,3 +105,20 @@ def test_order_in_the_wrong_direction_is_ignored():
     s.submit("BUY", 0.3)  # a BUY never reduces the holding
     s.advance_to(df.index[1].date())
     assert s.exposure == pytest.approx(0.5) and s.orders == 1
+
+
+def test_cash_earns_tbill_and_borrowing_pays_the_spread():
+    cfg = Config(llm_base_url="x", llm_model="m", cost_per_side=0.0, borrow_spread=0.01)
+    df = bars([(50, 50, 50, 50)] * 3)  # flat price: equity changes only through interest
+    rates = pd.Series(0.0365, index=df.index)  # 3.65 % a year = 0.01 % a day
+    s = Simulator(df, cfg, rates)
+    s.advance_to(df.index[1].date())  # all cash over one night (Mon -> Tue)
+    assert s.cash == pytest.approx(10_000 * 1.0001)
+    s.submit("BUY", 1.5)
+    s.advance_to(df.index[2].date())  # a second night of interest, then Wednesday's open: borrow half of equity
+    equity = 10_000 * 1.0001**2
+    assert s.exposure == pytest.approx(1.5) and -s.cash == pytest.approx(equity / 2)
+    s.advance_to(df.index[2].date())
+    s.rates, s.last_day = rates, df.index[1].date()  # one more night, now while borrowing
+    s._accrue(pd.Timestamp(df.index[2]))
+    assert -s.cash == pytest.approx(equity / 2 * (1 + 0.0465 / 365))  # T-bill 3.65 % + 1 % spread

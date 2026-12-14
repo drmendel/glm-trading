@@ -5,6 +5,8 @@ Conventions (all stated in the report):
 - BUY and SELL rebalance the holding to the Decision's target exposure (share of equity in the stock);
   HOLD and NO_TRADE place no order.
 - Each order pays `cost_per_side` of the traded value.
+- Cash earns the 13-week T-bill yield overnight; a negative cash balance (exposure above 100 %) pays the
+  T-bill yield plus `borrow_spread`. Buy-and-hold is fully invested and holds no cash.
 - Equity is marked at every close. Prices are not dividend-adjusted, for both the strategy and buy-and-hold.
 """
 
@@ -33,6 +35,8 @@ class Trade:
 class Simulator:
     prices: pd.DataFrame
     cfg: Config
+    rates: pd.Series | None = None  # annual T-bill yield as a decimal, by date
+    interest: float = 0.0  # net interest earned (negative when borrowing dominated)
     cash: float = 0.0
     shares: float = 0.0
     trade: Trade | None = None
@@ -74,7 +78,7 @@ class Simulator:
     def _rebalance(self, day: date, price: float, target: float, reason: str) -> None:
         """Trade so the holding is exactly `target` of equity after costs:
         delta = (target * V - shares * p) / (p * (1 + target * c)) for a buy, (1 - target * c) for a sell."""
-        target = min(max(target, 0.0), 1.0)
+        target = min(max(target, 0.0), self.cfg.max_exposure)
         c = self.cfg.cost_per_side
         gap = target * (self.cash + self.shares * price) - self.shares * price
         if abs(gap) < 1e-9:
@@ -107,15 +111,32 @@ class Simulator:
         start = pd.Timestamp(self.last_day) + pd.Timedelta(days=1) if self.last_day else self.prices.index[0]
         for ts, bar in self.prices.loc[start : pd.Timestamp(day)].iterrows():
             d = ts.date()
+            self._accrue(ts)
             self._execute(d, float(bar["Open"]))
             close = float(bar["Close"])
             self.equity[d] = self.cash + self.shares * close
             self.last_day, self.last_close = d, close
             self.exposure_days[d] = round(self.exposure, 4)
 
+    def _accrue(self, ts: pd.Timestamp) -> None:
+        """Interest on the cash balance since the previous trading day, at the previous day's yield."""
+        if self.rates is None or self.last_day is None or self.cash == 0:
+            return
+        prev = pd.Timestamp(self.last_day)
+        r = self.rates.asof(prev)
+        if pd.isna(r):
+            return
+        if self.cash < 0:
+            r += self.cfg.borrow_spread
+        days = (ts - prev).days
+        amount = self.cash * r * days / 365
+        self.cash += amount
+        self.interest += amount
+
     def close_out(self, day: date) -> None:
         """End of evaluation: liquidate at `day`'s open (a pending order is superseded)."""
         o = float(self.prices.loc[pd.Timestamp(day), "Open"])
+        self._accrue(pd.Timestamp(day))
         self.pending = None
         if self.is_long:
             self._rebalance(day, o, 0.0, "end of evaluation")

@@ -52,7 +52,9 @@ def decision_stats(records: list[dict]) -> dict:
         "llm_valid_rate": sum(r["llm_ok"] for r in records if r["llm_called"]) / max(1, sum(r["llm_called"] for r in records)),
         "red_flags_raised": sum(bool(r["llm"] and r["llm"]["material_negative"]) for r in records),
         "red_flag_veto_weeks": sum("R1" in r["rules_fired"] for r in records),
-        "volatility_cap_weeks": sum("R2" in r["rules_fired"] for r in records),
+        "volatility_rule_weeks": sum("R2" in r["rules_fired"] for r in records),
+        "assessments": pd.Series([r["llm"].get("assessment", "-") for r in records if r["llm"]], dtype=object).value_counts().to_dict(),
+        "event_types": pd.Series([r["llm"].get("event_type", "-") for r in records if r["llm"]], dtype=object).value_counts().to_dict(),
         "mean_target_exposure": float(pd.Series([r.get("target_exposure", 1.0 if r["final"] != "SELL" else 0.0) for r in records]).mean()),
         "buy_sell_directional_hits": f"{len(correct)}/{len(acted)}",
         "mean_confidence": float(pd.Series([r["llm"]["confidence"] for r in records if r["llm"]]).mean()),
@@ -109,6 +111,7 @@ def summarize(cfg: Config, period: str) -> dict:
         "trades": trade_stats,
         "decisions": decision_stats(records),
         "lookahead_audit_problems": audit,
+        "net_interest": meta.get("net_interest"),
         "filings_extracted": meta["filings_extracted"],
     }
     out = cfg.runs_dir / period / "summary.json"

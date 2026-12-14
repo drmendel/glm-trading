@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001628280-26-070175",
+ "form": "10-Q",
+ "accepted_utc": "2026-11-04T21:18:52.000Z",
+ "ok": true,
+ "summary": "The filing reports modest volume and sales growth, but margin compression and higher interest expense. It also details capital spending, debt repayments and share repurchase activity.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Volume increased 1.4% in the third quarter of 2026 versus the same quarter in 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Executive Summary Volume increased 1.4% in the third quarter of 2026 and 7.1% in the first nine months of 2026."
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales rose 5.4% to $2.0 billion in the third quarter of 2026 compared with the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 5.4% to $2.0 billion in the third quarter of 2026."
+  },
+  {
+   "id": "F3",
+   "statement": "Gross margin fell 80 basis points to 38.8% in the third quarter of 2026.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross margin in the third quarter of 2026 decreased 80 basis points to 38.8%."
+  },
+  {
+   "id": "F5",
+   "statement": "The company invested approximately $219 million in capital expenditures during the first nine months of 2026.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "During the first nine months of 2026, we invested approximately $219 million in capital expenditures."
+  },
+  {
+   "id": "F6",
+   "statement": "The company repaid $275 million on its Five‑Year Term Loan Facility, reducing outstanding debt.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "repayment of $275 million on the Five-Year Term Loan Facility"
+  },
+  {
+   "id": "F7",
+   "statement": "No shares were repurchased under the Share Repurchase Program during the third quarter of 2026.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "During the third quarter of 2026, the Company did not repurchase any shares of Common Stock under the Share Repurchase Program."
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents totaled $311.9 million as of October 2, 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "As of October 2, 2026, the Company had $311.9 million in cash and cash equivalents."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Interest expense, net rose $24.2 million to $28.8 million in the third quarter of 2026 versus $4.7 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Interest expense, net increased $24.2 million to $28.8 million in the third quarter of 2026.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "4e95a27ef7cc3c85d023db90500277f31ab9bda296c2ba248ace932e7c49bc12"
+ ]
+}

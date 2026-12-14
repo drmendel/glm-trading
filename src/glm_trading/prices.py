@@ -22,7 +22,7 @@ def fetch_prices(symbol: str, cfg: Config, refresh: bool = False) -> pd.DataFram
 
     raw = yf.download(
         symbol,
-        start=cfg.history_start.isoformat(),
+        start=cfg.price_history_start.isoformat(),
         end=(cfg.data_end + timedelta(days=1)).isoformat(),
         progress=False,
         auto_adjust=False,
@@ -35,6 +35,23 @@ def fetch_prices(symbol: str, cfg: Config, refresh: bool = False) -> pd.DataFram
     path.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(path)
     return df
+
+
+def fetch_rates(cfg: Config, refresh: bool = False) -> pd.Series:
+    """Daily 13-week T-bill yield as a decimal (Yahoo ^IRX quotes percent), cached as CSV."""
+    path = cfg.cache_dir / "IRX.csv"
+    if not path.exists() or refresh:
+        import yfinance as yf
+
+        raw = yf.download(cfg.rate_symbol, start=cfg.price_history_start.isoformat(), end=(cfg.data_end + timedelta(days=1)).isoformat(), progress=False, auto_adjust=False)
+        if isinstance(raw.columns, pd.MultiIndex):
+            raw.columns = raw.columns.get_level_values(0)
+        out = raw["Close"].rename("rate_pct")
+        out.index = pd.to_datetime(out.index).tz_localize(None).normalize()
+        out.index.name = "Date"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        out.to_csv(path)
+    return pd.read_csv(path, index_col="Date", parse_dates=["Date"])["rate_pct"].sort_index() / 100
 
 
 def load_prices_csv(path: Path) -> pd.DataFrame:

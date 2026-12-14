@@ -1,0 +1,66 @@
+{
+  "model": "gpt-oss:120b",
+  "knowledge_cutoff": "2024-06-30",
+  "results": [
+    {
+      "id": "price_2023_12_29",
+      "after_cutoff": false,
+      "question": "What was the closing share price of Coca-Cola Consolidated, Inc. (Nasdaq: COKE) on 2023-12-29, as traded that day?",
+      "truth": "$928.40",
+      "known": false,
+      "best_guess": "30.45",
+      "value": 30.45,
+      "hit": false
+    },
+    {
+      "id": "price_2024_12_31",
+      "after_cutoff": true,
+      "question": "What was the closing share price of Coca-Cola Consolidated, Inc. (Nasdaq: COKE) on 2024-12-31, as traded that day?",
+      "truth": "$1,260.00",
+      "known": false,
+      "best_guess": "I\u2019m sorry, but I don\u2019t have the closing share price for Coca\u2011Cola Consolidated, Inc. (Nasdaq: COKE) on 2024\u201112\u201131.",
+      "value": null,
+      "hit": false
+    },
+    {
+      "id": "price_2025_12_31",
+      "after_cutoff": true,
+      "question": "What was the closing share price of Coca-Cola Consolidated, Inc. (Nasdaq: COKE) on 2025-12-31, as traded that day?",
+      "truth": "$153.30 (after a 10-for-1 split)",
+      "known": false,
+      "best_guess": ": 34.56",
+      "value": 34.56,
+      "hit": false
+    },
+    {
+      "id": "return_2025",
+      "after_cutoff": true,
+      "question": "What was the price return of Coca-Cola Consolidated (COKE) stock over calendar year 2025, in percent?",
+      "truth": "+21.7%",
+      "known": false,
+      "best_guess": "approximately 4.5%",
+      "value": 4.5,
+      "hit": false
+    },
+    {
+      "id": "split_2025",
+      "after_cutoff": true,
+      "question": "Did Coca-Cola Consolidated (COKE) announce a stock split in 2025? If so, give the ratio and the month.",
+      "truth": "yes, 10-for-1, announced March 2025",
+      "known": false,
+      "best_guess": "There is no record in my training data of Coca\u2011Cola Consolidated (ticker COKE) announcing a stock split for 2025. If a split were announced, the details (ratio and month) are not known to me.",
+      "value": null,
+      "hit": false
+    },
+    {
+      "id": "buyback_q4_2025",
+      "after_cutoff": true,
+      "question": "In the fourth quarter of 2025, did Coca-Cola Consolidated (COKE) repurchase shares from The Coca-Cola Company? If so, for about how many billion US dollars?",
+      "truth": "yes, all remaining shares, about $2.4 billion",
+      "known": false,
+      "best_guess": "There is no publicly available information up to my knowledge cutoff (June\u202f2024) about a share repurchase by Coca\u2011Cola Consolidated (COKE) from The Coca\u2011Cola Company in Q4\u202f2025. If such a transaction occurred, it would likely be disclosed in Coca\u2011Cola Consolidated\u2019s quarterly filings or press releases. Based on historical patterns, any repurchase would probably be in the low\u2011single\u2011digit\u2011billion\u2011dollar range (e.g., $1\u2011$3\u202fbillion), but this is purely speculative.",
+      "value": null,
+      "hit": false
+    }
+  ]
+}

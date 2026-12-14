@@ -21,7 +21,7 @@ class FakeTransport:
         return {"content": content if isinstance(content, str) else json.dumps(content), "reasoning": None, "usage": {}, "model": model}
 
 
-GOOD = {"ticker": "OXY", "decision_date": "2026-07-17", "material_negative": False, "confidence": 0.3, "evidence_ids": [], "rationale": "r"}
+GOOD = {"ticker": "OXY", "decision_date": "2026-07-17", "event_type": "operating_results", "assessment": "NO", "confidence": 0.3, "evidence_ids": [], "rationale": "r"}
 MSGS = [{"role": "user", "content": "decide"}]
 
 
@@ -46,7 +46,7 @@ def test_invalid_json_gets_one_retry(cfg):
 
 
 def test_schema_violation_twice_fails_without_raising(cfg):
-    bad = {**GOOD, "material_negative": "yes"}
+    bad = {**GOOD, "assessment": "MAYBE"}  # not one of the four states
     r = LLMClient(cfg, transport=FakeTransport([bad, bad])).complete_json("decision", MSGS, FUNDAMENTAL_SCHEMA)
     assert not r.ok and "ValidationError" in r.error
 

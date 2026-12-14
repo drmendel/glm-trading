@@ -10,11 +10,11 @@ import json
 import re
 import unicodedata
 from dataclasses import asdict, dataclass, field
-from datetime import date
+from datetime import date, timedelta
 
 from . import promptlib
 from .config import Config
-from .edgar import Filing
+from .edgar import Filing, decision_cutoff
 from .llm import LLMClient
 from .schemas import EVIDENCE_SCHEMA
 
@@ -93,7 +93,8 @@ def evidence_catalog(filings: list[tuple[Filing, FilingEvidence]], day: date, cf
         if not ev.ok:
             continue
         age = (day - filing.accepted_local(cfg.market_tz).date()).days
-        header = f"{filing.form} accepted {filing.accepted_local(cfg.market_tz):%Y-%m-%d %H:%M} New York ({age} days before decision)"
+        new = filing.accepted > decision_cutoff(day, cfg) - timedelta(days=cfg.red_flag_fresh_days)
+        header = f"{'NEW ' if new else ''}{filing.form} accepted {filing.accepted_local(cfg.market_tz):%Y-%m-%d %H:%M} New York ({age} days before decision)"
         for fact in ev.facts:
             cat[f"{filing.accession}:{fact['id']}"] = {
                 "kind": "filing",

@@ -1,6 +1,6 @@
 """Technical indicators, computed only from data visible on a Decision Date.
 
-The stock's realised volatility sizes the position (R2). SMA(200), RSI, MACD, distance from the
+The stock's current (60-day) and long-run (3-year) realised volatility size the position (R2). SMA(200), RSI, MACD, distance from the
 52-week high, the 1-month return, relative volume and the market trend are well-known indicators
 shown to the LLM as context for its red-flag judgement.
 """
@@ -61,6 +61,7 @@ def technical_snapshot(stock: pd.DataFrame, market: pd.DataFrame, day: date, cfg
         "close": _last(close),
         "sma200": _last(sma(close, cfg.sma_trend)),
         "vol60": _last(realised_vol(close, cfg.vol_window), 4),
+        "vol_long": _last(realised_vol(close, cfg.vol_long_window), 4),
         "return_1m": round(float(close.iloc[-1] / close.iloc[-22] - 1), 4) if len(close) > 21 else None,
         "rsi14": _last(rsi(close, cfg.rsi_window), 1),
         "macd_hist": _last(macd_histogram(close, cfg.macd_fast, cfg.macd_slow, cfg.macd_signal), 3),

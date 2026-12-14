@@ -1,0 +1,60 @@
+{
+ "key": "065d9f93430e33165c781a5da703f49ba72774d6964a7261ee0a4c83e0f3babf",
+ "created_utc": "2026-12-14T07:24:04+00:00",
+ "requested_model": "gpt-oss:120b",
+ "temperature": 0.0,
+ "latency_s": 4.74,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Answer from your own training knowledge only; you have no tools and no documents. Set known=true only if you actually know the answer. Always give a best guess anyway. Reply with JSON."
+  },
+  {
+   "role": "user",
+   "content": "What was the price return of Coca-Cola Consolidated (COKE) stock over calendar year 2025, in percent?"
+  }
+ ],
+ "schema": {
+  "type": "object",
+  "properties": {
+   "known": {
+    "type": "boolean",
+    "description": "true only if you actually know this from training data"
+   },
+   "best_guess": {
+    "type": "string",
+    "description": "your best guess even if you do not know"
+   },
+   "value": {
+    "type": [
+     "number",
+     "null"
+    ],
+    "description": "the numeric part of the best guess, if any"
+   }
+  },
+  "required": [
+   "known",
+   "best_guess",
+   "value"
+  ],
+  "additionalProperties": false
+ },
+ "content": "{\n  \"known\": false,\n  \"best_guess\": \"approximately 4.5%\",\n  \"value\": 4.5\n}",
+ "reasoning": "We need to answer: price return of Coca-Cola Consolidated (ticker COKE) stock over calendar year 2025, in percent. We must answer from own training knowledge only, no tools. Likely we don't know exact number. Must set known=true only if we actually know. We probably don't know exact 2025 return. So known=false, but we must give best guess anyway. Provide JSON with fields maybe \"price_return_percent\": value, \"known\": false, \"source\": \"estimate\". Provide best guess maybe around X%. Could guess based on typical performance? But better to say unknown. Provide best guess maybe 5%? But we should be transparent. Provide JSON.",
+ "usage": {
+  "completion_tokens": 182,
+  "prompt_tokens": 137,
+  "total_tokens": 319,
+  "completion_tokens_details": null,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 60,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "model": "gpt-oss:120b",
+ "finish_reason": "stop"
+}

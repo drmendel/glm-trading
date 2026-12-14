@@ -1,4 +1,4 @@
-"""Runs one period end to end and writes the decision log, trades and equity curves to runs/v3/<period>/."""
+"""Runs one period end to end and writes the decision log, trades and equity curves to runs/v4/<ticker>/<period>/."""
 
 from __future__ import annotations
 
@@ -14,7 +14,7 @@ from .config import Config, Period
 from .evidence import evidence_catalog, load_or_extract, market_catalog, render_catalog
 from .indicators import technical_snapshot
 from .llm import LLMClient, LLMResult
-from .prices import data_as_of, decision_dates, fetch_prices, next_trading_day, staleness_days, validate_prices
+from .prices import data_as_of, decision_dates, fetch_prices, fetch_rates, next_trading_day, staleness_days, validate_prices
 from .risk import cites_fresh_filing, decide, validation_problems
 from .schemas import FUNDAMENTAL_SCHEMA
 
@@ -70,9 +70,14 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
     market = fetch_prices(cfg.market_symbol, cfg)
     filings = edgar.list_filings(cfg, cfg.history_start, cfg.data_end)
     dates = decision_dates(stock.index, period)
+    if dates and dates[0] <= cfg.llm_knowledge_cutoff:
+        raise ValueError(
+            f"{period.name} starts {dates[0]}, on or before the model's knowledge cutoff {cfg.llm_knowledge_cutoff}: "
+            "the LLM could recall what happened next"
+        )
     start, end = evaluation_window(stock.index, dates)
 
-    sim = Simulator(stock.loc[pd.Timestamp(start) : pd.Timestamp(end)], cfg)
+    sim = Simulator(stock.loc[pd.Timestamp(start) : pd.Timestamp(end)], cfg, fetch_rates(cfg))
     extracted: dict[str, object] = {}
     records = []
     for i, day in enumerate(dates):
@@ -93,6 +98,7 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
         llm = res.data if (res and res.ok) else None
         raw_ids = list(llm["evidence_ids"]) if llm else []
         if llm:
+            llm["material_negative"] = llm["assessment"] == "YES"  # the four-state answer; only YES is a red flag
             # Formatting only (surrounding brackets/whitespace); an invented id still fails R3.
             llm["evidence_ids"] = [canonical_id(e) for e in raw_ids]
         problems = validation_problems(llm, llm_needed, day, catalog, cfg, market_problems(stock, market, day, cfg))
@@ -150,6 +156,7 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
         "evaluation_end": end.isoformat(),
         "mode": mode,
         "orders": sim.orders,
+        "net_interest": round(sim.interest, 2),
         "model": cfg.llm_model,
         "prompt_fingerprint": promptlib.fingerprint(),
         "filings_extracted": {k: {"ok": v.ok, "facts": len(v.facts), "rejected": len(v.rejected)} for k, v in extracted.items()},

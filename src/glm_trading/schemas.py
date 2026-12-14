@@ -48,11 +48,15 @@ FUNDAMENTAL_SCHEMA = {
     "properties": {
         "ticker": {"type": "string"},
         "decision_date": {"type": "string", "pattern": r"^\d{4}-\d{2}-\d{2}$"},
-        "material_negative": {"type": "boolean"},
+        "event_type": {
+            "type": "string",
+            "enum": ["operating_results", "guidance", "capital_return", "financing", "m_and_a", "legal_regulatory", "accounting", "management", "other"],
+        },
+        "assessment": {"type": "string", "enum": ["YES", "NO", "UNCERTAIN", "NOT_RELEVANT"]},
         "confidence": {"type": "number", "minimum": 0, "maximum": 1},
         "evidence_ids": {"type": "array", "items": {"type": "string"}},
         "rationale": {"type": "string"},
     },
-    "required": ["ticker", "decision_date", "material_negative", "confidence", "evidence_ids", "rationale"],
+    "required": ["ticker", "decision_date", "event_type", "assessment", "confidence", "evidence_ids", "rationale"],
     "additionalProperties": False,
 }

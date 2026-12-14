@@ -19,7 +19,7 @@ class Period:
     last_decision: date
 
 
-# Workflow v3 (Coca-Cola Consolidated, COKE). The Design Period is 2026 up to the last Decision Date whose full horizon is
+# Workflow v4 (Coca-Cola Consolidated, COKE; holdout stocks KO and PEP). The Design Period is 2026 up to the last Decision Date whose full horizon is
 # observable on 2026-11-30. The Test Period is a window after the model's June 2024 knowledge cutoff
 # on which no rule was evaluated before prompts and rules were frozen (one disclosed look at COKE's
 # buy-and-hold figures: see docs/adr/20261213-2300-v3-coke-volatility-sizing-llm-veto.md).
@@ -40,8 +40,10 @@ class Config:
     market_tz: str = "America/New_York"
     decision_time: time = time(16, 0)
 
-    # Price history starts early enough to warm up SMA(200) before the first Test Period decision.
+    # Filings from here on; prices from price_history_start, early enough to warm up the 3-year
+    # volatility (756 trading days) before the first Test Period decision.
     history_start: date = date(2023, 7, 1)
+    price_history_start: date = date(2021, 1, 1)
     data_end: date = date(2026, 11, 30)
 
     # Indicators (the SMA(200) pair drives the rules; the rest is context for the LLM)
@@ -60,9 +62,10 @@ class Config:
     filing_text_max_chars: int = 60_000
 
     # Decision and risk rules (chosen on 2000 - Jun 2024 price history of COKE and 11 staples peers,
-    # see research/rules_research.py and the ADR; never on the Test Period)
-    vol_window: int = 60  # trading days of daily returns behind the realised volatility
-    vol_target: float = 0.20  # R2: exposure = min(1, vol_target / realised volatility)
+    # see research/leverage_research.py and the v4 ADR; never on the Test Period)
+    vol_window: int = 60  # trading days of daily returns behind the current realised volatility
+    vol_long_window: int = 756  # three years: the stock's own normal risk level
+    max_exposure: float = 1.5  # R2: exposure = min(max_exposure, long-run volatility / current volatility)
     rebalance_band: float = 0.10  # orders only when the target moves this far from the current exposure
     red_flag_exposure: float = 0.0  # R1: exposure while a confident fundamental red flag stands (a veto)
     min_confidence: float = 0.6  # R1: an LLM red flag counts only at this confidence
@@ -72,18 +75,23 @@ class Config:
     # Backtest
     initial_capital: float = 10_000.0
     cost_per_side: float = 0.001  # 10 basis points per buy or sell
+    rate_symbol: str = "^IRX"  # 13-week US T-bill yield: cash earns it, borrowing pays it plus the spread
+    borrow_spread: float = 0.01
 
     # LLM
     llm_base_url: str = field(default_factory=lambda: os.getenv("OE_GENAI_BASE_URL", ""))
     llm_model: str = field(default_factory=lambda: os.getenv("OE_GENAI_MODEL", "gpt-oss:120b"))
     llm_temperature: float = 0.0
+    # The model's training data ends here (gpt-oss: June 2024). The LLM is never run on a decision date
+    # on or before it, so it cannot recall prices, filings or outcomes it is asked to judge.
+    llm_knowledge_cutoff: date = date(2024, 6, 30)
 
     sec_user_agent: str = field(
         default_factory=lambda: os.getenv("SEC_USER_AGENT", "glm-trading research contact@example.org")
     )
 
     data_dir: Path = REPO_ROOT / "data"
-    runs_dir: Path = REPO_ROOT / "runs" / "v3"
+    runs_dir: Path = REPO_ROOT / "runs" / "v4" / "COKE"
     llm_cache_dir: Path = REPO_ROOT / "runs" / "llm_cache"  # shared by all workflow versions
 
     @property
@@ -95,6 +103,15 @@ class Config:
         return self.data_dir / "edgar" / self.ticker
 
 
-def load_config() -> Config:
+# The workflow's stock and the holdout stocks. KO and PEP were fixed as the holdout before any of their
+# prices after June 2024 were looked at; they test the frozen v4 workflow on stocks it was not designed on.
+COMPANIES = {
+    "COKE": {"company": "Coca-Cola Consolidated, Inc.", "exchange": "Nasdaq", "company_name": "COCA-COLA CONSOLIDATED", "cik": 317540},
+    "KO": {"company": "The Coca-Cola Company", "exchange": "NYSE", "company_name": "COCA COLA CO", "cik": 21344},
+    "PEP": {"company": "PepsiCo, Inc.", "exchange": "Nasdaq", "company_name": "PEPSICO", "cik": 77476},
+}
+
+
+def load_config(ticker: str = "COKE") -> Config:
     load_dotenv(find_dotenv(usecwd=True))
-    return Config()
+    return Config(ticker=ticker, runs_dir=REPO_ROOT / "runs" / "v4" / ticker, **COMPANIES[ticker])

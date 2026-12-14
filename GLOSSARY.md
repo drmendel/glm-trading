@@ -13,26 +13,38 @@ A **Decision** that deliberately abstains because evidence is missing, stale, co
 _Avoid_: Skip, abstain, neutral
 
 **Position**:
-Whether the strategy holds the **Asset** with all of its capital (long) or is entirely in cash (flat); the project is long-only, never short, and long by default.
-_Avoid_: Exposure, holding
+The share of the strategy's equity held in the **Asset**: its **Exposure**. Long only, never short. In v1 and v2 it was either all capital (long) or none (flat).
+_Avoid_: Holding
+
+**Exposure**:
+The value held in the **Asset** divided by the strategy's equity, from 0 % to 150 % in v4. Above 100 % the difference is borrowed; below 100 % the rest is cash earning the T-bill yield.
+_Avoid_: Weight, allocation, leverage (leverage is exposure above 100 %)
 
 **BUY / SELL / HOLD**:
-BUY moves the **Position** to long, SELL moves it to flat, HOLD keeps the current **Position** unchanged; SELL never opens a short.
+BUY raises the **Exposure** to the target, SELL cuts it (to zero at most), HOLD places no order because the target is within 10 points of the current **Exposure**; SELL never opens a short.
 _Avoid_: Long/short, enter/exit
 
 **Risk Rule**:
-An explicit, coded condition that shapes or overrides a **Decision**: the confidence gate on a **Red Flag**, the **Risk-off** exit, and the validation veto that forces **NO_TRADE**.
+An explicit, coded condition that shapes or overrides a **Decision**. In v4: R2 the **Volatility Rule** (sizing), R1 the **Red Flag** veto, R3 the validation veto that forces **NO_TRADE**.
 _Avoid_: Filter, guardrail, check
 
+**Volatility Rule** (R2):
+Target **Exposure** = min(150 %, 3-year volatility / 60-day volatility): more than 100 % when the **Asset** is calmer than usual, less when it is more volatile.
+_Avoid_: Volatility target, leverage rule
+
 **Red Flag**:
-The LLM's judgement, citing verified **Filing** facts with confidence of at least 0.6, that a material negative fundamental development exists.
+The LLM's **Assessment** YES, with confidence of at least 0.6, citing a verified fact from a **NEW Filing**: a severe negative surprise about the business. It sets the **Exposure** to zero for the week (R1).
 _Avoid_: Sentiment, negative news, signal
 
-**Risk-off**:
+**Assessment**:
+The LLM's four-state answer on the NEW facts: YES (severe negative surprise), NO, UNCERTAIN or NOT_RELEVANT. Only YES can become a **Red Flag**.
+_Avoid_: Sentiment label, score
+
+**Risk-off** (v2 only):
 The state in which the **Asset** closes below both its 20-day and 200-day averages and the move is confirmed by a weak **Oil Price** (below its 200-day average) or a **Red Flag**; the only state in which the **Position** is flat.
 _Avoid_: Bear market, downtrend, exit signal
 
-**Oversold Dip**:
+**Oversold Dip** (v2 only):
 A week with RSI(14) at or below 35 and no **Red Flag**: a fall without a fundamental cause, which overrides **Risk-off** and keeps or restores the long **Position**.
 _Avoid_: Buy the dip, rebound
 
@@ -66,6 +78,14 @@ _Avoid_: Crude, oil, commodity price
 An SEC EDGAR document filed by the **Asset**'s issuer (8-K with earnings release, 10-Q, 10-K); the project's only source of financial text **Evidence**.
 _Avoid_: Report, document, news
 
+**NEW Filing**:
+A **Filing** whose **Availability Time** falls in the 7 days before the **Decision Date**'s cut-off: news inside the current **Decision Horizon**. Only NEW filings can support a **Red Flag**; older ones are context the market has had time to price.
+_Avoid_: Recent filing, fresh news
+
+**Knowledge Cutoff**:
+The end of the LLM's training data (June 2024 for gpt-oss). The LLM is never run on a **Decision Date** on or before it, so it cannot recall what happened next.
+_Avoid_: Training date
+
 **Availability Time**:
 The earliest moment a piece of **Evidence** could actually have been known by the market (e.g. filing acceptance time), which can differ from its publication or period date.
 _Avoid_: Timestamp, publish date
@@ -87,3 +107,11 @@ _Avoid_: Benchmark, control
 **Look-ahead Bias**:
 Any way a **Decision** is influenced by information not available at its **Decision Date**, including the LLM's own memorised knowledge of later events.
 _Avoid_: Leakage, data snooping
+
+**Holdout**:
+Stocks (KO, PEP) run once with the frozen v4 workflow over the **Test Period** window, chosen before any of their prices after the **Knowledge Cutoff** were looked at: the honest out-of-sample test of v4.
+_Avoid_: Validation set, second test
+
+**Ablation**:
+The same run with the **Red Flag** veto switched off, to measure what the LLM adds.
+_Avoid_: Baseline (the **Baseline** is buy-and-hold)

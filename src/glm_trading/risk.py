@@ -1,6 +1,8 @@
-"""Decision synthesis (code), workflow v3: always invested, sized by volatility, with an LLM veto.
+"""Decision synthesis (code), workflow v4: always invested, volatility-managed, with an LLM veto.
 
-    R2  exposure target = min(1, vol_target / 60-day realised volatility)      (volatility cap)
+    R2  exposure target = min(max_exposure, 3-year volatility / 60-day volatility)
+        (volatility management: more than 100 % when the stock is calmer than usual, less when
+        it is more volatile; on average about the stock's own risk)          (volatility rule)
     R1  a confident LLM red flag (material negative fundamental development citing a filing
         fact, confidence >= 0.6) that cites a filing accepted in the past 7 days (new information
         within the one-week decision horizon) overrides the target with red_flag_exposure
@@ -44,16 +46,14 @@ def cites_fresh_filing(llm: dict | None, catalog: dict[str, dict], day: date, cf
 
 def target_exposure(snap: dict, llm: dict | None, cfg: Config, fresh: bool = True) -> Target:
     reasons = []
-    vol = snap.get("vol60")
-    if vol and vol > 0:
-        base = min(1.0, cfg.vol_target / vol)
-        if base < 1.0:
-            reasons.append(f"R2 volatility cap: {cfg.vol_target:.0%} target / {vol:.0%} realised volatility = {base:.0%} exposure")
-        else:
-            reasons.append(f"volatility {vol:.0%} is below the {cfg.vol_target:.0%} target: full exposure")
+    vol, vol_long = snap.get("vol60"), snap.get("vol_long")
+    if vol and vol > 0 and vol_long:
+        base = min(cfg.max_exposure, vol_long / vol)
+        capped = " (capped)" if base == cfg.max_exposure else ""
+        reasons.append(f"R2 volatility rule: 3-year volatility {vol_long:.0%} / 60-day volatility {vol:.0%} = {base:.0%} exposure{capped}")
     else:
         base = 1.0
-        reasons.append("volatility not yet defined: full exposure")
+        reasons.append("volatility not yet defined: 100% exposure")
     red_flag = False
     if llm and llm["material_negative"]:
         if llm["confidence"] >= cfg.min_confidence and not fresh:

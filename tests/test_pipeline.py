@@ -2,7 +2,7 @@
 
 import json
 import re
-from dataclasses import asdict
+from dataclasses import asdict, replace
 from datetime import date
 
 import pandas as pd
@@ -37,7 +37,7 @@ class ScriptedLLM:
             self.fundamental_calls += 1
             day = re.search(r"Decision date: (\S+)", user).group(1)
             ids = re.findall(r"\[(\d{10}-\d{2}-\d{6}:F\d)\]", user)
-            reply = {"ticker": "OXY", "decision_date": day, "material_negative": bool(ids), "confidence": 0.8, "evidence_ids": ids, "rationale": "r"}
+            reply = {"ticker": "OXY", "decision_date": day, "event_type": "guidance", "assessment": "YES" if ids else "NOT_RELEVANT", "confidence": 0.8, "evidence_ids": ids, "rationale": "r"}
         return {"content": json.dumps(reply), "reasoning": None, "usage": {}, "model": model}
 
 
@@ -48,6 +48,7 @@ def world(cfg, july_filing, monkeypatch):
     # OXY falls steadily with low volatility (full exposure by R2), so only a red flag can trigger an exit.
     make_prices("2025-06-02", [80 - 0.08 * i for i in range(320)]).to_csv(cache / "OXY.csv")
     make_prices("2025-06-02", [400 + 0.5 * i for i in range(320)]).to_csv(cache / "SPY.csv")
+    pd.DataFrame({"rate_pct": 4.0}, index=pd.bdate_range("2025-06-02", periods=320).rename("Date")).to_csv(cache / "IRX.csv")
     (cfg.edgar_dir / "text").mkdir(parents=True)
     (cfg.edgar_dir / "filings.json").write_text(json.dumps({"filings": [asdict(july_filing)]}))
     (cfg.edgar_dir / "text" / f"{july_filing.accession}.txt").write_text(FILING_TEXT)
@@ -91,3 +92,9 @@ def test_stale_market_prices_trigger_r3(world):
     assert by_day["2026-07-10"]["final"] == "BUY"
     assert by_day["2026-07-17"]["final"] == "NO_TRADE" and "R3" in by_day["2026-07-17"]["rules_fired"]
     assert any("SPY prices stale" in r for r in by_day["2026-07-17"]["reasons"])
+
+
+def test_refuses_decision_dates_the_model_may_remember(world):
+    cfg, _ = world
+    with pytest.raises(ValueError, match="knowledge cutoff"):
+        run_period(PERIOD, replace(cfg, llm_knowledge_cutoff=date(2026, 7, 10)))

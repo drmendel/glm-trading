@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-26-031302",
+ "form": "10-Q",
+ "accepted_utc": "2026-05-06T20:20:28.000Z",
+ "ok": true,
+ "summary": "The filing reports strong top‑line growth and higher gross profit in Q1 2026, but margin pressure from higher input costs. It also details debt repayments, capital‑expenditure plans, and a reduced share‑repurchase program.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 16.9% to $1.8 billion in the first quarter of 2026 versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 16.9% to $1.8 billion in the first quarter of 2026, or 8.5% on an adjusted basis."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit rose $100.0 million, a 15.9% increase, in Q1 2026 compared with Q1 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the first quarter of 2026 was $727.1 million, an increase of $100.0 million, or 15.9%."
+  },
+  {
+   "id": "F3",
+   "statement": "Gross margin fell 30 basis points to 39.4% in the first quarter of 2026.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross margin in the first quarter of 2026 decreased 30 basis points to 39.4%."
+  },
+  {
+   "id": "F4",
+   "statement": "The company repaid $150.0 million of principal on a term loan during Q1 2026, reducing its debt load.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the first quarter of 2026, we repaid $150.0 million of principal on one of our term loans."
+  },
+  {
+   "id": "F5",
+   "statement": "The company expects fiscal‑year 2026 capital expenditures of approximately $300 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In fiscal year 2026, we expect capital expenditures to be approximately $300 million."
+  },
+  {
+   "id": "F6",
+   "statement": "No shares were repurchased in Q1 2026 and the remaining share‑repurchase authorization stands at $136.3 million.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "During the first quarter of 2026, the Company did not repurchase any shares of Common Stock under the Share Repurchase Program."
+  },
+  {
+   "id": "F7",
+   "statement": "Standard & Poor’s assigned a Negative outlook to the company’s BBB+ rating as of April 3, 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Credit Rating Rating Outlook Moody’s Baa1 Stable Standard & Poor’s BBB+ Negative"
+  },
+  {
+   "id": "F8",
+   "statement": "The company completed a $2.40 billion share repurchase transaction in November 2025, funded with cash and a term loan.",
+   "category": "acquisitions_divestitures",
+   "direction": "negative",
+   "quote": "the Company agreed to purchase and the Seller agreed to sell all of the Seller’s shares of Common Stock for a cash payment in the aggregate amount of $2.40 billion"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "603ec0b43bc8abd216c78e30149a41203dd32afecf7a3c24b3274c7b46f2f66a"
+ ]
+}
