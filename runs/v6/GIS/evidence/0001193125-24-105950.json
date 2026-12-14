@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001193125-24-105950",
+ "form": "8-K",
+ "accepted_utc": "2024-04-23T12:02:00.000Z",
+ "ok": true,
+ "summary": "General Mills reported a €1 billion debt offering consisting of two Euro‑denominated notes. The filing provides details on the terms, underwriters and expected closing date.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In 2024, General Mills agreed to sell €500,000,000 of 3.650% Notes due 2030.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "agreed to sell €500,000,000 aggregate principal amount of its 3.650% Notes due 2030"
+  },
+  {
+   "id": "F3",
+   "statement": "The sale of the Notes is expected to close on April 23, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The sale of the Notes is expected to close on April 23, 2024, subject to customary closing conditions."
+  },
+  {
+   "id": "F4",
+   "statement": "The Underwriting Agreement for the Notes was dated April 18, 2024 and involved Barclays Bank PLC, BNP Paribas, Citigroup Global Markets Limited and Deutsche Bank AG.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Underwriting Agreement, dated April 18, 2024, among the Company and Barclays Bank PLC, BNP Paribas, Citigroup Global Markets Limited and Deutsche Bank AG"
+  },
+  {
+   "id": "F5",
+   "statement": "The Notes will be issued pursuant to an Indenture dated February 1, 1996, as amended.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "issued pursuant to that certain Indenture, dated as of February 1, 1996 (as amended, the “Indenture”)"
+  },
+  {
+   "id": "F6",
+   "statement": "The offering was registered on Form S-3 (No. 333-259827) under the Securities Act of 1933.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "registered under the Securities Act of 1933, as amended, by Registration Statement on Form S-3 (No. 333-259827)."
+  },
+  {
+   "id": "F7",
+   "statement": "An Officers’ Certificate dated April 23, 2024 was filed for the 3.650% Notes due 2030.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Officers’ Certificate and Authentication Order, dated April 23, 2024 for the 3.650% Notes due 2030"
+  },
+  {
+   "id": "F8",
+   "statement": "An Officers’ Certificate dated April 23, 2024 was filed for the 3.850% Notes due 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Officers’ Certificate and Authentication Order, dated April 23, 2024, for the 3.850% Notes due 2034"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "In 2024, General Mills agreed to sell €500,000,000 of 3.850% Notes due 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "agreed to sell €500,000,000 aggregate principal amount of its 3.850% Notes due 2034",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "9d1bc1efbe68aa992335b9a262f07f7d97144a6b994723926997bc0bdca6435b"
+ ]
+}

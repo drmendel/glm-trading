@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001410578-25-000248",
+ "form": "10-K",
+ "accepted_utc": "2025-02-28T22:19:05.000Z",
+ "ok": true,
+ "summary": "The 2024 filing shows modest revenue growth but declines in operating and net income, while liquidity remains strong with ample cash and credit facilities. Capital spending is capped and promotional expenses have risen sharply.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $7.49 billion for the year ended December 31, 2024, an increase of approximately $352.7 million, or 4.9% higher than net sales of $7.14 billion for the year ended December 31, 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales were $7.49 billion for the year ended December 31, 2024, an increase of approximately $352.7 million, or 4.9% higher than net sales of $7.14 billion for the year ended December 31, 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit was $4.05 billion for the year ended December 31, 2024, an increase of approximately $254.7 million, or 6.7% higher than the gross profit of $3.79 billion for the year ended December 31, 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit was $4.05 billion for the year ended December 31, 2024, an increase of approximately $254.7 million, or 6.7% higher than the gross profit of $3.79 billion for the year ended December 31, 2023."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income was $1.93 billion for the year ended December 31, 2024, a decrease of approximately $23.1 million, or 1.2% lower than operating income of $1.95 billion for the year ended December 31, 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating income was $1.93 billion for the year ended December 31, 2024, a decrease of approximately $23.1 million, or 1.2% lower than operating income of $1.95 billion for the year ended December 31, 2023."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income was $1.51 billion for the year ended December 31, 2024, a decrease of $121.9 million, or 7.5% lower than net income of $1.63 billion for the year ended December 31, 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income was $1.51 billion for the year ended December 31, 2024, a decrease of $121.9 million, or 7.5% lower than net income of $1.63 billion for the year ended December 31, 2023."
+  },
+  {
+   "id": "F5",
+   "statement": "As of December 31, 2024, the company had $1.53 billion in cash and cash equivalents.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "As of December 31, 2024, we had $1.53 billion in cash and cash equivalents."
+  },
+  {
+   "id": "F7",
+   "statement": "Capital expenditures (excluding stock repurchases) are expected to be less than $500.0 million through December 31, 2025.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Based on our current plans, capital expenditures (exclusive of common stock repurchases) are likely to be less than $500.0 million through December 31, 2025."
+  },
+  {
+   "id": "F8",
+   "statement": "Promotional allowances, commissions and other expenses rose 13.6% to $1.28 billion in 2024, up $153.2 million from 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Promotional allowances, commissions and other expenses, as described in the footnote below, were $1.28 billion for the year ended December 31, 2024, an increase of $153.2 million, or 13.6% higher than promotional allowances, commissions and other expenses of $1.13 billion for the year ended December 31, 2023."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "The company entered a credit agreement providing $1.50 billion of senior unsecured facilities, with $375.0 million outstanding on the term loan as of December 31, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "In May 2024, the Company entered into a credit agreement ... provides for senior unsecured credit facilities in an aggregate principal amount of $1.50 billion ... As of December 31, 2024, borrowings of $375.0 million remained outstanding on the Term Loan.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "333389e909809cf0df006da9b28bb228cf72c407af0d3d8819483ced3f5a29e8"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-24-018891",
+ "form": "8-K",
+ "accepted_utc": "2024-01-30T14:35:03.000Z",
+ "ok": true,
+ "summary": "The filing reports board appointments, a dividend declaration, a $500 million note issuance, by‑law amendment, and FY2023 sales figures. These items provide updates on governance, capital structure, and recent financial performance.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On January 29, 2024, Benno O. Dorer and John G. Morikis were appointed to the Board of Directors of General Mills, Inc.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On January 29, 2024, Benno O. Dorer and John G. Morikis were appointed to the Board of Directors of General Mills, Inc."
+  },
+  {
+   "id": "F2",
+   "statement": "The size of the Company’s Board is now thirteen directors.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The size of the Company’s Board is now thirteen directors."
+  },
+  {
+   "id": "F3",
+   "statement": "The appointed directors will receive a grant of restricted stock units with a grant date fair value of approximately $180,000 at their first Board meeting.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "grant of restricted stock units with a grant date fair value of approximately $180,000 at their first Board meeting."
+  },
+  {
+   "id": "F4",
+   "statement": "The Company agreed to sell $500,000,000 aggregate principal amount of its 4.700% Notes due 2027.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "agreed to sell $500,000,000 aggregate principal amount of its 4.700% Notes due 2027"
+  },
+  {
+   "id": "F5",
+   "statement": "The board declared a quarterly dividend at the prevailing rate of $0.59 per share, payable May 1, 2024, to shareholders of record as of April 10, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "declared a quarterly dividend at the prevailing rate of $0.59 per share, payable May 1, 2024, to shareholders of record as of April 10, 2024."
+  },
+  {
+   "id": "F6",
+   "statement": "The Board of Directors amended the Company’s By-Laws to provide shareholders with a right to call a special shareholder meeting.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "amended the Company’s By-Laws to provide shareholders with a right to call a special shareholder meeting."
+  },
+  {
+   "id": "F7",
+   "statement": "General Mills generated fiscal 2023 net sales of U.S. $20.1 billion.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "generated fiscal 2023 net sales of U.S. $20.1 billion."
+  },
+  {
+   "id": "F8",
+   "statement": "Share of non-consolidated joint venture net sales totaled U.S. $1.0 billion.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "share of non-consolidated joint venture net sales totaled U.S. $1.0 billion."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "6b1a9731457ecefe655dc2b069b97b5494214120a36e5d4750c51043de165ba2"
+ ]
+}

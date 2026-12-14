@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000104169-25-000137",
+ "form": "10-Q",
+ "accepted_utc": "2025-08-29T20:13:07.000Z",
+ "ok": true,
+ "summary": "Walmart reported solid comparable sales growth and higher net sales, but operating income declined for the six‑month period. The company increased its dividend, share repurchases and long‑term debt, while maintaining strong credit ratings.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Comparable sales in the U.S., including fuel, increased 4.4% and 3.8% for the three and six months ended July 31, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Comparable sales in the U.S., including fuel, increased 4.4% and 3.8% for the three and six months ended July 31, 2025"
+  },
+  {
+   "id": "F4",
+   "statement": "Free cash flow for the six months ended July 31, 2025 was $6.9 billion, up from $5.9 billion a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Free cash flow $ 6,943 $ 5,850"
+  },
+  {
+   "id": "F5",
+   "statement": "Effective February 20, 2025, the Company approved the fiscal 2026 annual dividend of $0.94 per share, a 13% increase over the fiscal 2025 dividend of $0.83 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Effective February 20, 2025, the Company approved the fiscal 2026 annual dividend of $0.94 per share, a 13% increase over the fiscal 2025 annual dividend of $0.83 per share."
+  },
+  {
+   "id": "F6",
+   "statement": "The company paid $6.2 billion for share repurchases in the six months ended July 31 2025, up from $2.1 billion a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total amount paid for share repurchases $ 6,200 $ 2,072"
+  },
+  {
+   "id": "F7",
+   "statement": "Total long‑term debt was $39.7 billion at July 31 2025, up from $35.6 billion a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Balances as of July 31, 2025 $ 4,011 $ 35,640 $ 39,651"
+  },
+  {
+   "id": "F8",
+   "statement": "Standard & Poor's rates Walmart's commercial paper A‑1+ and its long‑term debt AA.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Rating agency Commercial paper Long-term debt Standard & Poor's A-1+ AA"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Net sales for the six months ended July 31, 2025 were $339,731 million, up 3.7% from $327,705 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 339,731 $ 327,705",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income for the six months ended July 31, 2025 fell to $14,421 million, down 2.4% from $14,781 million in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating income $ 14,421 $ 14,781",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "9cac995006f630731ba1305673a6c3e82e806474c0d766fd49e9f1a69ee4f2de"
+ ]
+}

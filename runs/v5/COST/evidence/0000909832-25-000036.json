@@ -1,0 +1,49 @@
+{
+ "filing_id": "0000909832-25-000036",
+ "form": "8-K",
+ "accepted_utc": "2025-06-10T23:37:46.000Z",
+ "ok": true,
+ "summary": "The filing reports the retirement of Dan Hines and the appointment of Tiffany Barbre as the new corporate controller, including her compensation package. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Dan Hines will retire as Senior Vice President, Corporate Controller, and Principal Accounting Officer on June 30, 2025, after 35 years of service.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On June 10, 2025, the Company announced that on June 30 Dan Hines will retire as Senior Vice President, Corporate Controller, and Principal Accounting Officer."
+  },
+  {
+   "id": "F2",
+   "statement": "Tiffany Barbre has been appointed as Senior Vice President, Corporate Controller and Principal Accounting Officer, effective July 1, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Tiffany Barbre, 51, has been appointed as Senior Vice President, Corporate Controller and Principal Accounting Officer, effective July 1, 2025."
+  },
+  {
+   "id": "F3",
+   "statement": "Barbre's annual base salary will be $340,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "(a) an annual base salary of $340,000;"
+  },
+  {
+   "id": "F4",
+   "statement": "Barbre will be eligible for an annual cash incentive bonus of $100,000, prorated for two months of service.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "(b) eligibility for an annual cash incentive bonus of $100,000, in accordance with the Company's fiscal 2025 Executive Bonus Plan, prorated for two months of service;"
+  },
+  {
+   "id": "F5",
+   "statement": "Barbre will be eligible for annual restricted stock unit grants with an estimated target value of $2 million for fiscal 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "(c) eligibility for annual restricted stock unit grants, with an estimated target value of $2 million for fiscal 2026."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "23dc96852a958b0e5256a2f05916fb9a91459b4126cd232702e6b868aa382e96"
+ ]
+}

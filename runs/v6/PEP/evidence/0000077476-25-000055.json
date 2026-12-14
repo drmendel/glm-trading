@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000077476-25-000055",
+ "form": "8-K",
+ "accepted_utc": "2025-10-08T23:16:09.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported modest revenue growth but lower earnings, updated guidance with reduced FX headwind and strong cash returns, and announced a new CFO with a $900k salary. Debt rose and impairment charges increased.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo appointed Stephen Schmitt as CFO with an annual base salary of $900,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Schmitt’s annual base salary at $900,000 with an annual incentive target of 150% of base salary."
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo expects total cash returns of about $8.6 billion in 2025, including $7.6 billion in dividends and $1.0 billion in share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total cash returns to shareholders of approximately $8.6 billion, comprised of dividends of $7.6 billion and share repurchases of $1.0 billion."
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo now expects a foreign‑exchange translation headwind of roughly 0.5 percentage points, less than the previously assumed 1.5 percentage‑point headwind.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "The Company now expects foreign exchange translation headwind of approximately 0.5 percentage points to negatively impact reported net revenue and core EPS growth (previously an approximate 1.5-percentage-point headwind)"
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted net income per share was $1.90 for the 12‑week period, down from $2.13 in the comparable prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 1.90 $ 2.13"
+  },
+  {
+   "id": "F6",
+   "statement": "Net revenue for the 12‑week period was $23,937 million, up from $23,319 million a year ago.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Revenue $ 23,937 $ 23,319"
+  },
+  {
+   "id": "F7",
+   "statement": "Long‑term debt increased to $44,113 million from $37,224 million in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-Term Debt Obligations 44,113 37,224"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "Core constant‑currency earnings per share were $2.29, compared with $5.88 a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Core constant currency EPS $2.29 $5.88",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Impairment of intangible assets was $1,993 million, versus $0 million in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Impairment of intangible assets $ 1,993 $ 0",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "d121eb864c042975fdae1ca881477c2a173e68691d030bd08871d663d3319122"
+ ]
+}

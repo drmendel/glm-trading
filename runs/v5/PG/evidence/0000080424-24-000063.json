@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000080424-24-000063",
+ "form": "8-K",
+ "accepted_utc": "2024-07-09T20:28:38.000Z",
+ "ok": true,
+ "summary": "The filing reports that Procter & Gamble's board declared a quarterly cash dividend of $1.0065 per share. No other material financial or operational information was disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company declared a quarterly dividend of $1.0065 per share, payable on or after August 15, 2024 to shareholders of record on July 19, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "payable on or after August 15, 2024, to Common Stock shareholders of record at the close of business on July 19, 2024,"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e02ef9d3a4ddf00ab2726a9baf200468586a10072d6bf31415ed267f6ad13c67"
+ ]
+}

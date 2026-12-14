@@ -1,0 +1,49 @@
+{
+ "filing_id": "0000047111-24-000030",
+ "form": "8-K",
+ "accepted_utc": "2024-05-08T20:07:24.000Z",
+ "ok": true,
+ "summary": "The filing reports the results of the 2024 Annual Meeting, including director elections, auditor ratification, and votes on executive compensation and shareholder proposals. No financial performance data were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "At the 2024 Annual Meeting of Stockholders on May 6, 2024, Michele G. Buck received 639,634,524 votes for election.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Michele G. Buck 639,634,524 12,224,668 19,052,467"
+  },
+  {
+   "id": "F2",
+   "statement": "Shareholders ratified Ernst & Young LLP as the independent auditor for the fiscal year ending December 31, 2024 with 669,540,141 votes for.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Votes For Votes Against Abstentions 669,540,141 1,119,884 251,634"
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholders approved the compensation of the Company’s named executive officers on a non‑binding advisory basis with 638,757,642 votes for.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Votes For Votes Against Abstentions Broker Non-Votes 638,757,642 12,528,566 572,984 19,052,467"
+  },
+  {
+   "id": "F4",
+   "statement": "The stockholder proposal for a public report on living wage and income was rejected, receiving 18,587,401 votes for and 631,763,440 votes against.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Votes For Votes Against Abstentions Broker Non-Votes 18,587,401 631,763,440 1,508,351 19,052,467"
+  },
+  {
+   "id": "F5",
+   "statement": "The stockholder proposal for a public report on packaging reuse and recycling was rejected, receiving 36,015,912 votes for and 614,628,103 votes against.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Votes For Votes Against Abstentions Broker Non-Votes 36,015,912 614,628,103 1,215,177 19,052,467"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "19d2bfdf1177f050465a0257b6237765d8df1a45804476c28355e2e3d925d120"
+ ]
+}

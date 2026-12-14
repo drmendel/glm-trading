@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000055785-23-000064",
+ "form": "10-Q",
+ "accepted_utc": "2023-10-24T14:03:34.000Z",
+ "ok": true,
+ "summary": "The filing reports modest revenue growth and higher earnings per share in Q3 2023, but operating profit declined year‑to‑date and capital spending fell. Share repurchases continued in the first nine months of 2023.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales in the third quarter of 2023 were $5.1 billion, a 2 percent increase over the same quarter in 2022, including 5 percent organic growth.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales of $5.1 billion increased 2 percent compared to the year-ago period, including organic sales growth of 5 percent."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit for the third quarter of 2023 was $774 million, up from $655 million in the third quarter of 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit was $774 in 2023 and $655 in 2022."
+  },
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share in the third quarter of 2023 were $1.73, compared with $1.38 in the third quarter of 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "diluted earnings per share were $1.73 in 2023 compared to $1.38 in 2022."
+  },
+  {
+   "id": "F4",
+   "statement": "Net sales for the nine months ended September 30 2023 were $15.5 billion, a 2 percent increase over the same period in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Year-to-date net sales of $15.5 billion increased 2 percent compared to the year ago period."
+  },
+  {
+   "id": "F5",
+   "statement": "Operating profit for the nine months ended September 30 2023 was $1,674 million, down 15 percent from $1,969 million in the same period of 2022.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Year-to-date operating profit was $1,674 in 2023 and $1,969 in 2022."
+  },
+  {
+   "id": "F6",
+   "statement": "Capital spending during the nine months ended September 30 2023 was $549 million, lower than $679 million in the prior year.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "During the nine months ended September 30, 2023, our capital spending was $549 compared to $679 in the prior year."
+  },
+  {
+   "id": "F7",
+   "statement": "During the first nine months of 2023, the company repurchased 740 thousand shares of common stock for a total cost of $97 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "During the first nine months of 2023, we re purchased 740 thousand shares of our common stock at a total cost of $97 throu gh a b roker in the open market."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "cccbaf124d10316f8a15c7ce4fe8ed003bf8a5596d66fea890d2943f69ab1668"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021344-24-000017",
+ "form": "10-Q",
+ "accepted_utc": "2024-05-02T17:52:06.000Z",
+ "ok": true,
+ "summary": "The filing reports a $760 million impairment charge and a 3% rise in net operating revenues to $11.3 billion. Operating income fell 36% while the company generated strong cash and continued share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company recorded an impairment charge of $760 million for the BodyArmor trademark in the three months ended March 29, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded an impairment charge of $760 million."
+  },
+  {
+   "id": "F2",
+   "statement": "Net operating revenues were $11,300 million for the three months ended March 29, 2024, up $320 million, or 3%, from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "During the three months ended March 29, 2024, net operating revenues were $11,300 million, compared to $10,980 million during the three months ended March 31, 2023, an increase of $320 million, or 3%."
+  },
+  {
+   "id": "F3",
+   "statement": "Gross profit margin increased to 62.5% for the three months ended March 29, 2024, from 60.7% a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Our gross profit margin increased to 62.5% for the three months ended March 29, 2024, compared to 60.7% for the three months ended March 31, 2023."
+  },
+  {
+   "id": "F4",
+   "statement": "Operating income fell to $2,141 million for the three months ended March 29, 2024, down $1,226 million, or 36%, from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "During the three months ended March 29, 2024, operating income was $2,141 million, compared to $3,367 million during the three months ended March 31, 2023, a decrease of $1,226 million, or 36%."
+  },
+  {
+   "id": "F5",
+   "statement": "Consolidated operating margin declined to 18.9% for the three months ended March 29, 2024, from 30.7% a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Consolidated 18.9 % 30.7 %"
+  },
+  {
+   "id": "F6",
+   "statement": "Selling, general and administrative expenses increased $166 million, or 5%, in the three months ended March 29, 2024 versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "During the three months ended March 29, 2024, selling, general and administrative expenses increased $166 million, or 5%, versus the prior year."
+  },
+  {
+   "id": "F7",
+   "statement": "Cash, cash equivalents, short‑term investments and marketable securities totaled $16.9 billion as of March 29, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Company’s cash, cash equivalents, short-term investments and marketable securities totaled $16.9 billion as of March 29, 2024."
+  },
+  {
+   "id": "F8",
+   "statement": "The Company’s treasury stock purchases resulted in a cash outflow of $702 million in the three months ended March 29, 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "the total cash outflow for treasury stock purchases was $702 million."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "526140adf76dab6b5bf7e2d59e7d8cbba1744ff5e8b3dbe55d1c4ac4990d2197"
+ ]
+}

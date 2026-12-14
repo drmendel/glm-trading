@@ -1,0 +1,37 @@
+{
+ "filing_id": "0000021665-23-000034",
+ "form": "8-K",
+ "accepted_utc": "2023-09-15T20:15:13.000Z",
+ "ok": true,
+ "summary": "Colgate-Palmolive renewed its Executive Severance Plan on September 13, 2023, with a three‑year term and a one‑year non‑compete requirement for executives. The plan’s terms are largely unchanged from prior versions.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "The Plan will have a term of three years, subject to automatic extension for an additional year on each anniversary of the Effective Date unless the Board otherwise determines.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "the Plan will have a term of three years, subject to automatic extension for an additional year on each anniversary of the Effective Date unless the Board otherwise determines"
+  },
+  {
+   "id": "F3",
+   "statement": "Executives are required to agree not to compete with the Company for a period of one year following their termination of employment to be eligible for the Plan.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "executives are required to agree not to compete with the Company for a period of one year following their termination of employment"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "The Board renewed the Colgate-Palmolive Company Executive Severance Plan on substantially the same terms and conditions as previously in effect.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "renewed the Colgate-Palmolive Company Executive Severance Plan on substantially the same terms and conditions as previously in effect",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "b9be88cc018601979feab6baf90e00281f84248b15db1ca7b921a908c760fde4"
+ ]
+}

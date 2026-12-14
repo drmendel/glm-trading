@@ -1,0 +1,49 @@
+{
+ "filing_id": "0001193125-25-230114",
+ "form": "8-K",
+ "accepted_utc": "2025-10-03T20:06:37.000Z",
+ "ok": true,
+ "summary": "The 2025 annual meeting results show shareholders approved executive compensation, the accounting firm, and elected directors, while rejecting two shareholder proposals. The voting outcomes reflect governance decisions that may influence investor sentiment.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "All director nominees were elected, each receiving over 350 million votes in favor.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Benno O. Dorer 377,338,284 4,914,438 1,087,010 78,260,607"
+  },
+  {
+   "id": "F2",
+   "statement": "Shareholders approved the advisory vote on executive compensation, with 358,082,566 votes for and 22,852,942 against.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "358,082,566 22,852,942 2,404,224 78,260,607"
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholders ratified the appointment of the independent registered public accounting firm, with 427,774,470 votes for and 32,390,444 against.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "427,774,470 32,390,444 1,435,425 0"
+  },
+  {
+   "id": "F4",
+   "statement": "The shareholder proposal to disclose regenerative agriculture practices was rejected, receiving 106,120,881 votes for and 271,323,947 against.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "106,120,881 271,323,947 5,894,904 78,260,607"
+  },
+  {
+   "id": "F5",
+   "statement": "The shareholder proposal to separate the board chair and CEO roles was rejected, with 137,222,367 votes for and 243,664,163 against.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "137,222,367 243,664,163 2,453,202 78,260,607"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "dea2d477a213665eac1dd2af37f603ed8a9dc2cfccf9e91c2e6798c39779f336"
+ ]
+}

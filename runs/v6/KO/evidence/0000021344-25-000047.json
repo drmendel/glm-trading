@@ -1,0 +1,52 @@
+{
+ "filing_id": "0000021344-25-000047",
+ "form": "8-K",
+ "accepted_utc": "2025-06-26T15:33:16.000Z",
+ "ok": true,
+ "summary": "The filing announces the sunset of the Global Ventures operating segment and reallocation of its businesses to other segments, and updates historical segment disclosures in the 2024 Form 10‑K. No other financial or operational data were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Effective January 1, 2025, The Coca-Cola Company sunset its Global Ventures operating segment to streamline and simplify the Company’s operating structure.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Effective January 1, 2025, The Coca-Cola Company (“Company”) sunset its Global Ventures operating segment to streamline and simplify the Company’s operating structure."
+  },
+  {
+   "id": "F2",
+   "statement": "Effective January 1, 2025, the results of the Costa (excluding the ready-to-drink business), innocent and doğadan businesses are reported within the Company’s Europe, Middle East and Africa operating segment.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Effective January 1, 2025, the results of the Costa (excluding the ready-to-drink business), innocent and doğadan businesses are reported within the Company’s Europe, Middle East and Africa operating segment."
+  },
+  {
+   "id": "F3",
+   "statement": "Costa’s ready-to-drink business and the fees related to Monster are reported within the applicable geographic operating segments.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Costa’s ready-to-drink business and the fees related to Monster are reported within the applicable geographic operating segments."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "The Company is filing this Current Report on Form 8‑K to update historical operating segment financial information.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Company is filing this Current Report on Form 8‑K to update historical operating segment financial information.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "For material developments since the filing of the 2024 Form 10‑K, refer to the Company’s Quarterly Report on Form 10‑Q for the period ended March 28, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "For material developments since the filing of the 2024 Form 10‑K, refer to the Company’s Quarterly Report on Form 10‑Q for the period ended March 28, 2025.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "0c1390b54d399501a81e9db264e196110d91bb7bd4fa90fd84f5b05e221fa193"
+ ]
+}

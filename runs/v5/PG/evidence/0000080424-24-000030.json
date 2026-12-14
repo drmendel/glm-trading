@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000080424-24-000030",
+ "form": "8-K",
+ "accepted_utc": "2024-04-09T20:32:28.000Z",
+ "ok": true,
+ "summary": "The filing reports the retirement of a board member. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Angela F. Braly will retire from Procter & Gamble’s Board of Directors effective June 11, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On April 9, 2024, Angela F. Braly notified The Procter & Gamble Company (the “Company”) of her decision to retire from the Company’s Board of Directors effective June 11, 2024."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "92ba085730886dcf6afdacdb8a229b18965fe2e6961896485e4b5f9c24299446"
+ ]
+}

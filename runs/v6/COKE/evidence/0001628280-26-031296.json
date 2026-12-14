@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-26-031296",
+ "form": "8-K",
+ "accepted_utc": "2026-05-06T20:17:59.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported strong first‑quarter 2026 results, with higher net sales, profit and operating income versus the prior year, while gross margin slipped due to higher input costs. The company also reduced term‑loan debt and announced $300 million of capital spending for fiscal 2026.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 16.9% to $1.8 billion in the first quarter of 2026.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 16.9% to $1.8 billion in the first quarter of 2026, or 8.5% on an adjusted (a) basis."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit rose $100.0 million, a 15.9% increase, to $727.1 million in the first quarter of 2026.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the first quarter of 2026 was $727.1 million, an increase of $100.0 million, or 15.9%."
+  },
+  {
+   "id": "F3",
+   "statement": "Gross margin decreased 30 basis points to 39.4% in the first quarter of 2026.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross margin in the first quarter of 2026 decreased 30 basis points to 39.4%."
+  },
+  {
+   "id": "F4",
+   "statement": "Operating margin improved to 12.9% in Q1 2026, up 90 basis points from 12.0% a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the first quarter of 2026 was 12.9% as compared to 12.0% for the first quarter of 2025, an increase of 90 basis points."
+  },
+  {
+   "id": "F5",
+   "statement": "Income from operations increased $47.7 million, or 25.1%, to $237.5 million in the first quarter of 2026.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in the first quarter of 2026 was $237.5 million, compared to $189.8 million in the first quarter of 2025, an increase of $47.7 million, or 25.1%."
+  },
+  {
+   "id": "F6",
+   "statement": "Net income rose $7.9 million, or 7.7%, to $111.6 million in the first quarter of 2026.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the first quarter of 2026 was $111.6 million, compared to $103.6 million in the first quarter of 2025, an increase of $7.9 million, or 7.7%."
+  },
+  {
+   "id": "F7",
+   "statement": "The company repaid $150.0 million of principal on one of its term loans during the first quarter of 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the first quarter of 2026, we repaid $150.0 million of principal on one of our term loans."
+  },
+  {
+   "id": "F8",
+   "statement": "Coca‑Cola Consolidated expects to spend approximately $300 million on capital expenditures in fiscal year 2026.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In fiscal year 2026, we expect capital expenditures to be approximately $300 million."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7848d5082bfc93c2e24a0c85fa207fd1e7003e17d771f9394fab662a5ce12e8d"
+ ]
+}

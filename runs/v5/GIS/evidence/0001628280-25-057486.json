@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001628280-25-057486",
+ "form": "8-K",
+ "accepted_utc": "2025-12-17T12:02:31.000Z",
+ "ok": true,
+ "summary": "The filing reports declines in sales, profit and earnings for the quarter and six‑month periods, along with lower cash generation and reduced capital spending. Guidance reaffirmed full‑year targets but expects modest organic sales growth and lower adjusted profit.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were down 7 percent to $4.9 billion for the quarter ended November 23, 2025, including a 6‑point headwind from divestitures and acquisitions.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales were down 7 percent to $4.9 billion, including a 6-point headwind from the net impact of divestitures and acquisitions."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit of $728 million was down 32 percent for the quarter ended November 23, 2025, driven by lower gross profit and higher restructuring, transformation, impairment and other exit costs.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit of $728 million was down 32 percent, driven primarily by lower gross profit dollars and higher restructuring, transformation, impairment, and other exit costs."
+  },
+  {
+   "id": "F5",
+   "statement": "Net cash provided by operating activities was $1,216.3 million for the six‑month period, down from $1,774.7 million a year ago.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Net cash provided by operating activities 1,216.3 1,774.7"
+  },
+  {
+   "id": "F6",
+   "statement": "Purchases of land, buildings, and equipment were $253.1 million in the six‑month period, lower than $301.2 million a year ago.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "Purchases of land, buildings, and equipment (253.1) (301.2)"
+  },
+  {
+   "id": "F7",
+   "statement": "Purchases of common stock for treasury were $500.1 million, down from $600.4 million in the comparable prior period.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Purchases of common stock for treasury (500.1) (600.4)"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents were $683.4 million at period end, a sharp decline from $2,292.8 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents $ 683.4 $ 2,292.8"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share (EPS) of $0.78 were down 45 percent for the quarter ended November 23, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted earnings per share (EPS) of $0.78 were down 45 percent; adjusted diluted EPS of $1.10 was down 21 percent in constant currency.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "The effective tax rate in the quarter was 23.3 percent compared to 20.1 percent in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "The effective tax rate in the quarter was 23.3 percent compared to 20.1 percent last year.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "2f1fb4e33179c98bcedab9f0e74c7cd695b9b99b26481deda78d9c1c45814101"
+ ]
+}

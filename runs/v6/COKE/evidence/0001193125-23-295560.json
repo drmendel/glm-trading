@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001193125-23-295560",
+ "form": "8-K",
+ "accepted_utc": "2023-12-14T22:02:59.000Z",
+ "ok": true,
+ "summary": "The company filed a prospectus supplement registering shares for resale by selling stockholders. No proceeds from the resale will be received by the company.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company registered 666,147 shares of its Common Stock for resale by certain selling stockholders.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "registering 666,147 shares of the Company’s Common Stock, par value $1.00 per share, under the Securities Act of 1933, as amended, for resale by certain selling stockholders of the Company identified in the Prospectus Supplement"
+  },
+  {
+   "id": "F2",
+   "statement": "The Company will not receive any proceeds from any sale of such shares of Common Stock by the Selling Stockholders.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "The Company will not receive any proceeds from any sale of such shares of Common Stock by the Selling Stockholders."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7fa09702afc5c72dfb3698d1b5b9790836888b20f792bb0c9694f1d012237f4a"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000764180-24-000018",
+ "form": "10-K",
+ "accepted_utc": "2024-02-27T19:18:36.000Z",
+ "ok": true,
+ "summary": "Altria reported higher earnings and EPS in 2023, but also saw lower revenues and higher marketing costs. The filing highlights ongoing market pressures from discount share growth and illegal e‑vapor products.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In 2023, reported net earnings increased $2,366 million (41.0%) to $8,130 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported net earnings of $8,130 million increased $2,366 million (41.0%)"
+  },
+  {
+   "id": "F2",
+   "statement": "In 2023, adjusted diluted EPS rose 2.3% to $4.95, up from $4.84 in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted diluted EPS of $4.95 increased by 2.3%"
+  },
+  {
+   "id": "F3",
+   "statement": "In 2023, net revenues decreased $613 million (2.4%) to $24,483 million.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net revenues, which include excise taxes billed to customers, decreased $613 million (2.4%)"
+  },
+  {
+   "id": "F4",
+   "statement": "In 2023, marketing, administration and research costs rose $410 million (17.6%).",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Marketing, administration and research costs increased $410 million (17.6%)"
+  },
+  {
+   "id": "F5",
+   "statement": "In 2023, interest and other debt expense, net fell $69 million (6.5%).",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Interest and other debt expense, net decreased $69 million (6.5%)"
+  },
+  {
+   "id": "F6",
+   "statement": "In 2023, the discount segment share of the cigarette category grew to 28.3%, an increase of 1.4 share points versus 2022.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "discount segment share of the cigarette category grew to 28.3%, an increase of 1.4 share points versus the full year 2022"
+  },
+  {
+   "id": "F8",
+   "statement": "The company targets a debt-to-Consolidated EBITDA ratio of approximately 2.0x.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Target a debt-to-Consolidated EBITDA ratio of approximately 2.0x"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "In 2023, illegal flavored disposable e‑vapor products comprised over 50% of the e‑vapor category.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "illegal flavored disposable e‑vapor products ... currently represent over 50% of the e‑vapor category",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "25d0bb718ce7c01995f6db5d11ba01ec57fc13e4daa8f3d1a2b61a831fd9be12"
+ ]
+}

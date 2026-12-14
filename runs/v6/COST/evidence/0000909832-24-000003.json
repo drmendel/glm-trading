@@ -1,0 +1,35 @@
+{
+ "filing_id": "0000909832-24-000003",
+ "form": "8-K",
+ "accepted_utc": "2024-01-22T22:10:26.000Z",
+ "ok": true,
+ "summary": "Costco's board declared a $1.02 quarterly dividend and re‑elected its directors. Shareholders rejected a carbon‑emission relevance proposal.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board declared a quarterly cash dividend of $1.02 per share on January 18, 2024, payable February 16, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The dividend of $1.02 per share declared on January 18, 2024, is payable February 16, 2024, to shareholders of record at the close of business on February 2, 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "Shareholders voted against the proposal concerning fiduciary carbon‑emission relevance report, with 5,557,589 votes for and 280,253,734 against.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Shareholder proposal concerning fiduciary carbon-emission relevance report: For Against Abstain Broker Non-Votes 5,557,589 280,253,734 4,066,793 59,997,618"
+  },
+  {
+   "id": "F3",
+   "statement": "All director nominees were elected, for example Susan L. Decker received 276,514,711 votes for.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Susan L. Decker 276,514,711 13,022,702 340,703 59,997,618"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4daf59acd548e58737dc55ca182d2e40b39510fb88075f5c1757034f9832989c"
+ ]
+}

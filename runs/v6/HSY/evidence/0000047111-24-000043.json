@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000047111-24-000043",
+ "form": "8-K",
+ "accepted_utc": "2024-08-01T10:50:04.000Z",
+ "ok": true,
+ "summary": "The Hershey Company reported a sharp decline in sales, earnings and margins for Q2 2024, while updating its full‑year outlook and capital spending guidance. The higher effective tax rate and lower profitability are likely to weigh on the stock in the near term.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Consolidated net sales were $2,074.5 million in Q2 2024, a 16.7% decrease year over year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Consolidated net sales of $2,074.5 million, a decrease of 16.7%."
+  },
+  {
+   "id": "F2",
+   "statement": "Reported net income was $180.9 million, or $0.89 per share diluted, a 55.1% decrease year over year in Q2 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Reported net income of $180.9 million, or $0.89 per share-diluted, a decrease of 55.1%."
+  },
+  {
+   "id": "F3",
+   "statement": "Adjusted earnings per share diluted were $1.27 in Q2 2024, down 36.8% from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Adjusted earnings per share-diluted of $1.27, a decrease of 36.8%."
+  },
+  {
+   "id": "F4",
+   "statement": "Reported gross margin fell to 40.2% in Q2 2024, down 530 basis points from 45.5% a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Reported gross margin was 40.2% in the second quarter of 2024, compared to 45.5% in the second quarter of 2023, a decrease of 530 basis points"
+  },
+  {
+   "id": "F6",
+   "statement": "Effective tax rate rose to 26.4% in Q2 2024, an increase of 1,900 basis points versus Q2 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "The reported effective tax rate in the second quarter of 2024 was 26.4%, an increase of 1,900 basis points versus the second quarter of 2023."
+  },
+  {
+   "id": "F7",
+   "statement": "The company updated its full‑year 2024 net sales growth outlook to approximately 2%.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "Net sales growth 2% to 3% ~2%"
+  },
+  {
+   "id": "F8",
+   "statement": "It projects 2024 capital expenditures of about $600 million to $625 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital expenditures of approximately $600 million to $625 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "Operating profit was $287.8 million in Q2 2024, a 48.7% decline from Q2 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Second-quarter 2024 reported operating profit was $287.8 million, a decrease of 48.7% versus the second quarter of 2023.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "16e083e44fde10139368586b3c39a85ea8f96ae2ccad9b000382ca4cd4f383b3"
+ ]
+}

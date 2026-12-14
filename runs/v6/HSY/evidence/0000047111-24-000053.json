@@ -1,0 +1,75 @@
+{
+ "filing_id": "0000047111-24-000053",
+ "form": "8-K",
+ "accepted_utc": "2024-11-07T11:50:11.000Z",
+ "ok": true,
+ "summary": "The Hershey Company reported declines in sales, earnings and margins for the third quarter of 2024, while also lowering its effective tax rate. The company outlined its 2024 capital spending plan and noted higher short‑term debt.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Consolidated net sales decreased 1.4% to $2,987.5 million in the third quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Consolidated net sales decreased 1.4% to $2,987.5 million in the third quarter of 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "Reported net income was $446.3 million, or $2.20 per share‑diluted, a decrease of 12.7% in the third quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Reported net income of $446.3 million, or $2.20 per share-diluted, a decrease of 12.7%."
+  },
+  {
+   "id": "F3",
+   "statement": "Adjusted earnings per share‑diluted were $2.34, a decrease of 10.0% in the third quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Adjusted earnings per share-diluted of $2.34, a decrease of 10.0%."
+  },
+  {
+   "id": "F6",
+   "statement": "The reported effective tax rate in the third quarter of 2024 was 14.0%, a decrease of 660 basis points versus the third quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The reported effective tax rate in the third quarter of 2024 was 14.0%, a decrease of 660 basis points versus the third quarter of 2023."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Reported gross margin fell to 41.3% in the third quarter of 2024, down 360 basis points from 44.9% in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Reported gross margin was 41.3% in the third quarter of 2024, compared to 44.9% in the third quarter of 2023, a decrease of 360 basis points.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Operating profit declined 16.7% to $613.2 million in the third quarter of 2024 versus the same quarter in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Third quarter 2024 reported operating profit was $613.2 million, a decrease of 16.7% versus the third quarter of 2023.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "The company expects 2024 capital expenditures of approximately $575 million to $600 million, driven by core confection capacity expansion and digital infrastructure investments.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital expenditures of approximately $575 million to $600 million, driven by core confection capacity expansion and continued investments in a digital infrastructure.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Short-term debt increased to $1,196,403 thousand as of September 29, 2024, up from $719,839 thousand at year‑end 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Short-term debt $ 1,196,403 $ 719,839",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "1ed40ab3efc77f69411a7b4b1a9df572b26cd004066eadcad334d9389939d08d"
+ ]
+}

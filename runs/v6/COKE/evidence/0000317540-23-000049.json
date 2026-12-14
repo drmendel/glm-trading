@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000317540-23-000049",
+ "form": "10-Q",
+ "accepted_utc": "2023-11-01T20:16:36.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported modest sales growth and higher gross profit in Q3 2023, while net income fell due to pension and other charges. The company’s liquidity improved, capital spending guidance was set at $250‑$300 million and dividends increased.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 5% to $1.71 billion in the third quarter of 2023 versus $1.63 billion in the third quarter of 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $83.8 million, or 5.1%, to $1.71 billion in the third quarter of 2023, as compared to $1.63 billion in the third quarter of 2022."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income declined $26.7 million to $92.1 million in the third quarter of 2023 versus $118.8 million in the same quarter of 2022.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income in the third quarter of 2023 was $92.1 million, compared to $118.8 million in the third quarter of 2022, a decline of $26.7 million."
+  },
+  {
+   "id": "F4",
+   "statement": "Cash and cash equivalents were $616.2 million as of September 29, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "As of September 29, 2023, the Company had $616.2 million in cash and cash equivalents."
+  },
+  {
+   "id": "F5",
+   "statement": "The company expects fiscal 2023 capital expenditures of $250 million to $300 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In fiscal year 2023, we expect our capital expenditures to be between $250 million and $300 million."
+  },
+  {
+   "id": "F6",
+   "statement": "Total long‑term debt was $599.1 million at September 29, 2023, essentially unchanged from $598.8 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Total long-term debt $ 599,123 $ 598,817"
+  },
+  {
+   "id": "F7",
+   "statement": "Cash dividends paid during the first nine months of 2023 were $42.2 million, up from $7.0 million in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash dividends paid 42,182 7,030"
+  },
+  {
+   "id": "F8",
+   "statement": "A non‑cash pension plan settlement expense of $77.3 million was recorded in the third quarter of 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Pension Plan Settlement Expense During the third quarter of 2023, the Company recognized a non-cash charge of $77.3 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Gross profit rose $40.4 million, or 7%, to $661.6 million in the third quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the third quarter of 2023 was $661.6 million, an increase of $40.4 million, or 7%.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "6f677e979015247c8698f090a83b12ff9067763f6f03cefc62efa79f11bd984e"
+ ]
+}

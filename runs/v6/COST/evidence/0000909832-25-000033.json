@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000909832-25-000033",
+ "form": "10-Q",
+ "accepted_utc": "2025-06-04T23:10:00.000Z",
+ "ok": true,
+ "summary": "Costco reported solid growth in sales, earnings and margins for the third quarter of 2025, along with higher dividend and continued share repurchases. Cash flow and capital spending also increased, supporting liquidity and growth initiatives.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 8% to $61,965 in the third quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 8% to $61,965, driven by an increase in comparable sales and sales at 29 net new warehouses opened since the end of the third quarter of 2024;"
+  },
+  {
+   "id": "F2",
+   "statement": "Membership fee revenue increased 10% to $1,240 in the third quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Membership fee revenue increased 10% and 9% in the third quarter and first thirty-six weeks of 2025, primarily driven by new member sign-ups and membership fee increases."
+  },
+  {
+   "id": "F3",
+   "statement": "Gross margin percentage increased 41 basis points in the third quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross margin percentage increased 41 basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income increased to $1,903, or $4.28 per diluted share, in the third quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income increased to $1,903, $4.28 per diluted share, compared to $1,681, $3.78 per diluted share in 2024."
+  },
+  {
+   "id": "F5",
+   "statement": "A quarterly cash dividend of $1.30 per share, a 12% increase, was declared on April 16, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "A quarterly cash dividend of $1.30 per share, a 12% increase, was declared on April 16, 2025, and paid on May 16, 2025."
+  },
+  {
+   "id": "F6",
+   "statement": "Net cash provided by operating activities was $9,468 million in the first thirty-six weeks of 2025, up from $8,381 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Net cash provided by operating activities $ 9,468 $ 8,381"
+  },
+  {
+   "id": "F7",
+   "statement": "Capital expenditures were $3,532 million in the first thirty-six weeks of 2025, with a plan to exceed $5,000 million in fiscal 2025.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "In the first thirty-six weeks of 2025, we spent $3,532 on capital expenditures, and it is our current intention to spend slightly over $5,000 during fiscal 2025."
+  },
+  {
+   "id": "F8",
+   "statement": "The company repurchased 658,000 shares at an average price of $946.64 in the first thirty-six weeks of 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "we repurchased 658,000 and 749,000 shares of common stock, at an average price per share of $946.64 and $646.07, totaling approximately $623 and $484."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "53f16a883cdfd683d48590593f8cc46104878f726c940c4eeb31ed06c4737157"
+ ]
+}

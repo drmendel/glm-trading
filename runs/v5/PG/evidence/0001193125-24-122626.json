@@ -1,0 +1,35 @@
+{
+ "filing_id": "0001193125-24-122626",
+ "form": "8-K",
+ "accepted_utc": "2024-04-29T20:40:58.000Z",
+ "ok": true,
+ "summary": "Procter & Gamble announced the closing of two public note offerings totaling €1.5 billion on April 29, 2024. Legal opinions for the notes were provided as attached exhibits.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On April 29, 2024, the Company closed an underwritten public offering of €650 million aggregate principal amount of 3.150% notes due April 29, 2028.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "closed an underwritten public offering of €650,000,000 aggregate principal amount of 3.150% Notes due April 29, 2028"
+  },
+  {
+   "id": "F2",
+   "statement": "On April 29, 2024, the Company closed an underwritten public offering of €850 million aggregate principal amount of 3.200% notes due April 29, 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "and €850,000,000 aggregate principal amount of 3.200% Notes due April 29, 2034"
+  },
+  {
+   "id": "F3",
+   "statement": "Legal opinions related to these notes were attached as Exhibits (5)(a) and (5)(b).",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Legal opinions related to these notes are attached hereto as Exhibits (5)(a) and (5)(b) and are incorporated herein by reference."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a0a2cb53b604b20dc3cfe824ae15210de2497874a3fc8506c6cc24dbd9de376b"
+ ]
+}

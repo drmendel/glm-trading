@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001104659-24-080566",
+ "form": "8-K",
+ "accepted_utc": "2024-07-17T20:31:01.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced a senior notes offering raising $2.232 billion, with proceeds earmarked for general corporate purposes and commercial paper repayment. The notes carry coupons between 4.5% and 5.25% and mature between 2029 and 2054.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In the July 15, 2024 offering, PepsiCo offered $850 million of 4.500% Senior Notes due 2029, $650 million of 4.800% Senior Notes due 2034, and $750 million of 5.250% Senior Notes due 2054.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Aggregate Principal Amount Offered: $850,000,000 $650,000,000 $750,000,000"
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo received net proceeds of approximately $2,232 million from the offering after underwriting discounts and estimated expenses.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "PepsiCo received net proceeds of approximately $2,232 million, after deducting underwriting discounts and estimated offering expenses payable by PepsiCo."
+  },
+  {
+   "id": "F3",
+   "statement": "The net proceeds will be used for general corporate purposes, including repayment of commercial paper.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The net proceeds will be used for general corporate purposes, including the repayment of commercial paper."
+  },
+  {
+   "id": "F4",
+   "statement": "The notes were priced to the public at 99.845%, 99.741% and 99.745% respectively.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Price to Public: 99.845% 99.741% 99.745%"
+  },
+  {
+   "id": "F5",
+   "statement": "The coupons on the notes are 4.500%, 4.800% and 5.250%.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Coupon: 4.500% 4.800% 5.250%"
+  },
+  {
+   "id": "F6",
+   "statement": "Maturity dates are July 17, 2029; July 17, 2034; and July 17, 2054.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Maturity Date: July 17, 2029 July 17, 2034 July 17, 2054"
+  },
+  {
+   "id": "F7",
+   "statement": "Prior to June 17, 2029, the 2029 Notes may be called at a make‑whole rate of Treasury plus 10 bps; thereafter they are callable at par.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Prior to June 17, 2029, make-whole call at Treasury Rate plus 10 basis points; par call at any time on or after June 17, 2029"
+  },
+  {
+   "id": "F8",
+   "statement": "The notes are unsecured obligations of PepsiCo and rank equally with all of its other unsecured senior indebtedness.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Notes are unsecured obligations of PepsiCo and rank equally with all of PepsiCo’s other unsecured senior indebtedness."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0b0eeed34a689dccf782bfb10864230538b9396ee8d7a1224a155c9ff2d7ad39"
+ ]
+}

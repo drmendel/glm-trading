@@ -1,0 +1,45 @@
+{
+ "filing_id": "0001193125-25-262609",
+ "form": "8-K",
+ "accepted_utc": "2025-11-03T21:23:10.000Z",
+ "ok": true,
+ "summary": "The filing reports multiple debt offerings closed on November 3, 2025. These issuances increase the company’s outstanding notes across euro and dollar denominations.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On November 3, 2025, the Company closed an underwritten public offering of €500 million aggregate principal amount of 2.900% notes due November 3, 2033.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "closed an underwritten public offering of €500,000,000 aggregate principal amount of 2.900% Notes due November 3, 2033"
+  },
+  {
+   "id": "F3",
+   "statement": "On November 3, 2025, the Company closed an underwritten public offering of $750 million aggregate principal amount of 4.100% notes due November 3, 2032.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "closed an underwritten public offering of $750,000,000 aggregate principal amount of 4.100% Notes due November 3, 2032"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "On November 3, 2025, the Company closed an underwritten public offering of €500 million aggregate principal amount of 3.650% notes due November 3, 2045.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "closed an underwritten public offering of €500,000,000 aggregate principal amount of 3.650% Notes due November 3, 2045",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "On November 3, 2025, the Company closed an underwritten public offering of $500 million aggregate principal amount of 4.350% notes due November 3, 2035.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "closed an underwritten public offering of $500,000,000 aggregate principal amount of 4.350% Notes due November 3, 2035",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "fe34cfd13d83091b1b3511f2f95658b6ff9625e2eda07d55a8fd6b5a6116d926"
+ ]
+}

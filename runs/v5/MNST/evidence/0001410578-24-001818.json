@@ -1,0 +1,74 @@
+{
+ "filing_id": "0001410578-24-001818",
+ "form": "10-Q",
+ "accepted_utc": "2024-11-08T01:57:56.000Z",
+ "ok": true,
+ "summary": "Monster Beverage reported record third‑quarter net sales but a sharp decline in net income and higher operating expenses. The company also announced a 5% U.S. price increase, maintains a $1.5 billion credit facility and expects capital spending below $500 million through September 2025.",
+ "facts": [
+  {
+   "id": "F4",
+   "statement": "The company implemented a previously announced price increase in the United States of approximately 5% on its core brands, effective November 1 2024.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "We implemented a previously announced price increase in the United States of approximately 5% on our core brands and packages, effective November 1, 2024."
+  },
+  {
+   "id": "F5",
+   "statement": "Monster Beverage has senior unsecured credit facilities totaling $1.50 billion, with $750 million remaining availability on its revolving credit facility.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "provides for senior unsecured credit facilities in an aggregate principal amount of $1.50 billion"
+  },
+  {
+   "id": "F6",
+   "statement": "Cash and cash equivalents were $1.63 billion at September 30 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "At September 30, 2024, we had $1.63 billion in cash and cash equivalents."
+  },
+  {
+   "id": "F7",
+   "statement": "The company estimates capital expenditures (excluding share repurchases) will be less than $500 million through September 30 2025.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "we estimate that capital expenditures (exclusive of common stock repurchases) are likely to be less than $500.0 million through September 30, 2025."
+  },
+  {
+   "id": "F8",
+   "statement": "A $16.7 million provision was recorded for an intellectual‑property claim related to the Hubert Hansen name.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "a $16.7 million provision in connection with an intellectual property claim brought by the descendants of Hubert Hansen"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $1.88 billion for the three‑months ended September 30 2024, up 1.3% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "$ 1,880,973 $ 1,856,028 1.3 %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F2",
+   "statement": "Net income was $370.9 million for the three‑months ended September 30 2024, down 18.1% versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "$ 370,919 $ 452,694 (18.1) %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating expenses increased 9.9% to $519.9 million for the three‑months ended September 30 2024 versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating expenses 519,883 473,236 9.9 %",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "729792b6b112b78fda6199736b0782554ffd1b105678ca36e872eb93e0e67865"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000909832-23-000065",
+ "form": "10-Q",
+ "accepted_utc": "2023-12-20T21:49:22.000Z",
+ "ok": true,
+ "summary": "Costco reported higher net sales, membership fees, gross margin and net income in Q1 2024, while SG&A expense ratio rose. The company also announced regular and special dividends and outlined capital spending plans.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 6% to $56,717 in the first quarter of 2024, driven by a 4% increase in comparable sales and sales at 25 net new warehouses opened since the end of the first quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 6% to $56,717, driven by a 4% increase in comparable sales and sales at 25 net new warehouses opened since the end of the first quarter of 2023;"
+  },
+  {
+   "id": "F2",
+   "statement": "Membership fee revenue increased 8% to $1,082 in the first quarter of 2024, driven by new member sign-ups, upgrades to Executive Membership, and a higher renewal rate.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Membership fee revenue increased 8%, driven by new member sign-ups, upgrades to Executive Membership, and a higher renewal rate."
+  },
+  {
+   "id": "F3",
+   "statement": "Gross margin percentage increased 43 basis points in the first quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross margin percentage increased 43 basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "SG&A expenses as a percentage of net sales increased 25 basis points in the first quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SG&A expenses as a percentage of net sales increased 25 basis points."
+  },
+  {
+   "id": "F5",
+   "statement": "Net income was $1,589, $3.58 per diluted share in the first quarter of 2024, compared to $1,364, $3.07 per diluted share in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income was $1,589, $3.58 per diluted share, compared to $1,364, $3.07 per diluted share in 2023;"
+  },
+  {
+   "id": "F6",
+   "statement": "A quarterly cash dividend of $1.02 per share was declared on October 18, 2023, and paid on November 17, 2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "A quarterly cash dividend of $1.02 per share was declared on October 18, 2023, and paid on November 17, 2023;"
+  },
+  {
+   "id": "F7",
+   "statement": "The Board of Directors declared a special cash dividend of $15.00 per share, payable January 12, 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "the Board of Directors declared a special cash dividend of $15.00 per share, payable January 12, 2024,"
+  },
+  {
+   "id": "F8",
+   "statement": "In the first quarter of 2024, Costco spent $1,040 on capital expenditures and plans to spend approximately $4,400 to $4,600 during fiscal 2024.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In the first quarter of 2024, we spent $1,040 on capital expenditures, and it is our current intention to spend approximately $4,400 to $4,600 during fiscal 2024."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "390ea702d4b2b9f38c633a662996f9ede961b1e902783da1736c1b0271d8c8f3"
+ ]
+}

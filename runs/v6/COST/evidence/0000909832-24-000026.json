@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000909832-24-000026",
+ "form": "8-K",
+ "accepted_utc": "2024-05-30T20:26:46.000Z",
+ "ok": true,
+ "summary": "Costco reported solid sales and earnings growth for the third quarter of fiscal 2024, while cash balances fell and debt rose. The company also continued sizable share repurchases and dividend payments.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the quarter increased 9.1 percent, to $57.39 billion, from $52.60 billion last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the quarter increased 9.1 percent, to $57.39 billion, from $52.60 billion last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales for the first 36 weeks increased 7.0 percent, to $171.44 billion, from $160.28 billion last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the first 36 weeks increased 7.0 percent, to $171.44 billion, from $160.28 billion last year."
+  },
+  {
+   "id": "F3",
+   "statement": "Total Company comparable sales for the quarter were 6.6 percent.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Total Company 6.6% 6.5% 5.3% 5.4%"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income for the quarter was $1.68 billion, $3.78 per diluted share.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the quarter was $1.68 billion, $3.78 per diluted share."
+  },
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents decreased to $10,404 million from $13,700 million.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents $ 10,404 $ 13,700"
+  },
+  {
+   "id": "F6",
+   "statement": "Repurchases of common stock amounted to $484 million, down from $446 million.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "Repurchases of common stock (484) (446)"
+  },
+  {
+   "id": "F7",
+   "statement": "Cash dividend payments were $8,527 million, up from $799 million.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "Cash dividend payments (8,527) (799)"
+  },
+  {
+   "id": "F8",
+   "statement": "Long-term debt, excluding the current portion, increased to $5,834 million from $5,377 million.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-term debt, excluding current portion 5,834 5,377"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "510104d1094b365f78ce3c6dab69fcec90a66737160626e72c765e37dbbda4bb"
+ ]
+}

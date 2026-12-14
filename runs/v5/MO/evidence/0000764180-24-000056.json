@@ -1,0 +1,74 @@
+{
+ "filing_id": "0000764180-24-000056",
+ "form": "8-K",
+ "accepted_utc": "2024-04-25T11:03:15.000Z",
+ "ok": true,
+ "summary": "Altria reported mixed Q1 2024 results with lower revenues but higher reported EPS, and reaffirmed its full‑year guidance. The company also generated cash from an ABI share sale, expanded its share buyback program, paid dividends and retired debt.",
+ "facts": [
+  {
+   "id": "F3",
+   "statement": "Adjusted diluted EPS for Q1 2024 fell 2.5% to $1.15.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Adjusted diluted EPS decreased 2.5% to $1.15, primarily driven by lower adjusted OCI, partially offset by fewer shares outstanding."
+  },
+  {
+   "id": "F4",
+   "statement": "In March 2024 Altria sold 35 million ABI shares, generating approximately $2.4 billion in proceeds.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "The aggregate proceeds from these sales were approximately $2.4 billion."
+  },
+  {
+   "id": "F5",
+   "statement": "In March 2024 the Board increased the share repurchase program by $2.4 billion, raising the total authorized program to $3.4 billion.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "our Board of Directors (Board) authorized a $2.4 billion increase to our existing $1.0 billion share repurchase program."
+  },
+  {
+   "id": "F6",
+   "statement": "Altria paid $1.7 billion in dividends during Q1 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "We paid dividends of $1.7 billion in the first quarter."
+  },
+  {
+   "id": "F7",
+   "statement": "Altria retired about $1.1 billion of debt at maturity in Q1 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "We retired approximately $1.1 billion of outstanding debt at maturity in the first quarter of 2024."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Net revenues for Q1 2024 decreased 2.5% to $5.6 billion.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net revenues decreased 2.5% to $5.6 billion, primarily driven by lower net revenues in the smokeable products segment.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F2",
+   "statement": "Reported diluted EPS for Q1 2024 increased 21.0% to $1.21.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported diluted EPS increased 21.0% to $1.21, primarily driven by 2023 charges related to our former investment in JUUL Labs, Inc. (JUUL) equity securities.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Altria reaffirmed its 2024 full-year adjusted diluted EPS guidance of $5.05 to $5.17.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "We reaffirm our 2024 full-year adjusted diluted EPS guidance range of $5.05 to $5.17.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "5b7a145d041123d9a237662d0b527b817f60bdaf0d77d7703629ee61c14fa80c"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "filing_id": "0000764180-25-000133",
+ "form": "8-K",
+ "accepted_utc": "2025-12-11T12:06:54.000Z",
+ "ok": true,
+ "summary": "The filing announces the retirement of CEO Billy Gifford and the appointment of Salvatore Mancuso as his successor, along with Heather Newman as CFO. It also details a $1.5 million RSU grant for the new CFO and notes that executive compensation will be set later.",
+ "facts": [
+  {
+   "id": "F3",
+   "statement": "Effective May 14, 2026, Heather A. Newman will become Altria’s Executive Vice President and Chief Financial Officer (CFO).",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "On December 10, 2025, the Board elected Salvatore Mancuso to become Altria’s CEO and Heather A. Newman to become Altria’s Executive Vice President and Chief Financial Officer (“CFO”),"
+  },
+  {
+   "id": "F4",
+   "statement": "Ms. Newman received a special grant of restricted stock units (RSUs) valued at $1,500,000.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "Ms. Newman received a special grant of restricted stock units (“RSUs”) valued at $1,500,000."
+  },
+  {
+   "id": "F5",
+   "statement": "Altria expects that Mr. Gifford will serve as a consultant to Altria through at least the end of 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Altria expects that Mr. Gifford will serve as a consultant to Altria upon his retirement through at least the end of 2026."
+  },
+  {
+   "id": "F6",
+   "statement": "Mr. Mancuso currently serves on the board of directors of Anheuser‑Busch InBev (ABI) as an Altria designee.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "He also currently serves on the board of directors of Anheuser-Busch InBev (ABI) as an Altria designee."
+  },
+  {
+   "id": "F7",
+   "statement": "Mr. Mancuso’s compensation as CEO and any additional changes to Ms. Newman’s compensation as CFO will be determined and approved by the Board’s Compensation and Talent Development Committee.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "Mr. Mancuso’s compensation as Altria’s CEO and any additional changes to Ms. Newman’s compensation as Altria’s CFO will be determined and approved by the Board’s Compensation and Talent Development Committee"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Billy Gifford, Altria’s Chief Executive Officer (CEO), has decided to retire, effective May 14, 2026 at the conclusion of the 2026 Annual Meeting.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Billy Gifford, Altria’s Chief Executive Officer (CEO), has decided to retire, effective May 14, 2026 at the conclusion of the 2026 Annual Meeting.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F2",
+   "statement": "Effective May 14, 2026, Salvatore Mancuso will become Altria’s CEO.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "On December 10, 2025, the Board elected Salvatore Mancuso to become Altria’s CEO.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "ed46cc1b8f134c60d9c7dde074feb6e6a3fee614929b29874339eb779df9f900"
+ ]
+}

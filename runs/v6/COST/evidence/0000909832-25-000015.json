@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000909832-25-000015",
+ "form": "10-Q",
+ "accepted_utc": "2025-03-12T21:34:37.000Z",
+ "ok": true,
+ "summary": "Costco reported solid growth in sales, earnings and margins for the second quarter and first half of 2025, along with higher dividend and share repurchases. Liquidity also improved with stronger operating cash flow.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 9% to $62,530 in the second quarter of 2025 versus 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 9% to $62,530, driven by an increase in comparable sales and sales at 23 net new warehouses opened since the end of the second quarter of 2024;"
+  },
+  {
+   "id": "F2",
+   "statement": "Membership fee revenue increased 7% to $1,193 in the second quarter of 2025, up from 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Membership fee revenue increased 7% to $1,193, primarily driven by new member sign-ups and membership fee increases;"
+  },
+  {
+   "id": "F3",
+   "statement": "Gross margin percentage increased five basis points to 10.85% in the second quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Quarterly Results Gross margin percentage increased five basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "SG&A expenses as a percentage of net sales decreased eight basis points to 9.06% in the second quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Quarterly Results SG&A expenses as a percentage of net sales decreased eight basis points."
+  },
+  {
+   "id": "F5",
+   "statement": "Net income was $1,788, or $4.02 per diluted share, in the second quarter of 2025, up from $1,743, $3.92 per diluted share in 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income was $1,788, $4.02 per diluted share, compared to $1,743, $3.92 per diluted share in 2024;"
+  },
+  {
+   "id": "F6",
+   "statement": "A quarterly cash dividend of $1.16 per share was declared on January 23, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "A quarterly cash dividend of $1.16 per share was declared on January 23, 2025, and paid on February 21, 2025."
+  },
+  {
+   "id": "F7",
+   "statement": "In the first half of 2025, the company repurchased 443,000 shares at an average price of $932.03, compared with 528,000 shares at $609.51 in the first half of 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the first half of 2025 and 2024, we repurchased 443,000 and 528,000 shares of common stock, at an average price per share of $932.03 and $609.51, totaling approximately $413 and $322."
+  },
+  {
+   "id": "F8",
+   "statement": "Net cash provided by operating activities was $6,008 million in the first half of 2025, up from $5,382 million in the first half of 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Net cash provided by operating activities totaled $6,008 in the first half of 2025, compared to $5,382 in the first half of 2024."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0242e1dcb0b7962d4cb904460a580169f57cbb87b87227492a8a75c383531e4b"
+ ]
+}

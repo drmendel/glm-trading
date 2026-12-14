@@ -1,0 +1,65 @@
+{
+ "filing_id": "0000055785-23-000054",
+ "form": "10-Q",
+ "accepted_utc": "2023-07-25T13:54:12.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark reported modest sales growth but a sharp decline in operating profit and earnings for the second quarter of 2023. Capital spending and total debt both fell year‑over‑year while the company continued share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales of $5.1 billion increased 1 percent compared to the year‑ago period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales of $5.1 billion increased 1 percent compared to the year-ago period"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit was $113 million in 2023 versus $621 million in 2022, an 82 percent decline.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit was $113 in 2023 and $621 in 2022"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income attributable to Kimberly‑Clark Corporation was $102 million in 2023 compared to $437 million in 2022.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net Income Attributable to Kimberly-Clark Corporation was $102 in 2023 compared to $437 in 2022"
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share were $0.30 in 2023 versus $1.29 in 2022, a 77 percent drop.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "diluted earnings per share were $0.30 in 2023 compared to $1.29 in 2022"
+  },
+  {
+   "id": "F5",
+   "statement": "Capital spending for the six months ended June 30 2023 was $389 million, down from $470 million in the prior year.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "During the six months ended June 30, 2023, our capital spending was $389 compared to $470 in the prior year"
+  },
+  {
+   "id": "F6",
+   "statement": "Total debt was $8.1 billion at June 30 2023, lower than $8.4 billion on December 31 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "At June 30, 2023 and December 31, 2022, total debt was $8.1 billion and $8.4 billion, respectively"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "During the first six months of 2023, the company repurchased 485 thousand shares for a total cost of $65 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "During the first six months of 2023, we re purchase 485 thousand shares of our common stock at a total cost of $65",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "7a97be92f96c8395e4d8ac231539b2996bb01ce29a4a9da11f487dcdd86a6af4"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-24-259737",
+ "form": "8-K",
+ "accepted_utc": "2024-11-15T20:00:31.000Z",
+ "ok": true,
+ "summary": "The filing announces a $1.45 billion acquisition of Whitebridge Pet Brands’ North American cat feeding and treating business, funded with cash and new debt and expected to close in Q3 FY2025. It also provides FY2024 net sales of $20 billion and details on the acquired business’s recent retail sales and operational assets.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "General Mills announced it will acquire Whitebridge Pet Brands’ North American premium Cat feeding and Pet treating business for $1.45 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "in a transaction valued at $1.45 billion."
+  },
+  {
+   "id": "F2",
+   "statement": "General Mills intends to fund the acquisition with cash on hand and new debt.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "General Mills intends to fund the acquisition with cash on hand and new debt."
+  },
+  {
+   "id": "F3",
+   "statement": "The transaction is anticipated to close in the third quarter of fiscal 2025.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "The transaction is anticipated to close in the third quarter of fiscal 2025"
+  },
+  {
+   "id": "F4",
+   "statement": "General Mills generated fiscal 2024 net sales of U.S. $20 billion.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "General Mills generated fiscal 2024 net sales of U.S. $20 billion."
+  },
+  {
+   "id": "F5",
+   "statement": "The company’s share of non-consolidated joint venture net sales totaled U.S. $1 billion.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "share of non-consolidated joint venture net sales totaled U.S. $1 billion."
+  },
+  {
+   "id": "F6",
+   "statement": "The North American Whitebridge Pet Brands business generated approximately $325 million in U.S. Nielsen-measured retail sales in the past twelve months.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "generated approximately $325 million in U.S. Nielsen-measured retail sales in the past twelve months"
+  },
+  {
+   "id": "F7",
+   "statement": "Cat feeding and Pet treating segments collectively make up $24 billion in retail sales within the broader $52 billion U.S. pet food category.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "make up $24 billion in retail sales within the broader $52 billion U.S. pet food category."
+  },
+  {
+   "id": "F8",
+   "statement": "General Mills will assume operations of two manufacturing facilities in Joplin, Missouri.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "assume operations of two manufacturing facilities in Joplin, Missouri."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "77bb833a751418d71b8da42f37a42c47f397dc9e238d362a2abb98bcdb7f7190"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "filing_id": "0001628280-25-045223",
+ "form": "8-K",
+ "accepted_utc": "2025-10-16T20:35:16.000Z",
+ "ok": true,
+ "summary": "The filing reports the election of Max Levchin to the Board of The Coca-Cola Company and outlines his compensation arrangement. It also states that there are no related transactions or arrangements requiring disclosure.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On October 16, 2025, the Board elected Max Levchin as a Director of the Company, effective immediately.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "elected Max Levchin as a Director of the Company, effective immediately"
+  },
+  {
+   "id": "F2",
+   "statement": "On October 16, 2025, Mr. Levchin was appointed to the Board’s Talent and Compensation Committee.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointed Mr. Levchin to the Board’s Talent and Compensation Committee"
+  },
+  {
+   "id": "F3",
+   "statement": "In 2025, Mr. Levchin will be entitled to total annual compensation of $90,000 paid quarterly in cash and $200,000 in deferred share units.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "total annual compensation consists of $90,000 to be paid in quarterly installments in cash and $200,000 to be paid in deferred share units"
+  },
+  {
+   "id": "F4",
+   "statement": "There are no transactions in which Mr. Levchin has an interest requiring disclosure under Item 404(a) of Regulation S‑K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There are no transactions in which Mr. Levchin has an interest requiring disclosure under Item 404(a) of Regulation S-K"
+  },
+  {
+   "id": "F5",
+   "statement": "There is no arrangement or understanding between Mr. Levchin and any other persons pursuant to which he was selected as a Director of the Company.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There is no arrangement or understanding between Mr. Levchin and any other persons pursuant to which he was selected as a Director of the Company"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "afaf9fdc25ffe3b157efd5cda47e4106ede2a5016761ae2203bae2408eca7cd7"
+ ]
+}

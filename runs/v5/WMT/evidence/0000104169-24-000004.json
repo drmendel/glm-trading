@@ -1,0 +1,49 @@
+{
+ "filing_id": "0000104169-24-000004",
+ "form": "8-K",
+ "accepted_utc": "2024-01-30T22:40:31.000Z",
+ "ok": true,
+ "summary": "Walmart announced a 3‑for‑1 forward stock split that will become effective upon filing with the Delaware Secretary of State. The split will increase the number of authorized shares and affect trading dates in February 2024.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company’s Board of Directors has authorized a 3‑for‑1 forward split of Walmart’s common stock.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "the Company’s Board of Directors has authorized a 3-for-1 forward split (the “Stock Split”) of its common stock"
+  },
+  {
+   "id": "F2",
+   "statement": "The stock split will become effective upon filing with the Secretary of State of Delaware.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "will become effective upon its filing with the Secretary of State of the State of Delaware."
+  },
+  {
+   "id": "F3",
+   "statement": "Each holder of record as of close of business on February 22, 2024 will receive two additional shares of common stock.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "each holder of record of Common Stock as of the close of business on February 22, 2024 will receive two additional shares"
+  },
+  {
+   "id": "F4",
+   "statement": "Trading in Walmart’s common stock is expected to commence on a split‑adjusted basis on February 26, 2024.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Trading in the Common Stock is expected to commence on a split-adjusted basis on February 26, 2024."
+  },
+  {
+   "id": "F5",
+   "statement": "The press release announcing the stock split is attached as Exhibit 99.1.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The press release is attached hereto as Exhibit 99.1."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "1fd165f22cda5b953be1d0669c6d50aa36342b8f93a3470496446fbbd96fb703"
+ ]
+}

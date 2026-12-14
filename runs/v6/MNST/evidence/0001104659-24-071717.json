@@ -1,0 +1,66 @@
+{
+ "filing_id": "0001104659-24-071717",
+ "form": "8-K",
+ "accepted_utc": "2024-06-14T19:29:02.000Z",
+ "ok": true,
+ "summary": "The 8‑K reports the appointment of a new chief commercial officer, re‑election of directors and ratification of the auditor. It also includes shareholder votes on executive compensation and confirms no related‑party transactions with the new officer.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Emilie Tirre was appointed Chief Commercial Officer with an annual base salary of $870,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The Employment Agreement provides for an annual base salary of $870,000, which amount will be reviewed annually and is subject to adjustment by the Compensation Committee."
+  },
+  {
+   "id": "F2",
+   "statement": "Ten directors were re‑elected at the annual meeting to serve until the 2025 meeting.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Proposal No. 1. To elect ten directors of the Company to serve until the 2025 annual meeting of stockholders."
+  },
+  {
+   "id": "F4",
+   "statement": "Shareholders approved, on a non‑binding advisory basis, the compensation of the company’s named executive officers.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Proposal No. 3. To approve, on a non-binding, advisory basis, the compensation of the Company’s named executive officers."
+  },
+  {
+   "id": "F5",
+   "statement": "There were no related‑party transactions between the company and Ms. Tirre reportable under Item 404(a) of Regulation S‑K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There have been no related party transactions between the Company or any of its subsidiaries and Ms. Tirre reportable under Item 404(a) of Regulation S-K."
+  },
+  {
+   "id": "F6",
+   "statement": "The Compensation Committee approved the employment agreement with Emilie Tirre on June 13, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On June 13, 2024, the Compensation Committee of the Board of Directors (the “Compensation Committee”) of Monster Beverage Corporation (the “Company”) approved an employment agreement"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Ernst & Young LLP was ratified as the independent registered public accounting firm for fiscal year ending December 31, 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Proposal No. 2. To ratify the appointment of Ernst & Young LLP to serve as the public accounting firm of the Company for the fiscal year ending December 31, 2024.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "The auditor ratification received 927,344,124 votes for, 766,067 against and 551,922 abstentions.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Votes For 927,344,124 Votes Against 766,067 Abstentions 551,922",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "6eb16a5a9020dcb929cbc8fa9f5b1535cc4d5e9613d3034bf30cc4d24b551fb5"
+ ]
+}

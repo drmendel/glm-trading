@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001193125-25-146132",
+ "form": "8-K",
+ "accepted_utc": "2025-06-25T11:06:09.000Z",
+ "ok": true,
+ "summary": "General Mills reported modest declines in sales and profit for fiscal 2025 and announced a modest dividend increase. The company also provided FY2026 guidance showing lower profit and EPS expectations, while targeting cost savings and noting a divestiture gain.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Full-year 2025 net sales were $19.5 billion, down 2 percent from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales of $19.5 billion decreased 2 percent from the prior year;"
+  },
+  {
+   "id": "F2",
+   "statement": "Full-year 2025 operating profit was $3.3 billion, down 4 percent year over year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit of $3.3 billion was down 4 percent;"
+  },
+  {
+   "id": "F3",
+   "statement": "The quarterly dividend was increased 2 percent to $0.61 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "This represents a 2 percent increase from the previous quarterly rate of $0.60 per share."
+  },
+  {
+   "id": "F4",
+   "statement": "Share repurchases fell to $1.2 billion in fiscal 2025, down from $2.0 billion a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "repurchased approximately 19 million shares of common stock in fiscal 2025 for a total of $1.2 billion compared to $2.0 billion in share repurchases a year ago."
+  },
+  {
+   "id": "F5",
+   "statement": "Adjusted operating profit for fiscal 2026 is expected to be down 10 to 15 percent versus the $3.4 billion reported in fiscal 2025.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "Adjusted operating profit is expected to be down 10 to 15 percent in constant currency from the base of $3.4 billion reported in fiscal 2025."
+  },
+  {
+   "id": "F6",
+   "statement": "Adjusted diluted EPS for fiscal 2026 is expected to be down 10 to 15 percent versus the $4.21 earned in fiscal 2025.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "Adjusted diluted EPS is also expected to be down 10 to 15 percent in constant currency from the base of $4.21 earned in fiscal 2025."
+  },
+  {
+   "id": "F7",
+   "statement": "The global transformation initiative is expected to generate $100 million of incremental cost savings in fiscal 2026.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "The company expects the global transformation initiative and additional efficiency efforts to generate $100 million in incremental cost savings in fiscal 2026."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "Divestiture gain of $96 million was recorded for the full year from the sale of the Canada yogurt business.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "Divestiture gain totaled $96 million for the full year related to the sale of the Canada yogurt business.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "59954b4dd85f7ef6bfcb5bf698686e53867aaf64411bdab6b650e9ccdfcc8a36"
+ ]
+}

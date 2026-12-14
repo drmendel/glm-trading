@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000055785-24-000098",
+ "form": "8-K",
+ "accepted_utc": "2024-11-13T22:03:23.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark announced the election of Joseph Romanelli to its board, increasing the board size to 13 directors. The appointment adds biopharmaceutical expertise to the company's governance.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Kimberly-Clark elected Joseph Romanelli, 51, as an independent member of the Board and appointed him to the Audit Committee, effective immediately.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "elected Joseph Romanelli, 51, as an independent member of the Board, and also appointed him to the Board’s Audit Committee, effective immediately."
+  },
+  {
+   "id": "F2",
+   "statement": "The board size will increase from 12 to 13 directors in connection with the election.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "In connection with the election, Kimberly-Clark’s board size will increase from 12 to 13 directors."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5d27a7b7a1ef7888404f540e1e476bc24f3713b3f05f7382ff7449785f45015c"
+ ]
+}

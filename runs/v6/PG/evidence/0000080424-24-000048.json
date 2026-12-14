@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000080424-24-000048",
+ "form": "8-K",
+ "accepted_utc": "2024-04-19T13:59:10.000Z",
+ "ok": true,
+ "summary": "The filing reports that Procter & Gamble issued a press release announcing its third quarter results and held a related conference call on April 19, 2024. No quantitative financial details or other price‑relevant information were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company issued a press release announcing its third quarter results on April 19, 2024.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "On April 19, 2024, The Procter & Gamble Company (the \"Company\") issued a press release announcing its third quarter results and hosted a conference call related to those results."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "131aeeae2ea4d7942b2606977c843fb1dc02d5f7dcbcce7fbd91c63150d069bc"
+ ]
+}

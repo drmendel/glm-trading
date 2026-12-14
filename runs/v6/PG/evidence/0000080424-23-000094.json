@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000080424-23-000094",
+ "form": "8-K",
+ "accepted_utc": "2023-10-18T10:58:25.000Z",
+ "ok": true,
+ "summary": "The filing reports Q3 FY2024 results showing higher sales, earnings and cash returns, while updating FY2024 guidance and capital spending expectations. No major corporate actions or legal matters were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $21.9 billion, a six percent increase versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 21,871 $ 20,612 6%"
+  },
+  {
+   "id": "F2",
+   "statement": "Diluted earnings per share were $1.83, a seventeen percent increase versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted $ 1.83 $ 1.57 17%"
+  },
+  {
+   "id": "F3",
+   "statement": "The Company returned $3.8 billion of cash to shareholders via approximately $2.3 billion of dividend payments and $1.5 billion of common stock repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "The Company returned $3.8 billion of cash to shareowners via approximately $2.3 billion of dividend payments and $1.5 billion of common stock repurchases."
+  },
+  {
+   "id": "F4",
+   "statement": "Gross margin increased 460 basis points versus the prior year, 520 basis points on a currency‑neutral basis.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross margin for the quarter increased 460 basis points versus year ago, 520 basis points on a currency-neutral basis."
+  },
+  {
+   "id": "F5",
+   "statement": "Operating margin increased 240 basis points versus the prior year, 340 basis points on a currency‑neutral basis.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the quarter increased 240 basis points versus the prior year, 340 basis points on a currency-neutral basis."
+  },
+  {
+   "id": "F7",
+   "statement": "Capital spending for FY2024 is estimated at approximately 4.5% of net sales.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital spending is now estimated to be approximately 4.5% of fiscal 2024 net sales."
+  },
+  {
+   "id": "F8",
+   "statement": "P&G expects an effective tax rate of approximately 21% in fiscal 2024.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "P&G now expects an effective tax rate of approximately 21% in fiscal 2024."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "P&G adjusted its FY2024 all‑in sales growth guidance to a range of two to four percent versus the prior year.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "P&G adjusted its guidance range for fiscal 2024 all‑in sales growth to be in the range of two to four percent versus the prior year.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "1f22731bad457b72614b20408a2a0d3f3aab1db64a07cc433a48bca3bbe13889"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "filing_id": "0000104169-25-000151",
+ "form": "8-K",
+ "accepted_utc": "2025-09-19T20:04:09.000Z",
+ "ok": true,
+ "summary": "Walmart disclosed that Executive Vice President Daniel Danker entered a Rule 10b5‑1 stock trading plan that will sell up to 109,976 shares in 2026. The plan outlines specific vesting dates and tax‑withheld share amounts.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On September 19, 2025, Executive Vice President Daniel Danker entered a Rule 10b5‑1 stock trading plan for Walmart.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "was informed that Daniel Danker, Executive Vice President, AI Acceleration, Product and Design, entered into a stock trading plan designed to comply with Rule 10b5-1"
+  },
+  {
+   "id": "F2",
+   "statement": "The plan will sell the net shares from vesting of 6,873 restricted shares on January 13, 2026 and 103,103 restricted shares on August 25, 2026.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "Mr. Danker will sell the number of net shares remaining after taxes are withheld from a vesting of 6,873 restricted shares of the Company’s common stock on January 13, 2026, and the number of net shares remaining after taxes are withheld from a vesting of 103,103 restricted shares of the Company’s common stock on August 25, 2026"
+  },
+  {
+   "id": "F3",
+   "statement": "The maximum number of shares to be sold under the plan is 109,976, less shares withheld for taxes upon vesting.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "the maximum number of shares to be sold under the Plan is 109,976, less shares withheld for taxes upon vesting"
+  },
+  {
+   "id": "F4",
+   "statement": "Mr. Danker must own Walmart stock equal in value to at least five times his base salary by the fifth anniversary of his hire date.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "under which Mr. Danker is required to own Company stock equal in value to at least five times his base salary by the fifth anniversary of his hire date"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d0e6249545b21d7da06423ff636dccbfe49015e02642e47bbbc2e233d715cc26"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000909832-24-000008",
+ "form": "8-K",
+ "accepted_utc": "2024-02-09T21:23:38.000Z",
+ "ok": true,
+ "summary": "Costco disclosed a change in its chief financial officer with the retirement of Richard Galanti and the appointment of Gary Millerchip, including detailed compensation terms. The company also reported its current footprint of 874 warehouses worldwide.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Richard Galanti will retire as Costco’s Chief Financial Officer, effective March 15, 2024, after nearly forty years of service.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Richard Galanti will retire as Costco’s Chief Financial Officer, effective March 15, 2024, following nearly forty years of distinguished service to the Company."
+  },
+  {
+   "id": "F2",
+   "statement": "Gary Millerchip has been appointed Executive Vice President and Chief Financial Officer, effective March 15, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The Board of Directors has appointed Gary Millerchip as an Executive Vice President, effective February 29, 2024, and Costco’s Chief Financial Officer to succeed Mr. Galanti, effective March 15, 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "The new CFO will receive an annual base salary of $900,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "In his role as Executive Vice President and Chief Financial Officer of Costco, Mr. Millerchip will receive (a) an annual base salary of $900,000,"
+  },
+  {
+   "id": "F4",
+   "statement": "Gary Millerchip will receive a cash payment of $4 million, with $2 million repayable if not employed by March 1, 2025.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Mr. Millerchip will also receive (i) a cash payment of $4 million, $2 million subject to repayment if he is not employed on March 1, 2025"
+  },
+  {
+   "id": "F5",
+   "statement": "He will also receive a grant of RSUs valued at $7 million vesting over three years.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "and (ii) a grant of RSUs with a target value of $7 million vesting over three years in equal installments based on continued employment."
+  },
+  {
+   "id": "F6",
+   "statement": "An initial RSU grant of $2.8 million is planned around March 11, 2024.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "including a grant of RSUs on or around March 11, 2024 with a target value of $2.8 million"
+  },
+  {
+   "id": "F7",
+   "statement": "Costco currently operates 874 warehouses worldwide, including 602 in the United States and Puerto Rico, 108 in Canada, 40 in Mexico, and 33 in Japan.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Costco currently operates 874 warehouses, including 602 in the United States and Puerto Rico, 108 in Canada, 40 in Mexico, 33 in Japan"
+  },
+  {
+   "id": "F8",
+   "statement": "Richard Galanti will remain with the company through January 2025 in an advisory role and on the Board of Directors.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Richard will remain with the Company through January 2025, serving in an advisory role, assisting Gary during the transition, and continuing on the Board of Directors."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "2fa70a1d59a6e7387fe0718fc0dbacb3059d448e49163450ac35c9c165cb0252"
+ ]
+}

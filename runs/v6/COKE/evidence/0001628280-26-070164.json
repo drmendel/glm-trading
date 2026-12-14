@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001628280-26-070164",
+ "form": "8-K",
+ "accepted_utc": "2026-11-04T21:15:39.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported solid third‑quarter growth in sales and operating income, while gross margin contracted and cash from operations fell year‑over‑year. The company also reduced debt, increased capital spending and recorded higher net income.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 5.4% to $1.9895 billion in the third quarter of 2026 versus the third quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 1,989,543 $ 1,888,317 $ 5,888,631 $ 5,323,813"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating margin increased 60 basis points to 13.7% in the third quarter of 2026 versus 13.1% in the third quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the third quarter of 2026 increased 60 basis points to 13.7%"
+  },
+  {
+   "id": "F4",
+   "statement": "Gross margin decreased 80 basis points to 38.8% in the third quarter of 2026 versus 39.6% in the third quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross margin in the third quarter of 2026 decreased 80 basis points to 38.8%"
+  },
+  {
+   "id": "F5",
+   "statement": "Through October 2026 the company reduced its debt by $450 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "we have reduced our debt by $450 million"
+  },
+  {
+   "id": "F6",
+   "statement": "For the first nine months of 2026 the company invested approximately $219 million in capital expenditures.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "we invested approximately $219 million in capital expenditures"
+  },
+  {
+   "id": "F7",
+   "statement": "Net cash provided by operating activities declined to $664.8 million in the first nine months of 2026 from $722.9 million in the same period of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net cash provided by operating activities $ 664,804 $ 722,913"
+  },
+  {
+   "id": "F8",
+   "statement": "Net income in the third quarter of 2026 was $175.9 million, compared to $142.3 million in the third quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the third quarter of 2026 was $175.9 million, compared to $142.3 million in the third quarter of 2025"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Income from operations rose 10.1% to $271.6 million in the third quarter of 2026 compared with $246.6 million in the third quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations $ 271.6 $ 246.6 10.1%",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "3ab7785116dcadea4d0833b97de95d3bce9248815e9850ec3d7fd026ef401889"
+ ]
+}

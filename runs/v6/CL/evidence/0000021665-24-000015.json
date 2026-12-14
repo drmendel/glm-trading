@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021665-24-000015",
+ "form": "10-Q",
+ "accepted_utc": "2024-04-26T12:37:12.000Z",
+ "ok": false,
+ "summary": "",
+ "facts": [],
+ "rejected": [],
+ "error": "identity mismatch: ticker=CL filing_id=0000021665-24-000",
+ "llm_keys": [
+  "e165eb4034256abc54a04610c795d65c625734dedcfb35f5b0bdcc9a40eb83ec"
+ ]
+}

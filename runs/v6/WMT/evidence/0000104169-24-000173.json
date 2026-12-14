@@ -1,0 +1,44 @@
+{
+ "filing_id": "0000104169-24-000173",
+ "form": "8-K",
+ "accepted_utc": "2024-11-22T22:28:28.000Z",
+ "ok": true,
+ "summary": "Walmart disclosed that its executive Kathryn McLay entered a Rule 10b5-1 stock trading plan. The plan outlines scheduled monthly sales and related compliance requirements.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "The plan caps the total shares to be sold at 40,000.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Accordingly, the maximum number of shares to be sold under the Plan is 40,000."
+  },
+  {
+   "id": "F3",
+   "statement": "Ms. McLay must maintain a stock holding equal to at least five times her base salary under Walmart’s stock ownership guidelines.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Ms. McLay continues to be subject to the Company’s stock ownership guidelines, under which she is required to hold Company stock equal in value to at least five times her base salary."
+  },
+  {
+   "id": "F4",
+   "statement": "All sales under the plan will be reported publicly via Form 144 and Form 4 filings with the SEC.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Any transactions under the Plan will be disclosed publicly through Form 144 and Form 4 filings with the Securities and Exchange Commission to the extent required."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Ms. McLay will sell 4,000 shares of Walmart common stock each month for ten months starting in March 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Ms. McLay will sell 4,000 shares of the Company’s common stock on a specified day each month for a period of ten months, beginning March 2025.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "7f5c5b461591364d8cbb76d552be9c27a298cc04f74074454670f6abfb4caa55"
+ ]
+}

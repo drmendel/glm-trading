@@ -1,0 +1,58 @@
+{
+ "filing_id": "0001193125-23-247516",
+ "form": "8-K",
+ "accepted_utc": "2023-09-29T20:46:34.000Z",
+ "ok": true,
+ "summary": "The 2023 Annual Meeting resulted in strong shareholder support for director elections, executive compensation, and auditor ratification. Additional proposals on meeting rights and vote frequency also received majority approval.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "Shareholders voted 387,679,969 in favor and 31,344,885 against the advisory vote on executive compensation at the 2023 Annual Meeting.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "For Against Abstain Broker Non-Votes 387,679,969 31,344,885 2,072,147 83,668,468"
+  },
+  {
+   "id": "F3",
+   "statement": "The ratification of the independent registered public accounting firm received 470,731,481 votes for and 32,137,512 votes against at the 2023 Annual Meeting.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "For Against Abstain Broker Non-Votes 470,731,481 32,137,512 1,896,476 0"
+  },
+  {
+   "id": "F4",
+   "statement": "The management proposal for a special shareholder meeting right was approved with 281,641,760 votes for and 112,344,984 votes against at the 2023 Annual Meeting.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "For Against Abstain Broker Non-Votes 281,641,760 112,344,984 27,110,257 83,668,468"
+  },
+  {
+   "id": "F5",
+   "statement": "The shareholder proposal for a special shareholder meeting right received 251,882,113 votes for and 165,987,946 votes against at the 2023 Annual Meeting.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "For Against Abstain Broker Non-Votes 251,882,113 165,987,946 3,226,942 83,668,468"
+  },
+  {
+   "id": "F6",
+   "statement": "Shareholders chose a one‑year frequency for the advisory vote on executive compensation, with 409,746,057 votes for one year versus 1,497,802 for two years and 7,832,312 for three years at the 2023 Annual Meeting.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "One Year Two Years Three Years Abstain 409,746,057 1,497,802 7,832,312 2,020,830"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "At the 2023 Annual Meeting, director nominee R. Kerry Clark received 402,643,374 votes for and 16,717,007 votes against, indicating strong shareholder support.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "For Against Abstain Broker Non-Votes 402,643,374 16,717,007 1,736,620 83,668,468",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "c6262ececb2dbf42fe9ba07f93d22657019717ea754734fe459576afb70da4fa"
+ ]
+}

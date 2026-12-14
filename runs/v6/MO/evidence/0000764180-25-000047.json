@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000764180-25-000047",
+ "form": "8-K",
+ "accepted_utc": "2025-04-29T11:03:23.000Z",
+ "ok": true,
+ "summary": "Altria reported a decline in net revenues but an increase in adjusted EPS for Q1 2025, while reaffirming its full‑year EPS guidance. The company also disclosed a large goodwill impairment, ongoing share repurchases and dividend payments, and higher debt levels.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Altria reaffirmed its 2025 full-year adjusted diluted EPS guidance at $5.30‑$5.45, implying 2%‑5% growth versus the 2024 base of $5.19.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "This growth rate represents full-year adjusted diluted EPS in a range of $5.30 to $5.45 from a base of $5.19 in 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "Net revenues fell 5.7% to $5.259 billion in the first quarter of 2025, with revenues net of excise taxes down 4.2% to $4.519 billion.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net revenues $5,259 (5.7)% Revenues net of excise taxes $4,519 (4.2)%"
+  },
+  {
+   "id": "F4",
+   "statement": "Altria recorded a non‑cash impairment charge of $873 million to the e‑vapor reporting unit goodwill in the first quarter of 2025.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "recorded a non-cash impairment charge of $873 million to the e-vapor reporting unit goodwill in the first quarter of 2025."
+  },
+  {
+   "id": "F5",
+   "statement": "The company repurchased 5.7 million shares at an average price of $56.97, costing $326 million, leaving $674 million remaining under its $1 billion share repurchase program as of March 31 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "we repurchased 5.7 million shares at an average price of $56.97, for a total cost of $326 million."
+  },
+  {
+   "id": "F6",
+   "statement": "Altria paid $1.7 billion in dividends in the first quarter of 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "We paid dividends of $1.7 billion in the first quarter."
+  },
+  {
+   "id": "F7",
+   "statement": "The current portion of long‑term debt increased to $2,631 million at March 31 2025, up from $1,527 million at year‑end 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Current portion of long-term debt $ 2,631 $ 1,527"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents grew to $4,726 million at March 31 2025, from $3,127 million at year‑end 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 4,726 $ 3,127"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Adjusted diluted EPS rose 6.0% to $1.23 in the first quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted diluted EPS $1.23 6.0%",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "14d37afb9a7f6752f67f574c03cf23dfff10a21174d1cefb2b3af603231f99f9"
+ ]
+}

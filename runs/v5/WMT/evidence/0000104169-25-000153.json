@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000104169-25-000153",
+ "form": "8-K",
+ "accepted_utc": "2025-09-22T20:39:22.000Z",
+ "ok": true,
+ "summary": "Walmart filed an 8‑K reporting that Executive Vice President Donna Morris entered a Rule 10b5‑1 stock trading plan. The filing details the number of shares, timing, and disclosure requirements of the plan.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On September 22, 2025, Walmart disclosed that Executive Vice President and Chief People Officer Donna Morris entered a Rule 10b5-1 stock trading plan.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Donna Morris, Executive Vice President and Chief People Officer, entered into a stock trading plan designed to comply with Rule 10b5-1"
+  },
+  {
+   "id": "F2",
+   "statement": "The plan permits the sale of up to 148,665 shares, less any shares withheld for taxes upon vesting.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "the maximum number of shares to be sold under the Plan is 148,665, less shares withheld for taxes upon vesting."
+  },
+  {
+   "id": "F3",
+   "statement": "Sales under the plan are scheduled to begin on January 13, 2026, subject to a minimum stock price threshold.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Sales under the Plan are scheduled to commence on January 13, 2026, subject to a specified minimum stock price threshold."
+  },
+  {
+   "id": "F4",
+   "statement": "The plan will expire on the earlier of July 13, 2026, or when all applicable shares have been sold.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The Plan will expire on the earlier of (i) July 13, 2026 or (ii) the sale of all applicable shares under the Plan."
+  },
+  {
+   "id": "F5",
+   "statement": "Ms. Morris must maintain Walmart stock equal in value to at least five times her base salary under the company’s stock ownership guidelines.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Ms. Morris continues to be subject to the Company’s stock ownership guidelines, under which she is required to hold Company stock equal in value to at least five times her base salary."
+  },
+  {
+   "id": "F6",
+   "statement": "All transactions under the plan will be publicly disclosed through Form 144 and Form 4 filings with the SEC.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Any transactions under the Plan will be disclosed publicly through Form 144 and Form 4 filings with the Securities and Exchange Commission to the extent required by law."
+  },
+  {
+   "id": "F7",
+   "statement": "The plan includes vesting of 14,425 shares on January 13, 2026 and 134,240 shares on January 31, 2026, with net shares after taxes to be sold.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Ms. Morris is scheduled to sell (i) the number of net shares remaining after taxes are withheld from the vesting of 14,425 shares of Common Stock on January 13, 2026; and (ii) the number of net shares remaining after taxes are withheld from the vesting of 134,240 shares of Common Stock on January 31, 2026."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "2f859c5416ddbfbbec3a0fed2fb0d6edb29c9223b3914393ffcda2f0346c9d6a"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000047111-25-000112",
+ "form": "10-Q",
+ "accepted_utc": "2025-07-30T20:30:03.000Z",
+ "ok": true,
+ "summary": "The filing reports mixed operating performance with higher sales but lower margins and earnings, while liquidity remains strong and capital spending has been reduced. An acquisition of LesserEvil is pending and debt levels remain elevated.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $2,614.7 million in the second quarter of 2025 compared to $2,074.5 million in the same period of 2024, an increase of $540.2 million, or 26.0%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales were $2,614.7 million in the second quarter of 2025 compared to $2,074.5 million in the same period of 2024, an increase of $540.2 million, or 26.0%."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross margin was 30.5% in the second quarter of 2025 compared to 40.2% in the same period of 2024, a decrease of 970 basis points.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross margin was 30.5% in the second quarter of 2025 compared to 40.2% in the same period of 2024, a decrease of 970 basis points."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income was $62.7 million in the second quarter of 2025 compared to $180.9 million in the same period of 2024, a decrease of $118.2 million, or 65.3%.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income was $62.7 million in the second quarter of 2025 compared to $180.9 million in the same period of 2024, a decrease of $118.2 million, or 65.3%."
+  },
+  {
+   "id": "F4",
+   "statement": "The effective income tax rate was 57.9% for the second quarter of 2025 compared with 26.4% for the second quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "The effective income tax rate was 57.9% for the second quarter of 2025 compared with 26.4% for the second quarter of 2024."
+  },
+  {
+   "id": "F5",
+   "statement": "At June 29, 2025, our cash and cash equivalents totaled $0.9 billion, an increase of $181.6 million compared to the 2024 year‑end balance.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "At June 29, 2025, our cash and cash equivalents totaled $0.9 billion, an increase of $181.6 million compared to the 2024 year-end balance."
+  },
+  {
+   "id": "F6",
+   "statement": "At June 29, 2025, we had outstanding short‑ and long‑term debt totaling $5.6 billion, of which $303.0 million was classified as the current portion of long‑term debt; $300 million of 3.200% notes are due on August 21, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "At June 29, 2025, we had outstanding short- and long-term debt totaling $5.6 billion, of which $303.0 million was classified as the current portion of long-term debt. Of the $303.0 million, $300 million of 3.200% Notes are due upon maturity on August 21, 2025."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "Capital expenditures, including capitalized software, were $230.6 million in the first six months of 2025 compared to $343.5 million in the same period of 2024.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Capital expenditures, including capitalized software, were $230.6 million in the first six months of 2025 compared to $343.5 million in the same period of 2024.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "On March 31, 2025, we entered into a Merger Agreement to acquire LesserEvil, LLC, and expect the acquisition to close by the end of 2025.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "On March 31, 2025, we entered into a Merger Agreement to acquire LesserEvil, LLC, a privately held company... The Company expects the acquisition to close by the end of 2025.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "ec363a2832f79ef85c6e4b6ae878923119c86519158a064d8fe25f7d4c4b5f94"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001104659-24-024927",
+ "form": "8-K",
+ "accepted_utc": "2024-02-16T21:30:21.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced a multi‑note senior debt offering that will generate roughly $1.74 billion in net proceeds. The proceeds are earmarked for general corporate purposes, including repayment of commercial paper.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo offered $300,000,000 aggregate principal amount of Floating Rate Notes due 2027.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$300,000,000 aggregate principal amount of Floating Rate Notes due 2027"
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo offered $550,000,000 aggregate principal amount of 4.650% Senior Notes due 2027.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$550,000,000 aggregate principal amount of 4.650% Senior Notes due 2027"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo offered $450,000,000 aggregate principal amount of 4.550% Senior Notes due 2029.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$450,000,000 aggregate principal amount of 4.550% Senior Notes due 2029"
+  },
+  {
+   "id": "F4",
+   "statement": "PepsiCo offered $450,000,000 aggregate principal amount of 4.700% Senior Notes due 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$450,000,000 aggregate principal amount of 4.700% Senior Notes due 2034"
+  },
+  {
+   "id": "F5",
+   "statement": "The Issuer received net proceeds of approximately $1,739 million after underwriting discounts and estimated offering expenses.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Issuer received net proceeds of approximately $1,739 million, after deducting underwriting discounts and estimated offering expenses."
+  },
+  {
+   "id": "F6",
+   "statement": "The net proceeds will be used for PepsiCo’s general corporate purposes, including the repayment of commercial paper.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The net proceeds will be used for PepsiCo’s general corporate purposes, including the repayment of commercial paper."
+  },
+  {
+   "id": "F7",
+   "statement": "The Notes are fully and unconditionally guaranteed by PepsiCo on a senior unsecured basis.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Notes are fully and unconditionally guaranteed by PepsiCo on a senior unsecured basis"
+  },
+  {
+   "id": "F8",
+   "statement": "Prior to January 16, 2027, the 2027 notes may be called at a make‑whole price of Treasury Rate plus 10 basis points; thereafter they are callable at par.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Prior to January 16, 2027, make-whole call at Treasury Rate plus 10 basis points; par call at any time on or after January 16, 2027"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0b5e539a53186408adef64a675edefedaad0d164ba0f25c426833cf61396d340"
+ ]
+}

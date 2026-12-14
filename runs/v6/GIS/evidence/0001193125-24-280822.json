@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001193125-24-280822",
+ "form": "8-K",
+ "accepted_utc": "2024-12-18T12:04:33.000Z",
+ "ok": true,
+ "summary": "The filing reports solid quarterly growth in sales, profit and earnings, while tax rates rose and share repurchases slowed. It also announces pending acquisitions and divestitures that could shape future performance.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 2 percent to $5.2 billion in the quarter, driven by higher pound volume partially offset by unfavorable net price realization and mix.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 2 percent to $5.2 billion, driven by higher pound volume partially offset by unfavorable net price realization and mix."
+  },
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share (EPS) of $1.42 was up 39 percent year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted earnings per share (EPS) of $1.42 was up 39 percent"
+  },
+  {
+   "id": "F4",
+   "statement": "The effective tax rate for the second quarter of fiscal 2025 was 20.1 percent compared to 19.0 percent for the second quarter of fiscal 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "The effective tax rate for the second quarter of fiscal 2025 was 20.1 percent compared to 19.0 percent for the second quarter of fiscal 2024."
+  },
+  {
+   "id": "F6",
+   "statement": "General Mills repurchased approximately 9 million shares for $600 million, down from $1.3 billion of repurchases a year earlier.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "Purchases of common stock for treasury (600.4 ) (1,301.4 )"
+  },
+  {
+   "id": "F7",
+   "statement": "The company entered into a definitive agreement to acquire NX Pet Holding, Inc., representing Whitebridge Pet Brands’ North America premium cat feeding and pet treating business for approximately $1 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "to acquire NX Pet Holding, Inc., representing Whitebridge Pet Brands’ North America premium cat feeding and pet treating business for approximately $1 billion"
+  },
+  {
+   "id": "F8",
+   "statement": "The company entered into definitive agreements to sell its North American yogurt businesses to affiliates of Group Lactalis S.A. (Lactalis) and Sodiaal International (Sodiaal) for approximately $2 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "sell our North American yogurt businesses to affiliates of Group Lactalis S.A. (Lactalis) and Sodiaal International (Sodiaal) for approximately $2 billion"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Operating profit rose 33 percent to $1,077.9 million compared with $811.8 million a year ago.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit $1,077.9 $811.8 33 %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents increased to $2,292.8 million from $593.8 million a year ago.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $2,292.8 $593.8",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "0cdea5448a8201650066e0630169e455aa2a27edbfcf557793aba5b11866dd1c"
+ ]
+}

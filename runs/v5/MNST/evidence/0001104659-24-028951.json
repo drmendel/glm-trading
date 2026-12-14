@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001104659-24-028951",
+ "form": "8-K/A",
+ "accepted_utc": "2024-02-29T02:49:13.000Z",
+ "ok": true,
+ "summary": "Monster Beverage reported strong growth in sales, profit margins and net income for both the fourth quarter and full year 2023, while also increasing cash holdings and repurchasing shares. Operating expenses rose, but the overall financial position improved.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the 2023 fourth quarter increased 14.4 percent to $1.73 billion, from $1.51 billion in the comparable period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the 2023 fourth quarter increased 14.4 percent to $1.73 billion, from $1.51 billion in the comparable period last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales for the year ended December 31, 2023 increased 13.1 percent to $7.14 billion, from $6.31 billion in the comparable period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the year ended December 31, 2023 increased 13.1 percent to $7.14 billion, from $6.31 billion in the comparable period last year."
+  },
+  {
+   "id": "F3",
+   "statement": "Gross profit as a percentage of net sales for the 2023 fourth quarter was 54.2 percent, compared with 51.8 percent in the 2022 fourth quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit as a percentage of net sales for the 2023 fourth quarter was 54.2 percent, compared with 51.8 percent in the 2022 fourth quarter."
+  },
+  {
+   "id": "F4",
+   "statement": "Gross profit, as a percentage of net sales, for the year ended December 31, 2023 was 53.1 percent, compared with 50.3 percent in the comparable period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit, as a percentage of net sales, for the year ended December 31, 2023 was 53.1 percent, compared with 50.3 percent in the comparable period last year."
+  },
+  {
+   "id": "F5",
+   "statement": "Net income for the 2023 fourth quarter increased 21.6 percent to $367.0 million, from $301.7 million in the 2022 fourth quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the 2023 fourth quarter increased 21.6 percent to $367.0 million, from $301.7 million in the 2022 fourth quarter."
+  },
+  {
+   "id": "F6",
+   "statement": "Net income for the year ended December 31, 2023 increased 36.9 percent to $1.63 billion, from $1.19 billion in the comparable period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the year ended December 31, 2023 increased 36.9 percent to $1.63 billion, from $1.19 billion in the comparable period last year."
+  },
+  {
+   "id": "F7",
+   "statement": "During the 2023 fourth quarter, the Company purchased approximately 0.8 million shares of its common stock at an average purchase price of $54.57 per share, for a total amount of $43.2 million (excluding broker commissions).",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "During the 2023 fourth quarter, the Company purchased approximately 0.8 million shares of its common stock at an average purchase price of $54.57 per share, for a total amount of $43.2 million (excluding broker commissions)."
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents increased to $2.297 billion from $1.307 billion as of the end of 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 2,297,675 $ 1,307,141"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "fb562c652f260e5db305003c25c6eb380e021efa397424bbdc602dcb559ad114"
+ ]
+}

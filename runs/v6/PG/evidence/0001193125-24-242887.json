@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001193125-24-242887",
+ "form": "8-K",
+ "accepted_utc": "2024-10-24T20:34:32.000Z",
+ "ok": true,
+ "summary": "The filing reports that Procter & Gamble completed a $1 billion debt offering consisting of two series of notes. It also includes the accompanying legal opinions for the issuance.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company closed an underwritten public offering of $500 million of 4.150% notes due October 24, 2029 and $500 million of 4.550% notes due October 24, 2034 on October 24, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "closed an underwritten public offering of $500,000,000 aggregate principal amount of 4.150% Notes due October 24, 2029 and $500,000,000 aggregate principal amount of 4.550% Notes due October 24, 2034"
+  },
+  {
+   "id": "F2",
+   "statement": "Legal opinions for the notes were provided by the Company’s director and assistant general counsel and by Fried, Frank, Harris, Shriver & Jacobson LLP, attached as Exhibits (5)(a) and (5)(b).",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Legal opinions related to these notes are attached hereto as Exhibits (5)(a) and (5)(b) and are incorporated herein by reference."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7f5e9deb8f93dd8192c0f7fee10d102afc7871eaa62dc3c06b8ff89b7f0d7824"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000909832-23-000038",
+ "form": "8-K",
+ "accepted_utc": "2023-09-26T20:37:40.000Z",
+ "ok": true,
+ "summary": "Costco reported higher sales and earnings for both the recent quarter and full fiscal year, along with reductions in debt and increased share repurchases. Dividend payments fell while comparable sales and cash balances rose.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the 17‑week fourth quarter were $77.43 billion, a 9.4 % increase from $70.76 billion in the comparable period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the 17-week fourth quarter were $77.43 billion, an increase of 9.4 percent from $70.76 billion in the 16-week fourth quarter last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales for the 53‑week fiscal year were $237.71 billion, a 6.7 % increase from $222.73 billion in the prior fiscal year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the 53-week fiscal year were $237.71 billion, an increase of 6.7 percent from $222.73 billion in the 52-week fiscal year of 2022."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income for the 17‑week fourth quarter rose to $2.160 billion, up from $1.868 billion in the comparable period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the 17-week fourth quarter was $2.160 billion, $4.86 per diluted share, compared to $1.868 billion, $4.20 per diluted share, in the 16-week fourth quarter last year."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income for the 53‑week fiscal year increased to $6.292 billion, compared with $5.844 billion in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the 53-week fiscal year was $6.292 billion, $14.16 per diluted share, compared to $5.844 billion, $13.14 per diluted share, in the 52-week prior year."
+  },
+  {
+   "id": "F5",
+   "statement": "Adjusted comparable sales for the fiscal year grew 3.8 %.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Total Company 1.1% 3.8% 3.0% 5.2%"
+  },
+  {
+   "id": "F6",
+   "statement": "Long‑term debt, excluding the current portion, decreased to $5.377 billion from $6.484 billion a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Long-term debt, excluding current portion 5,377 6,484"
+  },
+  {
+   "id": "F7",
+   "statement": "Repurchases of common stock rose to $676 million, up from $439 million in the prior year.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Repurchases of common stock (676) (439)"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash dividend payments fell to $1.251 billion, down from $1.498 billion a year earlier.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "Cash dividend payments (1,251) (1,498)"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "605fb3382c406aebb0661b4fc6037f13cf2b12b51dcb8dbdc6e7537a404a9557"
+ ]
+}

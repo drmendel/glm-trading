@@ -1,0 +1,65 @@
+{
+ "filing_id": "0001104659-23-113794",
+ "form": "8-K",
+ "accepted_utc": "2023-11-02T20:19:38.000Z",
+ "ok": true,
+ "summary": "Monster Beverage reported strong third‑quarter results with higher sales, income and margins, while also executing a sizable share buyback. The Bang acquisition had mixed effects, adding a gain but also a modest gross‑profit hit.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the 2023 third quarter increased 14.3 percent to $1.86 billion, from $1.62 billion in the comparable period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the 2023 third quarter increased 14.3 percent to $1.86 billion, from $1.62 billion in the comparable period last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Net income for the 2023 third quarter increased 40.4 percent to $452.7 million, from $322.4 million in the 2022 third quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the 2023 third quarter increased 40.4 percent to $452.7 million, from $322.4 million in the 2022 third quarter."
+  },
+  {
+   "id": "F3",
+   "statement": "Gross profit as a percentage of net sales for the 2023 third quarter was 53.0 percent, compared with 51.3 percent in the 2022 third quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit as a percentage of net sales for the 2023 third quarter was 53.0 percent, compared with 51.3 percent in the 2022 third quarter."
+  },
+  {
+   "id": "F5",
+   "statement": "During the 2023 third quarter, the Company recorded a gain of $45.4 million from the Bang Transaction in interest and other income (expense).",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "During the 2023 third quarter, in connection with the Bang Transaction, the Company recorded a gain of $45.4 million (the “Bang Transaction Gain”), in interest and other income (expense), net within the condensed consolidated statement of income."
+  },
+  {
+   "id": "F6",
+   "statement": "During the 2023 third quarter, the Company purchased approximately 7.3 million shares at an average price of $54.83, spending $400.0 million on buybacks.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "During the 2023 third quarter, the Company purchased approximately 7.3 million shares of its common stock at an average purchase price of $54.83 per share, for a total amount of $400.0 million (excluding broker commissions)."
+  },
+  {
+   "id": "F7",
+   "statement": "Cash and cash equivalents were $1.77 billion as of September 30, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 1,773,849"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "As a result of the Bang Inventory Step‑Up, gross profit was adversely impacted by approximately $7.8 million during the 2023 third quarter.",
+   "category": "acquisitions_divestitures",
+   "direction": "negative",
+   "quote": "As a result of the Bang Inventory Step‑Up, gross profit was adversely impacted by approximately $7.8 million during the 2023 third quarter.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "e007446ef6098397fd4758e2b2d0a3fcac17fa5dc630808fe75a683bc359cdd3"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "filing_id": "0000055785-25-000045",
+ "form": "8-K/A",
+ "accepted_utc": "2025-05-06T13:33:16.000Z",
+ "ok": true,
+ "summary": "The amendment reports the election of Andrew Scribner as Vice President and Controller and details his compensation package, including salary, bonus target, long‑term incentive awards and benefit plan participation. No other material events are disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Andrew Scribner was elected Vice President and Controller, effective June 1, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Andrew Scribner had been elected the Corporation’s Vice President and Controller, effective June 1, 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "Mr. Scribner received a long‑term incentive award grant of 2,118 performance‑based restricted share units and 2,118 time‑vested restricted share units.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Scribner received a long-term incentive award grant of 2,118 performance-based restricted share units and 2,118 time-vested restricted share units."
+  },
+  {
+   "id": "F3",
+   "statement": "Mr. Scribner’s base salary will be $535,000 per year.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Scribner’s base salary will be $535,000 per year."
+  },
+  {
+   "id": "F4",
+   "statement": "His target bonus under the plan has been set at 55% of his base salary.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "His target bonus under the plan has been set at 55% of his base salary."
+  },
+  {
+   "id": "F5",
+   "statement": "He will also participate in the Corporation’s supplemental 401(k) plan and other benefit plans available to the Corporation’s employees.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "He will also participate in the Corporation’s supplemental 401(k) plan and other benefit plans available to the Corporation’s employees."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "096459919e799912838c301fcc8e14da6d759980af32b68178a8251ff7df92d5"
+ ]
+}

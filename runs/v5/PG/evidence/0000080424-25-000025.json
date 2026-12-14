@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000080424-25-000025",
+ "form": "8-K",
+ "accepted_utc": "2025-04-08T20:22:38.000Z",
+ "ok": true,
+ "summary": "The filing announces a quarterly dividend of $1.0568 per share for common and certain preferred shares. No other price‑relevant information is provided.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company declared a quarterly dividend of $1.0568 per share on the Common Stock and on the Series A and Series B ESOP Convertible Class A Preferred Stock, payable on or after May 15, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "declared a quarterly dividend of $1.0568 per share on the Common Stock and on the Series A and Series B ESOP Convertible Class A Preferred Stock"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "b8c01da1d26f07cc1f3ff8b4e6a75c7152ac047a917437d7d1430c21d182f59d"
+ ]
+}

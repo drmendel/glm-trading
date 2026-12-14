@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000047111-25-000040",
+ "form": "8-K",
+ "accepted_utc": "2025-05-01T10:47:38.000Z",
+ "ok": true,
+ "summary": "The Hershey Company reported a sharp decline in sales, earnings and margins for Q1 2025 versus the prior year. The company also highlighted a stronger cash position, higher debt and a modest full‑year net‑sales growth outlook.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Consolidated net sales were $2,805.4 million in the first quarter of 2025, a decrease of 13.8% versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Consolidated net sales of $2,805.4 million, a decrease of 13.8%."
+  },
+  {
+   "id": "F2",
+   "statement": "Reported net income was $224.2 million, or $1.10 per share‑diluted, a decrease of 71.7% in the first quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Reported net income of $224.2 million, or $1.10 per share-diluted, a decrease of 71.7%."
+  },
+  {
+   "id": "F3",
+   "statement": "Reported gross margin was 33.7% in the first quarter of 2025, compared to 51.5% in the first quarter of 2024, a decrease of 1,780 basis points.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Reported gross margin was 33.7% in the first quarter of 2025, compared to 51.5% in the first quarter of 2024, a decrease of 1,780 basis points"
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted gross margin was 41.2% in the first quarter of 2025, a decrease of 370 basis points compared to the first quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Adjusted gross margin was 41.2% in the first quarter of 2025, a decrease of 370 basis points compared to the first quarter of 2024"
+  },
+  {
+   "id": "F5",
+   "statement": "First‑quarter 2025 reported operating profit was $369.2 million, a decrease of 65.1% versus the first quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "First quarter 2025 reported operating profit was $369.2 million, a decrease of 65.1% versus the first quarter of 2024"
+  },
+  {
+   "id": "F6",
+   "statement": "The reported effective tax rate in the first quarter of 2025 was 30.7%, an increase of 1,160 basis points versus the first quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "The reported effective tax rate in the first quarter of 2025 was 30.7%, an increase of 1,160 basis points versus the first quarter of 2024"
+  },
+  {
+   "id": "F7",
+   "statement": "Cash and cash equivalents increased to $1,515.3 million at March 30, 2025 from $730.7 million at year‑end 2024.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 1,515,252 $ 730,746"
+  },
+  {
+   "id": "F8",
+   "statement": "The company’s full‑year 2025 net‑sales growth outlook is at least 2%.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Net sales growth* At least 2%"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e784174914678738c372f676f01087d8c35b8896776d2fee02bf715e4e30fd26"
+ ]
+}

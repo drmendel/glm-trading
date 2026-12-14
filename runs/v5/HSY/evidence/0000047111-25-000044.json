@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000047111-25-000044",
+ "form": "10-Q",
+ "accepted_utc": "2025-05-01T20:17:23.000Z",
+ "ok": true,
+ "summary": "The filing reports a sharp decline in sales, profit and margins for Q1 2025 versus the prior year, while cash balances rose and capital spending fell. It also notes a pending acquisition of LesserEvil and the company’s current debt level.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $2,805.4 million in Q1 2025, down 13.8% from $3,252.7 million in Q1 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales $ 2,805.4 $ 3,252.7 (13.8) %"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross margin fell to 33.7% in Q1 2025 from 51.5% in Q1 2024, a decline of 1,790 basis points.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross margin 33.7 % 51.5 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income dropped to $224.2 million in Q1 2025, down 71.9% from $797.5 million in Q1 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income $ 224.2 $ 797.5 (71.9) %"
+  },
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents totaled $1.5 billion at March 30 2025, an increase of $784.5 million versus the 2024 year‑end balance.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "At March 30, 2025, our cash and cash equivalents totaled $1.5 billion, an increase of $784.5 million compared to the 2024 year-end balance."
+  },
+  {
+   "id": "F6",
+   "statement": "Outstanding short‑ and long‑term debt was $5.9 billion at March 30 2025, with $603.6 million classified as the current portion.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "At March 30, 2025, we had outstanding short- and long-term debt totaling $5.9 billion, of which $603.6 million was classified as the current portion of long-term debt."
+  },
+  {
+   "id": "F7",
+   "statement": "Capital expenditures were $145.5 million in the first quarter of 2025, down from $213.3 million in the same period of 2024.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Capital expenditures, including capitalized software, capacity expansion, innovation and cost savings, were $145.5 million in the first three months of 2025 compared to $213.3 million in the same period of 2024."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Operating profit was $369.2 million in Q1 2025, a 65.1% decrease from $1,058.1 million in Q1 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit $369.2 $1,058.1 (65.1) %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "On March 31 2025 the company entered a Merger Agreement to acquire LesserEvil, LLC, a producer of organic popcorn and puffed snack products.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "On March 31, 2025, we entered into a Merger Agreement to acquire LesserEvil, LLC, a privately held company that produces and sells organic popcorn and puffed snack products.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "28d387985a90a5c9ce03d94acf33d373e9d30bcb2bfb19a373c404ef10e15745"
+ ]
+}

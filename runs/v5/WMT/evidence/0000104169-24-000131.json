@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000104169-24-000131",
+ "form": "8-K",
+ "accepted_utc": "2024-08-15T10:59:32.000Z",
+ "ok": true,
+ "summary": "The 8‑K filing only announces that Walmart will issue a press release and financial presentation covering its three‑ and six‑month results as of July 31, 2024. No specific financial or operational data are disclosed in the filing.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "aec7a42cbfad90ae83661dd7fc6e33cc947911e4dd59e20794d384db60df07db"
+ ]
+}

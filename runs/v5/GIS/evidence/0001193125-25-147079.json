@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-25-147079",
+ "form": "10-K",
+ "accepted_utc": "2025-06-25T22:05:55.000Z",
+ "ok": true,
+ "summary": "The filing reports significant share repurchase activity, a high debt level, and notable customer concentration. It also provides updates on goodwill, production capacity, and legal risk exposure.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "During fiscal 2025, Walmart accounted for 22 percent of our consolidated net sales and 31 percent of net sales of our North America Retail segment.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "During fiscal 2025, Walmart Inc. and its affiliates (Walmart) accounted for 22 percent of our consolidated net sales and 31 percent of net sales of our North America Retail segment."
+  },
+  {
+   "id": "F2",
+   "statement": "As of May 25, 2025, we had total debt and noncontrolling interests of $14.9 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "As of May 25, 2025, we had total debt and noncontrolling interests of $14.9 billion."
+  },
+  {
+   "id": "F3",
+   "statement": "As of May 25, 2025, we had $22.4 billion of goodwill and indefinite-lived intangible assets.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "As of May 25, 2025, we had $22.4 billion of goodwill and indefinite-lived intangible assets."
+  },
+  {
+   "id": "F4",
+   "statement": "In the fiscal quarter ended May 25, 2025, we repurchased a total of 5,216,998 shares at an average price of $58.26 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total 5,216,998 $ 58.26 5,216,998 36,918,163"
+  },
+  {
+   "id": "F5",
+   "statement": "On June 27, 2022, the Board approved a new authorization to repurchase up to 100,000,000 shares of common stock, terminating the prior authorization.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "On June 27, 2022, our Board of Directors approved a new authorization for the repurchase of up to 100,000,000 shares of our common stock and terminated the prior authorization."
+  },
+  {
+   "id": "F6",
+   "statement": "As of May 25, 2025, we operated 42 production facilities, including 28 in the United States.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "As of May 25, 2025, we operated 42 facilities for the production of a wide variety of food products."
+  },
+  {
+   "id": "F7",
+   "statement": "On June 9, 2025, there were approximately 21,600 record holders of our common stock.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "On June 9, 2025, there were approximately 21,600 record holders of our common stock."
+  },
+  {
+   "id": "F8",
+   "statement": "There were no claims or litigation pending as of May 25, 2025, that were reasonably likely to have a material adverse effect on our consolidated financial position.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "there were no claims or litigation pending as of May 25, 2025, that were reasonably likely to have a material adverse effect on our consolidated financial position"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "c2bc967c60f2a970eaeb394def7643bb0a051ba0982a3a4ae7f0238208bf9869"
+ ]
+}

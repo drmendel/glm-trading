@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000104169-24-000105",
+ "form": "10-Q",
+ "accepted_utc": "2024-06-07T20:45:14.000Z",
+ "ok": true,
+ "summary": "Walmart reported solid sales and operating income growth across its U.S., International and Sam's Club segments for the quarter ended April 30, 2024. The company also increased its dividend, repurchased more shares, and reduced long‑term debt, though free cash flow turned negative.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Comparable sales in the U.S., including fuel, increased 4.9% for the three months ended April 30, 2024, when compared to the same period in the previous fiscal year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Comparable sales in the U.S., including fuel, increased 4.9% for the three months ended April 30, 2024, when compared to the same period in the previous fiscal year."
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales for the Walmart U.S. segment increased $4.8 billion or 4.6% for the three months ended April 30, 2024, when compared to the same period in the previous fiscal year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the Walmart U.S. segment increased $4.8 billion or 4.6% for the three months ended April 30, 2024, when compared to the same period in the previous fiscal year."
+  },
+  {
+   "id": "F3",
+   "statement": "Net sales for the Walmart International segment increased $3.2 billion or 12.1% for the three months ended April 30, 2024, when compared to the same period in the previous fiscal year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the Walmart International segment increased $3.2 billion or 12.1% for the three months ended April 30, 2024, when compared to the same period in the previous fiscal year."
+  },
+  {
+   "id": "F4",
+   "statement": "Operating income increased $0.6 billion or 9.6% for the three months ended April 30, 2024, primarily due to the factors described above as well as from strong growth in membership income globally.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income increased $0.6 billion or 9.6% for the three months ended April 30, 2024, primarily due to the factors described above as well as from strong growth in membership income globally."
+  },
+  {
+   "id": "F5",
+   "statement": "Free cash flow for the three months ended April 30, 2024 was negative $0.4 billion, which represents a decrease of $0.6 billion when compared to the same period in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Free cash flow for the three months ended April 30, 2024 was negative $0.4 billion, which represents a decrease of $0.6 billion when compared to the same period in the prior year."
+  },
+  {
+   "id": "F6",
+   "statement": "Effective February 20, 2024, the Company approved the fiscal 2025 annual dividend of $0.83 per share, an increase over the fiscal 2024 annual dividend of $0.76 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Effective February 20, 2024, the Company approved the fiscal 2025 annual dividend of $0.83 per share, an increase over the fiscal 2024 annual dividend of $0.76 per share."
+  },
+  {
+   "id": "F7",
+   "statement": "The Company repurchased 18.0 million shares at an average price of $59.05, spending $1,059 million in the quarter, up from 14.3 million shares at $47.82 and $686 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total number of shares repurchased 18.0 14.3 Average price paid per share $ 59.05 $ 47.82 Total amount paid for share repurchases $ 1,059 $ 686"
+  },
+  {
+   "id": "F8",
+   "statement": "During the three months ended April 30, 2024, our total outstanding long-term debt decreased $1.8 billion primarily due to maturities of certain long-term debt.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the three months ended April 30, 2024, our total outstanding long-term debt decreased $1.8 billion primarily due to maturities of certain long-term debt."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4fba1a153389ecb5f9cb9f3379d35b5e33cbc39ca5c3a3f653b72b01d00e048f"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "filing_id": "0000055785-24-000045",
+ "form": "8-K",
+ "accepted_utc": "2024-03-27T11:00:20.000Z",
+ "ok": true,
+ "summary": "Kimberly‑Clark disclosed several forward‑looking financial impacts of its global transformation initiative and 2024 outlook. The company highlighted expected cost charges, capital spending, productivity savings and modest sales and earnings growth targets.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "The Corporation expects to spend about $800 million in capital related to the transformation initiative through December 31, 2026.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "Additionally, the Corporation expects to spend approximately $800 million in capital related to the transformation initiative through December 31, 2026."
+  },
+  {
+   "id": "F3",
+   "statement": "Supply‑chain modernization is projected to generate more than $3 billion in gross productivity savings and $500 million in working‑capital savings.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "The planned supply chain modernization is expected to generate more than $3 billion in gross productivity and $500 million in working capital savings"
+  },
+  {
+   "id": "F4",
+   "statement": "The actions are expected to produce roughly $200 million of selling, general and administrative savings in the next few years.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "These actions are expected to generate approximately $200 million of selling, general and administrative savings in the next few years"
+  },
+  {
+   "id": "F8",
+   "statement": "The company targets annual free cash flow generation of at least $2 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Annual Free Cash Flow generation of at least $2 billion"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "The transformation initiative is expected to incur cumulative pre‑tax charges of approximately $1.5 billion, with cash costs roughly half of that amount, over the period.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "The transformation initiative is expected to result in cumulative charges of approximately $1.5 billion pre‑tax over that period.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "The company expects a low‑to‑mid single‑digit percentage increase in 2024 organic net sales versus the prior year, offset by about 300 bps currency impact and 60 bps Brazil tissue divestiture.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "The company continues to expect to deliver a low‑to‑mid single‑digit percentage increase in 2024 Organic Net Sales versus the prior year period, with growth in reported Net Sales forecast to reflect negative impacts of approximately 300 basis points from currency translation and 60 basis points from the Brazil Tissue divestiture.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "Adjusted Operating Profit is expected to grow at a high single‑digit to low double‑digit rate on a constant‑currency basis.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Adjusted Operating Profit is still expected to grow at a high single‑digit to low double‑digit rate on a constant‑currency basis",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Adjusted earnings per share are projected to increase at a high single‑digit rate on a constant‑currency basis versus the prior year.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Adjusted Earnings Per share are expected to grow at a high single‑digit rate on a constant‑currency basis versus the prior year period",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "fa9b07a00dcb1abc82c91130ffb3bec6cb618fe16de07634d8913a2d3a799e3d"
+ ]
+}

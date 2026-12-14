@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000909832-25-000064",
+ "form": "8-K",
+ "accepted_utc": "2025-08-07T20:35:32.000Z",
+ "ok": true,
+ "summary": "The filing announces the retirement of a senior executive and the appointment of a new senior executive, both effective February 2026. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Russ Miller, Senior Executive Vice President, COO - U.S. and Mexico Operations, will retire effective February 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On August 4, 2025, the Company announced that Russ Miller, Senior Executive Vice President, COO - U.S. and Mexico Operations, will retire effective February 2026."
+  },
+  {
+   "id": "F2",
+   "statement": "Caton Frates will be appointed Senior Executive Vice President, Warehouse Operations - U.S. and Mexico, effective February 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Caton Frates, Executive Vice President, COO Southwest Division, will be appointed Senior Executive Vice President, Warehouse Operations - U.S. and Mexico, effective February 2026."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "bb130c55211c7b83f29a99e22d39ddd7aaa988db2600a111e8d073e4849503a4"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000764180-24-000100",
+ "form": "8-K",
+ "accepted_utc": "2024-10-31T11:03:01.000Z",
+ "ok": true,
+ "summary": "Altria reported mixed Q3 results with modest revenue decline but earnings growth and reaffirmed its full‑year EPS guidance. The company also highlighted dividend increases, share repurchases and cost‑saving initiatives.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net revenues for Q3 2024 decreased 0.4% to $6.3 billion.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net revenues decreased 0.4% to $6.3 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "Adjusted diluted earnings per share for Q3 2024 increased 7.8% to $1.38.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted diluted EPS increased 7.8% to $1.38"
+  },
+  {
+   "id": "F4",
+   "statement": "In Q3 2024 the company repurchased 13.5 million shares at an average price of $50.37, costing $680 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "In the third quarter, we repurchased 13.5 million shares at an average price of $50.37, for a total cost of $680 million"
+  },
+  {
+   "id": "F5",
+   "statement": "In August 2024 the Board raised the regular quarterly dividend by 4.1%.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "In August, our Board increased our regular quarterly dividend by 4.1%, marking the 59th increase in the past 55 years"
+  },
+  {
+   "id": "F6",
+   "statement": "Altria now expects 2024 capital expenditures of $125‑$175 million, down from the prior $175‑$225 million range.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "We now expect our 2024 capital expenditures to be between $125 million and $175 million, a change from our previous expectation of $175 million to $225 million"
+  },
+  {
+   "id": "F7",
+   "statement": "The Optimize & Accelerate initiative is projected to generate at least $600 million of cumulative cost savings over the next five years.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "We expect the initial phases of the Initiative will deliver at least $600 million in cumulative cost savings over the next five years"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents fell to $1.9 billion at September 30 2024 from $3.7 billion at year‑end 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents $ 1,897 $ 3,686"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Altria reaffirmed its 2024 full‑year adjusted diluted EPS guidance at $5.07‑$5.15, a 2.5%‑4% increase over 2023’s $4.95.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "reaffirm our guidance to deliver 2024 full-year adjusted diluted EPS in a range of $5.07 to $5.15, a growth rate of 2.5% to 4% from $4.95 in 2023",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "59662c13d27899e4cf0d468c1be65bb6462833d34541604ba698baa652217074"
+ ]
+}

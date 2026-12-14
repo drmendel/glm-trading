@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-24-168943",
+ "form": "10-K",
+ "accepted_utc": "2024-06-26T18:50:47.000Z",
+ "ok": true,
+ "summary": "The filing provides several quantitative updates for fiscal 2024, including customer concentration, debt levels, share repurchases and operational details. These items may influence investor perception of General Mills' near‑term performance.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "During fiscal 2024, Walmart accounted for 22 percent of consolidated net sales and 30 percent of North America Retail segment net sales.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "During fiscal 2024, Walmart Inc. and its affiliates (Walmart) accounted for 22 percent of our consolidated net sales and 30 percent of net sales of our North America Retail segment."
+  },
+  {
+   "id": "F2",
+   "statement": "Total debt and noncontrolling interests were $13.2 billion as of May 26, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "As of May 26, 2024, we had total debt and noncontrolling interests of $13.2 billion."
+  },
+  {
+   "id": "F3",
+   "statement": "Goodwill and indefinite‑lived intangible assets totaled $21.5 billion as of May 26, 2024.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "As of May 26, 2024, we had $21. 5 billion of goodwill and indefinite-lived intangible assets."
+  },
+  {
+   "id": "F4",
+   "statement": "The company repurchased 5,724,820 shares at an average price of $70.67 during the fiscal quarter ended May 26, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total 5,724,820 $ 70.67 5,724,820"
+  },
+  {
+   "id": "F5",
+   "statement": "As of May 26, 2024, General Mills operated 42 production facilities worldwide.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "As of May 26, 2024, we operated 42 facilities for the production of a wide variety of food products."
+  },
+  {
+   "id": "F6",
+   "statement": "The Board authorized a new share repurchase program for up to 100 million shares with no expiration date.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "On June 27, 2022, our Board of Directors approved a new authorization for the repurchase of up to 100,000,000 shares of our common stock and terminated the prior authorization."
+  },
+  {
+   "id": "F7",
+   "statement": "In fiscal 2024, the company faced a more challenging category and competitive backdrop than initially expected.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "In fiscal 2024, we experienced a more challenging category and competitive backdrop than we initially expected."
+  },
+  {
+   "id": "F8",
+   "statement": "General Mills does not fully hedge commodity price changes, which could cause margin volatility.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "We do not fully hedge against changes in commodity prices, and the risk management procedures that we do use may not always work as we intend."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "442fcf30abffd1ddcde25e26d15a62efcee90409b9a0e2f110853f9b301adfc5"
+ ]
+}

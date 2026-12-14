@@ -132,6 +132,6 @@ WORKFLOWS = {
 }
 
 
-def load_config(ticker: str = "COKE", workflow: str = "v5") -> Config:
+def load_config(ticker: str = "COKE", workflow: str = "v6") -> Config:
     load_dotenv(find_dotenv(usecwd=True))
     return Config(ticker=ticker, runs_dir=REPO_ROOT / "runs" / workflow / ticker, **COMPANIES[ticker], **WORKFLOWS[workflow])

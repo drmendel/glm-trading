@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000055785-25-000076",
+ "form": "8-K",
+ "accepted_utc": "2025-08-01T10:34:26.000Z",
+ "ok": true,
+ "summary": "The filing reports mixed Q2 2025 performance with lower net sales and margins but higher operating profit and dividend. Outlook indicates modest profit growth with negative impacts from divestitures.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the second quarter of 2025 were $4.2 billion, a 1.6% decline from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales of $4.2 billion were down 1.6 percent, driven primarily by divestitures and business exits and unfavorable currency translation, with organic sales growth of 3.9 percent versus the prior year."
+  },
+  {
+   "id": "F2",
+   "statement": "Adjusted diluted earnings per share for Q2 2025 were $1.92, down 2.0% year over year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "adjusted EPS attributable to Kimberly-Clark were $1.92 , down 2.0 percent versus prior year."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit in Q2 2025 was $592 million, up 9.8% from the same quarter last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating Profit 592 539 9.8 %"
+  },
+  {
+   "id": "F4",
+   "statement": "The reported gross margin for Q2 2025 was 35.0%, decreasing 180 basis points versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Reported gross margin was 35.0 percent; adjusted gross margin was 36.9 percent, down 180 basis points versus the prior year."
+  },
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents at June 30 2025 totaled $634 million, down from $1,010 million at the end of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents $ 634 $ 1,010"
+  },
+  {
+   "id": "F6",
+   "statement": "Total debt as of June 30 2025 was $7.2 billion, a reduction from $7.4 billion on December 31 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total debt was $7.2 b illion as of June 30, 2025, down from $7.4 billion as of December 31, 2024."
+  },
+  {
+   "id": "F7",
+   "statement": "The cash dividend declared for 2025 was $1.26 per share, a 3.3% increase from $1.22 per share last year.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Cash Dividends Declared $ 1.26 $ 1.22 3.3 %"
+  },
+  {
+   "id": "F8",
+   "statement": "The company projects adjusted operating profit for 2025 to grow at a low‑to‑mid single‑digit rate, but expects a negative 380‑basis‑point impact from divestitures.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "The company expects its 2025 Adjusted Operating Profit to grow at a low-to-mid single digit rate on a constant-currency basis versus the prior year. This outlook includes a negative 380 basis point impact from a combination of its PPE divestiture and the exit of the company's private label diaper business in the US."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "6c03bc2acd71ea860cc16b1af56c79fdaf8925d19805c367cd339c6ce1571c26"
+ ]
+}

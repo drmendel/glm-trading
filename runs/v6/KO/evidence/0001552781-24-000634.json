@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001552781-24-000634",
+ "form": "8-K",
+ "accepted_utc": "2024-12-16T19:33:35.000Z",
+ "ok": true,
+ "summary": "The filing reports the retirement of director Helene D. Gayle effective December 13, 2024. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Helene D. Gayle retired from the Board of Directors, effective December 13, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On December 13, 2024, Helene D. Gayle notified The Coca-Cola Company (“Company”) of her decision to retire from the Board of Directors, effective December 13, 2024."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "b6ee2befd769311610343558c1b58373d86eafa3ba923f2b02a6fd112553f1fd"
+ ]
+}

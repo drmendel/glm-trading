@@ -1,0 +1,58 @@
+{
+ "filing_id": "0000909832-23-000047",
+ "form": "8-K",
+ "accepted_utc": "2023-10-20T20:35:04.000Z",
+ "ok": true,
+ "summary": "Costco disclosed a CEO transition with Craig Jelinek stepping down and Ron Vachris appointed as the new CEO, along with the new CEO’s compensation package. The company also announced a $1.02 per share quarterly dividend and reported it operates 861 warehouses.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On October 18, 2023, the Company announced Craig Jelinek’s intention to step down as Chief Executive Officer, effective January 1, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On October 18, 2023, the Company announced Craig Jelinek’s intention to step down as Chief Executive Officer, effective January 1, 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "The Board of Directors has elected Ron Vachris, currently President and Chief Operating Officer, as President and Chief Executive Officer effective January 1, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The Board of Directors has elected Ron Vachris, currently President and Chief Operating Officer, as President and Chief Executive Officer effective January 1, 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "For fiscal 2024 Ron Vachris will receive an annual base salary of $1,150,000 and an award of RSUs valued at $10.4 million as of October 20, 2023.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "For fiscal 2024 he will receive an annual base salary of $1,150,000 and an award of RSUs with a value of $10.4 million at October 20, 2023."
+  },
+  {
+   "id": "F4",
+   "statement": "The Board declared a quarterly cash dividend of $1.02 per share on October 18, 2023, payable November 17, 2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "The dividend of $1.02 per share declared on October 18, 2023, is payable November 17, 2023, to shareholders of record at the close of business on November 3, 2023."
+  },
+  {
+   "id": "F5",
+   "statement": "Costco currently operates 861 warehouses, including 591 in the United States and Puerto Rico, 107 in Canada, and 40 in Mexico.",
+   "category": "other",
+   "direction": "neutral",
+   "quote": "Costco currently operates 861 warehouses, including 591 in the United States and Puerto Rico, 107 in Canada, 40 in Mexico,"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "Craig Jelinek will remain an employee through April 2024, serving in an advisory and transition role.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Craig will remain an employee through April 2024, serving in an advisory and transition role.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "96ae1ca0f08510d1997d1e9eb5beaf7567115ee28ba5a8f3056181d2a48db4e8"
+ ]
+}

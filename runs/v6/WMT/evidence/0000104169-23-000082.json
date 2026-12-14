@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000104169-23-000082",
+ "form": "8-K",
+ "accepted_utc": "2023-08-16T20:14:36.000Z",
+ "ok": true,
+ "summary": "The filing reports several senior leadership changes, including the retirement of Judith McKenna and the appointments of Kathryn McLay and Christopher Nicholas to chief executive roles. It also details the associated compensation arrangements for the departing and incoming executives.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Judith McKenna will retire from Walmart International effective January 31, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On August 14, 2023, Judith McKenna, age 57, the Company’s Executive Vice President, President and Chief Executive Officer, Walmart International, notified Walmart Inc. (the “Company”) of her intent to retire"
+  },
+  {
+   "id": "F2",
+   "statement": "Ms. McKenna will receive total payments of $2,300,000 over two years after her retirement.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "Subject to compliance with the terms and conditions of the Agreement, Ms. McKenna will receive payments totaling $2,300,000 to be paid over a two-year period following the Retirement Date."
+  },
+  {
+   "id": "F3",
+   "statement": "The company will accelerate vesting of 6,143 restricted shares held by Ms. McKenna as of her retirement date.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "the Company will accelerate the vesting of 6,143 restricted shares of the Company’s common stock, par value $0.10, held by Ms. McKenna as of the Retirement Date."
+  },
+  {
+   "id": "F4",
+   "statement": "Kathryn McLay was appointed CEO of Walmart International effective September 11, 2023.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On August 14, 2023, Kathryn McLay, age 49, was appointed Executive Vice President, President and Chief Executive Officer, Walmart International, effective September 11, 2023."
+  },
+  {
+   "id": "F5",
+   "statement": "Ms. McLay’s annualized base salary will remain $1,000,000 for fiscal 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Ms. McLay’s annualized base salary will remain $1,000,000 for the remainder of the fiscal year ending January 31, 2024 (“fiscal 2024)."
+  },
+  {
+   "id": "F6",
+   "statement": "Ms. McLay is eligible for an annual equity award valued at approximately $10,000,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "annual equity award, generally consisting of a combination of performance-based restricted stock units and restricted stock, with a value of approximately $10,000,000"
+  },
+  {
+   "id": "F7",
+   "statement": "Christopher Nicholas was appointed CEO of Sam’s Club effective September 11, 2023.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On August 14, 2023, Christopher Nicholas, age 46, was appointed Executive Vice President, President and Chief Executive Officer, Sam’s Club, effective September 11, 2023."
+  },
+  {
+   "id": "F8",
+   "statement": "Mr. Nicholas’ annualized base salary will be $850,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "effective September 11, 2023, Mr. Nicholas’ annualized base salary will be $850,000."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a874f244d52afdd29231cfe9ab77e8101b8b0781c25298e6be8384ff79111a50"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021344-23-000051",
+ "form": "8-K",
+ "accepted_utc": "2023-10-20T20:05:33.000Z",
+ "ok": true,
+ "summary": "The filing reports that The Coca-Cola Company adopted amended and restated bylaws on October 19, 2023, introducing several governance updates. These changes modernize meeting procedures, adjust board composition rules, and remove certain officer titles.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Effective October 19, 2023, the Board of Directors adopted and approved amended and restated by‑laws.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Effective October 19, 2023, the Board of Directors of The Coca-Cola Company (the “Company”) adopted and approved amended and restated by-laws (the “Amended and Restated By-Laws”)."
+  },
+  {
+   "id": "F2",
+   "statement": "The new bylaws modernize shareowner meeting and voting mechanics and set the default location of annual meetings to the Company’s principal executive offices.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "modernize shareowner meeting and voting mechanics throughout Article I to, among other things, set the default location of annual meetings to be the Company’s principal executive offices"
+  },
+  {
+   "id": "F3",
+   "statement": "The bylaws explicitly provide for virtual shareowner meetings.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "provide explicitly for virtual shareowner meetings throughout Article I"
+  },
+  {
+   "id": "F4",
+   "statement": "Notice of proposed shareowner business other than director nominations must be received not earlier than close of business on the 150 th day.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "notice of proposed shareowner business other than director nominations must be received not earlier than close of business on the 150 th day"
+  },
+  {
+   "id": "F5",
+   "statement": "The bylaws provide for shareowner notice mechanics for additional directorships resulting from an increase in the number of directors to be elected at an annual meeting.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "provide for shareowner notice mechanics for additional directorships resulting from an increase in the number of directors to be elected at an annual meeting"
+  },
+  {
+   "id": "F6",
+   "statement": "The default requirement that the Board size be set at 20 has been removed.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "remove the default requirement that the size of the Board of Directors be set at 20"
+  },
+  {
+   "id": "F7",
+   "statement": "A minimum quorum of not less than one‑third of the total authorized number of directors has been set.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "set a minimum quorum of not less than one-third of the total authorized number directors"
+  },
+  {
+   "id": "F8",
+   "statement": "The officer titles “Chairman of the Board” and “Vice Chairman” have been removed.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "remove “Chairman of the Board” and “Vice Chairman” as officer titles"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0b2f8acfb3b4ff0ac5ba63f026b7dae22a6800d51f97509f79002acdee572256"
+ ]
+}

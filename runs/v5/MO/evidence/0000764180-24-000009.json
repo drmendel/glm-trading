@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000764180-24-000009",
+ "form": "8-K",
+ "accepted_utc": "2024-02-01T12:31:38.000Z",
+ "ok": true,
+ "summary": "Altria reported higher net earnings and increased dividends in 2023, while cash balances fell and share repurchases decreased. The company also completed the NJOY acquisition and holds a large fair‑value gain on its ABI investment.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net earnings for 2023 were $8,130 million, up from $5,764 million in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net earnings $ 8,130 $ 5,764 $ 2,475"
+  },
+  {
+   "id": "F2",
+   "statement": "Cash and cash equivalents decreased to $3,686 million at year‑end 2023 from $4,030 million at year‑end 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents $ 3,686 $ 4,030"
+  },
+  {
+   "id": "F3",
+   "statement": "Dividends paid on common stock increased to $6,779 million in 2023 from $6,599 million in 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Dividends paid on common stock (6,779) (6,599) (6,446)"
+  },
+  {
+   "id": "F4",
+   "statement": "Repurchases of common stock fell to $1,000 million in 2023 from $1,825 million in 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Repurchases of common stock (1,000) (1,825) (1,675)"
+  },
+  {
+   "id": "F5",
+   "statement": "Altria issued $998 million of long‑term debt in 2023, having issued none in 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Long-term debt issued 998 — 5,472"
+  },
+  {
+   "id": "F6",
+   "statement": "Altria completed the acquisition of NJOY for a total consideration of approximately $2.9 billion, including about $2.75 billion in cash payments.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "total consideration for the NJOY Transaction of approximately $2.9 billion, consisted of approximately $2.75 billion in cash payments"
+  },
+  {
+   "id": "F7",
+   "statement": "The fair value of Altria’s investment in ABI was $12.7 billion at December 31 2023, about 32% above its $9.7 billion carrying value.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "fair value of our investment in ABI at December 31, 2023 and 2022 was $12.7 billion and $11.9 billion, respectively"
+  },
+  {
+   "id": "F8",
+   "statement": "Altria recorded a pre‑tax $2.7 billion deferred gain to be recognized when it relinquishes IQOS System rights on April 30 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "pre-tax $2.7 billion deferred gain, which we expect to recognize in earnings when we relinquish our rights to the IQOS System effective April 30, 2024."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9590fb24d14bb92c8b83ea2f9ab4e381a04f622ebc2a30a69bddebc7d06eabca"
+ ]
+}

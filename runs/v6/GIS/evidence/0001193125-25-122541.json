@@ -1,0 +1,58 @@
+{
+ "filing_id": "0001193125-25-122541",
+ "form": "8-K",
+ "accepted_utc": "2025-05-19T21:17:55.000Z",
+ "ok": true,
+ "summary": "The filing announces a senior management appointment that expands oversight to a growth segment and provides FY2024 sales figures. No other material financial or operational changes are disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On May 19, 2025, General Mills announced the appointment of Dana M. McNabb as Group President, North America Retail and North America Pet, effective June 1, 2025.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "On May 19, 2025, General Mills, Inc. announced the appointment of Dana M. McNabb as Group President, North America Retail and North America Pet, effective June 1, 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "The appointment adds oversight of the North America Pet segment, a key growth area, to McNabb’s current responsibilities over the company’s largest business segment.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "This change adds oversight of a key growth area, North America Pet, to McNabb’s current responsibilities over NAR, the company’s largest business segment."
+  },
+  {
+   "id": "F3",
+   "statement": "In fiscal 2024, General Mills generated net sales of $20 billion.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "General Mills generated fiscal 2024 net sales of U.S. $20 billion."
+  },
+  {
+   "id": "F4",
+   "statement": "In fiscal 2024, the company’s share of non‑consolidated joint venture net sales totaled $1 billion.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "the company’s share of non-consolidated joint venture net sales totaled U.S. $1 billion."
+  },
+  {
+   "id": "F6",
+   "statement": "McNabb previously achieved U.S. cereal category leadership for the first time in 15 years and accelerated growth in net sales and operating profit.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "notably achieving U.S. cereal category leadership for the first time in 15 years and accelerating growth in net sales and operating profit."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "Dana McNabb previously served as Group President of the Europe & Australia segment, returning that segment to growth.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "She also served as Group President, Europe & Australia segment, returning that segment to growth.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "9145eb1c329a2e41eb6f432ba2279c329b62effd811c78bd27071101b62311e8"
+ ]
+}

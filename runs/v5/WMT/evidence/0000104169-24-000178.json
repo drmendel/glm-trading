@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000104169-24-000178",
+ "form": "10-Q",
+ "accepted_utc": "2024-12-06T21:15:42.000Z",
+ "ok": true,
+ "summary": "Walmart reported solid growth in sales, operating income and free cash flow for the nine months ended October 31, 2024. The company also raised its dividend, continued share repurchases and completed a $2 billion acquisition of Vizio.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Walmart U.S. segment had comparable sales growth of 5.1% and 4.7% for the three and nine months ended October 31, 2024, respectively.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The Walmart U.S. segment had comparable sales growth of 5.1% and 4.7% for the three and nine months ended October 31, 2024, respectively,"
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales increased 5.4% for the three months and 5.3% for the nine months ended October 31, 2024, compared with the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 168,003 $ 159,439 $ 495,708 $ 470,723 Percentage change from comparable period 5.4 %"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income increased $0.5 billion (8.2%) for the three months and $1.7 billion (8.8%) for the nine months ended October 31, 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income increased $0.5 billion or 8.2% and $1.7 billion or 8.8% for the three and nine months ended October 31, 2024"
+  },
+  {
+   "id": "F5",
+   "statement": "Total capital expenditures rose to $16.696 billion for the nine months ended October 31, 2024, up from $14.674 billion a year earlier.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Total Capital Expenditures $ 16,696 $ 14,674"
+  },
+  {
+   "id": "F6",
+   "statement": "The company approved a fiscal 2025 annual dividend of $0.83 per share, up from $0.76 per share for fiscal 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Effective February 20, 2024, the Company approved the fiscal 2025 annual dividend of $0.83 per share, an increase over the fiscal 2024 annual dividend of $0.76 per share."
+  },
+  {
+   "id": "F7",
+   "statement": "As of October 31, 2024, $13.5 billion of share repurchase authorization remained under the $20 billion program.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "As of October 31, 2024, authorization for $13.5 billion of share repurchases remained under the share repurchase program."
+  },
+  {
+   "id": "F8",
+   "statement": "In December 2024, Walmart completed the acquisition of Vizio Holding Corp. for approximately $2 billion in cash.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "In December 2024, the Company completed the acquisition of Vizio Holding Corp. for net cash consideration of approximately $2 billion"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Free cash flow for the nine months ended October 31, 2024 was $6.2 billion, which represents an increase of $1.9 billion when compared to the same period in the prior year.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Free cash flow for the nine months ended October 31, 2024 was $6.2 billion, which represents an increase of $1.9 billion when compared to same period in the prior year.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "08c9c115c80b7abd876e16b039fe0a2cc5dab49d699ea2d40cc31be0743ef0d1"
+ ]
+}

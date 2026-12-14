@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001157523-23-001562",
+ "form": "8-K",
+ "accepted_utc": "2023-10-27T12:00:16.000Z",
+ "ok": true,
+ "summary": "Colgate‑Palmolive reported strong third‑quarter results, raising its full‑year guidance and showing improvements in sales, earnings and cash flow. Debt remained stable and operating margin slipped slightly year‑over‑year.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 10.5% YoY to $4,915 million in Q3 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Sales $4,915 $4,455 +10.5%"
+  },
+  {
+   "id": "F2",
+   "statement": "GAAP earnings per share rose 16% to $0.86 in Q3 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "GAAP EPS and Base Business EPS* both increased 16% to $0.86"
+  },
+  {
+   "id": "F3",
+   "statement": "GAAP gross profit margin rose 130 basis points to 58.5% in Q3 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "GAAP Gross profit margin increased 130 basis points to 58.5%"
+  },
+  {
+   "id": "F4",
+   "statement": "Net cash provided by operations was $2,609 million for the first nine months of 2023, up 39% versus 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net cash provided by operations was $2,609 million for the first nine months of 2023 up 39% versus 2022"
+  },
+  {
+   "id": "F5",
+   "statement": "The Company now expects full‑year 2023 net sales growth of 6% to 8%, up from the prior range of 5% to 8%.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "The Company now expects net sales growth to be 6% to 8% (versus 5% to 8% previously)"
+  },
+  {
+   "id": "F6",
+   "statement": "The Company increased its organic sales growth guidance to 7% to 8% for 2023, versus the prior 5% to 7%.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "The Company increased its organic sales growth guidance to 7% to 8% (versus 5% to 7% previously)"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "Total debt was $8,724 million as of September 30, 2023, a slight decrease from $8,766 million at year‑end 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Total debt $8,724 $8,766 $8,248",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Operating profit margin fell to 20.9% in Q3 2023 from 21.3% a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit margin 20.9% 21.3%",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "5d7fd598446c5f5c98ec56725432f8fbc5653c63a36047834e8d0f08e596975f"
+ ]
+}

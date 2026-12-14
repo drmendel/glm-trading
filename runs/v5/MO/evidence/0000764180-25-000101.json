@@ -1,0 +1,37 @@
+{
+ "filing_id": "0000764180-25-000101",
+ "form": "8-K",
+ "accepted_utc": "2025-07-23T20:50:14.000Z",
+ "ok": true,
+ "summary": "Altria entered into an extension agreement that pushes the maturity of its $3.0 billion revolving credit facility out by one year. All other terms of the credit agreement remain unchanged.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Extension Agreement extends the expiration date of the Credit Agreement from October 24, 2028 to October 24, 2029.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Extension Agreement extends the expiration date of the Credit Agreement from October 24, 2028 to October 24, 2029."
+  },
+  {
+   "id": "F3",
+   "statement": "All other terms and conditions of the Credit Agreement remain in full force and effect.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "All other terms and conditions of the Credit Agreement remain in full force and effect."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Altria amended its $3.0 billion senior unsecured 5‑year revolving credit agreement dated October 24, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "to amend its $3.0 billion senior unsecured 5‑year revolving credit agreement, dated as of October 24, 2023",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "281b84cad096b7f1a43ef76df5d473f02a174a1fd91e368f9f8e6fa925a37455"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021344-24-000060",
+ "form": "10-Q",
+ "accepted_utc": "2024-10-24T15:55:23.000Z",
+ "ok": true,
+ "summary": "The filing reports a $760 million impairment charge on the BodyArmor trademark and a decline in three‑month net operating revenues. However, nine‑month net revenues rose and other income turned positive.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company recorded an impairment charge of $760 million for the BodyArmor trademark during the three months ended March 29, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded an impairment charge of $760 million."
+  },
+  {
+   "id": "F2",
+   "statement": "Three months ended September 27, 2024 net operating revenues were $11,854 million, a decrease of $99 million, or 1%, versus $11,953 million in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "net operating revenues were $11,854 million, compared to $11,953 million during the three months ended September 29, 2023, a decrease of $99 million, or 1%."
+  },
+  {
+   "id": "F3",
+   "statement": "Nine months ended September 27, 2024 net operating revenues were $35,517 million, an increase of $612 million, or 2%, versus $34,905 million in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $35,517 million, compared to $34,905 million during the nine months ended September 29, 2023, an increase of $612 million, or 2%."
+  },
+  {
+   "id": "F4",
+   "statement": "Gross profit margin decreased to 60.7% for the three months ended September 27, 2024, from 61.0% in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Our gross profit margin decreased to 60.7% for the three months ended September 27, 2024, compared to 61.0% for the three months ended September 29, 2023."
+  },
+  {
+   "id": "F5",
+   "statement": "Gross profit margin increased to 61.4% for the nine months ended September 27, 2024, from 60.2% in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Our gross profit margin increased to 61.4% for the nine months ended September 27, 2024, compared to 60.2% for the nine months ended September 29, 2023."
+  },
+  {
+   "id": "F6",
+   "statement": "Operating income for the three months ended September 27, 2024 was $2,510 million, down $760 million, or 23%, from $3,270 million in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "operating income was $2,510 million, compared to $3,270 million during the three months ended September 29, 2023, a decrease of $760 million, or 23%."
+  },
+  {
+   "id": "F7",
+   "statement": "Other operating charges rose to $1,044 million in the three months ended September 27, 2024, up from $359 million in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "During the three months ended September 27, 2024, the Company recorded other operating charges of $1,044 million."
+  },
+  {
+   "id": "F8",
+   "statement": "Other income (loss) — net was income of $491 million in the three months ended September 27, 2024, versus a loss of $130 million in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "During the three months ended September 27, 2024, other income (loss) — net was income of $491 million."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a96bd34bcbdec018cd0affaf8da536940942b1016f2c002a715e6eed487ad09f"
+ ]
+}

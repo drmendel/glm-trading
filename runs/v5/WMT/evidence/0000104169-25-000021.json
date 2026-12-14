@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000104169-25-000021",
+ "form": "10-K",
+ "accepted_utc": "2025-03-14T20:40:52.000Z",
+ "ok": true,
+ "summary": "Walmart reported higher sales, operating income and free cash flow in fiscal 2025, while also increasing capital spending and reducing long‑term debt. The company completed a $1.9 billion VIZIO acquisition, sold JD.com for $3.6 billion and raised its dividend to $0.94 per share.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Walmart U.S. completed the acquisition of VIZIO Holding Corp. for net cash consideration of $1.9 billion in December 2024.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "In December 2024, the Walmart U.S. segment completed the acquisition of VIZIO Holding Corp. for net cash consideration of $1.9 billion."
+  },
+  {
+   "id": "F2",
+   "statement": "Walmart sold its equity investment in JD.com for net proceeds of $3.6 billion in August 2024.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "In August 2024, we sold our equity investment in JD.com for net proceeds of $3.6 billion."
+  },
+  {
+   "id": "F3",
+   "statement": "Effective February 20, 2025, Walmart approved a fiscal 2026 annual dividend of $0.94 per share, up from $0.83 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Effective February 20, 2025, the Company approved the fiscal 2026 annual dividend of $0.94 per share, an increase over the fiscal 2025 annual dividend of $0.83 per share."
+  },
+  {
+   "id": "F4",
+   "statement": "Net sales were $674.5 billion in fiscal 2025, up $31.9 billion (5.0%) from fiscal 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 674,538 $ 642,637"
+  },
+  {
+   "id": "F5",
+   "statement": "Operating income rose to $29.3 billion in fiscal 2025, an increase of $2.3 billion from fiscal 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income $ 29,348 $ 27,012"
+  },
+  {
+   "id": "F6",
+   "statement": "Walmart generated free cash flow of $12.7 billion in fiscal 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "generated free cash flow of $12.7 billion"
+  },
+  {
+   "id": "F7",
+   "statement": "Total capital expenditures increased to $23.8 billion in fiscal 2025 from $20.6 billion in fiscal 2024.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Total Capital Expenditures $ 23,783 $ 20,606"
+  },
+  {
+   "id": "F8",
+   "statement": "Total outstanding long‑term debt decreased by $3.6 billion during fiscal 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "total outstanding long-term debt decreased $3.6 billion"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "49016c3150c6f8d989696097f2df6c544814bcefb7cac7c9129ea450b9c5e40c"
+ ]
+}

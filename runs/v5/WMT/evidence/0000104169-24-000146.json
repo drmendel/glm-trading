@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000104169-24-000146",
+ "form": "8-K",
+ "accepted_utc": "2024-09-06T20:34:03.000Z",
+ "ok": true,
+ "summary": "Walmart disclosed that its CFO entered a new Rule 10b5-1 trading plan that outlines future share sales and related compliance requirements. The filing also notes the expiration of his prior plan and ongoing stock ownership obligations.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "CFO John David Rainey entered a new Rule 10b5-1 stock trading plan.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "John David Rainey, Executive Vice President and Chief Financial Officer, entered into a stock trading plan designed to comply with Rule 10b5-1"
+  },
+  {
+   "id": "F2",
+   "statement": "The plan provides for the sale of 38,000 shares on two scheduled trades on February 3, 2025 and March 3, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Mr. Rainey will sell 38,000 shares of the Company’s common stock on the initial two scheduled trades (February 3, 2025 and March 3, 2025)"
+  },
+  {
+   "id": "F3",
+   "statement": "The plan provides for the sale of 2,200 shares each month thereafter through December 1, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "sell 2,200 shares each month thereafter, at prevailing market prices, continuing through December 1, 2025."
+  },
+  {
+   "id": "F4",
+   "statement": "The maximum number of shares that may be sold under the plan is 95,800.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Accordingly, the maximum number of shares to be sold under the Plan is 95,800."
+  },
+  {
+   "id": "F5",
+   "statement": "The CFO’s prior Rule 10b5-1 plan expires on December 2, 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "expires when the last trade under the Old Plan is executed on December 2, 2024."
+  },
+  {
+   "id": "F6",
+   "statement": "The CFO must hold company stock equal in value to at least five times his base salary under ownership guidelines.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "required to hold Company stock equal in value to at least five times his base salary."
+  },
+  {
+   "id": "F7",
+   "statement": "Transactions under the plan will be disclosed publicly via Form 144 and Form 4 filings.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Any transactions under the Plan will be disclosed publicly through Form 144 and Form 4 filings with the Securities and Exchange Commission to the extent required by law."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "1e235f508d22a1f00b76b6b61719ea517b95519127cd2274a68fb2e5daa5af45"
+ ]
+}

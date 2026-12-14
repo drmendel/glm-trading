@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000055785-24-000107",
+ "form": "8-K",
+ "accepted_utc": "2024-12-10T21:10:43.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark disclosed a fourth‑quarter 2024 reorganization that realigned its operating structure and introduced new geographic segments. The filing also provided unaudited segment financials showing higher operating profit but lower net sales year‑over‑year.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In Q4 2024 the company realigned its internal operating and management structure to streamline its supply chain.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "realigned its internal operating and management structure to streamline its supply chain"
+  },
+  {
+   "id": "F2",
+   "statement": "Kimberly‑Clark now reports through three reportable segments defined by geographic regions and product groupings.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "three reportable segments defined by geographic regions and product groupings"
+  },
+  {
+   "id": "F3",
+   "statement": "For the three months ended September 30, 2024, total operating profit was $1,154 million, higher than the prior period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Total Operating Profit $ 1,154 $ 655 $ 853"
+  },
+  {
+   "id": "F4",
+   "statement": "For the nine months ended September 30, 2024, total net sales declined to $15,130 million from $20,431 million in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Total Net Sales $ 15,130 $ 20,431 $ 20,175 $ 19,440"
+  },
+  {
+   "id": "F5",
+   "statement": "North America operating profit for the three months ended September 30, 2024 was $639 million, up from $609 million in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating Profit NA $ 639 $ 680 $ 667"
+  },
+  {
+   "id": "F6",
+   "statement": "The filing notes the sale of Brazil tissue and K‑C Professional business as part of its divestiture activity.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "sale of Brazil tissue and K-C Professional business"
+  },
+  {
+   "id": "F7",
+   "statement": "Segment operating profit is presented as a non‑GAAP financial measure.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Segment operating profit is a non-GAAP financial measure"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "49bc9f4cb7403a7d0fbdb3d799bb2aeaf48c314dea391487466435714c3f9083"
+ ]
+}

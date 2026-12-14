@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001628280-25-050635",
+ "form": "8-K",
+ "accepted_utc": "2025-11-07T21:08:08.000Z",
+ "ok": true,
+ "summary": "The filing reports the upcoming departure of Chief Digital and Technology Officer Zackery Hicks and his severance arrangement. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Zackery Hicks, the Chief Digital and Technology Officer, will depart the corporation effective March 31, 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On November 6, 2025, the Corporation announced that Zackery Hicks, the Corporation’s Chief Digital and Technology Officer, will depart the Corporation effective March 31, 2026 to pursue other opportunities."
+  },
+  {
+   "id": "F2",
+   "statement": "Mr. Hicks will receive compensation and benefits under the corporation’s Severance Pay Plan.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Hicks will receive certain compensation and benefits consistent with the Corporation’s Severance Pay Plan."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ba407d4615b68f0184e2d198c5a277058fbd455916d3ea75cbf8f34f0ca54244"
+ ]
+}

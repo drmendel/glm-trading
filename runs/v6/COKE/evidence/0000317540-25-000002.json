@@ -1,0 +1,51 @@
+{
+ "filing_id": "0000317540-25-000002",
+ "form": "8-K",
+ "accepted_utc": "2025-01-10T13:34:32.000Z",
+ "ok": true,
+ "summary": "The filing reports the resignation of CFO F. Scott Anthony and the appointment of Matthew J. Blickley as the new CFO. It also notes the former CFO will serve as a consultant and that no disagreements or related‑party transactions are involved.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "F. Scott Anthony resigned from his positions as Executive Vice President and Chief Financial Officer, effective March 31, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "F. Scott Anthony, Executive Vice President and Chief Financial Officer (principal financial officer) of Coca‑Cola Consolidated, Inc. (the “Company”), notified the Company of his resignation"
+  },
+  {
+   "id": "F3",
+   "statement": "The Company intends to engage former CFO Mr. Anthony as a consultant after his retirement to assist with the transition of his responsibilities.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The Company intends to engage Mr. Anthony as a consultant following his retirement to assist with various matters related to the transition of his responsibilities."
+  },
+  {
+   "id": "F4",
+   "statement": "His departure is not the result of any disagreement with the Company on any matter relating to the Company’s operations, policies or practices.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "his departure is not the result of any disagreement with the Company on any matter relating to the Company’s operations, policies or practices"
+  },
+  {
+   "id": "F5",
+   "statement": "There are no transactions involving the Company and Mr. Blickley that would need to be disclosed under Item 404(a) of Regulation S‑K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "there are no transactions involving the Company and Mr. Blickley that the Company would be required to disclose pursuant to Item 404(a) of Regulation S-K."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Matthew J. Blickley was appointed Executive Vice President and Chief Financial Officer, effective April 1, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointed Matthew J. Blickley, the Company’s Vice President, Financial Planning and Chief Accounting Officer (principal accounting officer) as Executive Vice President and Chief Financial Officer (principal financial officer) of the Company",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "17995236922e502eea4244b040236a95d6033c225e0945f307ff55ab3455010e"
+ ]
+}

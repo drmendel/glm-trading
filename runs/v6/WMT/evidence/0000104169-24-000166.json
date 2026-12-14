@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000104169-24-000166",
+ "form": "8-K",
+ "accepted_utc": "2024-10-18T20:03:50.000Z",
+ "ok": true,
+ "summary": "Walmart disclosed a proposed settlement of opioid‑related derivative actions that would provide a $123 million cash payment and require new governance practices. The settlement also includes a fairness hearing, potential attorney fees, and dismissal of the actions with prejudice.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The settlement provides that insurance carriers would pay Walmart $123 million in cash, less any attorneys’ fees and litigation expenses awarded by the Court.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "insurance carriers would pay the Company $123 million, less any attorneys’ fees and litigation expenses awarded by the Court to plaintiffs’ counsel"
+  },
+  {
+   "id": "F2",
+   "statement": "The settlement does not include any admission of liability, and the defendants expressly deny any wrongdoing.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Settlement does not include any admission of liability, and the defendants expressly deny any wrongdoing."
+  },
+  {
+   "id": "F3",
+   "statement": "Walmart must maintain certain corporate governance practices for at least five years and implement additional practices within thirty days after the Effective Date.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "(ii) Governance : No later than thirty days after the Effective Date, Defendants and the Company shall implement the corporate governance practices set forth in Exhibit E to the Stipulation."
+  },
+  {
+   "id": "F4",
+   "statement": "The Settlement Fairness Hearing is scheduled for December 20, 2024, at 1:30 p.m. before Vice Chancellor J. Travis Laster.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Settlement Fairness Hearing will be held before Vice Chancellor J. Travis Laster on December 20, 2024, at 1:30 p.m."
+  },
+  {
+   "id": "F5",
+   "statement": "Plaintiffs’ counsel may receive attorneys’ fees up to 20% of the Settlement Fund, reducing the net cash benefit to Walmart.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "attorneys’ fees in an amount not to exceed 20% of the Settlement Fund"
+  },
+  {
+   "id": "F6",
+   "statement": "If approved, the derivative Action will be dismissed with prejudice, removing the litigation risk for Walmart.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "the Action will be dismissed with prejudice"
+  },
+  {
+   "id": "F7",
+   "statement": "Defendants shall cause the insurers to pay the Settlement Amount ($123,000,000 in cash) into an escrow account controlled by Plaintiffs’ counsel.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "pay the Settlement Amount ($123,000,000 in cash) into an escrow account"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4b0a0b6eb10820936e7687ffbe56fa11d80f7c349e1140f1118cf309b26cf1f0"
+ ]
+}

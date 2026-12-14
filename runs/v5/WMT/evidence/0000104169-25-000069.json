@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000104169-25-000069",
+ "form": "8-K",
+ "accepted_utc": "2025-05-15T10:58:44.000Z",
+ "ok": true,
+ "summary": "The filing announces that Walmart will release a press release and financial presentation covering its Q1 2025 results, but no specific financial data are included in the text. The only operational change disclosed is the relocation of corporate headquarters, which is not directly price‑relevant.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "f25493c39a3a2ce45af858ffef78a91fd17aa67e31e155977b1858884316f0a3"
+ ]
+}

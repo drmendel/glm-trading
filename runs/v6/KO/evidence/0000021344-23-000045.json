@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-23-000045",
+ "form": "8-K",
+ "accepted_utc": "2023-07-26T10:57:08.000Z",
+ "ok": true,
+ "summary": "The Form 8‑K filing only references a press release of the company's second‑quarter 2023 results without providing any financial figures or other price‑relevant details. Consequently, no extractable facts that could affect the share price are present in the filing text.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "1fe2b207b64c88693b5628cc504ccb7ddf45e54494ed76d06c4d022c3238a462"
+ ]
+}

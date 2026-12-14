@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000047111-24-000035",
+ "form": "8-K",
+ "accepted_utc": "2024-05-23T01:01:34.000Z",
+ "ok": true,
+ "summary": "The filing reports the death of board member Robert M. Dutkowsky. No other material information was disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Robert M. Dutkowsky, a member of the Company’s Board of Directors since August 2020 and Chair of the Finance and Risk Management Committee, passed away on May 22, 2024.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "Robert M. Dutkowsky, a member of the Company’s Board of Directors since August 2020, passed away."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "eedccf7f86f05b9f57573e82b89e2bd1376d2d79eb237182f13b58b1ac364805"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000764180-23-000126",
+ "form": "10-Q",
+ "accepted_utc": "2023-10-26T11:11:10.000Z",
+ "ok": true,
+ "summary": "Altria provided a modest EPS outlook increase, reported strong nine‑month earnings, and noted its recent NJOY acquisition. Adjusted earnings showed slight growth for nine months but a small decline in the latest quarter.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "For 2023, Altria forecasts adjusted diluted earnings per share of $4.91 to $4.98, representing 1.5% to 3% growth over 2022's $4.84.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "We narrow our 2023 full-year adjusted diluted EPS forecast to be in a range of $4.91 to $4.98, representing a growth rate of 1.5% to 3% from a 2022 full-year adjusted diluted EPS base of $4.84"
+  },
+  {
+   "id": "F2",
+   "statement": "On June 1, 2023, Altria completed the acquisition of NJOY Holdings for approximately $2.9 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "On June 1, 2023, we acquired NJOY Holdings, Inc. (“NJOY Holdings”) for a total consideration of approximately $2.9 billion"
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted net earnings for the nine months ended September 30 2023 increased by $110 million (1.7%) to $6,739 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted net earnings of $6,739 million increased $110 million (1.7%)"
+  },
+  {
+   "id": "F5",
+   "statement": "Adjusted diluted EPS for the nine months ended September 30 2023 rose 3.3% to $3.78.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted diluted EPS of $3.78 increased by 3.3%"
+  },
+  {
+   "id": "F6",
+   "statement": "Adjusted net earnings for the three months ended September 30 2023 fell $25 million (1.1%) to $2,275 million.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Adjusted net earnings of $2,275 million decreased $25 million (1.1%)"
+  },
+  {
+   "id": "F7",
+   "statement": "Adjusted diluted EPS for the three months ended September 30 2023 was unchanged at $1.28.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Adjusted diluted EPS of $1.28 was unchanged"
+  },
+  {
+   "id": "F8",
+   "statement": "Altria’s target debt-to-Consolidated EBITDA ratio is approximately 2.0 times.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Target a debt-to-Consolidated EBITDA ratio of approximately 2.0x"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Reported net earnings for the nine months ended September 30 2023 were $6,070 million, up 97.5% from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "For the nine months ended September 30, 2023 $ 6,070 $ 3.40 2022 Reported Net Earnings $ 3,074 $ 1.69 % Change 97.5 %",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "b0aa12250f44144b9bc206e6c6e90b503eb230c3f6ee3d35e75426bc58ca48f3"
+ ]
+}

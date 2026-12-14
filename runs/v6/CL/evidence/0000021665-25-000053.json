@@ -1,0 +1,75 @@
+{
+ "filing_id": "0000021665-25-000053",
+ "form": "10-Q",
+ "accepted_utc": "2025-10-31T13:34:53.000Z",
+ "ok": true,
+ "summary": "The filing reports a new $5 billion share repurchase program and details of share buybacks in the quarter ended September 30 2025. It also notes no defaults on senior securities, no material changes to risk factors or market risk, and no director trading plan activity.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board authorized the repurchase of shares of the Company’s common stock having an aggregate purchase price of up to $5 billion under a new share repurchase program (the “2025 Program”).",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "On March 20, 2025, the Board authorized the repurchase of shares of the Company’s common stock having an aggregate purchase price of up to $5 billion under a new share repurchase program (the “2025 Program”), which replaced a previously authorized share repurchase program."
+  },
+  {
+   "id": "F2",
+   "statement": "In the three months ended September 30 2025, the Company repurchased a total of 3,408,121 shares at an average price of $84.47 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total 3,408,121 $ 84.47 3,052,859"
+  },
+  {
+   "id": "F3",
+   "statement": "As of September 30 2025, approximately $4,485 million of shares remained available for purchase under the publicly announced repurchase plans.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "September 1 through 30, 2025 1,512,826 $ 82.40 1,162,524 $ 4,485"
+  },
+  {
+   "id": "F4",
+   "statement": "There were no defaults upon senior securities.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Item 3. Defaults Upon Senior Securities None."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "There have been no material changes from the risk factors disclosed in the Company’s 2024 Annual Report.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There have been no material changes from the risk factors disclosed in “Risk Factors” in Part 1, Item 1A of the Company’s Annual Report on Form 10‑K for the year ended December 31, 2024.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "There is no material change in the information reported under Part II, Item 7, “Managing Foreign Currency, Interest Rate, Commodity Price and Credit Risk Exposure”.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There is no material change in the information reported under Part II, Item 7, “Managing Foreign Currency, Interest Rate, Commodity Price and Credit Risk Exposure” contained in our Annual Report on Form 10‑K for the year ended December 31, 2024.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "No director or officer of the Company adopted, modified or terminated a Rule 10b5‑1 trading arrangement during the three months ended September 30 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "No director or officer of the Company adopted , modified or terminated a “Rule 10b5-1 trading arrangement” ... during the three months ended September 30, 2025.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Based upon the Evaluation, the Company’s disclosure controls and procedures are effective.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Based upon the Evaluation, the Company’s Chairman of the Board, President and Chief Executive Officer and Chief Financial Officer concluded that the Company’s disclosure controls and procedures ... are effective.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "09aff3378ef8268b2911892286472f6e44807148045534e0e8c3d29073f33ae0"
+ ]
+}

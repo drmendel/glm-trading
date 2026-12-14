@@ -1,0 +1,42 @@
+{
+ "filing_id": "0000317540-24-000036",
+ "form": "8-K",
+ "accepted_utc": "2024-05-17T20:07:36.000Z",
+ "ok": true,
+ "summary": "The 8‑K reports the 2024 Annual Meeting results, including election of all 12 directors, ratification of PwC as auditor, and rejection of an ESG‑related shareholder proposal. Voting tallies show strong support for directors and auditor and overwhelming opposition to the proposal.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "At the 2024 Annual Meeting, stockholders elected all 12 directors to serve until the 2025 Annual Meeting.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "At the Annual Meeting, the Company’s stockholders (i) elected all 12 of the Company’s nominees for director to serve until their terms expire at the Company’s 2025 Annual Meeting of Stockholders"
+  },
+  {
+   "id": "F2",
+   "statement": "At the Annual Meeting, stockholders ratified PricewaterhouseCoopers LLP as the independent registered public accounting firm for fiscal 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "ratified the appointment of PricewaterhouseCoopers LLP to serve as the Company’s independent registered public accounting firm for fiscal 2024"
+  },
+  {
+   "id": "F3",
+   "statement": "Stockholders did not approve the proposal for an annual public report on the Company's efforts to prevent harassment and discrimination in the workplace.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "did not approve a stockholder proposal requesting an annual public report on the Company's efforts to prevent harassment and discrimination in the workplace"
+  },
+  {
+   "id": "F4",
+   "statement": "Only 207,134 votes were cast for the harassment‑discrimination proposal, while 26,093,189 votes were cast against it.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Votes For Votes Against Abstentions Broker Non-Votes 207,134 26,093,189 31,546 694,405"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0b8a26210d68973919627cbdd01b0a93a380163f052c0fcc817d686533cff0cc"
+ ]
+}

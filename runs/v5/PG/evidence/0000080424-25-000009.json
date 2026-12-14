@@ -1,0 +1,74 @@
+{
+ "filing_id": "0000080424-25-000009",
+ "form": "8-K",
+ "accepted_utc": "2025-01-22T12:06:32.000Z",
+ "ok": true,
+ "summary": "The filing reports a 2% increase in net sales and strong earnings growth for the quarter, while maintaining FY2025 guidance ranges. Cash balances rose and the company returned significant cash to shareholders.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $21.9 billion for the quarter, up 2% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net sales of $21.9 billion, an increase of two percent versus the prior year."
+  },
+  {
+   "id": "F2",
+   "statement": "Organic sales grew 3% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Organic sales, which excludes the impacts of foreign exchange and acquisitions and divestitures, increased three percent versus the prior year."
+  },
+  {
+   "id": "F4",
+   "statement": "The company returned over $4.9 billion to shareholders, including $2.4 billion in dividends and $2.5 billion in share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "The Company returned over $4.9 billion of cash to shareowners via $2.4 billion of dividend payments and $2.5 billion of share repurchases."
+  },
+  {
+   "id": "F6",
+   "statement": "P&G kept its FY2025 diluted EPS growth guidance at 10%–12% versus FY2024 EPS of $6.02.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "P&G maintained its fiscal 2025 diluted net earnings per share growth to be in the range of 10% to 12% versus fiscal 2024 diluted net EPS of $6.02."
+  },
+  {
+   "id": "F7",
+   "statement": "Capital spending is projected at 4%–5% of FY2025 net sales.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital spending is estimated to be in the range of four to five percent of fiscal 2025 net sales."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share were $1.88, up 34% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted net earnings per share were $1.88, an increase of 34% versus prior year.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "P&G kept its FY2025 all‑in sales growth guidance at 2%–4% versus the prior year.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "P&G maintained its guidance range for fiscal 2025 all‑in sales growth to be in the range of two to four percent versus the prior year.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents rose to $10.230 billion at period end, up from $7.890 billion a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash, cash equivalents and restricted cash, end of period $10,230 $7,890",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "b325f3ea812c6756a28111ffb81e10188e297bd270d1f0c640cf38cd3753c075"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021344-25-000033",
+ "form": "8-K",
+ "accepted_utc": "2025-05-02T17:09:51.000Z",
+ "ok": true,
+ "summary": "The 2025 Annual Meeting resulted in the election of directors and approval of executive compensation and auditor ratification. Several shareholder proposals were overwhelmingly rejected.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Herb Allen was elected director with 91.96% of votes cast for his election at the 2025 Annual Meeting.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Herb Allen 2,772,830,425 91.96 242,548,256 8.04 9,569,604 468,948,446"
+  },
+  {
+   "id": "F2",
+   "statement": "Shareholders approved the advisory vote on executive compensation with 91.83% voting for at the 2025 Annual Meeting.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Votes Cast For: 2,767,288,785 91.83 % Votes Cast Against: 246,186,644 8.17 %"
+  },
+  {
+   "id": "F3",
+   "statement": "Ernst & Young LLP was ratified as independent auditor with 93.73% of votes cast for at the 2025 Annual Meeting.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Votes Cast For: 3,268,034,924 93.73 % Votes Cast Against: 218,550,855 6.27 %"
+  },
+  {
+   "id": "F4",
+   "statement": "The proposal to assess non‑sugar sweeteners was rejected, receiving only 11.34% of votes for at the 2025 Annual Meeting.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Votes Cast For: 339,274,116 11.34 % Votes Cast Against: 2,653,295,506 88.66 %"
+  },
+  {
+   "id": "F5",
+   "statement": "The proposal on food waste was rejected, receiving 12.47% of votes for at the 2025 Annual Meeting.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Votes Cast For: 374,840,479 12.47 % Votes Cast Against: 2,630,753,596 87.53 %"
+  },
+  {
+   "id": "F6",
+   "statement": "The proposal on DEI goals in executive pay was rejected, receiving 1.10% of votes for at the 2025 Annual Meeting.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Votes Cast For: 33,011,861 1.10 % Votes Cast Against: 2,979,057,601 98.90 %"
+  },
+  {
+   "id": "F7",
+   "statement": "The proposal to create an Improper Influence Board Committee was rejected, receiving 0.84% of votes for at the 2025 Annual Meeting.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Votes Cast For: 25,287,604 0.84 % Votes Cast Against: 2,976,110,387 99.16 %"
+  },
+  {
+   "id": "F8",
+   "statement": "The proposal on civil liberties in advertising services was rejected, receiving 0.76% of votes for at the 2025 Annual Meeting.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Votes Cast For: 22,736,381 0.76 % Votes Cast Against: 2,978,182,926 99.24 %"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "032ce555c2f5558e936f6ad2ac9c477fb6128fe97a420979ce9efe41883a358a"
+ ]
+}

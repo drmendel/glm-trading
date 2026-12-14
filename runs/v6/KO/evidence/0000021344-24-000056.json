@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-24-000056",
+ "form": "8-K",
+ "accepted_utc": "2024-10-23T11:00:47.000Z",
+ "ok": true,
+ "summary": "The filing only references a press release for Q3 2024 results but does not contain any numeric or substantive financial information. No price‑relevant facts could be extracted.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ad505115a2c4a366911fd8e442cae8170f6f08b1b37ff4169ba2a4dac804f7a6"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "filing_id": "0000764180-25-000124",
+ "form": "8-K",
+ "accepted_utc": "2025-10-09T12:44:01.000Z",
+ "ok": true,
+ "summary": "Altria disclosed the retirement of long‑time director George Muñoz and his upcoming departure from the board. The filing also notes his current committee roles and the anticipated date of the 2026 annual meeting.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "George Muñoz, a director of Altria since 2004, decided to retire from service on its Board of Directors.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "George Muñoz, a director of Altria Group, Inc. (“Altria”) since 2004, notified Altria of his decision to retire from service on its Board of Directors"
+  },
+  {
+   "id": "F2",
+   "statement": "Mr. Muñoz will not stand for re‑election to the Board at Altria’s 2026 Annual Meeting of Shareholders, which Altria anticipates holding on May 14, 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Consequently, Mr. Muñoz will not stand for re-election to the Board at Altria’s 2026 Annual Meeting of Shareholders, which Altria anticipates holding on May 14, 2026."
+  },
+  {
+   "id": "F3",
+   "statement": "Mr. Muñoz is Chair of the Compensation and Talent Development Committee and a member of the Audit, Executive and Finance Committees.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Muñoz is Chair of the Compensation and Talent Development Committee and is a member of the Audit, Executive and Finance Committees."
+  },
+  {
+   "id": "F4",
+   "statement": "He previously served as the Chair of the Audit Committee.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "He previously served as the Chair of the Audit Committee."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a592f881e52165ce61d6fbb9b91202bd8d902dca8c68d95b920924da7e77d329"
+ ]
+}

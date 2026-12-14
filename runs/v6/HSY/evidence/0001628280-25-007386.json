@@ -1,0 +1,53 @@
+{
+ "filing_id": "0001628280-25-007386",
+ "form": "8-K",
+ "accepted_utc": "2025-02-24T21:26:11.000Z",
+ "ok": true,
+ "summary": "The filing reports that Hershey completed a $2 billion public offering of senior notes with maturities through 2035. The financing was executed under an indenture with U.S. Bank Trust Company.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In 2025, Hershey closed a public offering of $500 million of 4.550% notes due February 24, 2028.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "closed its previously announced public offering of $500,000,000 aggregate principal amount of 4.550% Notes due February 24, 2028"
+  },
+  {
+   "id": "F5",
+   "statement": "The notes were issued under an indenture with U.S. Bank Trust Company, National Association, as trustee.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Notes were issued under an indenture with U.S. Bank Trust Company, National Association, as trustee"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "In 2025, Hershey closed a public offering of $500 million of 4.750% notes due February 24, 2030.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "closed its previously announced public offering of $500,000,000 aggregate principal amount of 4.750% Notes due February 24, 2030",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "In 2025, Hershey closed a public offering of $500 million of 4.950% notes due February 24, 2032.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "closed its previously announced public offering of $500,000,000 aggregate principal amount of 4.950% Notes due February 24, 2032",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "In 2025, Hershey closed a public offering of $500 million of 5.100% notes due February 24, 2035.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "closed its previously announced public offering of $500,000,000 aggregate principal amount of 5.100% Notes due February 24, 2035",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "18203c4059c88e940377699fc6a0e122308f5a055c363c3a9fac103a7212a765"
+ ]
+}

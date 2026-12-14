@@ -1,0 +1,74 @@
+{
+ "filing_id": "0000080424-23-000103",
+ "form": "10-Q",
+ "accepted_utc": "2023-10-18T20:07:40.000Z",
+ "ok": true,
+ "summary": "The filing reports solid growth in sales, earnings and cash generation for the quarter ended September 30, 2023. Some cost pressures are evident, notably higher interest expense.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 6% to $21.9 billion for the quarter ended September 30, 2023, versus the prior year period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 6% to $21.9 billion versus the prior year period."
+  },
+  {
+   "id": "F2",
+   "statement": "Organic sales increased 7% for the quarter ended September 30, 2023, excluding acquisitions, divestitures and foreign exchange.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Organic sales, which exclude the impacts of acquisitions and divestitures and foreign exchange, increased 7%."
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share increased 17% to $1.83 for the quarter ended September 30, 2023, versus the prior year period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted EPS increased 17% to $1.83 due to the increase in net earnings and a reduction in the weighted average shares outstanding."
+  },
+  {
+   "id": "F5",
+   "statement": "Gross margin improved 460 basis points to 52.0% of net sales for the quarter ended September 30, 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross margin increased 460 basis points to 52.0% of net sales for the quarter."
+  },
+  {
+   "id": "F6",
+   "statement": "Operating cash flow for the fiscal year to date was $4.9 billion, up $834 million versus the prior year period.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Operating cash flow was $4.9 billion fiscal year to date, an increase of $834 million versus the prior year period."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Net earnings rose $593 million, or 15%, to $4.6 billion for the quarter ended September 30, 2023, versus the prior year period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net earnings were $4.6 billion, an increase of $593 million, or 15%, versus the prior year period.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Adjusted free cash flow for the quarter was $4.4 billion (reported as $4,401 million).",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Adjusted free cash flow $ 4,401",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Interest expense increased $102 million to $225 million for the quarter, a rise versus the prior year period.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Interest expense was $225 million for the quarter, an increase of $102 million versus the prior year period.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "5e56dea70ad13af8d9e79d868ce5a758fb187bed5d983825d63311ea8a4912d3"
+ ]
+}

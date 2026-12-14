@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021665-24-000029",
+ "form": "8-K",
+ "accepted_utc": "2024-07-26T12:00:35.000Z",
+ "ok": true,
+ "summary": "The filing only announces a press release of earnings for the quarter ended June 30, 2024 and does not provide any specific financial or operational data. No price‑relevant facts could be extracted from the text.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a25022e23daa2b169837b95eae8dd87cf07e2f4c74b12fbffb7017bb4406551f"
+ ]
+}

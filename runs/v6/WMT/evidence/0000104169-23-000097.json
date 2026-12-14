@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000104169-23-000097",
+ "form": "10-Q",
+ "accepted_utc": "2023-09-01T20:46:53.000Z",
+ "ok": true,
+ "summary": "Walmart reported several positive operating trends in the three and six months ended July 31 2023, including higher comparable sales, net revenue, operating income and free cash flow. The company also raised its dividend, increased share repurchases, but took on more long‑term debt and higher capital spending.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Comparable sales in the U.S., including fuel, increased 4.9% and 5.9% for the three and six months ended July 31, 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Comparable sales in the U.S., including fuel, increased 4.9% and 5.9% for the three and six months ended July 31, 2023"
+  },
+  {
+   "id": "F2",
+   "statement": "Total revenues, which are mostly comprised of net sales, increased $8.8 billion or 5.7% and $19.5 billion or 6.6% for the three and six months ended July 31, 2023, respectively.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "increased $8.8 billion or 5.7% and $19.5 billion or 6.6% for the three and six months ended July 31, 2023, respectively"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income rose to $7,316 million from $6,854 million for the three months ended July 31, 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income $ 7,316 $ 6,854 $ 13,556 $ 12,172"
+  },
+  {
+   "id": "F4",
+   "statement": "Free cash flow for the six months ended July 31, 2023 was $9.0 billion, an increase of $7.2 billion versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Free cash flow for the six months ended July 31, 2023 was $9.0 billion, which represents an increase of $7.2 billion"
+  },
+  {
+   "id": "F5",
+   "statement": "Total capital expenditures were $9,216 million for the six months ended July 31, 2023, up from $7,492 million a year earlier.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Total Capital Expenditures $ 9,216 $ 7,492"
+  },
+  {
+   "id": "F6",
+   "statement": "The Board approved a fiscal 2024 annual dividend of $2.28 per share, up from $2.24 per share in fiscal 2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Board of Directors approved the fiscal 2024 annual dividend of $2.28 per share, an increase over the fiscal 2023 annual dividend of $2.24 per share"
+  },
+  {
+   "id": "F7",
+   "statement": "Walmart repurchased $1,171 million of shares in the six months ended July 31, 2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total amount paid for share repurchases $ 1,171 $ 5,747"
+  },
+  {
+   "id": "F8",
+   "statement": "Total outstanding long‑term debt increased $0.9 billion during the six months ended July 31, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "total outstanding long-term debt increased $0.9 billion"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "56fc2310b81dffb9f48b82ae6e04ff0dd95c765a7c235f4fe86794ecbd55d0cb"
+ ]
+}

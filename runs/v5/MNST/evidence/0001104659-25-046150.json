@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001104659-25-046150",
+ "form": "8-K",
+ "accepted_utc": "2025-05-08T20:21:46.000Z",
+ "ok": true,
+ "summary": "Monster Beverage reported mixed Q1 2025 results, with revenue down but margins and earnings per share improving. The company also reduced debt and retained cash while leaving its share repurchase program untouched.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the 2025 first quarter decreased 2.3 percent to $1.85 billion, from $1.90 billion in the comparable period last year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Reported net sales for the 2025 first quarter decreased 2.3 percent to $1.85 billion, from $1.90 billion in the comparable period last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit as a percentage of net sales for the 2025 first quarter increased to 56.5 percent from 54.1 percent in the 2024 first quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit as a percentage of net sales for the 2025 first quarter increased to 56.5 percent from 54.1 percent in the 2024 first quarter."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income for the 2025 first quarter increased 5.1 percent to $569.7 million, from $542.0 million in the 2024 first quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income for the 2025 first quarter increased 5.1 percent to $569.7 million, from $542.0 million in the 2024 first quarter."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income per diluted share for the 2025 first quarter increased 7.4 percent to $0.45, from $0.42 in the first quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income per diluted share for the 2025 first quarter increased 7.4 percent to $0.45, from $0.42 in the first quarter of 2024."
+  },
+  {
+   "id": "F5",
+   "statement": "During the 2025 first quarter, no shares of the Company’s common stock were repurchased, and approximately $500.0 million remained available for repurchase.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "During the 2025 first quarter, no shares of the Company’s common stock were repurchased. As of May 8, 2025, approximately $500.0 million remained available for repurchase under the previously authorized repurchase program."
+  },
+  {
+   "id": "F6",
+   "statement": "During the 2025 first quarter, the Company repaid $175.0 million on its term loan facility and subsequently repaid $200.0 million in April 2025, satisfying all outstanding borrowings under that facility.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the 2025 first quarter, the Company repaid $175.0 million on its term loan facility and subsequently repaid $200.0 million in April 2025, which satisfied all outstanding borrowings under such facility."
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents increased to $1.903 billion at March 31, 2025, up from $1.533 billion at December 31, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "CURRENT ASSETS: Cash and cash equivalents $ 1,903,419 $ 1,533,287"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "Long‑term debt decreased to $199.1 million as of March 31, 2025, from $373.9 million at the end of 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "AS OF MARCH 31, 2025 AND DECEMBER 31, 2024 LONG-TERM DEBT 199,059 373,951",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "a44617fb9567299c8f3e6850e39fbacf3df68eddb5f7b388f9fa1e5d3cf273be"
+ ]
+}

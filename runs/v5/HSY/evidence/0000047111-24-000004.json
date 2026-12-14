@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000047111-24-000004",
+ "form": "8-K",
+ "accepted_utc": "2024-02-08T11:49:59.000Z",
+ "ok": true,
+ "summary": "The Hershey Company reported modest quarterly sales growth but a notable decline in Q4 net income, while full‑year 2023 showed strong sales and earnings improvements. The company projects modest 2024 sales growth, flat earnings, higher interest costs and a multi‑year cost initiative.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Consolidated net sales for the fourth quarter of 2023 were $2,657.1 million, an increase of 0.2% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Consolidated net sales of $2,657.1 million, an increase of 0.2%"
+  },
+  {
+   "id": "F2",
+   "statement": "Reported net income for the fourth quarter of 2023 was $349.0 million, a decrease of 11.5% versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Reported net income of $349.0 million, or $1.70 per share-diluted, a decrease of 11.5%"
+  },
+  {
+   "id": "F3",
+   "statement": "Consolidated net sales for the full year 2023 were $11,165.0 million, an increase of 7.2% versus 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Consolidated net sales of $11,165.0 million, an increase of 7.2%"
+  },
+  {
+   "id": "F4",
+   "statement": "Reported net income for the full year 2023 was $1,861.8 million, an increase of 13.8% versus 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported net income of $1,861.8 million, or $9.06 per share-diluted, an increase of 13.8%"
+  },
+  {
+   "id": "F5",
+   "statement": "The company expects net sales growth of 2% to 3% for 2024.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "The company expects net sales growth of 2% to 3%, driven primarily by net price realization"
+  },
+  {
+   "id": "F6",
+   "statement": "The company projects reported earnings per share growth of approximately 0% for 2024.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "Reported earnings per share growth ~0%"
+  },
+  {
+   "id": "F7",
+   "statement": "Interest expense for 2024 is expected to be approximately $165 million to $175 million, reflecting a higher interest rate environment.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Interest expense of approximately $165 million to $175 million, reflecting a higher interest rate environment"
+  },
+  {
+   "id": "F8",
+   "statement": "The AAA Initiative is estimated to incur total pre‑tax costs of $200 million to $250 million through 2026.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "The Company estimates that the AAA Initiative will result in total pre-tax costs of $200 million to $250 million from inception through 2026"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "15d0e016c5d5cfb63151e11da89765d38459203049ee6a236be59cd01d6e5621"
+ ]
+}

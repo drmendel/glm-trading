@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000047111-24-000055",
+ "form": "10-Q",
+ "accepted_utc": "2024-11-07T16:26:07.000Z",
+ "ok": true,
+ "summary": "The filing reports declines in net sales, gross margin, operating profit margin and net income for Q3 2024 versus 2023, while cash balances rose and dividend payments increased. Capital expenditures fell and debt remains at $5.3 billion.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the third quarter of 2024 decreased 1.4% to $2,987.5 million versus $3,030.0 million in the same quarter of 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales $ 2,987.5 $ 3,030.0 (1.4) %"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross margin fell to 41.3% in Q3 2024 from 44.9% in Q3 2023, a decline of 360 basis points.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross margin 41.3 % 44.9 %"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit margin decreased to 20.5% in Q3 2024 from 24.3% in Q3 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit margin 20.5 % 24.3 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income for the third quarter of 2024 was $446.3 million, down 13.9% from $518.6 million in the same quarter of 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income $ 446.3 $ 518.6 (13.9) %"
+  },
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents totaled $615.0 million, an increase of $213.0 million compared to the 2023 year‑end balance.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "our cash and cash equivalents totaled $615.0 million, an increase of $213.0 million compared to the 2023 year-end balance."
+  },
+  {
+   "id": "F6",
+   "statement": "Outstanding short‑ and long‑term debt was $5.3 billion, with $904.8 million classified as the current portion of long‑term debt.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "outstanding short- and long-term debt totaling $5.3 billion, of which $904.8 million was classified as the current portion of long-term debt."
+  },
+  {
+   "id": "F7",
+   "statement": "Total dividend payments were $814.3 million during the first nine months of 2024, an increase of $163.0 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total dividend payments to holders of our Common Stock and Class B Common Stock were $814.3 million during the first nine months of 2024, an increase of $163.0 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "Capital expenditures were $471.4 million in the first nine months of 2024 compared to $548.6 million in the same period of 2023.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "Capital expenditures were $471.4 million in the first nine months of 2024 compared to $548.6 million in the same period of 2023.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "34fc5bce441a8aabf6f517d762d992cd23609b1714d890866425b555d3135da9"
+ ]
+}

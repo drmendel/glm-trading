@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000104169-23-000132",
+ "form": "10-Q",
+ "accepted_utc": "2023-11-30T22:21:40.000Z",
+ "ok": true,
+ "summary": "The filing reports higher comparable sales, net sales, operating income and cash flow for the recent periods, along with an increased dividend and share repurchases. Long‑term debt also rose modestly.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Comparable sales in the U.S., including fuel, increased 4.6% for the three months and 5.5% for the nine months ended October 31, 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Comparable sales in the U.S., including fuel, increased 4.6% and 5.5% for the three and nine months ended October 31, 2023"
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales for the three months ended October 31, 2023 were $159,439 million, up from $151,469 million in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 159,439 $ 151,469 $ 470,723 $ 443,138"
+  },
+  {
+   "id": "F3",
+   "statement": "Gross profit as a percentage of net sales rose to 24.0% for the three months, up from 23.7% a year earlier.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Gross profit as a percentage of net sales 24.0 % 23.7 % 23.9 % 23.7 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Operating income for the three months ended October 31, 2023 was $6,202 million, compared with $2,695 million in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income $ 6,202 $ 2,695 $ 19,758 $ 14,867"
+  },
+  {
+   "id": "F5",
+   "statement": "Free cash flow for the nine months ended October 31, 2023 was $4.3 billion, an increase of $0.7 billion versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Free cash flow for the nine months ended October 31, 2023 was $4.3 billion, which represents an increase of $0.7 billion"
+  },
+  {
+   "id": "F6",
+   "statement": "The Board approved a fiscal 2024 annual dividend of $2.28 per share, up from $2.24 per share in fiscal 2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Effective February 21, 2023, the Board of Directors approved the fiscal 2024 annual dividend of $2.28 per share, an increase over the fiscal 2023 annual dividend of $2.24 per share."
+  },
+  {
+   "id": "F7",
+   "statement": "The company repurchased $1.282 billion of shares during the nine months ended October 31, 2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total amount paid for share repurchases $ 1,282 $ 8,708"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "Total outstanding long‑term debt increased by $0.3 billion to $39.148 billion during the nine months ended October 31, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "During the nine months ended October 31, 2023, our total outstanding long-term debt increased $0.3 billion primarily due to the issuance of new long-term debt.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "700286fc26c4fd0ecd87409c6ffc8848d7a47c1291cc91fff17f16da92e66880"
+ ]
+}

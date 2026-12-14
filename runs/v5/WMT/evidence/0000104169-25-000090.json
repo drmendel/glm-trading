@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000104169-25-000090",
+ "form": "10-Q",
+ "accepted_utc": "2025-06-06T20:36:50.000Z",
+ "ok": true,
+ "summary": "The filing reports modest growth in sales, operating income and cash generation, alongside higher dividend and share repurchase activity. It also notes increased long‑term debt and unchanged credit ratings.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Comparable sales in the U.S., including fuel, increased 3.0% for the three months ended April 30, 2025, when compared to the same period in the previous fiscal year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Comparable sales in the U.S., including fuel, increased 3.0% for the three months ended April 30, 2025, when compared to the same period in the previous fiscal year."
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales for the three months ended April 30, 2025 were $163,981 million, up 2.5% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 163,981 $ 159,938 Percentage change from comparable period 2.5 % 5.9 %"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income for the three months ended April 30, 2025 increased to $7,135 million, a 4.3% rise from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income $ 7,135 $ 6,841 Percentage change from comparable period 4.3 % 9.6 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Free cash flow for the three months ended April 30, 2025 was $0.4 billion, an increase of $0.9 billion versus the same period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Free cash flow for the three months ended April 30, 2025 was $0.4 billion, which represents an increase of $0.9 billion when compared to the same period in the prior year."
+  },
+  {
+   "id": "F5",
+   "statement": "The company approved a fiscal 2026 annual dividend of $0.94 per share, a 13% increase over the prior year’s $0.83.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Effective February 20, 2025, the Company approved the fiscal 2026 annual dividend of $0.94 per share, a 13% increase over the fiscal 2025 annual dividend of $0.83 per share."
+  },
+  {
+   "id": "F6",
+   "statement": "Walmart repurchased $4.6 billion of its common stock in the quarter, $3.5 billion more than in the comparable prior‑year period.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the three months ended April 30, 2025, the Company repurchased $4.6 billion in shares of its common stock, an increase of $3.5 billion as compared to the same period in the previous fiscal year."
+  },
+  {
+   "id": "F7",
+   "statement": "Total outstanding long‑term debt rose by $4.6 billion to $40.6 billion during the quarter, primarily from new issuances.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "During the three months ended April 30, 2025, our total outstanding long-term debt increased $4.6 billion primarily due to the issuance of new long-term debt in April 2025."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "As of April 30, 2025, Walmart’s commercial paper and long‑term debt retained their A‑1+ and AA credit ratings, respectively.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "As of April 30, 2025, the ratings assigned to our commercial paper and rated series of our outstanding long-term debt were as follows: Standard & Poor's A-1+ AA",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "53d7e4849de9988d76cb7ce6cb776e8a3dacead623a5d956e41cf6dc80da068a"
+ ]
+}

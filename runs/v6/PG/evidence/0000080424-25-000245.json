@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000080424-25-000245",
+ "form": "10-Q",
+ "accepted_utc": "2025-10-24T20:24:02.000Z",
+ "ok": true,
+ "summary": "Procter & Gamble reported higher sales, earnings and cash generation in the September quarter, while also outlining future restructuring costs and a joint‑venture exit that will generate cash. Share repurchases continued at an average price of $156.58 per share.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 3% to $22.4 billion for the quarter ended September 30, 2025 versus the prior year period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales were $22.4 billion, an increase of $649 million, or 3%, versus the prior year period."
+  },
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share increased 21% to $1.95 for the quarter ended September 30, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted EPS increased 21% to $1.95 due to the increase in net earnings."
+  },
+  {
+   "id": "F4",
+   "statement": "The effective income tax rate fell to 20.8% for the quarter ended September 30, 2025, down from 22.4% a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The effective income tax rate for the three months ended September 30, 2025, was 20.8%, compared to 22.4% for the three months ended September 30, 2024."
+  },
+  {
+   "id": "F5",
+   "statement": "Adjusted free cash flow for the quarter was $4.9 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Adjusted free cash flow, which is defined as operating cash flow less capital expenditures and excluding payments for the transitional tax resulting from the 2017 U.S. Tax Act, was $4.9 billion."
+  },
+  {
+   "id": "F7",
+   "statement": "The Glad joint venture will be terminated, with the company expecting cash proceeds of about $500 million and an after‑tax gain of $250‑$300 million.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "the Company expects to receive cash proceeds of approximately $500 million and record an after-tax gain in the range of $250 to $300 million"
+  },
+  {
+   "id": "F8",
+   "statement": "The company expects to incur $1.5‑$2.0 billion in before‑tax restructuring costs over the next two years.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "The Company expects to incur approximately $1.5 to $2.0 billion in before-tax restructuring costs over a two-year period."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Net earnings rose 20% to $4.8 billion for the quarter ended September 30, 2025 versus the prior year period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net earnings were $4.8 billion, an increase of $794 million, or 20%, versus the prior year period.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "The company repurchased 3,991,667 shares in September 2025 at an average price of $156.58 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "9/01/2025 - 9/30/2025 3,991,667 $156.58 3,991,667 (3)",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "d67e85e4c3df8845a4c18832ab9f1b004347d488f418025a1a623ce7f7e0fbb1"
+ ]
+}

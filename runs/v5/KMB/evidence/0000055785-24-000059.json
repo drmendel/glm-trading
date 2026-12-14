@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000055785-24-000059",
+ "form": "8-K",
+ "accepted_utc": "2024-05-02T21:06:37.000Z",
+ "ok": true,
+ "summary": "The filing reports the approval of an amended and restated certificate of incorporation and the results of the 2024 annual meeting, including director elections and auditor ratification. No financial or operational information that could affect the share price in the near term is disclosed.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "00361011b3b088f29dab04b20fb4f7eb56728ed9379031ef57069a9f0779fc09"
+ ]
+}

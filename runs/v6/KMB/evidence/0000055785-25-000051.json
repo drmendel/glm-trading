@@ -1,0 +1,22 @@
+{
+ "filing_id": "0000055785-25-000051",
+ "form": "8-K",
+ "accepted_utc": "2025-05-19T13:09:23.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark announced a voluntary transfer of its primary stock listing from the NYSE to Nasdaq. The change is scheduled to occur at the end of May 2025.",
+ "facts": [],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Kimberly-Clark will voluntarily withdraw its NYSE listing and transfer to Nasdaq, ending NYSE trading on May 29, 2025 and beginning Nasdaq trading on May 30, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Company expects listing and trading of the Common Stock on NYSE will end on May 29, 2025, and trading will begin on Nasdaq on May 30, 2025.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "644d599316607050acd7dab823283275665a19433ecc82be8a59f104f7625ca9"
+ ]
+}

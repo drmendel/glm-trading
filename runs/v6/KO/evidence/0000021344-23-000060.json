@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021344-23-000060",
+ "form": "10-Q",
+ "accepted_utc": "2023-10-24T18:46:01.000Z",
+ "ok": true,
+ "summary": "The filing reports higher net operating revenues, gross profit margin, operating income and interest income for the recent quarter, while interest expense and foreign‑currency impacts weighed negatively. Unit case volume grew and price mix contributed positively to revenue.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net operating revenues were $11,953 million, compared to $11,063 million in the prior year quarter, an increase of $890 million or 8%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $11,953 million, compared to $11,063 million during the three months ended September 30, 2022"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit margin increased to 61.0% for the quarter ended September 29, 2023, versus 58.7% a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "gross profit margin increased to 61.0% for the three months ended September 29, 2023, compared to 58.7% for the three months ended September 30, 2022"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income was $3,270 million, up from $3,088 million in the comparable prior period, a rise of $182 million or 6%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating income was $3,270 million, compared to $3,088 million during the three months ended September 30, 2022"
+  },
+  {
+   "id": "F4",
+   "statement": "Interest income rose to $248 million, compared with $128 million a year earlier, an increase of $120 million or 95%.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "interest income was $248 million, compared to $128 million during the three months ended September 30, 2022"
+  },
+  {
+   "id": "F5",
+   "statement": "Interest expense increased to $368 million, versus $198 million in the prior year quarter, an increase of $170 million or 87%.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "interest expense was $368 million, compared to $198 million during the three months ended September 30, 2022"
+  },
+  {
+   "id": "F6",
+   "statement": "Unit case volume for Bottling Investments grew 10% for the three‑month period ended September 29, 2023.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "unit case volume for Bottling Investments for the three and nine months ended September 29, 2023 grew 10%"
+  },
+  {
+   "id": "F7",
+   "statement": "Price, product and geographic mix had a 9% favorable impact on consolidated net operating revenues.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "Price, product and geographic mix had a 9% favorable impact on our consolidated net operating revenues"
+  },
+  {
+   "id": "F8",
+   "statement": "Fluctuations in foreign currency exchange rates decreased consolidated net operating revenues by 2%.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Fluctuations in foreign currency exchange rates decreased our consolidated net operating revenues by 2%"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "fe7d50dff57635608a88a05e085fae3db0a2014644e9b3cdaa0f12ff96caed8e"
+ ]
+}

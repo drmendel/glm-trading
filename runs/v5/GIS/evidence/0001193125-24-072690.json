@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-24-072690",
+ "form": "10-Q",
+ "accepted_utc": "2024-03-20T20:07:29.000Z",
+ "ok": true,
+ "summary": "General Mills reported mixed third‑quarter results, with sales slipping but operating profit and margins rising sharply. Shareholder returns were strong, with higher dividends and sizable share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Operating profit increased 25 percent to $911 million in the third quarter of fiscal 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit increased 25 percent to $911 million"
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales and organic net sales decreased 1 percent compared to the same period last year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "net sales and organic net sales decreased 1 percent compared to the same period last year"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit margin rose to 17.9 percent, up 370 basis points from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit margin of 17.9 percent increased 370 basis points"
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share rose to $1.17, a 27 percent increase year‑over‑year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted earnings per share of $1.17 increased 27 percent in the third quarter of fiscal 2024"
+  },
+  {
+   "id": "F5",
+   "statement": "Selling, general, and administrative (SG&A) expenses fell $156 million to $791 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Selling, general, and administrative (SG&A) expenses decreased $156 million to $791 million"
+  },
+  {
+   "id": "F6",
+   "statement": "Cash provided by operations was $2,439 million, up from $2,027 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "cash provided by operations was $2,439 million compared to $2,027 million"
+  },
+  {
+   "id": "F7",
+   "statement": "The company paid $1,028 million of dividends in the nine‑month period ended February 25, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "We paid $1,028 million of dividends in the nine- month period ended February 25, 2024"
+  },
+  {
+   "id": "F8",
+   "statement": "General Mills repurchased $1,602 million of common stock for treasury in the nine‑month period ended February 25, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "We paid $1,602 million for purchases of common stock for treasury in the nine-month period ended February 25, 2024"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d34234679f70ee5d4e616d7c3f2d7c61e83afb3b9f957259a83bf7a3c9537320"
+ ]
+}

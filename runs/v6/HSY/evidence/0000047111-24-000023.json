@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000047111-24-000023",
+ "form": "10-Q",
+ "accepted_utc": "2024-05-03T12:06:24.000Z",
+ "ok": true,
+ "summary": "The Hershey Company reported solid growth in sales, profit and cash generation in Q1 2024, while also increasing capital spending, dividends and share repurchases. Debt levels remain high but unchanged.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $3,252.7 million in the first quarter of 2024, up 8.9% from $2,987.6 million in the same quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 3,252.7 $ 2,987.6 8.9 %"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross margin increased to 51.5% in Q1 2024 from 46.3% in Q1 2023, a rise of 520 basis points.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross margin 51.5 % 46.3 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income rose to $797.5 million in Q1 2024, a 35.8% increase over $587.2 million in Q1 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 797.5 $ 587.2 35.8 %"
+  },
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents totaled $520.4 million at March 31, 2024, an increase of $118.5 million versus the 2023 year‑end balance.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "At March 31, 2024, our cash and cash equivalents totaled $520.4 million, an increase of $118.5 million compared to the 2023 year-end balance."
+  },
+  {
+   "id": "F6",
+   "statement": "Outstanding short‑ and long‑term debt was $5.4 billion at March 31, 2024, with $305.4 million classified as current portion.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "At March 31, 2024, we had outstanding short- and long-term debt totaling $5.4 billion, of which $305.4 million was classified as the current portion of long-term debt."
+  },
+  {
+   "id": "F8",
+   "statement": "Total dividend payments were $273.4 million in Q1 2024, an increase of $66.0 million versus the same quarter of 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total dividend payments to holders of our Common Stock and Class B Common Stock were $273.4 million during the first three months of 2024, an increase of $66.0 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Operating profit was $1,058.1 million in Q1 2024, up 32.3% from $799.9 million in Q1 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit $1,058.1 $ 799.9 32.3 %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Capital expenditures rose to $213.3 million in the first three months of 2024, up from $176.1 million in the same period of 2023.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Capital expenditures, including capitalized software, were $213.3 million in the first three months of 2024 compared to $176.1 million in the same period of 2023.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "7071ea8cf66d1c928841df52e01dccc99817e0c256b4141143365ef34f44c5fe"
+ ]
+}

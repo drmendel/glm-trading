@@ -1,0 +1,75 @@
+{
+ "filing_id": "0000055785-25-000013",
+ "form": "10-K",
+ "accepted_utc": "2025-02-13T19:18:14.000Z",
+ "ok": true,
+ "summary": "The filing reports mixed financial results for 2024, with revenue down but profit and earnings up. Shareholder returns were increased through higher dividends and buybacks while debt was reduced.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales of $20.1 billion declined 1.8% year over year in 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales of $20.1 billion for the year ended December 31, 2024 declined 1.8% primarily due to unfavorable currency impacts and divestitures and business exits."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit rose to $3.2 billion, up 36.9% from 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit of $3.2 billion for the year ended December 31, 2024 increased 36.9%."
+  },
+  {
+   "id": "F7",
+   "statement": "Total debt fell to $7.4 billion at year‑end, down from $8.0 billion a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "As of December 31, 2024, total debt was $7.4 billion compared to $8.0 billion as of December 31, 2023."
+  },
+  {
+   "id": "F8",
+   "statement": "Capital spending is projected at $1.0‑$1.2 billion for 2025, higher than 2024 levels.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "We expect capital spending to be approximately $1.0 to $1.2 billion in 2025, including incremental spending from the 2024 Transformation Initiative."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Net income increased to $2.5 billion, a 44.3% rise versus 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income of $2.5 billion for the year ended December 31, 2024 increased 44.3%.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share grew to $7.55, up 44.9% from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted earnings per share of $7.55 for the year ended December 31, 2024 increased 44.9%.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "The 2024 dividend was raised 3.4%, marking the 52nd consecutive annual increase.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "We raised our dividend in 2024 by 3.4%, the 52nd consecutive annual increase in our dividend.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "The company repurchased 7.2 million shares for $1.0 billion in 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During 2024, we repurchased 7.2 million shares of our common stock at a cost of $1.0 billion through a broker in the open market.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "28293669ade984a86e0b9693242cac2ef8501e04cf311233f31ba9efb1084f06"
+ ]
+}

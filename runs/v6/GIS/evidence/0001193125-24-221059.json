@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-24-221059",
+ "form": "8-K",
+ "accepted_utc": "2024-09-18T11:08:55.000Z",
+ "ok": true,
+ "summary": "General Mills reported declines in net sales, operating profit and earnings for the first quarter, while cash flow improved and share repurchases were reduced. The company reaffirmed its outlook with modest organic sales growth and announced a yogurt divestiture that is expected to be slightly dilutive.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In the first quarter ended August 25, 2024, net sales of $4.8 billion were down 1 percent.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales of $4.8 billion were down 1 percent; organic net sales also declined 1 percent"
+  },
+  {
+   "id": "F2",
+   "statement": "In the first quarter ended August 25, 2024, operating profit of $832 million was down 11 percent.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit of $832 million was down 11 percent"
+  },
+  {
+   "id": "F3",
+   "statement": "In the first quarter ended August 25, 2024, adjusted operating profit of $865 million was down 4 percent in constant currency.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "adjusted operating profit of $865 million was down 4 percent in constant currency"
+  },
+  {
+   "id": "F4",
+   "statement": "In the first quarter ended August 25, 2024, diluted earnings per share of $1.03 was down 10 percent.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted earnings per share (EPS) of $1.03 was down 10 percent"
+  },
+  {
+   "id": "F5",
+   "statement": "Cash provided by operating activities totaled $624 million in the first quarter, up from $378 million a year ago.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash provided by operating activities totaled $624 million in the first quarter compared to $378 million a year ago"
+  },
+  {
+   "id": "F6",
+   "statement": "General Mills repurchased approximately 4.5 million shares for a total of $300 million in the first quarter, down from $500 million a year ago.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "General Mills repurchased approximately 4.5 million shares of common stock in the first quarter for a total of $300 million"
+  },
+  {
+   "id": "F7",
+   "statement": "The proposed sale of the North American Yogurt business for $2.1 billion is expected to be about 3 percent dilutive to adjusted diluted EPS.",
+   "category": "acquisitions_divestitures",
+   "direction": "negative",
+   "quote": "The combined transactions are anticipated to be approximately 3 percent dilutive to General Mills adjusted diluted EPS"
+  },
+  {
+   "id": "F8",
+   "statement": "Organic net sales are expected to range between flat and up 1 percent for fiscal 2025.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "Organic net sales are expected to range between flat and up 1 percent"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "2bfcb13355de1fabda552ebb121c8802ed43c509d0b3d889f94aeeb98619ac01"
+ ]
+}

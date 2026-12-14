@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000909832-25-000101",
+ "form": "10-K",
+ "accepted_utc": "2025-10-08T01:16:06.000Z",
+ "ok": true,
+ "summary": "The filing reports growth in warehouses, membership and employees, while noting operational metrics and an upcoming executive retirement. No new guidance or financial results were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In 2025, Costco operated 914 warehouses worldwide.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Costco operated 914, 890, and 861 warehouses worldwide at August 31, 2025, September 1, 2024, and September 3, 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "Costco operated 747 gas stations at the end of 2025.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "We operated 747 gas stations at the end of 2025."
+  },
+  {
+   "id": "F3",
+   "statement": "The gasoline business represented approximately 10% of total net sales in 2025.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Our gasoline business represented approximately 10% of total net sales in 2025."
+  },
+  {
+   "id": "F4",
+   "statement": "Net sales for e-commerce represented approximately 7% of total net sales in 2025.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Net sales for e-commerce represented approximately 7% of total net sales in 2025."
+  },
+  {
+   "id": "F5",
+   "statement": "Total paid members were 81,000 thousand in 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Total paid members 1 81,000 76,200 71,000"
+  },
+  {
+   "id": "F6",
+   "statement": "Member renewal rate was 92.3% in the U.S. and Canada and 89.8% worldwide at the end of 2025.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Our member renewal rate was 92.3% in the U.S. and Canada and 89.8% worldwide at the end of 2025."
+  },
+  {
+   "id": "F7",
+   "statement": "At the end of 2025, Costco employed 341,000 employees worldwide.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "At the end of 2025, we employed 341,000 employees worldwide."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "Russ Miller will be retiring from the Company effective February 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Russ Miller will be retiring from the Company effective February 2026.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "3e1d2f5349b6e8bef5c6272feb366943f1ce0e0f49ad7da8ecb8a40c02acab2c"
+ ]
+}

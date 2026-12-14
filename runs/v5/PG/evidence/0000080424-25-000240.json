@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000080424-25-000240",
+ "form": "8-K",
+ "accepted_utc": "2025-10-24T11:04:27.000Z",
+ "ok": true,
+ "summary": "Procter & Gamble reported a 3% increase in net sales and strong earnings growth in Q3 2025, while maintaining its FY2026 guidance. The company also highlighted cost headwinds from commodities and tariffs that could modestly impact future earnings.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $22.4 billion, an increase of three percent versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The Procter & Gamble Company (NYSE:PG) reported first quarter fiscal year 2026 net sales of $22.4 billion, an increase of three percent versus the prior year."
+  },
+  {
+   "id": "F2",
+   "statement": "Organic sales increased two percent versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Organic sales, which excludes the impacts of foreign exchange and acquisitions and divestitures, increased two percent versus the prior year."
+  },
+  {
+   "id": "F4",
+   "statement": "Core earnings per share were $1.99, up three percent versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Core earnings per share were $1.99, an increase of three percent versus the prior year."
+  },
+  {
+   "id": "F5",
+   "statement": "The company returned $3.8 billion to shareholders, comprising $2.55 billion in dividends and $1.25 billion in share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "The Company returned $3.8 billion of cash to shareowners via $2.55 billion of dividend payments and $1.25 billion of share repurchases."
+  },
+  {
+   "id": "F6",
+   "statement": "Net earnings were $4.8 billion, a 20% increase versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "NET EARNINGS 4,781 3,987 20%"
+  },
+  {
+   "id": "F7",
+   "statement": "Effective tax rate fell to 20.8% from 22.4% in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "EFFECTIVE TAX RATE 20.8 % 22.4 %"
+  },
+  {
+   "id": "F8",
+   "statement": "P&G expects a commodity cost headwind of about $100 million after tax and tariff costs of about $400 million after tax for fiscal 2026.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "P&G now expects a commodity cost headwind of approximately $100 million after tax and higher costs from tariffs of approximately $400 million after tax for fiscal 2026."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share were $1.95, up 21% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted net earnings per share were $1.95, an increase of 21% versus the prior year.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "093ab9cb8ef24a4b498b78d94076d52f1de9b99a134867eefdc9f346f858eb40"
+ ]
+}

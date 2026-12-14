@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-25-000024",
+ "form": "8-K",
+ "accepted_utc": "2025-02-20T21:13:04.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported solid growth in sales, profit and cash generation for Q4 and FY 2024, while increasing dividend and share repurchases. The company also added debt and continued capital spending.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Fourth‑quarter 2024 net sales increased 7.1% to $1.7465 billion versus the same quarter in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 7.1% to $1.7 billion in the fourth quarter of 2024"
+  },
+  {
+   "id": "F2",
+   "statement": "Fiscal‑year 2024 net sales increased 3.7% to $6.8997 billion versus fiscal‑year 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "and increased 3.7% to $6.9 billion in fiscal year 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "Fourth‑quarter 2024 gross profit was $697.9 million, up 8.8%, and gross margin improved 70 basis points to 40.0%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the fourth quarter of 2024 was $697.9 million, an increase of $56.4 million, or 8.8%, while gross margin improved 70 basis points to 40.0%"
+  },
+  {
+   "id": "F4",
+   "statement": "Fourth‑quarter 2024 income from operations was $218.7 million, a 22.6% increase over the prior year quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in the fourth quarter of 2024 was $218.7 million, compared to $178.5 million in the fourth quarter of 2023, an increase of 22.6%"
+  },
+  {
+   "id": "F5",
+   "statement": "Fiscal‑year 2024 income from operations rose 10.3% to $920.4 million versus fiscal‑year 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "For fiscal year 2024, income from operations increased $85.9 million to $920.4 million, an increase of 10.3%"
+  },
+  {
+   "id": "F6",
+   "statement": "During 2024 the company repurchased approximately $626 million of common stock and raised its annualized regular dividend to $10 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "During 2024, we invested over $370 million in capital expenditures, repurchased approximately $626 million of our Common Stock and increased our annualized regular dividend to $10 per share."
+  },
+  {
+   "id": "F7",
+   "statement": "Capital expenditures for fiscal‑year 2024 totaled $371 million as the company invested in its supply chain and growth initiatives.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In fiscal year 2024, we invested $371 million in capital expenditures as we continue to enhance our supply chain and invest for future growth."
+  },
+  {
+   "id": "F8",
+   "statement": "The current portion of debt increased to $349.7 million from $0, indicating new borrowing.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Current portion of debt $ 349,699 $ —"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "aece85ac60184de9490080b595fccdc6679959c67024297259a2176a78686736"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000909832-24-000012",
+ "form": "8-K",
+ "accepted_utc": "2024-03-07T21:37:05.000Z",
+ "ok": true,
+ "summary": "Costco reported solid sales and earnings growth for the second quarter and the first half of fiscal 2024. The company also increased its dividend payout while cash balances fell and long‑term debt rose.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the quarter increased 5.7 percent to $57.33 billion, up from $54.24 billion last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the quarter increased 5.7 percent, to $57.33 billion, from $54.24 billion last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales for the first 24 weeks rose 5.9 percent to $114.05 billion, compared with $107.68 billion a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the first 24 weeks increased 5.9 percent, to $114.05 billion, from $107.68 billion last year."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income for the quarter was $1,743 million, or $3.92 per diluted share, versus $1,466 million, $3.30 per diluted share last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the quarter was $1,743 million, $3.92 per diluted share, compared to $1,466 million, $3.30 per diluted share, last year."
+  },
+  {
+   "id": "F4",
+   "statement": "Comparable sales for the second quarter were up 5.6% for the total company (adjusted 5.8%) and e‑commerce sales rose 18.4% (adjusted 18.2%).",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Comparable sales for the second quarter and first 24 weeks of fiscal 2024 were as follows: 12 Weeks 12 Weeks 24 Weeks 24 Weeks Adjusted* Adjusted* U.S. 4.3% 4.8% 3.1% 3.7% Canada 9.2% 9.0% 7.8% 8.6% Other International 8.6% 8.2% 9.8% 7.7% Total Company 5.6% 5.8%"
+  },
+  {
+   "id": "F5",
+   "statement": "Cash dividend payments surged to $8,012 million in the quarter, up from $400 million a year ago.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Repurchases of common stock (322) (284) Cash dividend payments (8,012) (400)"
+  },
+  {
+   "id": "F6",
+   "statement": "Long‑term debt, excluding the current portion, increased to $5,865 million from $5,377 million in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-term debt, excluding current portion 5,865 5,377"
+  },
+  {
+   "id": "F7",
+   "statement": "Cash and cash equivalents fell to $9,095 million from $13,700 million at year‑end.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents $ 9,095 $ 13,700"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d7f01d1245b3040faf7458ba8fdfeb305078c759b36754bc3df2bbf899179f3c"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000047111-25-000119",
+ "form": "8-K",
+ "accepted_utc": "2025-08-18T20:22:10.000Z",
+ "ok": true,
+ "summary": "The filing reports a change in board leadership. The Board appointed a new Chairman effective August 18, 2025.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board appointed Huong Maria T. Kraus as Chairman of the Board, effective August 18, 2025, following the retirement of Michele G. Buck.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "the Board has appointed Huong Maria T. Kraus to serve as Chairman of the Board, effective August 18, 2025."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "01fe58d421eaf5f7ccefec9e6d765b22811eff74c1e607f58d696734b22b615b"
+ ]
+}

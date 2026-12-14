@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000909832-24-000054",
+ "form": "8-K",
+ "accepted_utc": "2024-11-07T21:40:57.000Z",
+ "ok": true,
+ "summary": "The filing discloses the fiscal 2025 executive bonus plan, detailing increased bonus eligibility for both non‑CEO executives and the CEO, including new environmental and social performance components. It also notes the board committees’ approvals of the bonus criteria and ESG metrics.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Executive officers other than the Chief Executive Officer are eligible to receive bonuses up to $232,000 for fiscal 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "Executive officers other than the Chief Executive Officer are eligible to receive bonuses up to $232,000."
+  },
+  {
+   "id": "F2",
+   "statement": "The bonus for non‑CEO executives includes $80,000 tied to sales targets and $80,000 tied to pre‑tax income targets.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "$80,000 based on targets relating to sales and $80,000 based on targets relating to pre-tax income."
+  },
+  {
+   "id": "F3",
+   "statement": "Non‑CEO executives can earn up to $40,000 for environmental and social objectives, with $24,000 for quantitative metrics and $16,000 discretionary.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "up to $40,000 can be earned relating to environmental and social objectives: $24,000 relating to achievement of quantitative performance metrics"
+  },
+  {
+   "id": "F4",
+   "statement": "The Chief Executive Officer is eligible to receive a bonus of up to $700,000 for fiscal 2025, comprising $250,000 for sales targets, $250,000 for pre‑tax income targets, and $100,000 for environmental and social objectives.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "Chief Executive Officer is eligible to receive a bonus of up to $700,000"
+  },
+  {
+   "id": "F5",
+   "statement": "On November 4, 2024, the Compensation Committee approved the fiscal 2025 bonus criteria for executive officers.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On November 4, 2024, the Compensation Committee of the Board of Directors approved the fiscal 2025 criteria for bonuses to executive officers"
+  },
+  {
+   "id": "F6",
+   "statement": "The Nominating and Governance Committee also approved the environmental and social performance criteria on November 4, 2024.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "with the Nominating and Governance Committee of the Board also approving the environmental and social performance criteria"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "da87bbd7f90996eb686f04c55d2527ad7ffb8a2e729f2e714510e2b58b1efaa7"
+ ]
+}

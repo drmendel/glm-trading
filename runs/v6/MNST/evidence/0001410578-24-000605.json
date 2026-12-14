@@ -1,0 +1,74 @@
+{
+ "filing_id": "0001410578-24-000605",
+ "form": "10-Q",
+ "accepted_utc": "2024-05-07T19:24:10.000Z",
+ "ok": true,
+ "summary": "Monster Beverage reported record quarterly net sales of $1.90 billion, up 11.8% year‑over‑year, and higher profitability metrics. The company also announced upcoming U.S. price increases and maintains strong liquidity with $2.58 billion in cash.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $1.90 billion for the quarter ended March 31 2024, an 11.8% increase over the same period in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Our net sales of $1.90 billion for the three-months ended March 31, 2024 represented record sales for our first fiscal quarter."
+  },
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents totaled $2.58 billion as of March 31 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "At March 31, 2024, we had $2.58 billion in cash and cash equivalents"
+  },
+  {
+   "id": "F6",
+   "statement": "The company expects capital expenditures (excluding share repurchases) to be under $500 million through March 31 2025.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "we estimate that capital expenditures (exclusive of common stock repurchases) are likely to be less than $500.0 million through March 31, 2025"
+  },
+  {
+   "id": "F7",
+   "statement": "Monster Beverage plans to implement undetermined price increases on certain Monster Energy drinks in the U.S. in Q4 2024.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "The Company currently anticipates implementing price increases in the United States, at amounts yet to be determined, on certain of its Monster Energy® brand energy drinks in the fourth quarter of 2024"
+  },
+  {
+   "id": "F8",
+   "statement": "Financing cash outflows rose to $84.7 million in Q1 2024, primarily for share repurchases, up from $6.0 million in Q1 2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Cash used in financing activities was $84.7 million for the three-months ended March 31, 2024 as compared to cash used in financing activities of $6.0 million for the three-months ended March 31, 2023"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Gross profit was $1.027 billion for the quarter ended March 31 2024, a 14.4% increase from $897.8 million in the same quarter 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit* 1 $ 1,027,129 $ 897,849 14.4 %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating expenses rose to $485.1 million for the quarter ended March 31 2024, a 17.5% increase over $412.8 million in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating expenses 485,138 412,785 17.5 %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income was $442.0 million for the quarter ended March 31 2024, an 11.2% increase from $397.4 million in the same quarter 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 442,049 $ 397,444 11.2 %",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "dc5a27fb02be306d0dce7b9f887c5fb1c5f13eb8fa2f933de1ecd65e0b71580a"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001104659-23-087294",
+ "form": "8-K",
+ "accepted_utc": "2023-08-03T20:20:49.000Z",
+ "ok": true,
+ "summary": "Monster Beverage reported strong second‑quarter growth with higher sales, income and margins, while cash rose and the company completed its Bang Energy acquisition. No share repurchases occurred during the quarter.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the 2023 second quarter increased 12.1 percent to $1.85 billion, from $1.66 billion in the same period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the 2023 second quarter increased 12.1 percent to $1.85 billion, from $1.66 billion in the same period last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Net income for the 2023 second quarter increased 51.4 percent to $413.9 million, from $273.4 million in the 2022 second quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the 2023 second quarter increased 51.4 percent to $413.9 million, from $273.4 million in the 2022 second quarter."
+  },
+  {
+   "id": "F3",
+   "statement": "Gross profit as a percentage of net sales for the 2023 second quarter was 52.5 percent, compared with 47.1 percent in the 2022 second quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit as a percentage of net sales for the 2023 second quarter was 52.5 percent, compared with 47.1 percent in the 2022 second quarter."
+  },
+  {
+   "id": "F5",
+   "statement": "The effective tax rate for the 2023 second quarter was 23.2 percent, compared with 25.3 percent in the 2022 second quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The effective tax rate for the 2023 second quarter was 23.2 percent, compared with 25.3 percent in the 2022 second quarter."
+  },
+  {
+   "id": "F6",
+   "statement": "No shares of the Company’s common stock were repurchased during the 2023 second quarter under the previously authorized repurchase programs.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "No shares of the Company’s common stock were repurchased during the 2023 second quarter under the previously authorized repurchase programs."
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents increased to $1,869,774 thousand as of June 30, 2023, up from $1,307,141 thousand at year‑end 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 1,869,774 $ 1,307,141"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Operating expenses for the 2023 second quarter were $450.4 million, compared with $406.9 million in the 2022 second quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating expenses for the 2023 second quarter were $450.4 million, compared with $406.9 million in the 2022 second quarter.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "On July 31, 2023 the Company completed its acquisition of substantially all of the assets of Vital Pharmaceuticals, Inc. for a purchase price of approximately $362 million, subject to adjustments.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "On July 31, 2023 the Company completed its acquisition of substantially all of the assets of Vital Pharmaceuticals, Inc. for a purchase price of approximately $362 million, subject to adjustments.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "bfbd0df2f0a2fa4332b1adaa7ea1dda152f90711f90bb99ac27556d41cd62881"
+ ]
+}

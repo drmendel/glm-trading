@@ -1,0 +1,52 @@
+{
+ "filing_id": "0000909832-23-000049",
+ "form": "8-K",
+ "accepted_utc": "2023-11-24T22:23:09.000Z",
+ "ok": true,
+ "summary": "The filing announces executive compensation criteria for fiscal 2024 and a leadership transition. No immediate financial results or operational changes are disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Executive officers other than the Chief Executive Officer and the President are eligible to receive bonuses up to $232,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Executive officers other than the Chief Executive Officer and the President are eligible to receive bonuses up to $232,000."
+  },
+  {
+   "id": "F2",
+   "statement": "Ron Vachris will serve as President until December 31, 2023, and as President and Chief Executive Officer starting January 1, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Ron Vachris will serve as President until December 31, 2023, and as President and Chief Executive Officer starting January 1, 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "Ron Vachris is eligible to receive a total bonus of up $621,333.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "He is eligible to receive a total bonus of up $621,333."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Craig Jelinek, who will serve as Chief Executive Officer until December 31, 2023, has requested that he not be given a bonus.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Craig Jelinek, who will serve as Chief Executive Officer until December 31, 2023, has requested that he not be given a bonus.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "The Compensation Committee of the Board of Directors approved the fiscal 2024 criteria for bonuses to executive officers.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The Compensation Committee of the Board of Directors approved the fiscal 2024 criteria for bonuses to executive officers.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "6265f1bfa636b2d6934d17871da23640b845758f74bee52d9be92524c6fa453d"
+ ]
+}

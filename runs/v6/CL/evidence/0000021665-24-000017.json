@@ -1,0 +1,44 @@
+{
+ "filing_id": "0000021665-24-000017",
+ "form": "8-K",
+ "accepted_utc": "2024-05-15T20:12:34.000Z",
+ "ok": true,
+ "summary": "The 2024 annual meeting resulted in the election of ten directors, ratification of the auditor, approval of an executive compensation advisory vote, and rejection of a board chairman proposal. These governance outcomes are generally positive except for the failed board chairman proposal.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "At the 2024 annual meeting, shareholders ratified PricewaterhouseCoopers LLP as the independent registered public accounting firm for 2024.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The selection of PricewaterhouseCoopers LLP as the Company’s independent registered public accounting firm for the year ending December 31, 2024 was ratified."
+  },
+  {
+   "id": "F3",
+   "statement": "At the 2024 annual meeting, a non‑binding advisory vote on executive compensation was approved.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "A non-binding advisory vote on the Company’s executive compensation was approved."
+  },
+  {
+   "id": "F4",
+   "statement": "At the 2024 annual meeting, a stockholder proposal to appoint an independent Board Chairman was not approved.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "A stockholder proposal on independent Board Chairman was not approved."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "At the 2024 annual meeting, ten directors were elected, including John P. Bilbrey and others.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "John P. Bilbrey, John T. Cahill, Steve Cahillane, Lisa M. Edwards, and C. Martin Harris were elected directors of the Company.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "5b484fd1eb917badeeb7acc040fe61b1c7719c32742ed4c831d5ee9322c61519"
+ ]
+}

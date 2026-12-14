@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000080424-23-000061",
+ "form": "8-K",
+ "accepted_utc": "2023-07-28T14:38:56.000Z",
+ "ok": true,
+ "summary": "The filing is a Form 8‑K furnishing a press release and informational slides about the company's fourth‑quarter and fiscal‑year results, but it does not disclose any specific financial or operational figures. Consequently, no price‑relevant facts can be extracted from the provided text.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "63c0d59897c997dd97a71f966dc23a1a39ebd8b800f64a570f0d6e5a912891b4"
+ ]
+}

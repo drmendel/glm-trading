@@ -1,0 +1,42 @@
+{
+ "filing_id": "0001193125-23-257325",
+ "form": "8-K",
+ "accepted_utc": "2023-10-17T12:42:04.000Z",
+ "ok": true,
+ "summary": "General Mills announced a $500 million issuance of 5.500% notes due 2028 and related underwriting details. The filing also includes the purpose of filing the underwriting agreement and related documents.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "General Mills agreed to sell $500,000,000 aggregate principal amount of its 5.500% Notes due 2028.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "On October 10, 2023, General Mills, Inc. (the “Company”) agreed to sell $500,000,000 aggregate principal amount of its 5.500% Notes due 2028 (the “Notes”) pursuant to the Underwriting Agreement"
+  },
+  {
+   "id": "F2",
+   "statement": "The sale of the Notes is expected to close on October 17, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The sale of the Notes is expected to close on October 17, 2023."
+  },
+  {
+   "id": "F3",
+   "statement": "The Current Report is filed to provide the Underwriting Agreement and the Officers’ Certificate to the SEC.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The purpose of this Current Report is to file with the Securities and Exchange Commission the Underwriting Agreement, the Officers’ Certificate"
+  },
+  {
+   "id": "F4",
+   "statement": "The notes being issued carry a 5.500% interest rate and mature in 2028.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "its 5.500% Notes due 2028 (the “Notes”)"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "01f21ef4de7204f4c5b252380245ede86be35fbeff9f4c2d35e95be42b876d05"
+ ]
+}

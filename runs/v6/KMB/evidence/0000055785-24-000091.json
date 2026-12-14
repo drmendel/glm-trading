@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000055785-24-000091",
+ "form": "8-K",
+ "accepted_utc": "2024-10-22T10:37:15.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark reported mixed Q3 results with sales down but margins and earnings improving. The company also reduced debt and generated higher cash flow year‑to‑date.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Quarter net sales were $5.0 billion, down 4 percent versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales of $5.0 billion were down 4 percent, with organic sales growth of 1 percent versus the prior year."
+  },
+  {
+   "id": "F2",
+   "statement": "Reported gross margin increased to 36.0 percent, with adjusted gross margin up 90 basis points versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported gross margin was 36.0 percent, adjusted gross margin was 36.7 percent, up 90 basis points versus the prior year, driven by strong gross productivity gains."
+  },
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share were $2.69, up 55 percent versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted $ 2.69 $ 1.73 +55 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted earnings per share were $1.83, up 5 percent versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "adjusted earnings per share were $1.83, up 5 percent versus prior year including a $0.07 year-on-year headwind from currency translation."
+  },
+  {
+   "id": "F5",
+   "statement": "Third‑quarter operating profit was $1.2 billion, including $565 million of gains from the divestiture of the PPE business.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "Third quarter operating profit was $1.2 billion, including $565 million of gains from the divestiture of the PPE business."
+  },
+  {
+   "id": "F6",
+   "statement": "Net interest expense decreased to $49 million versus $56 million in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Net interest expense was $49 million versus $56 million in the prior-year."
+  },
+  {
+   "id": "F7",
+   "statement": "Year‑to‑date cash provided by operations was $2.4 billion compared to $2.3 billion last year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Year-to-date cash provided by operations was $2.4 billion compared to $2.3 billion last year driven primarily by stronger operating results."
+  },
+  {
+   "id": "F8",
+   "statement": "Total debt was $7.5 billion as of September 30 2024, down from $8.0 billion as of December 31 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total debt was $7.5 billion as of September 30, 2024, down from $8.0 billion as of December 31, 2023."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e5d087c9135ebf33af3c3309b08bfa6fe42de5a58aac510f261b4786abbeadc1"
+ ]
+}

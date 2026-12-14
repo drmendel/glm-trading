@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000077476-24-000046",
+ "form": "8-K",
+ "accepted_utc": "2024-09-20T20:36:09.000Z",
+ "ok": true,
+ "summary": "The Form 8‑K reports amendments to PepsiCo's bylaws and provides the amended bylaws as an exhibit. No financial or operational information that could affect the share price is disclosed.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "513cc3e2da57015965d827209ce59b9159e931ff1d389853bc6e67a7dabb8125"
+ ]
+}

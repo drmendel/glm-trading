@@ -1,0 +1,42 @@
+{
+ "filing_id": "0000047111-25-000026",
+ "form": "8-K",
+ "accepted_utc": "2025-03-10T20:07:33.000Z",
+ "ok": true,
+ "summary": "The filing reports amendments to the Company’s bylaws, including governance changes such as requiring an independent chairman, majority voting for uncontested director elections, and a director resignation policy. These changes are effective immediately.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On March 4, 2025, the Company amended its bylaws to require the Chairman of the Board to be an independent director.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Require the Chairman of the Board to be an independent director"
+  },
+  {
+   "id": "F2",
+   "statement": "On March 4, 2025, the Company implemented a majority voting standard for all uncontested elections of directors.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Implement a majority voting standard for all uncontested elections of directors"
+  },
+  {
+   "id": "F3",
+   "statement": "On March 4, 2025, the Company adopted a director resignation policy that requires any incumbent director nominee who receives more votes against than for to promptly offer resignation.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Implement a director resignation policy for all elections of directors"
+  },
+  {
+   "id": "F4",
+   "statement": "The amendments are effective immediately as of March 4, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Amendments, which are effective immediately, address and clarify certain provisions"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "6e5797857760a21c1de3159f38bc192dedb4051cbbd0f69e493645e620a333a5"
+ ]
+}

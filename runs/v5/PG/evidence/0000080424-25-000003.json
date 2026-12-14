@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000080424-25-000003",
+ "form": "8-K",
+ "accepted_utc": "2025-01-14T21:17:58.000Z",
+ "ok": false,
+ "summary": "",
+ "facts": [],
+ "rejected": [],
+ "error": "identity mismatch: ticker=PG filing_id=0000080424-000003",
+ "llm_keys": [
+  "d35e8082a62636f956e2ad23c49fcc012e82d2dcd5863025771bce8f6fcb4b6e"
+ ]
+}

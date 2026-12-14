@@ -1,0 +1,76 @@
+{
+ "filing_id": "0001104659-23-114789",
+ "form": "10-Q",
+ "accepted_utc": "2023-11-06T21:46:23.000Z",
+ "ok": true,
+ "summary": "Monster Beverage reported strong growth in sales, gross profit and net income for the quarter ended September 30, 2023, while operating expenses and interest income also rose. The company completed its Bang Energy acquisition and maintains ample liquidity with $1.77 billion in cash.",
+ "facts": [
+  {
+   "id": "F5",
+   "statement": "At September 30, 2023, the company had $1.77 billion in cash and cash equivalents.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "At September 30, 2023, we had $1.77 billion in cash and cash equivalents"
+  },
+  {
+   "id": "F6",
+   "statement": "The company estimates capital expenditures (exclusive of common stock repurchases) will be less than $500 million through September 30, 2024.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "we estimate that capital expenditures (exclusive of common stock repurchases) are likely to be less than $500 million through September 30, 2024."
+  },
+  {
+   "id": "F7",
+   "statement": "Gross profit was negatively impacted by approximately $7.8 million during the three‑months ended September 30, 2023 as a result of the Bang Inventory Step‑Up.",
+   "category": "acquisitions_divestitures",
+   "direction": "negative",
+   "quote": "Gross profit was negatively impacted by approximately $7.8 million during the three-months ended September 30, 2023 as a result."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $1.86 billion for the three‑months ended September 30, 2023, a 14.3% increase from $1.62 billion in the comparable period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "$ 1,856,028 $ 1,624,286 14.3 %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit as a percentage of net sales improved to 53.0% (53.4% exclusive of the Bang Inventory Step‑Up) from 51.3% for the comparative three‑months ended September 30, 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit as a percentage of net sales improved to 53.0% (53.4% exclusive of the Bang Inventory Step-Up) from 51.3% for the comparative three-months ended September 30, 2022.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income increased 40.4% to $452.7 million for the three‑months ended September 30, 2023 versus $322.4 million in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "$ 452,694 $ 322,387 40.4 %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Interest and other non‑operating income (expense), net, was $71.4 million for the three‑months ended September 30, 2023, compared with $2.1 million for the same period in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "$ 71,357 $ 2,149 3,220.5 %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Total operating expenses rose 13.8% to $473.2 million for the three‑months ended September 30, 2023 versus $415.8 million in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "$ 473,236 $ 415,795 13.8 %",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "3e78c1bcd9ca172c894aab84fa430623308d90e4be347190f34b6e29fe227fa8"
+ ]
+}

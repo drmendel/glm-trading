@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-25-021816",
+ "form": "8-K",
+ "accepted_utc": "2025-02-06T21:31:34.000Z",
+ "ok": true,
+ "summary": "Altria issued $1 billion of senior unsecured notes in two series, a 4.875% 2028 issue and a 5.625% 2035 issue. The notes are guaranteed by Philip Morris USA and carry standard interest and maturity terms.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On February 6, 2025, Altria issued $500 million of 4.875% Notes due 2028.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "On February 6, 2025, Altria Group, Inc. (the “Company”) issued $500,000,000 aggregate principal amount of its 4.875% Notes due 2028"
+  },
+  {
+   "id": "F2",
+   "statement": "On February 6, 2025, Altria issued $500 million of 5.625% Notes due 2035.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "and $500,000,000 aggregate principal amount of its 5.625% Notes due 2035"
+  },
+  {
+   "id": "F3",
+   "statement": "The Notes are senior unsecured obligations that rank equally with Altria’s existing and future senior unsecured indebtedness.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Notes are the Company’s senior unsecured obligations and rank equally in right of payment with all of the Company’s existing and future senior unsecured indebtedness."
+  },
+  {
+   "id": "F4",
+   "statement": "Each series of the Notes is guaranteed by Philip Morris USA.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Each series of Notes is guaranteed by PM USA."
+  },
+  {
+   "id": "F5",
+   "statement": "The Guarantee Agreements are senior unsecured obligations of Philip Morris USA that rank equally with its existing and future senior unsecured indebtedness.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Guarantee Agreements are PM USA’s senior unsecured obligations and rank equally in right of payment with all of PM USA’s existing and future senior unsecured indebtedness."
+  },
+  {
+   "id": "F6",
+   "statement": "Interest on the 2028 Notes is payable semiannually on February 4 and August 4, commencing August 4, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Interest on the 2028 Notes is payable semiannually on February 4 and August 4 of each year, commencing August 4, 2025"
+  },
+  {
+   "id": "F7",
+   "statement": "Interest on the 2035 Notes is payable semiannually on February 6 and August 6, commencing August 6, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Interest on the 2035 Notes is payable semiannually on February 6 and August 6 of each year, commencing August 6, 2025"
+  },
+  {
+   "id": "F8",
+   "statement": "The 2028 Notes will mature on February 4, 2028 and the 2035 Notes will mature on February 6, 2035.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The 2028 Notes will mature on February 4, 2028 and the 2035 Notes will mature on February 6, 2035."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d9c2aa3792309f3e1f34d02550f7b653c330446e052ff7775f6956a6df80f030"
+ ]
+}

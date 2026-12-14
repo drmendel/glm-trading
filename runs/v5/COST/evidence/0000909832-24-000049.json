@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000909832-24-000049",
+ "form": "10-K",
+ "accepted_utc": "2024-10-08T22:40:07.000Z",
+ "ok": true,
+ "summary": "The filing reports growth in warehouses, membership, and gas station counts, as well as fee increases and executive retirement. Labor cost pressures are noted with higher hourly wages.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Costco operated 890 warehouses worldwide as of September 1, 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Costco operated 890, 861, and 838 warehouses worldwide at September 1, 2024, September 3, 2023, and August 28, 2022."
+  },
+  {
+   "id": "F2",
+   "statement": "Costco operated 719 gas stations at the end of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "We operated 719 gas stations at the end of 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "Total paid membership count reached 76,200 thousand in 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Total paid members 1 76,200 71,000 65,800"
+  },
+  {
+   "id": "F4",
+   "statement": "Executive Vice President Richard A. Galanti will retire effective January 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Galanti will be retiring from the Company effective January 2025."
+  },
+  {
+   "id": "F5",
+   "statement": "Effective September 1, 2024, Costco raised U.S. and Canada Gold Star, Business, and Business affiliate membership fees to $65 per year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Effective September 1, 2024, we increased our membership fees in the U.S. and Canada for Gold Star, Business, and Business affiliates to $65 per year."
+  },
+  {
+   "id": "F6",
+   "statement": "Costco employed 333,000 employees worldwide at the end of 2024.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "At the end of 2024, we employed 333,000 employees worldwide."
+  },
+  {
+   "id": "F7",
+   "statement": "Average hourly wage for U.S. hourly employees rose to approximately $31 per hour at the end of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "bringing our average hourly rate at the end of 2024 for hourly employees in the U.S. to approximately $31 per hour."
+  },
+  {
+   "id": "F8",
+   "statement": "Gasoline sales accounted for about 12% of Costco’s total net sales in 2024.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Our gasoline business represented approximately 12% of total net sales in 2024."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "cfa9e82f0ce89addad9af8740e4e85b7ac64a10c92d3356e2e247cc56dc388f1"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000021665-25-000041",
+ "form": "10-Q",
+ "accepted_utc": "2025-08-01T12:32:00.000Z",
+ "ok": true,
+ "summary": "The filing reports modest sales growth but pressure on margins and operating profit, alongside higher debt and lower cash flow. Dividend and earnings per share showed modest improvements.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Worldwide net sales were $5,110 million in the second quarter of 2025, up 1.0% from the second quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Three Months Worldwide Net sales were $5,110 in the second quarter of 2025, up 1.0% from the second quarter of 2024,"
+  },
+  {
+   "id": "F2",
+   "statement": "Worldwide gross profit margin decreased to 60.1% in the second quarter of 2025 from 60.6% in the second quarter of 2024.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "Worldwide Gross profit margin decreased to 60.1% in the second quarter of 2025 from 60.6% in the second quarter of 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit decreased 1% to $1,080 million in the second quarter of 2025 from $1,092 million in the second quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit decreased 1% to $1,080 in the second quarter of 2025 from $1,092 in the second quarter of 2024."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income attributable to Colgate‑Palmolive Company in the second quarter of 2025 increased to $743 million from $731 million in the second quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income attributable to Colgate-Palmolive Company in the second quarter of 2025 increased to $743 from $731 in the second quarter of 2024,"
+  },
+  {
+   "id": "F5",
+   "statement": "Diluted earnings per share increased to $0.91 in the second quarter of 2025 from $0.89 in the second quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Earnings per common share on a diluted basis increased to $0.91 per share in the second quarter of 2025 from $0.89 in the second quarter of 2024."
+  },
+  {
+   "id": "F6",
+   "statement": "The quarterly common stock dividend was increased to $0.52 per share from $0.50 per share, effective in the second quarter of 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "In the first quarter of 2025, the Company increased the quarterly common stock dividend to $0.52 per share from $0.50 per share previously, effective in the second quarter of 2025."
+  },
+  {
+   "id": "F7",
+   "statement": "Total debt increased to $8,758 million as of June 30, 2025, compared with $7,949 million as of December 31, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Total debt increased to $8,758 as of June 30, 2025, compared to $7,949 as of December 31, 2024."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "Net cash provided by operations decreased 11% to $1,484 million in the first six months of 2025 versus $1,671 million in the first six months of 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Net cash provided by operations decreased 11% to $1,484 in the first six months of 2025, compared to $1,671 in the first six months of 2024.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "4d01761f5292a0e517bebf9fdb7151a0a922f8339088a0bbc59dc504a494327c"
+ ]
+}

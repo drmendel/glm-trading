@@ -1,0 +1,42 @@
+{
+ "filing_id": "0001628280-25-045714",
+ "form": "8-K",
+ "accepted_utc": "2025-10-21T20:28:41.000Z",
+ "ok": true,
+ "summary": "The Hershey Company entered a new five‑year credit facility with higher borrowing capacity and added covenants, while terminating its prior facility. The agreement also permits extensions of its term.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The new five‑year Credit Agreement allows Hershey to borrow up to $1.875 billion, with an optional increase of up to $1.0 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "under which the Company may borrow up to $1.875 billion with the option to increase the aggregate amount of the commitments by up to $1.0 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "The prior revolving credit facility that Hershey terminated had a borrowing capacity of up to $1.35 billion, with an optional increase of up to $500 million.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "provided for an unsecured revolving credit facility under which the Company could borrow up to $1.35 billion with the option to increase the aggregate amount of the commitments by up to $500 million"
+  },
+  {
+   "id": "F3",
+   "statement": "The Credit Agreement includes a financial covenant requiring a pre‑tax income‑to‑interest‑expense ratio of at least 2.0 to 1.0 for the most recent four fiscal quarters.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "may not be less than 2.0 to 1.0 as of the end of each fiscal quarter"
+  },
+  {
+   "id": "F4",
+   "statement": "Hershey may extend the Credit Agreement’s termination date by up to two additional one‑year periods.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Company may extend the termination date of the Credit Agreement for up to two additional one-year periods upon notice given by the Company to the administrative agent"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9c4c69c642b3a0372cf6dafc0b276bf97f7f1ccf349f8164274255bc3a8c8207"
+ ]
+}

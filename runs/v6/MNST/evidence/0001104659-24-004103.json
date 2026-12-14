@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001104659-24-004103",
+ "form": "8-K",
+ "accepted_utc": "2024-01-16T21:07:38.000Z",
+ "ok": true,
+ "summary": "The filing includes recent financial performance metrics for the nine months ended September 30, 2023 and 2022, as well as a share repurchase and a gain from the Bang transaction. No new guidance or material corporate actions were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "For the nine months ended September 30, 2023, net sales were $5.4 billion, up 12.8% versus $4.8 billion in the same period 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "FOR THE NINE MONTHS ENDED SEPTEMBER 30, 2023, ACHIEVED $5.4 BILLION IN NET SALES UP 12.8% OVER NET SALES OF $4.8 BILLION FOR THE SAME PERIOD IN 2022."
+  },
+  {
+   "id": "F2",
+   "statement": "For the nine months ended September 30, 2023, net income was $1.3 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "FOR THE NINE MONTHS ENDED SEPTEMBER 30, 2023, ACHIEVED $1.3 BILLION IN NET INCOME*"
+  },
+  {
+   "id": "F3",
+   "statement": "For the nine months ended September 30, 2023, diluted earnings per share were $1.19.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "FOR THE NINE MONTHS ENDED SEPTEMBER 30, 2023, ACHIEVED $1.19 IN DILUTED EARNINGS PER SHARE*"
+  },
+  {
+   "id": "F4",
+   "statement": "In 2022, net sales were $6.3 billion, up 13.9% versus $5.5 billion in 2021.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "ACHIEVED $6.3 BILLION IN NET SALES IN 2022 UP 13.9% OVER NET SALES OF $5.5 BILLION IN 2021."
+  },
+  {
+   "id": "F5",
+   "statement": "In 2022, net income was $1.2 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "ACHIEVED $1.2 BILLION IN NET INCOME IN 2022"
+  },
+  {
+   "id": "F6",
+   "statement": "In 2022, diluted earnings per share were $1.12.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "ACHIEVED $1.12 IN DILUTED EARNINGS PER SHARE IN 2022"
+  },
+  {
+   "id": "F7",
+   "statement": "The company repurchased approximately 0.8 million shares at an average price of $54.57 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "SUBSEQUENT TO THE COMPANY’S Q3 EARNINGS RELEASE, THE COMPANY PURCHASED APPROXIMATELY 0.8 MILLION SHARES AT AN AVERAGE PRICE OF $54.57 PER SHARE."
+  },
+  {
+   "id": "F8",
+   "statement": "The Bang transaction generated a net gain of $17.5 million (after expenses and tax).",
+   "category": "results",
+   "direction": "positive",
+   "quote": "*Includes a net $17.5 million gain on the Bang transaction (net of expenses and tax)"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "288e07bbb446f8007f106a5e6ec8bd3678094996a522485773b4e70135ad57d7"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000021344-24-000009",
+ "form": "10-K",
+ "accepted_utc": "2024-02-20T18:21:24.000Z",
+ "ok": true,
+ "summary": "The filing reports a 6% increase in net operating revenues and a 2% rise in worldwide unit case volume for 2023 versus 2022. Price mix contributed positively while foreign‑exchange fluctuations had a modest negative impact.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net operating revenues were $45,754 million in 2023, up from $43,004 million in 2022, a 6% increase.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net operating revenues were $45,754 million in 2023, compared to $43,004 million in 2022, an increase of $2,750 million, or 6%."
+  },
+  {
+   "id": "F2",
+   "statement": "The Coca‑Cola system sold 33.3 billion unit cases in 2023 versus 32.7 billion in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The Coca-Cola system sold 33.3 billion and 32.7 billion unit cases of our products in 2023 and 2022, respectively."
+  },
+  {
+   "id": "F3",
+   "statement": "Price, product and geographic mix had a 10% favorable impact on consolidated net operating revenues.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Price, product and geographic mix had a 10% favorable impact on our consolidated net operating revenues."
+  },
+  {
+   "id": "F4",
+   "statement": "Fluctuations in foreign currency exchange rates decreased consolidated net operating revenues by 4%.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Fluctuations in foreign currency exchange rates decreased our consolidated net operating revenues by 4%."
+  },
+  {
+   "id": "F5",
+   "statement": "Europe, Middle East & Africa segment contributed 16.2% of net operating revenues in 2023, up from 16.0% in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Europe, Middle East & Africa 16.2 % 16.0 %"
+  },
+  {
+   "id": "F6",
+   "statement": "Worldwide unit case volume grew 2% in 2023 compared with 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "In 2023, worldwide concentrate sales volume and unit case volume both grew 2% compared to 2022."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a2bbbbcf3a05ea3b969b19d707316f9b7c1fe7fdc8066dfc24390d0facd3658a"
+ ]
+}

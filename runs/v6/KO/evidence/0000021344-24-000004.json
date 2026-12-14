@@ -1,0 +1,44 @@
+{
+ "filing_id": "0000021344-24-000004",
+ "form": "8-K",
+ "accepted_utc": "2024-02-13T11:57:58.000Z",
+ "ok": true,
+ "summary": "The filing announces a press release of the company's Q4 and full‑year 2023 results and lists several outstanding notes with their interest rates and maturities. No quantitative operational or guidance details are provided.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company issued a press release on February 13, 2024 reporting its fourth quarter and full year 2023 financial results.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Attached as Exhibit 99.1 is a copy of a press release of The Coca-Cola Company (“Company”), dated February 13, 2024 , reporting the Company’s financial results for the fourth quarter and full year 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "The company has 0.500% notes due 2024 (KO24) listed on the New York Stock Exchange.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "0.500% Notes Due 2024 KO24 New York Stock Exchange"
+  },
+  {
+   "id": "F3",
+   "statement": "The company has 1.875% notes due 2026 (KO26) listed on the New York Stock Exchange.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "1.875% Notes Due 2026 KO26 New York Stock Exchange"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "The company has 1.125% notes due 2027 (KO26C) listed on the New York Stock Exchange.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "1.125% Notes Due 2027 KO26C New York Stock Exchange",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "dcbb421d73b9e296792dc7880605c047e5df85b9a075f8c0194111410578abcb"
+ ]
+}

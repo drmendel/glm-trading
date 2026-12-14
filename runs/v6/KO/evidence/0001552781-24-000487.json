@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001552781-24-000487",
+ "form": "8-K",
+ "accepted_utc": "2024-08-14T20:14:08.000Z",
+ "ok": true,
+ "summary": "The Coca‑Cola Company completed a multi‑tranche dollar‑denominated notes offering on August 14, 2024, raising $3.0 billion of debt. Proceeds are earmarked for general corporate purposes, including a contingent payment related to the fairlife acquisition.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On August 14, 2024, the Company issued $750 million of 4.650% notes due 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$750,000,000 aggregate principal amount of its 4.650% Notes due 2034"
+  },
+  {
+   "id": "F2",
+   "statement": "On August 14, 2024, the Company issued $1.5 billion of 5.200% notes due 2055.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$1,500,000,000 aggregate principal amount of its 5.200% Notes due 2055"
+  },
+  {
+   "id": "F3",
+   "statement": "On August 14, 2024, the Company issued $750 million of 5.400% notes due 2064.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$750,000,000 aggregate principal amount of its 5.400% Notes due 2064"
+  },
+  {
+   "id": "F4",
+   "statement": "After the issuance, $1.65 billion of 5.400% notes due 2064 were outstanding.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "After giving effect to the issuance of the 2064 notes, $1,650,000,000 aggregate principal amount of 5.400% Notes due 2064 was outstanding."
+  },
+  {
+   "id": "F5",
+   "statement": "Earlier period: On May 13, 2024, the Company issued $900 million of 5.400% notes due 2064.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "of which $900,000,000 aggregate principal amount was issued on May 13, 2024"
+  },
+  {
+   "id": "F6",
+   "statement": "The net proceeds will be used for general corporate purposes, including working capital, capital expenditures, and acquisitions.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "use the net proceeds from the offering of the Dollar Notes for general corporate purposes, which may include working capital, capital expenditures, acquisitions"
+  },
+  {
+   "id": "F7",
+   "statement": "The proceeds may also fund the Company’s final contingent consideration payment in 2025 related to its acquisition of fairlife, LLC.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "the Company’s final contingent consideration payment in 2025 in connection with its acquisition of fairlife, LLC"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "The offering was made under the Company’s shelf registration statement on Form S‑3 filed on October 28, 2022.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The offering of the Dollar Notes was made pursuant to the Company’s shelf registration statement on Form S-3 (Registration No. 333-268053) filed ... on October 28, 2022",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "1f676a2a2ef1e5eddd69c0f109c37b6feb371ec63fd40a6239a8eb01a9d7c137"
+ ]
+}

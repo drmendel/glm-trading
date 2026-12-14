@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000055785-25-000044",
+ "form": "8-K",
+ "accepted_utc": "2025-05-06T13:28:55.000Z",
+ "ok": true,
+ "summary": "The filing reports several senior management appointments, including Russell Torres as President and COO and Jeffrey Melucci as Chief Strategy Officer. It also notes compensation details for Torres and cites recent North America growth performance.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Russell Torres was elected as President and Chief Operating Officer, effective May 1, 2025.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "elected Russell Torres, 54, as President and Chief Operating Officer, effective May 1, 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "Mr. Torres’ base salary will be $975,000 per year.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Torres’ base salary will be $975,000 per year."
+  },
+  {
+   "id": "F3",
+   "statement": "His target bonus under the plan has been set at 125% of his base salary.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "His target bonus under the plan has been set at 125% of his base salary."
+  },
+  {
+   "id": "F4",
+   "statement": "His annual award on May 1, 2025 comprised 19,866 performance‑based RSUs and 13,244 time‑vested RSUs.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "His annual award on May 1, 2025 was comprised of 19,866 performance-based restricted share units and 13,244 time-vested restricted share units."
+  },
+  {
+   "id": "F5",
+   "statement": "Jeffrey Melucci was elected as Chief Strategy, Business Development and Administrative Officer.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "elected Jeffrey Melucci as Chief Strategy, Business Development and Administrative Officer"
+  },
+  {
+   "id": "F6",
+   "statement": "Kurt Laufer will serve as Interim President, North America while the Company conducts a search.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "will serve as Interim President, North America while the Company conducts a search"
+  },
+  {
+   "id": "F7",
+   "statement": "Under his leadership, Kimberly‑Clark’s North America business achieved mid‑single digit compound annual growth.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Under his leadership, Kimberly-Clark’s North America business strengthened its growth trajectory, achieving mid-single digit compound annual growth"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "120b95823acc4f43117ff1c3f9e0cca166060f53b86ddb93926d1221e2928293"
+ ]
+}

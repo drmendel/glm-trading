@@ -1,0 +1,279 @@
+{
+  "period": "test_no_llm_veto",
+  "evaluation": [
+    "2024-07-08",
+    "2026-01-05"
+  ],
+  "strategy": {
+    "total_return": -0.008007457320163947,
+    "ann_return": -0.005363762054193533,
+    "ann_volatility": 0.3418695013055356,
+    "sharpe": 0.1529383515745403,
+    "max_drawdown": -0.3633094618305942,
+    "time_in_market": 0.9973404255319149,
+    "avg_exposure": 1.2073047872340426
+  },
+  "buy_and_hold": {
+    "total_return": -0.004568566976183797,
+    "ann_return": -0.003058486258712856,
+    "ann_volatility": 0.27115007954434733,
+    "sharpe": 0.12309328875068308,
+    "max_drawdown": -0.28787205169414976
+  },
+  "trades": {
+    "n_trades": 1,
+    "orders": 17,
+    "win_rate": 0.0,
+    "avg_trade_net": -0.005187136485070298,
+    "exit_reasons": {
+      "end of evaluation": 1
+    }
+  },
+  "decisions": {
+    "n_decisions": 78,
+    "final_counts": {
+      "HOLD": 62,
+      "SELL": 10,
+      "BUY": 6
+    },
+    "proposed_counts": {
+      "HOLD": 62,
+      "SELL": 10,
+      "BUY": 6
+    },
+    "rules_fired_counts": {
+      "R2": 78
+    },
+    "llm_calls": 78,
+    "llm_valid_rate": 1.0,
+    "red_flags_raised": 1,
+    "red_flag_veto_weeks": 0,
+    "volatility_rule_weeks": 78,
+    "assessments": {
+      "NOT_RELEVANT": 60,
+      "NO": 15,
+      "UNCERTAIN": 2,
+      "YES": 1
+    },
+    "event_types": {
+      "none": 60,
+      "management": 7,
+      "operating_results": 5,
+      "legal_regulatory": 3,
+      "financing": 2,
+      "guidance": 1
+    },
+    "mean_target_exposure": 1.2086141025641026,
+    "buy_sell_directional_hits": "9/16",
+    "mean_confidence": 0.7503846153846154
+  },
+  "lookahead_audit_problems": [],
+  "net_interest": -175.26,
+  "filings_extracted": {
+    "0000047111-23-000055": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1
+    },
+    "0000047111-23-000057": {
+      "ok": true,
+      "facts": 4,
+      "rejected": 4
+    },
+    "0000047111-23-000060": {
+      "ok": true,
+      "facts": 2,
+      "rejected": 0
+    },
+    "0000047111-23-000063": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 0
+    },
+    "0000047111-23-000065": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1
+    },
+    "0000047111-24-000004": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0
+    },
+    "0000047111-24-000009": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1
+    },
+    "0000047111-24-000020": {
+      "ok": true,
+      "facts": 4,
+      "rejected": 4
+    },
+    "0000047111-24-000023": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 2
+    },
+    "0000047111-24-000027": {
+      "ok": true,
+      "facts": 0,
+      "rejected": 0
+    },
+    "0000047111-24-000030": {
+      "ok": true,
+      "facts": 5,
+      "rejected": 0
+    },
+    "0000047111-24-000035": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 0
+    },
+    "0000047111-24-000043": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1
+    },
+    "0000047111-24-000045": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0
+    },
+    "0000047111-24-000049": {
+      "ok": false,
+      "facts": 0,
+      "rejected": 0
+    },
+    "0000047111-24-000053": {
+      "ok": true,
+      "facts": 4,
+      "rejected": 4
+    },
+    "0000047111-24-000055": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1
+    },
+    "0000047111-25-000004": {
+      "ok": true,
+      "facts": 4,
+      "rejected": 1
+    },
+    "0000047111-25-000008": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0
+    },
+    "0000047111-25-000011": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1
+    },
+    "0000047111-25-000014": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1
+    },
+    "0001628280-25-006795": {
+      "ok": true,
+      "facts": 3,
+      "rejected": 1
+    },
+    "0001628280-25-007386": {
+      "ok": true,
+      "facts": 2,
+      "rejected": 3
+    },
+    "0000047111-25-000019": {
+      "ok": true,
+      "facts": 4,
+      "rejected": 0
+    },
+    "0000047111-25-000022": {
+      "ok": true,
+      "facts": 0,
+      "rejected": 1
+    },
+    "0000047111-25-000026": {
+      "ok": true,
+      "facts": 4,
+      "rejected": 0
+    },
+    "0000047111-25-000040": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0
+    },
+    "0000047111-25-000044": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 2
+    },
+    "0000047111-25-000047": {
+      "ok": true,
+      "facts": 0,
+      "rejected": 0
+    },
+    "0000047111-25-000050": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 0
+    },
+    "0000047111-25-000052": {
+      "ok": true,
+      "facts": 4,
+      "rejected": 1
+    },
+    "0000047111-25-000095": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0
+    },
+    "0000047111-25-000109": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1
+    },
+    "0000047111-25-000112": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 2
+    },
+    "0000047111-25-000117": {
+      "ok": true,
+      "facts": 3,
+      "rejected": 1
+    },
+    "0000047111-25-000119": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 0
+    },
+    "0000047111-25-000124": {
+      "ok": true,
+      "facts": 2,
+      "rejected": 0
+    },
+    "0001628280-25-045714": {
+      "ok": true,
+      "facts": 4,
+      "rejected": 0
+    },
+    "0001628280-25-047294": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1
+    },
+    "0001628280-25-047471": {
+      "ok": true,
+      "facts": 5,
+      "rejected": 3
+    },
+    "0001628280-25-055617": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 0
+    }
+  }
+}

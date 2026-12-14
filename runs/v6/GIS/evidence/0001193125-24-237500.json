@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001193125-24-237500",
+ "form": "8-K",
+ "accepted_utc": "2024-10-15T18:09:02.000Z",
+ "ok": true,
+ "summary": "General Mills terminated its prior five‑year credit agreement dated April 12 2021 and simultaneously entered into a new five‑year revolving credit facility with a $2.7 billion commitment. The new facility expands the company’s liquidity position.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On October 9, 2024, General Mills terminated its Five-Year Credit Agreement dated as of April 12, 2021.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "dated as of dated as of April 12, 2021"
+  },
+  {
+   "id": "F2",
+   "statement": "On October 9, 2024, the Company entered into a five-year credit facility with an initial aggregate revolving commitment of $2.7 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "entered into a five-year credit facility with an initial aggregate revolving commitment of $2.7 billion"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "8308b627da853f38e61b84e23fb1b700c95dc5b6d413152ad2f01457a2bad758"
+ ]
+}

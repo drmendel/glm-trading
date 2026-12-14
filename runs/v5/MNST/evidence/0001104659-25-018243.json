@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001104659-25-018243",
+ "form": "8-K",
+ "accepted_utc": "2025-02-27T21:19:31.000Z",
+ "ok": true,
+ "summary": "Monster Beverage reported modest sales growth but lower profitability in both the fourth quarter and full year 2024. The company also noted higher tax rates, increased debt, and retained $500 million for share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the 2024 fourth quarter increased 4.7 percent to $1.81 billion, from $1.73 billion in the comparable period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the 2024 fourth quarter increased 4.7 percent to $1.81 billion, from $1.73 billion in the comparable period last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Adjusted gross profit margins improved to 55.5 percent in the 2024 fourth quarter, compared with adjusted gross profit margins of 54.5 percent in the 2023 fourth quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted gross profit margins improved to 55.5 percent in the 2024 fourth quarter, compared with adjusted gross profit margins of 54.5 percent in the 2023 fourth quarter."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income for the 2024 fourth quarter decreased 26.2 percent to $270.7 million, from $367.0 million in the 2023 fourth quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income for the 2024 fourth quarter decreased 26.2 percent to $270.7 million, from $367.0 million in the 2023 fourth quarter."
+  },
+  {
+   "id": "F4",
+   "statement": "Net sales for the year ended December 31, 2024, increased 4.9 percent to $7.49 billion, from $7.14 billion in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the year ended December 31, 2024, increased 4.9 percent to $7.49 billion, from $7.14 billion in 2023."
+  },
+  {
+   "id": "F5",
+   "statement": "Net income for the year ended December 31, 2024, decreased 7.5 percent to $1.51 billion, from $1.63 billion in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income for the year ended December 31, 2024, decreased 7.5 percent to $1.51 billion, from $1.63 billion in 2023."
+  },
+  {
+   "id": "F6",
+   "statement": "The effective tax rate was 24.1 percent for the year ended December 31, 2024, compared with 21.2 percent in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "The effective tax rate was 24.1 percent for the year ended December 31, 2024, compared with 21.2 percent in 2023."
+  },
+  {
+   "id": "F7",
+   "statement": "As of February 26, 2025, approximately $500.0 million remained available for repurchase under the previously authorized repurchase program.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "As of February 26, 2025, approximately $500.0 million remained available for repurchase under the previously authorized repurchase program."
+  },
+  {
+   "id": "F8",
+   "statement": "Long‑term debt was $373.951 million as of December 31, 2024, whereas no long‑term debt was reported at the end of 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "LONG-TERM DEBT 373,951"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "68da5d26c882c6cc42c744f56716f0eb797527a5627cc5d7a5f40b5334e28d60"
+ ]
+}

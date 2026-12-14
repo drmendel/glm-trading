@@ -1,0 +1,51 @@
+{
+ "filing_id": "0001193125-25-083512",
+ "form": "8-K",
+ "accepted_utc": "2025-04-17T11:38:43.000Z",
+ "ok": true,
+ "summary": "General Mills disclosed a €750 million issuance of 3.600% notes due 2032 and related underwriting agreements. The filing provides details on the terms, expected closing date, and legal documentation.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On April 14, 2025, General Mills agreed to sell €750,000,000 aggregate principal amount of its 3.600% Notes due 2032.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "General Mills, Inc. (the “Company”) agreed to sell €750,000,000 aggregate principal amount of its 3.600% Notes due 2032 (the “Notes”)"
+  },
+  {
+   "id": "F2",
+   "statement": "The sale of the Notes is expected to close on April 17, 2025, subject to customary closing conditions.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The sale of the Notes is expected to close on April 17, 2025, subject to customary closing conditions."
+  },
+  {
+   "id": "F4",
+   "statement": "The Underwriting Agreement dated April 14, 2025 was executed with Deutsche Bank AG, London Branch, Merrill Lynch International, and Morgan Stanley & Co. International plc.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Underwriting Agreement, dated April 14, 2025, among the Company and Deutsche Bank AG, London Branch, Merrill Lynch International, Morgan Stanley & Co. International plc"
+  },
+  {
+   "id": "F5",
+   "statement": "The Notes are 3.600% Notes due 2032.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "3.600% Notes due 2032 (the “Notes”)"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "The Notes will be issued pursuant to an Indenture dated February 1, 1996, as amended.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Notes will be issued pursuant to that certain Indenture, dated as of February 1, 1996 (as amended)",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "77dee8f6e1b2214e6998159873953c73b18be6212fc6447c3aecbfad75cbcf19"
+ ]
+}

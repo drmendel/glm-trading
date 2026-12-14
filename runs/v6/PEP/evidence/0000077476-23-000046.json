@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000077476-23-000046",
+ "form": "10-Q",
+ "accepted_utc": "2023-07-12T22:08:59.000Z",
+ "ok": true,
+ "summary": "The filing reports ongoing ERP implementation, share repurchases, unchanged risk factors, and new credit agreements. No material adverse effects on internal controls or litigation outcomes were noted.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "During the 12 weeks ended June 17, 2023, PepsiCo continued migrating financial processing systems to an ERP system with no adverse effect on internal control over financial reporting.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "During the 12 weeks ended June 17, 2023, we continued migrating certain of our financial processing systems to an Enterprise Resource Planning (ERP) system."
+  },
+  {
+   "id": "F2",
+   "statement": "During the 12 weeks ended June 17, 2023, PepsiCo repurchased a total of 8,034 shares of common stock at an average price of $185.70.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total 1.6 $ 185.70 1.6 $ 8,034"
+  },
+  {
+   "id": "F3",
+   "statement": "There have been no material changes with respect to the risk factors disclosed in PepsiCo's 2022 Form 10-K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There have been no material changes with respect to the risk factors disclosed in our 2022 Form 10-K."
+  },
+  {
+   "id": "F4",
+   "statement": "Management believes that the outcomes of ongoing litigation will not have a material adverse effect on PepsiCo's financial condition, results of operations or cash flows.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "management believes that the final outcome of the foregoing will not have a material adverse effect on our financial condition, results of operations or cash flows."
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo entered into a 364‑day credit agreement dated May 26, 2023, with Citibank as administrative agent.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Exhibit 99.1 364 Day Credit Agreement, dated as of May 26, 2023, among PepsiCo, as borrower, the lenders named therein, and Citibank, N.A., as administrative agent"
+  },
+  {
+   "id": "F6",
+   "statement": "PepsiCo entered into a five‑year credit agreement dated May 26, 2023, with Citibank as administrative agent.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Exhibit 99.2 Five Year Credit Agreement, dated as of May 26, 2023, among PepsiCo, as borrower, the lenders named therein, and Citibank, N.A., as administrative agent"
+  },
+  {
+   "id": "F7",
+   "statement": "PepsiCo states that recent business process changes have not materially affected its internal control over financial reporting.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "These business process changes have not materially affected, and we do not expect them to materially affect, our internal control over financial reporting."
+  },
+  {
+   "id": "F8",
+   "statement": "There have been no changes in PepsiCo's internal control over financial reporting during the 12 weeks ended June 17, 2023.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "There have been no changes in our internal control over financial reporting during the 12 weeks ended June 17, 2023"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "cdb46e1a9df32f0516ca577385a3fe770b72b64b3350b27a50309c4ea03bde95"
+ ]
+}

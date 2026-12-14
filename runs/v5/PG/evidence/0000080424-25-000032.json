@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000080424-25-000032",
+ "form": "8-K",
+ "accepted_utc": "2025-04-24T11:02:49.000Z",
+ "ok": true,
+ "summary": "Procter & Gamble reported a mixed third‑quarter performance with lower net sales but modest organic growth and EPS gains. The company also reaffirmed its dividend and buyback plans while guiding for modest EPS growth and capital spending in FY2025.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the third quarter of fiscal 2025 were $19.8 billion, a 2% decrease versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "The Procter & Gamble Company (NYSE:PG) reported third quarter fiscal year 2025 net sales of $19.8 billion, a decrease of two percent versus the prior year."
+  },
+  {
+   "id": "F2",
+   "statement": "Organic sales increased 1% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Organic sales, which excludes the impacts of foreign exchange and acquisitions and divestitures, increased one percent versus the prior year."
+  },
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share were $1.54, up 1% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted and core net earnings per share were $1.54, each an increase of 1% versus prior year."
+  },
+  {
+   "id": "F4",
+   "statement": "Operating cash flow for the quarter was $3.7 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating cash flow was $3.7 billion, and net earnings were $3.8 billion for the quarter."
+  },
+  {
+   "id": "F5",
+   "statement": "The company returned $3.8 billion to shareholders via $2.4 billion in dividends and $1.4 billion in share repurchases.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Company returned $3.8 billion of cash to shareowners via $2.4 billion of dividend payments and $1.4 billion of share repurchases."
+  },
+  {
+   "id": "F8",
+   "statement": "Capital spending for fiscal 2025 is estimated at 4% to 5% of net sales.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital spending is estimated to be in the range of four to five percent of fiscal 2025 net sales."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "The dividend increase marks the 69th consecutive year of dividend growth.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The dividend increase announced earlier this month marks the 69th consecutive year that P&G has increased its dividend.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "P&G now expects fiscal 2025 diluted EPS growth of 6% to 8% versus fiscal 2024 diluted EPS of $6.02.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "P&G now expects fiscal 2025 diluted net earnings per share growth guidance to be in the range of 6% to 8% versus fiscal 2024 diluted net EPS of $6.02.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "18b65466ce65680436f8a3f96d94646b8b309655f6ef0db165214cac8cda802f"
+ ]
+}

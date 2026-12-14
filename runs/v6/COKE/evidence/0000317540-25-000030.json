@@ -1,0 +1,51 @@
+{
+ "filing_id": "0000317540-25-000030",
+ "form": "8-K",
+ "accepted_utc": "2025-03-04T21:14:09.000Z",
+ "ok": true,
+ "summary": "The filing announces a 10-for-1 stock split pending shareholder approval, with a proportional increase in authorized shares and an expected trading date in late May. The split is subject to approval at the May 13, 2025 annual meeting.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board approved a 10-for-1 split of the Company's Common Stock and Class B Common Stock, announced on March 4, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "approved a 10-for-1 split of the Company’s Common Stock and Class B Common Stock"
+  },
+  {
+   "id": "F2",
+   "statement": "The amendment will also increase the number of authorized shares of Common Stock and Class B Common Stock proportionally.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Amendment will also effect a proportionate increase in the number of shares of authorized Common Stock and Class B Common Stock."
+  },
+  {
+   "id": "F4",
+   "statement": "If approved, each stockholder of record on May 16, 2025 will receive 9 additional shares per share held, reflected around May 23, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "each Company stockholder of record at the close of business on May 16, 2025, will have 9 additional shares for each share of Common Stock or Class B Common Stock held"
+  },
+  {
+   "id": "F5",
+   "statement": "Trading of the split-adjusted shares is expected to begin on or about May 27, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Trading is expected to begin on a split-adjusted basis on or about May 27, 2025."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "The stock split and increase in authorized shares require stockholder approval at the 2025 Annual Meeting scheduled for May 13, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "subject to stockholder approval of the Amendment at the 2025 Annual Meeting of Stockholders, which is currently scheduled to take place on May 13, 2025.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "754c6bcff3ad0280eccf035698892823ec2a9ecd0c9363af8e093cf8fda148f8"
+ ]
+}

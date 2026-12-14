@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021665-24-000031",
+ "form": "10-Q",
+ "accepted_utc": "2024-07-26T12:31:51.000Z",
+ "ok": true,
+ "summary": "Colgate-Palmolive reported solid second‑quarter 2024 results with higher sales, profit and margins, and a lower effective tax rate. The company also recorded modest charges from its 2022 Global Productivity Initiative.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $5,058 million in the second quarter of 2024, up 4.9% from the second quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales were $5,058 in the second quarter of 2024, up 4.9% from the second quarter of 2023"
+  },
+  {
+   "id": "F2",
+   "statement": "Organic sales increased 9.0% in the second quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Organic sales (Net sales excluding the impact of foreign exchange, acquisitions and divestments), a non-GAAP financial measure, increased 9.0% in the second quarter of 2024"
+  },
+  {
+   "id": "F3",
+   "statement": "Gross profit increased to $3,066 million in the second quarter of 2024 compared to $2,787 million in the second quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit increased to $3,066 in the second quarter of 2024 compared to $2,787 in the second quarter of 2023"
+  },
+  {
+   "id": "F4",
+   "statement": "Worldwide gross profit margin increased to 60.6% in the second quarter of 2024 from 57.8% in the second quarter of 2023.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Worldwide Gross profit margin increased to 60.6% in the second quarter of 2024 from 57.8% in the second quarter of 2023"
+  },
+  {
+   "id": "F5",
+   "statement": "Operating profit increased 12% to $1,092 million in the second quarter of 2024 from $974 million in the second quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit increased 12% to $1,092 in the second quarter of 2024 from $974 in the second quarter of 2023"
+  },
+  {
+   "id": "F6",
+   "statement": "Operating profit margin was 21.6% in the second quarter of 2024, an increase of 140 bps compared to 20.2% in the second quarter of 2023.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Operating profit margin was 21.6% in the second quarter of 2024, an increase of 140 bps compared to 20.2% in the second quarter of 2023"
+  },
+  {
+   "id": "F7",
+   "statement": "Net income attributable to Colgate‑Palmolive Company in the second quarter of 2024 increased to $731 million from $502 million in the second quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income attributable to Colgate-Palmolive Company in the second quarter of 2024 increased to $731 from $502 in the second quarter of 2023"
+  },
+  {
+   "id": "F8",
+   "statement": "The effective income tax rate was 24.1% for the second quarter of 2024 as compared to 39.8% for the second quarter of 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The effective income tax rate was 24.1% for the second quarter of 2024 as compared to 39.8% for the second quarter of 2023"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ebcb409bd65a1c315846e63eea75395a70bb1ee4d4965828da55941e11271291"
+ ]
+}

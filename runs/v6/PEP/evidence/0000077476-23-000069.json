@@ -1,0 +1,49 @@
+{
+ "filing_id": "0000077476-23-000069",
+ "form": "8-K/A",
+ "accepted_utc": "2023-11-17T21:43:02.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced the appointment of James “Jamie” Caulfield as its new Executive Vice President and Chief Financial Officer, effective November 30, 2023, and disclosed his compensation package. The filing details his base salary, incentive target, prorated award for the fiscal year, and continued eligibility for long-term incentives.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo appointed James “Jamie” Caulfield as Executive Vice President and Chief Financial Officer, effective November 30, 2023.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointed James (“Jamie”) Caulfield as PepsiCo’s Executive Vice President and Chief Financial Officer, effective November 30, 2023"
+  },
+  {
+   "id": "F2",
+   "statement": "Mr. Caulfield’s annual base salary as Executive Vice President and Chief Financial Officer is $700,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "set Mr. Caulfield’s annual base salary as Executive Vice President and Chief Financial Officer at $700,000"
+  },
+  {
+   "id": "F3",
+   "statement": "Mr. Caulfield’s annual incentive target is 150% of his base salary.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "and Mr. Caulfield’s annual incentive target at 150% of base salary"
+  },
+  {
+   "id": "F4",
+   "statement": "Mr. Caulfield’s annual incentive award payout will be prorated for the fiscal year ending December 30, 2023.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Caulfield’s annual incentive award payout will be prorated for the fiscal year ending December 30, 2023"
+  },
+  {
+   "id": "F5",
+   "statement": "Mr. Caulfield will continue to be eligible to participate in PepsiCo’s long-term incentive program.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Caulfield will continue to be eligible to participate in PepsiCo’s long-term incentive program"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "415629a61e39978ab32c33f03630db4cd81e779b12b28fb3677eb60139a0b4b4"
+ ]
+}

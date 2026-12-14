@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000080424-25-000287",
+ "form": "8-K",
+ "accepted_utc": "2025-12-15T14:15:22.000Z",
+ "ok": true,
+ "summary": "The filing reports the announced retirement of Jennifer Davis, CEO of Health Care, effective June 30, 2026 after more than 33 years of service. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Jennifer Davis, currently Chief Executive Officer – Health Care, will retire effective June 30, 2026 after more than 33 years of service.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Jennifer Davis, currently Chief Executive Officer - Health Care, notified the Company of her intent to retire effective June 30, 2026, after more than 33 years of service."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "c0c89eea8cb180af08a1e9ee8ea6bf15664680229d806fc2e23ec4a55e9245ea"
+ ]
+}

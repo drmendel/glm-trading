@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-25-000054",
+ "form": "8-K",
+ "accepted_utc": "2025-07-22T11:00:23.000Z",
+ "ok": true,
+ "summary": "The filing only references a press release of Q2 2025 results without providing any financial figures or other price‑relevant information. No extractable facts meeting the criteria are present.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5a9fc2b597709016456eace1887475bf897c9cdeb4d754ff73f53f9d3b0fbba7"
+ ]
+}

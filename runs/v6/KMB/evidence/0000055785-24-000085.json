@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000055785-24-000085",
+ "form": "10-Q",
+ "accepted_utc": "2024-07-23T13:24:27.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark reported a decline in net sales but strong improvements in operating profit, net income and earnings per share for Q2 2024. The company also disclosed transformation initiative charges, modest share repurchases, reduced capital spending, and unchanged total debt.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales of $5.0 billion decreased 2 percent compared to the year‑ago period, while organic sales grew 4 percent.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales of $5.0 billion decreased 2 percent compared to the year-ago period, while organic sales grew 4 percent."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit was $655 million in 2024 versus $113 million in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit was $655 in 2024 and $113 in 2023."
+  },
+  {
+   "id": "F3",
+   "statement": "Net Income Attributable to Kimberly-Clark Corporation was $544 million in 2024 compared to $102 million in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Income Attributable to Kimberly-Clark Corporation was $544 in 2024 compared to $102 in 2023,"
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share were $1.61 in 2024 compared to $0.30 in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "diluted earnings per share were $1.61 in 2024 compared to $0.30 in 2023."
+  },
+  {
+   "id": "F5",
+   "statement": "Second quarter total transformation initiative charges were $190 million pre‑tax ($117 million after tax).",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Second quarter total transformation initiative charges were $190 pre-tax ($117 after tax)."
+  },
+  {
+   "id": "F7",
+   "statement": "Capital spending for the six months ended June 30 2024 was $352 million, down from $389 million in the prior year.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "our capital spending was $352 compared to $389 in the prior year."
+  },
+  {
+   "id": "F8",
+   "statement": "Total debt was $8.0 billion at June 30 2024, unchanged from the prior year end.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "total debt was $8.0 billion."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "During June 2024 the company repurchased 404,971 shares at an average price of $137.97 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "June 1 to June 30 404,971 $ 137.97 2,124,447 37,875,553",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "7874987e0b97409c50acb4d3c2afd4f2ad387fa9bf76f0ccd11b73641a65b385"
+ ]
+}

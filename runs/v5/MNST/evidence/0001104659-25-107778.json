@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001104659-25-107778",
+ "form": "8-K",
+ "accepted_utc": "2025-11-06T21:27:37.000Z",
+ "ok": true,
+ "summary": "Monster Beverage reported strong third‑quarter 2025 results with double‑digit sales growth, higher margins and increased cash. No share repurchases were made and the effective tax rate rose modestly.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the 2025 third quarter increased 16.8 percent to $2.20 billion, from $1.88 billion in the same period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the 2025 third quarter increased 16.8 percent to $2.20 billion, from $1.88 billion in the same period last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating income for the 2025 third quarter increased 40.7 percent to $675.4 million, from $479.9 million in the 2024 third quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income for the 2025 third quarter increased 40.7 percent to $675.4 million, from $479.9 million in the 2024 third quarter."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income for the 2025 third quarter increased 41.4 percent to $524.5 million, from $370.9 million in the 2024 third quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the 2025 third quarter increased 41.4 percent to $524.5 million, from $370.9 million in the 2024 third quarter."
+  },
+  {
+   "id": "F4",
+   "statement": "Gross profit as a percentage of net sales for the 2025 third quarter increased to 55.7 percent from 53.2 percent in the 2024 third quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit as a percentage of net sales for the 2025 third quarter increased to 55.7 percent from 53.2 percent in the 2024 third quarter."
+  },
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents rose to $2,292,939 thousand at September 30, 2025, from $1,533,287 thousand at December 31, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 2,292,939 $ 1,533,287"
+  },
+  {
+   "id": "F6",
+   "statement": "During the 2025 third quarter, no shares of the Company’s common stock were repurchased. Approximately $500.0 million remained available for repurchase.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "During the 2025 third quarter, no shares of the Company’s common stock were repurchased. As of November 5, 2025, approximately $500.0 million remained available for repurchase under the previously authorized repurchase program."
+  },
+  {
+   "id": "F7",
+   "statement": "The effective tax rate for the 2025 third quarter was 23.9 percent, compared with 21.8 percent in the 2024 third quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "The effective tax rate for the 2025 third quarter was 23.9 percent, compared with 21.8 percent in the 2024 third quarter."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "Net sales to customers outside the United States increased 23.3 percent to $937.1 million in the 2025 third quarter, from $760.1 million in the 2024 third quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales to customers outside the United States increased 23.3 percent to $937.1 million in the 2025 third quarter, from $760.1 million in the 2024 third quarter.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "d57a405f1a5c415134cd9505d20047507b8b87dac6e791b455bba546b0aaa7f8"
+ ]
+}

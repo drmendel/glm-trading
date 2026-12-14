@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000055785-25-000080",
+ "form": "10-Q",
+ "accepted_utc": "2025-08-01T15:16:39.000Z",
+ "ok": true,
+ "summary": "The filing reports a modest decline in net sales and gross profit for the quarter ended June 30, 2025, alongside higher effective tax rates and increased capital spending. It also outlines a pending IFP joint venture transaction, ongoing tariff cost impacts, and share repurchase activity.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the three months ended June 30, 2025 were $4,163 million, a 1.6% decline versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net Sales $ 4,163 $ 4,231 (1.6) %"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit for the three months ended June 30, 2025 was $1,456 million, down 8.7% from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross Profit 1,456 1,594 (8.7) %"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit for the three months ended June 30, 2025 increased 9.8% to $592 million versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating Profit 592 539 9.8 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Effective tax rate for the six months ended June 30, 2025 was 23.1%, up from 18.8% in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Effective Tax Rate As Reported 23.1 % 18.8 %"
+  },
+  {
+   "id": "F5",
+   "statement": "Capital spending for the six months ended June 30, 2025 was $401 million, higher than $352 million in the prior year.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "During the six months ended June 30, 2025, our capital spending was $401 compared to $352 in the prior year."
+  },
+  {
+   "id": "F6",
+   "statement": "The company repurchased 915 thousand shares for a total cost of $120 during the six months ended June 30, 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "we repurchased 915 thousand shares of our common stock pursuant to our publicly announced share repurchase programs at a total cost of $120 through a broker"
+  },
+  {
+   "id": "F7",
+   "statement": "Buyer will acquire a 51% interest in the IFP joint venture for an approximate purchase price of $1.7 billion, with closing expected in mid‑2026.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "Buyer will acquire a 51% interest in the Joint Venture for a purchase price of approximately $1.7 billion"
+  },
+  {
+   "id": "F8",
+   "statement": "Incremental costs of the new tariffs that are currently in effect in the U.S., as well as in other markets in which we operate, are estimated to be approximately $170 million in 2025, mostly for North America.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "incremental costs of the new tariffs that are currently in effect in the U.S., as well as in other markets in which we operate, to be approximately $170 in 2025"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d10051d6e0c7644098b58d5b1b06e2b40ce05b7594c3c26913e3cd0e81cce278"
+ ]
+}

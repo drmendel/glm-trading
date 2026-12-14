@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-24-158384",
+ "form": "8-K",
+ "accepted_utc": "2024-06-10T20:36:55.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated entered into new term loan and revolving credit facilities that increase its borrowing capacity and provide low‑cost financing. The agreements also include covenants and optional extensions that give the company flexibility for corporate purposes, including potential share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company entered into a term loan agreement providing a senior unsecured three‑year term loan facility of up to $800 million and a senior unsecured five‑year term loan facility of up to $500 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "providing for a senior unsecured term loan facility in the aggregate principal amount of up to $800 million, maturing on June 10, 2027 (the “Three-Year Term Loan Facility”), and a senior unsecured term loan facility in the aggregate principal amount of up to $500 million maturing on June 10, 2029 (the “Five-Year Term Loan Facility”"
+  },
+  {
+   "id": "F2",
+   "statement": "The Company also entered into a five‑year unsecured revolving credit facility with a maximum borrowing capacity of $500 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "providing for a five-year unsecured revolving credit facility with an aggregate maximum borrowing capacity of $500 million (the “Revolving Credit Facility”), maturing on June 10, 2029."
+  },
+  {
+   "id": "F3",
+   "statement": "Based on the Company’s current debt rating, the three‑year term loan facility will have a Term SOFR rate of 1.000%, a base‑rate loan rate of 0.000% and a ticking fee of 0.100%; the five‑year facility will have a Term SOFR rate of 1.250%, a base‑rate loan rate of 0.250% and a ticking fee of 0.100%.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Based on the Company’s current Debt Rating, (i) under the Three-Year Term Loan Facility, the applicable rate for Term SOFR rate loans will be 1.000%, the applicable rate for base rate loans will be 0.000% and the applicable ticking fee will be 0.100% and (ii) under the Five-Year Term Loan Facility, the applicable rate for Term SOFR rate loans will be 1.250%, the applicable rate for base rate loans will be 0.250% and the applicable ticking fee will be 0.100%."
+  },
+  {
+   "id": "F4",
+   "statement": "Under the revolving credit facility, the applicable rate for Term SOFR and swingline loans will be 0.900%, the base‑rate loan rate 0.000%, the letter‑of‑credit fee 0.900% and the facility fee 0.100%.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Based on the Company’s current Debt Rating, under the Revolving Credit Facility, the applicable rate for Term SOFR rate loans and swingline loans will be 0.900%, the applicable rate for Base Rate loans will be 0.000%, the applicable letter of credit fee will be 0.900%, and the applicable facility fee will be 0.100%."
+  },
+  {
+   "id": "F5",
+   "statement": "The Credit Agreements require the Company to maintain a consolidated adjusted operating cash flow to adjusted fixed charges ratio of at least 1.5 to 1.0 and a consolidated adjusted funded indebtedness to adjusted operating cash flow ratio of no more than 6.0 to 1.0.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The consolidated cash flow/fixed charges ratio requires the Company to maintain a consolidated adjusted operating cash flow to consolidated adjusted fixed charges ratio of 1.5 to 1.0 or higher. The consolidated funded indebtedness/cash flow ratio requires the Company to maintain a consolidated adjusted funded indebtedness to consolidated adjusted operating cash flow ratio of 6.0 to 1.0 or lower."
+  },
+  {
+   "id": "F6",
+   "statement": "Proceeds from the term loan facilities, if drawn, may be used for general corporate purposes, including repurchases of the Company’s common stock, payment of dividends and capital expenditures.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The proceeds of the Term Loan Facilities, if drawn, may be used for general corporate purposes, which may include repurchases of the Company’s common stock, funding for working capital, payment of dividends and capital expenditures."
+  },
+  {
+   "id": "F7",
+   "statement": "At the Company’s option, the term loan facilities can be increased by up to $500 million and the revolving credit facility can be increased by up to $250 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Subject to obtaining commitments from lenders and satisfying other conditions specified therein, at the Company’s option, additional incremental term loans may be established under the Term Loan Facilities to increase the aggregate principal amount of term loans under the Term Loan Facilities by up to $500 million."
+  },
+  {
+   "id": "F8",
+   "statement": "The revolving credit facility provides swingline loans up to $50 million and letters of credit up to $75 million in aggregate.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Swingline loans are available from Wells Fargo, as swingline lender, up to $50 million. Letters of credit are available from Wells Fargo and the other lenders identified as issuing lenders in the Revolving Credit Facility Agreement, up to $75 million in the aggregate."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "dca41b586c6f9b520eeebd8cbaaf8b80e4f12f89bfc8187e664534d957002490"
+ ]
+}

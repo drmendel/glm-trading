@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000055785-25-000034",
+ "form": "8-K",
+ "accepted_utc": "2025-04-22T11:04:59.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark reported declines in sales, margins and earnings for Q1 2025 versus the prior year. The company also highlighted modest debt reduction and updated its 2025 outlook.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales of $4.8 billion were 6.0 percent lower than the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales of $4.8 billion were 6.0 percent lower than the prior year"
+  },
+  {
+   "id": "F2",
+   "statement": "Reported gross margin was 35.8 percent, down 20 basis points versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Reported gross margin was 35.8 percent; adjusted gross margin was 36.9 percent, down 20 basis points versus the prior year."
+  },
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share were $1.70, down 4.0 percent versus prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted earnings per share were $1.70; adjusted earnings per share were $1.93, down 4.0 percent versus prior year."
+  },
+  {
+   "id": "F4",
+   "statement": "First quarter operating profit was $769 million compared to $853 million in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "First quarter operating profit was $769 million compared to $853 million in the prior year."
+  },
+  {
+   "id": "F5",
+   "statement": "Cash provided by operations was $327 million compared to $438 million in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Cash provided by operations was $327 million compared to $438 million driven mainly by the decline in operating profit."
+  },
+  {
+   "id": "F6",
+   "statement": "Capital spending was $204 million compared to $194 million last year.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital spending was $204 million compared to $194 million last year"
+  },
+  {
+   "id": "F7",
+   "statement": "Total debt was $7.2 billion as of March 31, 2025, down from $7.4 billion as of December 31, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total debt was $7.2 billion as of March 31, 2025, down from $7.4 billion as of December 31, 2024."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "The company now expects its 2025 Adjusted Operating Profit to be flat to positive on a constant‑currency basis versus the prior year.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "the company now expects its 2025 Adjusted Operating Profit to be flat to positive on a constant‑currency basis versus the prior year",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "3feda973210d342c56e575c273019bf07a6078ab39436ceb34111e5b11994b58"
+ ]
+}

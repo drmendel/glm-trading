@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021665-24-000003",
+ "form": "10-K",
+ "accepted_utc": "2024-02-15T21:03:27.000Z",
+ "ok": true,
+ "summary": "The filing reports solid growth in sales, profit and earnings for 2023 versus 2022, while noting higher effective tax rates and lower productivity initiative charges. Segment performance varied, with strong sales growth in Latin America and pet nutrition.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $19,457 million in 2023, up 8.5% from 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales were $19,457 in 2023, up 8.5% from 2022, due to net selling price increases of 10.0%, partially offset by volume declines of 0.5% and negative foreign exchange of 1.0%"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit increased 11% to $11,326 million in 2023 from $10,248 million in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit increased 11% to $11,326 in 2023 from $10,248 in 2022."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit rose 38% to $3,984 million in 2023 from $2,893 million in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit increased 38% to $3,984 in 2023 from $2,893 in 2022."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income attributable to Colgate-Palmolive was $2,300 million, or $2.77 per share, in 2023, up from $1,785 million, or $2.13 per share, in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income attributable to Colgate-Palmolive Company was $2,300, or $2.77 per share on a diluted basis, in 2023, an increase from $1,785, or $2.13 per share on a diluted basis, in 2022."
+  },
+  {
+   "id": "F5",
+   "statement": "The effective income tax rate was 27.6% in 2023, higher than 26.1% in 2022.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "The effective income tax rate was 27.6% in 2023 and 26.1% in 2022."
+  },
+  {
+   "id": "F6",
+   "statement": "Net sales for Hill’s Pet Nutrition increased 15.5% to $4,290 million in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for Hill’s Pet Nutrition increased 15.5% in 2023 to $4,290, driven by volume growth of 5.0% and net selling price increases of 11.0%, partially offset by negative foreign exchange of 0.5%."
+  },
+  {
+   "id": "F7",
+   "statement": "Net sales in Latin America grew 16.5% to $4,640 million in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales in Latin America increased 16.5% in 2023 to $4,640, driven by volume growth of 2.5%, net selling price increases of 13.0% and positive foreign exchange of 1.0%."
+  },
+  {
+   "id": "F8",
+   "statement": "Charges from the 2022 Global Productivity Initiative were $32 million pretax in 2023, down from $110 million pretax in 2022.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Total 2022 Global Productivity Initiative charges, pretax $ 32 $ 110"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "304e2b5fb56cd198dc8c1779dbd73ac1268bf9f3de3e48f9f10ee25f759e8ab6"
+ ]
+}

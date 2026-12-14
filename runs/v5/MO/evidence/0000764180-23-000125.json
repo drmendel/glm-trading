@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000764180-23-000125",
+ "form": "8-K",
+ "accepted_utc": "2023-10-26T11:04:14.000Z",
+ "ok": true,
+ "summary": "Altria reported Q3 results with lower net revenues and narrowed full-year EPS guidance. The company also highlighted dividend increases, share repurchases, and guidance on capital spending and tax rates.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Altria narrowed its full-year 2023 guidance and now expects adjusted diluted EPS in a range of $4.91 to $4.98.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "We are narrowing our full-year 2023 guidance and now expect to deliver adjusted diluted EPS in a range of $4.91 to $4.98."
+  },
+  {
+   "id": "F2",
+   "statement": "Net revenues decreased 4.1% to $6.3 billion in the third quarter of 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net revenues $ 6,281 $ 6,550 (4.1) %"
+  },
+  {
+   "id": "F3",
+   "statement": "In the third quarter, Altria repurchased 5.9 million shares at an average price of $44.26 for a total cost of $260 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "repurchased 5.9 million shares at an average price of $44.26, for a total cost of $260 million"
+  },
+  {
+   "id": "F4",
+   "statement": "The Board increased the regular quarterly dividend by 4.3%, raising the annualized dividend rate to $3.92 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "increased our regular quarterly dividend by 4.3%"
+  },
+  {
+   "id": "F5",
+   "statement": "Altria expects 2023 capital expenditures to be between $175 million and $225 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "capital expenditures to be between $175 million and $225 million"
+  },
+  {
+   "id": "F6",
+   "statement": "Altria expects its 2023 full-year adjusted effective tax rate to be in a range of 24.5% to 25.5%.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "adjusted effective tax rate to be in a range of 24.5% to 25.5%"
+  },
+  {
+   "id": "F7",
+   "statement": "Altria revised its estimate for 2023 depreciation and amortization expenses to approximately $280 million due to the NJOY Transaction.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "depreciation and amortization expenses to be approximately $280 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Altria completed its acquisition of NJOY Holdings, Inc. on June 1, 2023.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "completed our acquisition of NJOY Holdings, Inc."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a1baca0dda825d21ab1ebb6bb43c76d08005d05a9d76f35c9aef8348385fab50"
+ ]
+}

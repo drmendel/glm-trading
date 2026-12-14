@@ -1,0 +1,42 @@
+{
+ "filing_id": "0001104659-24-090857",
+ "form": "8-K",
+ "accepted_utc": "2024-08-19T20:26:50.000Z",
+ "ok": true,
+ "summary": "Monster Beverage announced a new $500 million share repurchase program and that its prior program is fully exhausted. The company outlined how and when the buybacks may be executed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board authorized a new share repurchase program for up to $500.0 million of outstanding common stock as of August 19, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "authorized a new repurchase program for the repurchase of up to $500.0 million of the Company’s outstanding shares of common stock"
+  },
+  {
+   "id": "F2",
+   "statement": "Earlier period: As of August 19, 2024, no amount remained available for repurchase under the previously authorized repurchase program.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "As of August 19, 2024, no amount remained available for repurchase under the Company’s previously authorized repurchase program"
+  },
+  {
+   "id": "F3",
+   "statement": "The timing of the share repurchases will depend on market conditions and may be suspended or discontinued at any time.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The timing of the share repurchases will depend on a variety of factors, including market conditions, and the share repurchases may be suspended or discontinued at any time"
+  },
+  {
+   "id": "F4",
+   "statement": "The Company expects to make the share repurchases from time to time in the open market, through privately‑negotiated transactions, by block‑purchase.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Company expects to make the share repurchases from time to time in the open market, through privately-negotiated transactions, by block-purchase"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "52efea11f02c830a4f6ff5cf3714a8ed20edbd289f086e594d1649d7ea095b7b"
+ ]
+}

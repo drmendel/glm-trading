@@ -1,0 +1,74 @@
+{
+ "filing_id": "0001157523-23-001178",
+ "form": "8-K",
+ "accepted_utc": "2023-07-28T12:01:03.000Z",
+ "ok": true,
+ "summary": "The filing reports a mix of quarterly performance improvements and some declines, updates full‑year guidance, and shows a modest increase in debt. Overall, the results provide several positive signals for shareholders.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for Q2 2023 were $4,822 million, up 7.5% from $4,484 million in Q2 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Sales $4,822 $4,484 +7.5%"
+  },
+  {
+   "id": "F2",
+   "statement": "GAAP diluted earnings per share for Q2 2023 declined 17% to $0.60 from $0.72 in Q2 2022.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "EPS (diluted) $0.60 $0.72 -17%"
+  },
+  {
+   "id": "F3",
+   "statement": "Base Business diluted earnings per share for Q2 2023 increased 7% to $0.77 from $0.72 in Q2 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Base Business EPS (diluted) $0.77 $0.72 +7%"
+  },
+  {
+   "id": "F4",
+   "statement": "GAAP gross profit margin rose 80 basis points to 57.8% in Q2 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "GAAP Gross profit margin and Base Business Gross profit margin* both increased 80 basis points to 57.8%"
+  },
+  {
+   "id": "F8",
+   "statement": "The company now expects full‑year 2023 net sales growth of 5% to 8%.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "The Company now expects net sales growth to be 5% to 8% including the benefit from our acquisitions"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "Operating profit for Q2 2023 was $974 million, a 10% increase over $884 million in Q2 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit $974 $884 10%",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "Net cash provided by operations for the first six months of 2023 was $1,457 million, up from $914 million in the same period 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Net cash provided by operations 1,457 914",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Total debt as of June 30, 2023 increased to $8,989 million from $8,766 million at year‑end 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Total debt $8,989 $8,766 $7,986",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "527b315b491b2c3a315169e3bf7dca1aa5de57953be079850645ba3b99f72cba"
+ ]
+}

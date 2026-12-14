@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001628280-25-055830",
+ "form": "8-K",
+ "accepted_utc": "2025-12-08T21:17:39.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated entered into a $1.35 billion term loan facility with multiple maturities and low interest rates. The agreement includes covenants on cash flow and indebtedness ratios.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company entered into a senior unsecured term loan facility with an aggregate principal amount of up to $900 million, maturing on December 8, 2028.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "providing for a senior unsecured term loan facility in the aggregate principal amount of up to $900 million, maturing on December 8, 2028"
+  },
+  {
+   "id": "F2",
+   "statement": "The Company also secured a senior unsecured term loan facility with an aggregate principal amount of up to $450 million, maturing on December 6, 2030.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "and a senior unsecured term loan facility in the aggregate principal amount of up to $450 million maturing on December 6, 2030"
+  },
+  {
+   "id": "F3",
+   "statement": "On December 8, 2025, the Company borrowed $1.35 billion under the Term Loan Facilities, the full amount available.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "the Company borrowed $1.35 billion under the Term Loan Facilities, the full amount available under the Term Loan Facilities."
+  },
+  {
+   "id": "F5",
+   "statement": "For the three‑year facility, the applicable rate for Term SOFR loans varies from 0.750% to 1.250%.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "For the Three-Year Term Loan Facility, the applicable rate for Term SOFR rate loans varies from 0.750% to 1.250%"
+  },
+  {
+   "id": "F6",
+   "statement": "For the five‑year facility, the applicable rate for Term SOFR loans varies from 0.875% to 1.500%.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "For the Five-Year Term Loan Facility, the applicable rate for Term SOFR rate loans varies from 0.875% to 1.500%"
+  },
+  {
+   "id": "F7",
+   "statement": "The agreement requires a consolidated cash flow‑to‑fixed charges ratio of at least 1.5 to 1.0.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The consolidated cash flow/fixed charges ratio requires the Company to maintain a consolidated adjusted operating cash flow to consolidated adjusted fixed charges ratio of 1.5 to 1.0 or higher."
+  },
+  {
+   "id": "F8",
+   "statement": "The agreement requires a consolidated funded indebtedness‑to‑cash flow ratio of no more than 6.0 to 1.0.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The consolidated funded indebtedness/cash flow ratio requires the Company to maintain a consolidated adjusted funded indebtedness to consolidated adjusted operating cash flow ratio of 6.0 to 1.0 or lower."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Proceeds are intended to refinance the Company’s $1.20 billion bridge term loan facility and for general corporate purposes, including possible stock repurchases.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The proceeds of the Term Loan Facilities are intended to be used (i) to refinance the Company’s $1.20 billion senior unsecured bridge term loan facility ...",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "95289adac5144e689887d0de8472959542aba067e0409de50e5c2655b1a89ad0"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000055785-24-000081",
+ "form": "8-K",
+ "accepted_utc": "2024-07-23T10:32:25.000Z",
+ "ok": true,
+ "summary": "The filing reports second‑quarter 2024 results and updates the company's 2024 outlook. Key points include a modest decline in net sales, strong earnings growth, lower capital spending and an optimistic guidance revision.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Second quarter 2024 net sales were $5.0 billion, down 2 percent versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales of $5.0 billion were down 2 percent, with organic sales growth of 4 percent versus the prior year."
+  },
+  {
+   "id": "F2",
+   "statement": "Adjusted earnings per share for Q2 2024 were $1.96, up 19 percent versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted earnings per share were $1.61; adjusted earnings per share were $1.96, up 19 percent versus prior year"
+  },
+  {
+   "id": "F3",
+   "statement": "Q2 2024 operating profit was $655 million, a 480 percent increase from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating Profit 655 113 +480 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Year‑to‑date cash provided by operations was $1.5 billion, higher than $1.4 billion in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Year-to-date cash provided by operations was $1.5 billion compared to $1.4 billion last year"
+  },
+  {
+   "id": "F5",
+   "statement": "Year‑to‑date capital spending was $352 million, lower than $389 million in the prior year.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Year-to-date capital spending was $352 million compared to $389 million last year"
+  },
+  {
+   "id": "F6",
+   "statement": "Total debt was $8.0 billion as of June 30 2024, unchanged from December 31 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Total debt was $8.0 billion as of June 30, 2024, consistent with December 31, 2023, levels"
+  },
+  {
+   "id": "F7",
+   "statement": "Adjusted operating profit is now expected to grow at a mid‑to‑high teens percentage rate on a constant‑currency basis, up from low‑teen expectations.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Adjusted Operating Profit is now expected to grow at a mid-to-high teens percentage rate on a constant-currency basis."
+  },
+  {
+   "id": "F8",
+   "statement": "Adjusted earnings per share is now expected to grow at a mid‑to‑high teens percentage rate on a constant‑currency basis, an increase from low‑teens expectations.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Adjusted Earnings Per Share is now expected to grow at a mid-to-high teens percentage rate on a constant-currency basis, an increase from previous expectations of low-teens growth."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "3c19d7671e9d3374c0a79864ad4f2e76bfef835a3475f283f24cfbd8f4cee90f"
+ ]
+}

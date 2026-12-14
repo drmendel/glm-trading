@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-24-221344",
+ "form": "10-Q",
+ "accepted_utc": "2024-09-18T19:35:07.000Z",
+ "ok": true,
+ "summary": "The quarter showed declines in sales, profit and earnings, while cash flow improved and the company reduced its share repurchases and net debt issuances. These results highlight pressure on margins but stronger liquidity.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales decreased 1 percent YoY to $4,848.1 million in the first quarter of fiscal 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales $ 4,848.1 (1) %"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit decreased 11 percent YoY to $831.5 million in the first quarter of fiscal 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit 831.5 (11) %"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit margin fell 180 basis points to 17.2 percent in the first quarter of fiscal 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit margin of 17.2 percent decreased 180 basis points"
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted operating profit decreased 4 percent YoY to $865.3 million in the first quarter of fiscal 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Adjusted operating profit (a) 865.3 (4) %"
+  },
+  {
+   "id": "F5",
+   "statement": "Diluted earnings per share decreased 10 percent YoY to $1.03 in the first quarter of fiscal 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted earnings per share $ 1.03 (10) %"
+  },
+  {
+   "id": "F6",
+   "statement": "Cash provided by operations increased to $624 million from $378 million year‑over‑year, indicating stronger liquidity.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "cash provided by operations was $624 million compared to $378 million"
+  },
+  {
+   "id": "F7",
+   "statement": "The company repurchased $300 million of common stock in the quarter, down from $500 million in the prior year.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "We paid $300 million for purchases of common stock for treasury in the first quarter of fiscal 2025, compared to $500 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Net debt issuances fell to $238 million from $552 million a year ago, reducing borrowing activity.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "We had $238 million of net debt issuances in the first quarter of fiscal 2025, compared to $552 million of net debt issuances in the same period a year ago"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "843fcad8cd322849f838f6d32453f8a15ba1a74b0d92835eb06144af1101b648"
+ ]
+}

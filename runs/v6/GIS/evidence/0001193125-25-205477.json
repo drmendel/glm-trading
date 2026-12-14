@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-25-205477",
+ "form": "8-K",
+ "accepted_utc": "2025-09-17T11:05:18.000Z",
+ "ok": true,
+ "summary": "The filing reports a mixed first‑quarter performance with lower net sales but a strong profit boost from divestitures, while adjusted earnings and tax rates deteriorated. The company reaffirmed guidance indicating flat organic sales and lower adjusted profit and EPS for the full year.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $4.5 billion, down 7 percent in the quarter ended August 24, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales of $4.5 billion decreased 7 percent, including a 4-point headwind from the net impact of divestitures and acquisitions; organic net sales 1 were down 3 percent"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit was $1.7 billion, up 108 percent in the quarter ended August 24, 2025, driven by a $1.05 billion divestiture gain.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit of $1.7 billion increased 108 percent, including a $1.05 billion gain on the U.S. yogurt divestiture; adjusted operating profit of $711 million was down 18 percent in constant currency"
+  },
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share were $2.22, up 116 percent in the quarter ended August 24, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted EPS of $2.22 increased 116 percent; adjusted diluted EPS of $0.86 was down 20 percent in constant currency"
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted operating profit was $711 million, down 18 percent in constant currency for the quarter ended August 24, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "adjusted operating profit of $711 million was down 18 percent in constant currency"
+  },
+  {
+   "id": "F5",
+   "statement": "Share repurchases totaled $500 million in the quarter, up from $300 million a year ago.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The company’s share repurchase activity in the first quarter totaled $500 million compared to $300 million in share repurchases a year ago."
+  },
+  {
+   "id": "F6",
+   "statement": "Dividends paid were $331 million, down from $338 million a year ago.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Dividends paid totaled $331 million compared to $338 million a year ago."
+  },
+  {
+   "id": "F7",
+   "statement": "The effective tax rate was 25.6 percent, higher than 21.8 percent a year ago.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "The effective tax rate in the quarter was 25.6 percent compared to 21.8 percent last year"
+  },
+  {
+   "id": "F8",
+   "statement": "Adjusted operating profit and adjusted diluted EPS are expected to be down 10 to 15 percent in constant currency for fiscal 2026.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "Adjusted operating profit and adjusted diluted EPS are both expected to be down 10 to 15 percent in constant currency."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "706cfab129a5321f2ee03424eabdfbc7fe411d9fcc6d48c596aa4be3f9547c82"
+ ]
+}

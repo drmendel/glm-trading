@@ -1,0 +1,42 @@
+{
+ "filing_id": "0000021665-24-000042",
+ "form": "8-K",
+ "accepted_utc": "2024-10-25T12:00:22.000Z",
+ "ok": true,
+ "summary": "The filing reports a press release of Q3 2024 earnings and a restructuring of the skin health reporting segment. The segment realignment does not affect consolidated results and the recast data are not a restatement.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On October 25, 2024, Colgate-Palmolive Company issued a press release announcing its earnings for the quarter ended September 30, 2024.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "On October 25, 2024, Colgate-Palmolive Company (the “Company”) issued a press release announcing its earnings for the quarter ended September 30, 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "In connection with management changes, the Company realigned the reporting structure of its skin health business effective July 1, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "In connection with management changes, the Company realigned the reporting structure of its skin health business effective July 1, 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "The segment realignment has no impact on the Company's consolidated results of operations or financial position.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "with no impact on the Company's consolidated results of operations or financial position."
+  },
+  {
+   "id": "F4",
+   "statement": "The recast financial information in Exhibit 99.2 does not represent a restatement of previously issued financial statements.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "The recast financial information contained in Exhibit 99.2 does not represent a restatement of previously issued financial statements."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ca1642d77022ff1d584a212feff2ecb59ae5db4c0a15eea8dbdd04c80faf6c2f"
+ ]
+}

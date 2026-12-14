@@ -1,0 +1,74 @@
+{
+ "filing_id": "0000764180-23-000112",
+ "form": "8-K",
+ "accepted_utc": "2023-08-01T11:06:00.000Z",
+ "ok": true,
+ "summary": "Altria reaffirmed its 2023 adjusted EPS guidance and reported mixed financial results, including higher earnings per share but lower revenues. The company completed the NJOY acquisition, repaid debt, and continued share buybacks and dividend payments.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Altria reaffirmed its guidance to deliver 2023 full-year adjusted diluted EPS in a range of $4.89 to $5.03.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "we reaffirm our guidance to deliver 2023 full-year adjusted diluted EPS in a range of $4.89 to $5.03"
+  },
+  {
+   "id": "F4",
+   "statement": "Altria repurchased 10.4 million shares at an average price of $45.37, costing $472 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "we repurchased 10.4 million shares at an average price of $45.37, for a total cost of $472 million."
+  },
+  {
+   "id": "F5",
+   "statement": "Altria paid dividends of $1.7 billion in Q2 and $3.4 billion for the first half of 2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "We paid dividends of $1.7 billion and $3.4 billion in the second quarter and first half, respectively."
+  },
+  {
+   "id": "F6",
+   "statement": "Adjusted diluted EPS increased 5.0% to $2.50 for the first half of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted diluted EPS increased 5.0% to $2.50"
+  },
+  {
+   "id": "F7",
+   "statement": "Net revenues decreased 0.5% to $6.5 billion in the second quarter of 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net revenues decreased 0.5% to $6.5 billion"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Altria completed its acquisition of NJOY Holdings, Inc. on June 1, 2023, paying $2.75 billion in cash.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "On June 1, 2023, we completed our acquisition of NJOY Holdings, Inc. (NJOY Transaction), paying $2.75 billion in cash.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "In July, Altria received a final payment of approximately $1.8 billion from PMI and used it to fully repay its $2 billion term loan.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "In July, we received final payment of approximately $1.8 billion (including interest) from PMI ... The proceeds were subsequently applied to the full repayment of the outstanding $2 billion term loan.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Altria expects 2023 capital expenditures to be between $175 million and $225 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "we continue to expect our 2023 capital expenditures to be between $175 million and $225 million.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "e8edc4510599e0a0f9239349b6e868d5bb8c3cb5d56e4d6e305b5450ab2951f3"
+ ]
+}

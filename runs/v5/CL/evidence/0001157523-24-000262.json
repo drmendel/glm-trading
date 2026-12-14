@@ -1,0 +1,52 @@
+{
+ "filing_id": "0001157523-24-000262",
+ "form": "8-K",
+ "accepted_utc": "2024-02-15T21:30:40.000Z",
+ "ok": true,
+ "summary": "Colgate announced the election of a new board member with extensive consumer‑products experience and the retirement of a long‑standing director. The changes are presented as routine governance updates.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Colgate elected Brian Newman, Executive Vice President and Chief Financial Officer of United Parcel Service, Inc., to the Board, effective March 15, 2024.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "elected Brian Newman, Executive Vice President and Chief Financial Officer of United Parcel Service, Inc. (“UPS”), to the Colgate Board, effective March 15, 2024."
+  },
+  {
+   "id": "F4",
+   "statement": "Mr. Newman, 55, will bring extensive financial and global business leadership experience and expertise in the consumer products industry to Colgate’s Board.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Mr. Newman, 55, will bring extensive financial and global business leadership experience and expertise in the consumer products industry to Colgate’s Board."
+  },
+  {
+   "id": "F5",
+   "statement": "In accordance with Colgate’s mandatory director retirement policy, Stephen I. Sadove, 72, will retire as a director at the end of his current term.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "In accordance with Colgate’s mandatory director retirement policy, Stephen I. Sadove, 72, will retire as a director at the end of his current term"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Stephen I. Sadove, 72, will retire as a director at the end of his current term and will not stand for reelection to the Board.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Stephen I. Sadove, 72, will retire as a director at the end of his current term and will not stand for reelection to the Board.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Mr. Newman will receive compensation as a non‑employee director in accordance with Colgate’s director compensation program.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Newman will receive compensation as a non-employee director in accordance with Colgate’s director compensation program.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "7f328bfd7476a15a316a278f8ee141576eda591c60a31f96897f62c9db2a0cd4"
+ ]
+}

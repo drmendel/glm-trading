@@ -1,0 +1,44 @@
+{
+ "filing_id": "0000104169-25-000143",
+ "form": "8-K",
+ "accepted_utc": "2025-09-05T20:07:39.000Z",
+ "ok": true,
+ "summary": "Walmart disclosed that its CFO entered a Rule 10b5-1 trading plan to sell up to 40,000 shares in early 2026. The filing also notes the expiration of his prior plan and ongoing stock ownership requirements.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "CFO John David Rainey is scheduled to sell 20,000 shares of Walmart common stock on each of two dates in early 2026, for a maximum of 40,000 shares.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Mr. Rainey is scheduled to sell 20,000 shares of the Company’s common stock on each of two scheduled trade dates (February 2, 2026 and March 2, 2026) at prevailing market prices."
+  },
+  {
+   "id": "F3",
+   "statement": "Rainey must hold Walmart stock equal in value to at least five times his base salary under the company’s stock ownership guidelines.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "under which he is required to hold Company stock equal in value to at least five times his base salary."
+  },
+  {
+   "id": "F4",
+   "statement": "All transactions under the new trading plan will be publicly disclosed through Form 144 and Form 4 filings with the SEC.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Any transactions under the Plan will be disclosed publicly through Form 144 and Form 4 filings with the Securities and Exchange Commission to the extent required by law."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Rainey's existing Rule 10b5-1 plan entered on September 6, 2024 expires when the last trade under the Old Plan is executed on December 1, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Mr. Rainey’s Rule 10b5-1 plan, which was entered into on September 6, 2024 (the “Old Plan”), expires when the last trade under the Old Plan is executed on December 1, 2025.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "a68485bdf6da0f1ddbb998a54a9f676e1824c2d054af771f19b60acdb2c13923"
+ ]
+}

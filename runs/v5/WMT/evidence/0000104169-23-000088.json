@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000104169-23-000088",
+ "form": "8-K",
+ "accepted_utc": "2023-08-17T10:59:53.000Z",
+ "ok": true,
+ "summary": "The 8‑K filing only announces that Walmart will issue a press release and financial presentation covering results for the three and six months ended July 31, 2023. No specific financial figures or other price‑relevant information are disclosed in the filing itself.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "feda55bb24d827188edbe0183cdd24119e86d9584436f9044ed3a38f8cd696b5"
+ ]
+}

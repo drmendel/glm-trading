@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000080424-23-000096",
+ "form": "8-K",
+ "accepted_utc": "2023-10-18T13:50:54.000Z",
+ "ok": true,
+ "summary": "The filing reports that Procter & Gamble issued a press release announcing its first‑quarter results and provided related conference call slides. No quantitative or price‑relevant information is disclosed in the filing.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "aa1d68c375e77a52b7e6c396253d97eb94674725fb9cc65039f5ad241efab31c"
+ ]
+}

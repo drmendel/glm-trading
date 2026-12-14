@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001193125-24-018146",
+ "form": "8-K",
+ "accepted_utc": "2024-01-29T21:20:13.000Z",
+ "ok": true,
+ "summary": "The filing reports that Procter & Gamble completed a public offering of two series of senior notes. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company closed an underwritten public offering of $600,000,000 aggregate principal amount of 4.350% Notes due January 29, 2029 and $750,000,000 aggregate principal amount of 4.550% Notes due January 29, 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "closed an underwritten public offering of $600,000,000 aggregate principal amount of 4.350% Notes due January 29, 2029 and $750,000,000 aggregate principal amount of 4.550% Notes due January 29, 2034"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "2d5b783de04c483e3d6b35f4b079a8e43dfb95bd3feeea13fbae1f9ef619f00e"
+ ]
+}

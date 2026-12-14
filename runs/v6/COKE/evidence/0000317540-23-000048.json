@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-23-000048",
+ "form": "8-K",
+ "accepted_utc": "2023-11-01T20:14:28.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported modest sales growth and improved operating margins in Q3 2023, while net income fell due to one‑time charges. The company also became net‑debt‑free, increased capital spending and dividends, but saw a decline in case volume.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 5% to $1.71 billion in the third quarter of 2023 versus the third quarter of 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 5% to $1.71 billion in the third quarter of 2023 (a) and increased 9% to $5.02 billion in the first nine months of 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "Income from operations in the third quarter of 2023 was $216.3 million, up 14% from $189.9 million in the third quarter of 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in the third quarter of 2023 was $216.3 million, compared to $189.9 million in the third quarter of 2022, an increase of 14%."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating margin for the third quarter of 2023 was 12.6%, up 90 basis points from 11.7% in the third quarter of 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the third quarter of 2023 was 12.6% as compared to 11.7% in the third quarter of 2022, an increase of 90 basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income in the third quarter of 2023 was $92.1 million, a decline of $26.7 million from $118.8 million in the third quarter of 2022.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income in the third quarter of 2023 was $92.1 million, compared to $118.8 million in the third quarter of 2022, a decline of $26.7 million."
+  },
+  {
+   "id": "F5",
+   "statement": "Cash on hand exceeded outstanding debt, making the company net debt free for the first time in almost 40 years.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "our cash on hand exceeded our outstanding debt balance, making us net debt free for the first time in almost 40 years."
+  },
+  {
+   "id": "F6",
+   "statement": "The company invested $152.3 million in capital expenditures in the first nine months of 2023.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "In the first nine months of 2023, we invested $152.3 million in capital expenditures as we continue to optimize our supply chain and invest for future growth."
+  },
+  {
+   "id": "F7",
+   "statement": "Cash dividends paid in the first nine months of 2023 were $42.182 million, up from $7.030 million in the same period of 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash dividends paid $ (42,182) $ (7,030)"
+  },
+  {
+   "id": "F8",
+   "statement": "Standard physical case volume declined 1.4% in the third quarter of 2023 and 2.8% in the first nine months of 2023.",
+   "category": "production",
+   "direction": "negative",
+   "quote": "Standard physical case volume declined 1.4% in the third quarter of 2023 and decreased 2.8% in the first nine months of 2023."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0f6dd70bda48e949829e3289d210f1d87e28031c27351c58fe44b5fef938171b"
+ ]
+}

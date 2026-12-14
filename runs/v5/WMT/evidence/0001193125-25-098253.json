@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-25-098253",
+ "form": "8-K",
+ "accepted_utc": "2025-04-28T10:12:13.000Z",
+ "ok": true,
+ "summary": "Walmart announced the issuance of several new senior unsecured debt series totaling $4 billion in principal. The offerings are expected to generate approximately $3.98 billion in net proceeds.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On April 28, 2025, Walmart sold Floating Rate Notes due 2027 at a price equal to 100.000% of principal.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Floating Rate Notes will be sold to the public at a price equal to 100.000% of the aggregate principal amount of the Floating Rate Notes."
+  },
+  {
+   "id": "F2",
+   "statement": "On April 28, 2025, Walmart sold 4.100% Notes due 2027 at a price equal to 99.987% of principal.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The 2027 Notes will be sold to the public at a price equal to 99.987% of the aggregate principal amount of the 2027 Notes."
+  },
+  {
+   "id": "F3",
+   "statement": "On April 28, 2025, Walmart sold 4.350% Notes due 2030 at a price equal to 99.827% of principal.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The 2030 Notes will be sold to the public at a price equal to 99.827% of the aggregate principal amount of the 2030 Notes."
+  },
+  {
+   "id": "F4",
+   "statement": "On April 28, 2025, Walmart sold 4.900% Notes due 2035 at a price equal to 99.992% of principal.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The 2035 Notes will be sold to the public at a price equal to 99.992% of the aggregate principal amount of the 2035 Notes."
+  },
+  {
+   "id": "F5",
+   "statement": "On April 28, 2025, Walmart expects aggregate net proceeds of $3,984,802,500 from the debt offerings.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The aggregate net proceeds to the Company from the sale of the Notes, after underwriting discounts, but before transaction expenses allocable to the sale of the Notes, will be $3,984,802,500."
+  },
+  {
+   "id": "F6",
+   "statement": "On April 28, 2025, the notes were priced at an aggregate of $3,998,052,500 before discounts and transaction expenses.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Notes will be sold to the public at an aggregate price of $3,998,052,500 before underwriting discounts and transaction expenses allocable to the sale of the Notes."
+  },
+  {
+   "id": "F7",
+   "statement": "On April 28, 2025, each new series of notes was designated as senior, unsecured debt securities of Walmart.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "senior, unsecured debt securities of the Company"
+  },
+  {
+   "id": "F8",
+   "statement": "On April 28, 2025, Walmart obtained a legality opinion confirming the issuance of the notes is lawful.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Legality Opinion of Hunton Andrews Kurth LLP, counsel to the Company, dated April 28, 2025"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "29748d747deccd9576d0480400ef303bbae05289ff9a1c53557630207463bcf2"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "filing_id": "0000909832-23-000036",
+ "form": "8-K",
+ "accepted_utc": "2023-08-16T22:54:34.000Z",
+ "ok": true,
+ "summary": "Costco disclosed the election of a new board member and provided details on her background and compensation. The filing also listed the current number of Costco warehouses worldwide.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On August 16, 2023, the Board of Directors elected Helena Buonanno Foulkes as a director.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "On August 16, 2023, the Board of Directors elected Helena Buonanno Foulkes as a director."
+  },
+  {
+   "id": "F2",
+   "statement": "Her compensation will be the standard fees paid to all non-executive board members and participation in the Company's 2019 Incentive Plan.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Her compensation will be the standard fees paid to all non-executive board members and participation in the Company's 2019 Incentive Plan."
+  },
+  {
+   "id": "F3",
+   "statement": "Most recently, Ms. Foulkes was CEO of Hudson's Bay Company.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Most recently, Ms. Foulkes was CEO of Hudson's Bay Company."
+  },
+  {
+   "id": "F4",
+   "statement": "She spent 25 years at CVS Health, including as President of CVS Pharmacy and Executive Vice President of CVS Health.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "She spent 25 years at CVS Health, including as President of CVS Pharmacy and Executive Vice President of CVS Health."
+  },
+  {
+   "id": "F5",
+   "statement": "Ms. Foulkes is also a member of the boards of directors of Follett Higher Education, PM Pediatrics, Harry's Inc., and Skillsoft.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Ms. Foulkes is also a member of the boards of directors of Follett Higher Education, PM Pediatrics, Harry's Inc., and Skillsoft."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "Costco currently operates 858 warehouses, including 590 in the United States and Puerto Rico, 107 in Canada, 40 in Mexico, 32 in Japan.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Costco currently operates 858 warehouses, including 590 in the United States and Puerto Rico, 107 in Canada, 40 in Mexico, 32 in Japan.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "d48491704857a5034efa4f77f42127d4bc0a61ffcbf9be44fad7006fa7099748"
+ ]
+}

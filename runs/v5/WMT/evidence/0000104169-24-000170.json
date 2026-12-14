@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000104169-24-000170",
+ "form": "8-K",
+ "accepted_utc": "2024-11-19T11:59:42.000Z",
+ "ok": true,
+ "summary": "The filing only announces that Walmart will issue a press release and financial presentation covering its three- and nine‑month results ending October 31, 2024. No specific financial or operational data are disclosed in the filing itself.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "f4dae329adcf715a721902e8be2a434bde5e3e2b5f5a6385be2d12db89d1b5ec"
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "filing_id": "0000909832-25-000023",
+ "form": "8-K",
+ "accepted_utc": "2025-04-16T21:13:44.000Z",
+ "ok": true,
+ "summary": "Costco announced an increase in its quarterly cash dividend and provided operational updates on its warehouse footprint and e‑commerce presence. These items may influence investor sentiment over the next few weeks.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board of Directors increased the quarterly cash dividend from $1.16 to $1.30 per share, $5.20 on an annualized basis.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Board of Directors declared a quarterly cash dividend on the Company's common stock and approved a quarterly increase from $1.16 to $1.30 per share, $5.20 on an annualized basis."
+  },
+  {
+   "id": "F2",
+   "statement": "The quarterly dividend is payable on May 16, 2025, to shareholders of record at the close of business on May 2, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The quarterly dividend is payable May 16, 2025, to shareholders of record at the close of business on May 2, 2025."
+  },
+  {
+   "id": "F4",
+   "statement": "Costco also operates e‑commerce sites in the U.S., Canada, the U.K., Mexico, Korea, Taiwan, Japan and Australia.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Costco also operates e-commerce sites in the U.S., Canada, the U.K., Mexico, Korea, Taiwan, Japan and Australia."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Costco currently operates 904 warehouses, including 623 in the United States and Puerto Rico, 109 in Canada, and 41 in Mexico.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "Costco currently operates 904 warehouses, including 623 in the United States and Puerto Rico, 109 in Canada, 41 in Mexico.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "a1ef4450208541e6f464c919b5b20578b8f1abf08540994ef37233e27e3340b8"
+ ]
+}

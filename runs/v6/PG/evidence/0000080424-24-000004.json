@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000080424-24-000004",
+ "form": "8-K",
+ "accepted_utc": "2024-01-09T21:16:25.000Z",
+ "ok": true,
+ "summary": "The filing announces a quarterly dividend of $0.9407 per share payable in February 2024. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board declared a quarterly dividend of $0.9407 per share payable on or after February 15, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "declared a quarterly dividend of $0.9407 per share on the Common Stock and on the Series A"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a5c95a5f30590103e16a2d1f258de2902d036f261e913e9f2e6111797af7db14"
+ ]
+}

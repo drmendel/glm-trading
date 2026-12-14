@@ -1,0 +1,66 @@
+{
+ "filing_id": "0000080424-25-000013",
+ "form": "10-Q",
+ "accepted_utc": "2025-01-22T21:16:26.000Z",
+ "ok": true,
+ "summary": "The filing reports modest growth in net sales and earnings per share for the six months ended December 31, 2024, while noting higher expenses and a one‑time restructuring charge. The effective tax rate fell slightly and gross margin slipped marginally.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "For the six months ended December 31, 2024, net sales increased 1% to $43.6 billion versus the prior year period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 1% to $43.6 billion versus the prior year period."
+  },
+  {
+   "id": "F3",
+   "statement": "During the period ended September 30, 2024, the company recorded incremental restructuring charges of approximately $0.8 billion after tax.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded incremental restructuring charges of approximately $0.8 billion after tax"
+  },
+  {
+   "id": "F4",
+   "statement": "For the six months ended December 31, 2024, the effective income tax rate was 21.3%, compared with 21.8% in the prior year period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The effective income tax rate for the six months ended December 31, 2024, was 21.3%, compared to 21.8% for the six months ended December 31, 2023."
+  },
+  {
+   "id": "F5",
+   "statement": "For the six months ended December 31, 2024, gross margin decreased 10 basis points to 52.2% of net sales.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross margin decreased 10 basis points to 52.2% of net sales for the period."
+  },
+  {
+   "id": "F7",
+   "statement": "For the six months ended December 31, 2024, interest expense was $478 million, an increase of $6 million versus the prior year period.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Interest expense was $478 million for the period, an increase of $6 million versus the prior year period."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "For the six months ended December 31, 2024, diluted earnings per share increased 8% to $3.49 versus the prior year period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted EPS increased 8% to $3.49 versus the prior year period.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "For the six months ended December 31, 2024, total SG&A spending increased 1% to $11.2 billion versus the prior year period.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Total SG&A spending increased 1% to $11.2 billion versus the prior year period.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "7ced0bcf2e19025c89b52a1a7ee4e0f16b8772ecfcb9b15d3de1764955b879fb"
+ ]
+}

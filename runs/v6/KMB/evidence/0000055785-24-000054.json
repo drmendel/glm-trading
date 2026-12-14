@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000055785-24-000054",
+ "form": "10-Q",
+ "accepted_utc": "2024-04-23T13:28:23.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark reported modest declines in sales but improvements in profitability and cash flow generation in Q1 2024. The company also continued share repurchases and outlined ongoing transformation‑initiative costs.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $5.1 billion in Q1 2024, a 1 percent decrease versus the year‑ago quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales of $5.1 billion decreased 1 percent compared to the year-ago period"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit was $853 million in Q1 2024, up from $787 million in Q1 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit was $853 in 2024 and $787 in 2023."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income attributable to Kimberly‑Clark was $647 million in Q1 2024, compared with $566 million in Q1 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Income Attributable to Kimberly-Clark Corporation was $647 in 2024 compared to $566 in 2023"
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share were $1.91 in Q1 2024, versus $1.67 in Q1 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "diluted earnings per share were $1.91 in 2024 compared to $1.67 in 2023."
+  },
+  {
+   "id": "F5",
+   "statement": "Cash provided by operations was $438 million for the first three months of 2024, down from $613 million in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash provided by operations was $438 for the first three months of 2024 compared to $613 in the prior year."
+  },
+  {
+   "id": "F6",
+   "statement": "Capital spending was $194 million in the three months ended March 31 2024, compared with $201 million in the prior year.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "our capital spending was $194 compared to $201 in the prior year"
+  },
+  {
+   "id": "F7",
+   "statement": "In January 2024 the company repurchased 147,161 shares at an average price of $122.29 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "January 1 to January 31 147,161 $ 122.29"
+  },
+  {
+   "id": "F8",
+   "statement": "First‑quarter transformation‑initiative charges were $45 million pre‑tax ($34 million after tax) in Q1 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "First quarter total transformation initiative charges were $45 pre-tax ($34 after tax)."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "6e2b523dc1bb7fe17e67b5034fd37dec22ff1e714c022d9cfe81f64614e87aad"
+ ]
+}

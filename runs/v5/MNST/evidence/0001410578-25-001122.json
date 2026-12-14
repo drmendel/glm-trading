@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001410578-25-001122",
+ "form": "10-Q",
+ "accepted_utc": "2025-05-09T01:04:07.000Z",
+ "ok": true,
+ "summary": "The 10‑Q shows modest declines in net sales but improvements in gross profit margin, operating income and cash flow. Expenses rose and the company reduced its term‑loan balance.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $1.85 billion for the three‑months ended March 31, 2025, a decrease of approximately $44.5 million, or 2.3% lower.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales were $1.85 billion for the three-months ended March 31, 2025, a decrease of approximately $44.5 million, or 2.3% lower"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit was $1.05 billion for the three‑months ended March 31, 2025, an increase of approximately $20.8 million, or 2.0% higher, and gross‑profit margin rose to 56.5% from 54.1% a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit was $1.05 billion for the three-months ended March 31, 2025, an increase of approximately $20.8 million, or 2.0% higher"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income was $569.7 million for the three‑months ended March 31, 2025, an increase of approximately $27.8 million, or 5.1% higher than the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income was $569.7 million for the three-months ended March 31, 2025, an increase of approximately $27.8 million, or 5.1% higher"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income was $443.0 million for the three‑months ended March 31, 2025, an increase of $0.9 million, or 0.2% higher than the same period in 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income was $443.0 million for the three-months ended March 31, 2025, an increase of $0.9 million, or 0.2% higher"
+  },
+  {
+   "id": "F6",
+   "statement": "Promotional allowances, commissions and other expenses were $317.5 million for the three‑months ended March 31, 2025, an increase of $17.8 million, or 5.9% higher.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Promotional allowances, commissions and other expenses, as described in the footnote below, were $317.5 million for the three-months ended March 31, 2025, an increase of $17.8 million, or 5.9% higher"
+  },
+  {
+   "id": "F7",
+   "statement": "In April 2025, the Company repaid the remaining outstanding balance of $200.0 million on the term loan, reducing its debt.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "In April 2025, the Company repaid the remaining outstanding balance of $200.0 million on the Term Loan."
+  },
+  {
+   "id": "F8",
+   "statement": "At March 31, 2025, the Company held $1.90 billion in cash and cash equivalents.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "At March 31, 2025, we had $1.90 billion in cash and cash equivalents."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "Cash provided by operating activities was $507.6 million for the three‑months ended March 31, 2025, compared with $412.1 million a year earlier.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Cash provided by operating activities was $507.6 million for the three-months ended March 31, 2025, as compared with $412.1 million for the three-months ended March 31, 2024",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "9b7179000b8efd891b8bdd1337900753649fc079222267f2a4a58f66d14be368"
+ ]
+}

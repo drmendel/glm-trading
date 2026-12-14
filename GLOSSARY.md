@@ -17,7 +17,7 @@ The share of the strategy's equity held in the **Asset**: its **Exposure**. Long
 _Avoid_: Holding
 
 **Exposure**:
-The value held in the **Asset** divided by the strategy's equity, from 0 % to 150 % in v4. Above 100 % the difference is borrowed; below 100 % the rest is cash earning the T-bill yield.
+The value held in the **Asset** divided by the strategy's equity: 0 % to 100 % in v6, the rest cash earning the T-bill yield (0 % to 150 % in v4 and v5, where the part above 100 % was borrowed).
 _Avoid_: Weight, allocation, leverage (leverage is exposure above 100 %)
 
 **BUY / SELL / HOLD**:
@@ -29,8 +29,8 @@ An explicit, coded condition that shapes or overrides a **Decision**. In v4: R2 
 _Avoid_: Filter, guardrail, check
 
 **Volatility Rule** (R2):
-Target **Exposure** = min(150 %, 3-year volatility / 60-day volatility): more than 100 % when the **Asset** is calmer than usual, less when it is more volatile.
-_Avoid_: Volatility target, leverage rule
+The coded rule that sizes the **Exposure** from volatility. v6: min(100 %, 5 % / the **Asset**'s 60-day volatility), a volatility target that keeps the maximum drawdown small. v5: min(150 %, SPY 3-year / 60-day volatility). v4: the same with the **Asset**'s own volatility.
+_Avoid_: Leverage rule, position limit
 
 **Red Flag**:
 The LLM's **Assessment** YES, with confidence of at least 0.6, citing a verified fact from a **NEW Filing**: a severe negative surprise about the business. It sets the **Exposure** to zero for the week (R1).
@@ -109,9 +109,13 @@ Any way a **Decision** is influenced by information not available at its **Decis
 _Avoid_: Leakage, data snooping
 
 **Holdout**:
-Stocks (KO, PEP) run once with the frozen v4 workflow over the **Test Period** window, chosen before any of their prices after the **Knowledge Cutoff** were looked at: the honest out-of-sample test of v4.
+Stocks run once with a frozen workflow over the **Test Period** window, chosen before any of their prices after the **Knowledge Cutoff** were looked at: the honest out-of-sample test. v5 and v6: PG, CL, KMB, GIS, HSY, MO, MNST, WMT, COST. v4: KO, PEP.
 _Avoid_: Validation set, second test
 
 **Ablation**:
 The same run with the **Red Flag** veto switched off, to measure what the LLM adds.
 _Avoid_: Baseline (the **Baseline** is buy-and-hold)
+
+**Drawdown**:
+The fall of the strategy's equity from its previous peak; the maximum drawdown is the largest such fall in a run. v6 aims at a maximum drawdown of about 5–10 %.
+_Avoid_: Loss, decline

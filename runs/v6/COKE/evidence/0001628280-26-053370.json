@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001628280-26-053370",
+ "form": "10-Q",
+ "accepted_utc": "2026-08-05T20:16:10.000Z",
+ "ok": true,
+ "summary": "The filing reports higher net sales and volume growth but lower margins and net income in the second quarter of 2026. It also notes capital spending, debt repayments and remaining share repurchase authorization.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 10.6% to $2.1 billion in the second quarter of 2026 versus the second quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 10.6% to $2.1 billion in the second quarter of 2026."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross margin in the second quarter of 2026 decreased 210 basis points to 37.9% compared with the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross margin in the second quarter of 2026 decreased 210 basis points to 37.9%."
+  },
+  {
+   "id": "F4",
+   "statement": "Income from operations decreased $0.7 million, or 0.3%, to $271.3 million in the second quarter of 2026 versus $272.1 million in the second quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Income from operations in the second quarter of 2026 was $271.3 million, compared to $272.1 million in the second quarter of 2025, a decrease of $0.7 million, or 0.3%."
+  },
+  {
+   "id": "F5",
+   "statement": "Net income declined $28.6 million, or 15.2%, to $158.8 million in the second quarter of 2026 versus $187.4 million in the second quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income in the second quarter of 2026 was $158.8 million, compared to $187.4 million in the second quarter of 2025, a decline of $28.6 million, or 15.2%."
+  },
+  {
+   "id": "F6",
+   "statement": "During the first half of 2026, the company invested approximately $147 million in capital expenditures.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "During the first half of 2026, we invested approximately $147 million in capital expenditures."
+  },
+  {
+   "id": "F7",
+   "statement": "In the second quarter of 2026 the company made early repayments of $125 million of principal on a term loan, bringing year‑to‑date early repayments to $275 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the second quarter of 2026, we made early repayments of $125 million of principal on one of our term loans, for total year-to-date early term loan repayments of $275 million."
+  },
+  {
+   "id": "F8",
+   "statement": "As of July 3, 2026, the remaining authorization under the Share Repurchase Program was $136.3 million.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "As of July 3, 2026, the total remaining authorization under the Share Repurchase Program was $136.3 million."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Selling, delivery and administrative expenses increased $36.7 million, or 7.8%, to $507.1 million in the second quarter of 2026 versus $470.4 million in the second quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses increased $36.7 million, or 7.8%, to $507.1 million in the second quarter of 2026, compared to $470.4 million in the second quarter of 2025.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "071b402e321937ea06a8063d56eb236336aa6a1eb120b6b2a65ac25767ed1d78"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "filing_id": "0000104169-25-000025",
+ "form": "8-K",
+ "accepted_utc": "2025-03-17T20:39:56.000Z",
+ "ok": true,
+ "summary": "Walmart disclosed that its CEO, C. Douglas McMillon, entered a new Rule 10b5-1 trading plan that schedules regular share sales. The filing also notes compliance requirements and public disclosure of the transactions.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In the latest period, Mr. McMillon is scheduled to sell 19,416 shares each month from June 2025 through April 2026.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Mr. McMillon is scheduled to sell 19,416 shares each month from June 2025 through April 2026, and 19,424 shares would be sold in May 2026."
+  },
+  {
+   "id": "F2",
+   "statement": "In the latest period, Mr. McMillon would sell 19,424 shares in May 2026.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Mr. McMillon is scheduled to sell 19,416 shares each month from June 2025 through April 2026, and 19,424 shares would be sold in May 2026."
+  },
+  {
+   "id": "F3",
+   "statement": "The maximum aggregate number of shares to be sold under the Plan is 233,000.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "The maximum aggregate number of shares to be sold under the Plan is 233,000."
+  },
+  {
+   "id": "F5",
+   "statement": "Mr. McMillon continues to be required to hold Company stock equal in value to at least seven times his base salary under the Company’s stock ownership guidelines.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "he is required to hold Company stock equal in value to at least seven times his base salary."
+  },
+  {
+   "id": "F6",
+   "statement": "Any transactions under the Plan will be disclosed publicly through Form 144 and Form 4 filings with the SEC as required by law.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Any transactions under the Plan will be disclosed publicly through Form 144 and Form 4 filings with the Securities and Exchange Commission to the extent required by law."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Earlier period: Mr. McMillon's existing Rule 10b5-1 plan expires when the last trade under the Old Plan will be executed in May 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "expires when the last trade under the Old Plan will be executed in May 2025.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "b1d6001dd7066fe76bdb1d53070c2b3d040c73121bd5a7350b250c0775ef207d"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "filing_id": "0000764180-25-000006",
+ "form": "8-K",
+ "accepted_utc": "2025-01-30T12:03:37.000Z",
+ "ok": true,
+ "summary": "Altria reported a modest revenue decline but strong earnings growth for 2024 and announced 2025 guidance, a new share repurchase program, and a dividend payout. The board also added a new independent director and disclosed capital spending and debt metrics.",
+ "facts": [
+  {
+   "id": "F3",
+   "statement": "Altria paid dividends of $1.7 billion in Q4 and $6.8 billion for the full year 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "We paid dividends of $1.7 billion in the fourth quarter and $6.8 billion for the full year."
+  },
+  {
+   "id": "F4",
+   "statement": "The Board authorized a new $1 billion share repurchase program.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "The Board authorized a new $1 billion share repurchase program."
+  },
+  {
+   "id": "F5",
+   "statement": "Altria expects 2025 full-year adjusted diluted EPS of $5.22 to $5.37, a 2%‑5% increase over 2024.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "We expect to deliver 2025 full-year adjusted diluted EPS in a range of $5.22 to $5.37."
+  },
+  {
+   "id": "F6",
+   "statement": "Altria projects 2025 capital expenditures of $175 million to $225 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "our 2025 capital expenditures to be between $175 million and $225 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Full-year 2024 net revenues decreased 1.9% to $24,018 million versus $24,483 million in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net revenues $24,018 $24,483 (1.9) %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F2",
+   "statement": "Full-year 2024 adjusted diluted EPS increased 3.4% to $5.12 versus $4.95 in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted diluted EPS $5.12 $4.95 3.4 %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "At year end, Altria's debt‑to‑Consolidated EBITDA ratio was 2.1x.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "At year end, our debt-to-Consolidated EBITDA ratio was 2.1x",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "The Board increased its size from 10 to 11 directors and elected Richard S. Stoddart, effective February 3 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "the Board increased the size of the Board from 10 to 11 directors and elected Richard S. Stoddart to the Board, in each case, effective February 3, 2025",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "89f0c797d54a847970d252520826d47b12a0f4d5c1f8e5d3d07ee252fff187d5"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000077476-24-000052",
+ "form": "10-Q",
+ "accepted_utc": "2024-10-07T21:46:04.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported that its ERP implementations and internal controls had no adverse effect and that ongoing litigation is not expected to materially impact the company. The company also continued its share repurchase program, buying back 1.7 million shares at an average price of $170.92.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "During the 12 weeks ended September 7, 2024, the ERP implementations did not have an adverse effect on internal control over financial reporting.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "These system implementations did not have an adverse effect, nor do we expect will have an adverse effect, on our internal control over financial reporting."
+  },
+  {
+   "id": "F2",
+   "statement": "Management believes that the final outcome of the litigation will not have a material adverse effect on the company's financial condition, results of operations or cash flows.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "management believes that the final outcome of the foregoing will not have a material adverse effect on our financial condition, results of operations or cash flows."
+  },
+  {
+   "id": "F3",
+   "statement": "There have been no material changes with respect to the risk factors disclosed in the 2023 Form 10-K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There have been no material changes with respect to the risk factors disclosed in our 2023 Form 10-K."
+  },
+  {
+   "id": "F4",
+   "statement": "During the 12 weeks ended September 7, 2024, PepsiCo repurchased 1.7 million shares of common stock at an average price of $170.92 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total 1.7 $ 170.92 1.7 $ 6,738"
+  },
+  {
+   "id": "F5",
+   "statement": "During the 12 weeks ended September 7, 2024, none of the company's directors or executive officers adopted, modified or terminated a Rule 10b5-1 trading arrangement.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "none of our directors or executive officers adopted , modified or terminated a “Rule 10b5-1 trading arrangement”"
+  },
+  {
+   "id": "F6",
+   "statement": "Our disclosure controls and procedures were effective to ensure that information required to be disclosed.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "our disclosure controls and procedures were effective to ensure that information required to be disclosed"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "b0d6c531549a1ecb1884ff6f8ca22e7843c7b8e0b1b4b464e8c9760ca260cf9c"
+ ]
+}

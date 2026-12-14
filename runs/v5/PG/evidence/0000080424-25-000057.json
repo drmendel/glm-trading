@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000080424-25-000057",
+ "form": "8-K",
+ "accepted_utc": "2025-07-08T20:20:53.000Z",
+ "ok": true,
+ "summary": "The filing reports a quarterly dividend declaration by Procter & Gamble. No other price‑relevant information is provided.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company declared a quarterly dividend of $1.0568 per share, payable on or after August 15, 2025 to shareholders of record on July 18, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "declared a quarterly dividend of $1.0568 per share on the Common Stock"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "80ced67dfdc1c413de880510abc6d70dab2019f76066cc059aa82ce118bb8bbb"
+ ]
+}

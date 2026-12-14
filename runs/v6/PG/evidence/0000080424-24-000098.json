@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000080424-24-000098",
+ "form": "8-K",
+ "accepted_utc": "2024-10-08T17:27:40.000Z",
+ "ok": true,
+ "summary": "The filing announces a quarterly dividend of $1.0065 per share for common and certain preferred shares. No other price‑relevant information is provided.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board declared a quarterly dividend of $1.0065 per share on the Common Stock and on the Series A and Series B ESOP Convertible Class A Preferred Stock.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "declared a quarterly dividend of $1.0065 per share on the Common Stock and on the Series A and Series B ESOP Convertible Class A Preferred Stock of the Company"
+  },
+  {
+   "id": "F2",
+   "statement": "The dividend is payable on or after November 15, 2024 to shareholders of record on October 18, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "payable on or after November 15, 2024, to Common Stock shareholders of record at the close of business on October 18, 2024"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d2499b61b8b47c0a380c3a5653e21f2d57cbee73e970424fc9476e68df468908"
+ ]
+}

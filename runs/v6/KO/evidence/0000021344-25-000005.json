@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-25-000005",
+ "form": "8-K",
+ "accepted_utc": "2025-02-11T11:59:06.000Z",
+ "ok": true,
+ "summary": "The filing only announces a press release of financial results without providing any specific figures or price‑relevant information. Consequently, no extractable facts are available.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "76f5b2665eb828f7b379ec8988e9b2a524be219a9b95f2628ba1f77c1ae039e8"
+ ]
+}

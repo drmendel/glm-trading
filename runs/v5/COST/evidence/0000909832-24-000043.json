@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000909832-24-000043",
+ "form": "8-K",
+ "accepted_utc": "2024-09-26T20:17:15.000Z",
+ "ok": false,
+ "summary": "",
+ "facts": [],
+ "rejected": [],
+ "error": "identity mismatch: ticker=COST filing_id=0000909832-24-000",
+ "llm_keys": [
+  "390e9f41621da467b6892beb7879f381fb86cff619b10f483584d2a71071c072"
+ ]
+}

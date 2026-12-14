@@ -1,0 +1,42 @@
+{
+ "filing_id": "0000104169-23-000091",
+ "form": "8-K",
+ "accepted_utc": "2023-08-22T20:54:03.000Z",
+ "ok": true,
+ "summary": "Walmart disclosed a large opioid‑related settlement liability and the upcoming activation of the State Settlement Framework. The company also outlined future cash payments and the timeline for additional participants.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "During fiscal 2023, Walmart accrued a liability of approximately $3.3 billion for the Settlement Framework.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "accrued a liability for approximately $3.3 billion for the Settlement Framework"
+  },
+  {
+   "id": "F2",
+   "statement": "The State Settlement Framework will become effective on September 6, 2023.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "State Settlement Framework will become effective on September 6, 2023"
+  },
+  {
+   "id": "F3",
+   "statement": "Walmart will pay the remaining approximately $2.8 billion of the accrued liability in the third quarter of fiscal year 2024.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "pay the remaining approximately $2.8 billion of the original approximately $3.3 billion accrued liability in the third quarter of fiscal year 2024"
+  },
+  {
+   "id": "F4",
+   "statement": "Eligible political subdivisions can join the State Settlement Framework until July 15, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "eligible political subdivisions still have until July 15, 2025 to join the State Settlement Framework"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d7992d3b28b9f20d3bb74cd942ab3d0c3c05abf0cc9357aad15e6e00a8889366"
+ ]
+}

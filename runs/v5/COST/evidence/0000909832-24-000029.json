@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000909832-24-000029",
+ "form": "10-Q",
+ "accepted_utc": "2024-06-05T22:12:29.000Z",
+ "ok": true,
+ "summary": "Costco reported solid growth in sales, earnings and margins for the third quarter of 2024, along with continued dividend payments and share repurchases. Capital spending is planned to rise modestly for the full fiscal year.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 9% to $57,392 million in the third quarter of 2024 versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 9% to $57,392, driven by an increase in comparable sales and sales at 24 net new warehouses opened since the end of the third quarter of 2023;"
+  },
+  {
+   "id": "F2",
+   "statement": "Membership fee revenue increased 8% to $1,123 million in the third quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Membership fee revenue increased 8% to $1,123, driven by new member sign-ups and upgrades to Executive Membership;"
+  },
+  {
+   "id": "F3",
+   "statement": "Gross margin percentage increased 52 basis points to 10.84% in the third quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross margin percentage increased 52 basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "SG&A expenses as a percentage of net sales decreased 15 basis points to 8.96% in the third quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "SG&A expenses as a percentage of net sales decreased 15 basis points."
+  },
+  {
+   "id": "F5",
+   "statement": "A quarterly cash dividend of $1.16 per share was declared on April 10, 2024 and paid on May 10, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "A quarterly cash dividend of $1.16 per share was declared on April 10, 2024, and paid on May 10, 2024;"
+  },
+  {
+   "id": "F6",
+   "statement": "Net income was $1,681 million ($3.78 per diluted share) in the third quarter of 2024, compared with $1,302 million ($2.93) in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income was $1,681, $3.78 per diluted share, compared to $1,302, $2.93 per diluted share in 2023."
+  },
+  {
+   "id": "F7",
+   "statement": "Capital expenditures were $3,133 million in the first thirty‑six weeks of 2024, and the company intends to spend $4,300‑$4,500 million for fiscal 2024.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In the first thirty-six weeks of 2024, we spent $3,133 on capital expenditures, and it is our current intention to spend a total of approximately $4,300 to $4,500 during fiscal 2024."
+  },
+  {
+   "id": "F8",
+   "statement": "Costco repurchased 749,000 shares at an average price of $646.07 in the first thirty‑six weeks of 2024, compared with 908,000 shares at $492.30 in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "we repurchased 749,000 and 908,000 shares of common stock, at an average price per share of $646.07 and $492.30, totaling approximately $484 and $447."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0cc6014e17104d99f403622be2f32d81b79bd1b14324e36ff6f3ccf481d4fe31"
+ ]
+}

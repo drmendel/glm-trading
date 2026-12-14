@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000764180-23-000117",
+ "form": "8-K/A",
+ "accepted_utc": "2023-08-24T20:40:38.000Z",
+ "ok": true,
+ "summary": "Altria disclosed that shareholders approved annual advisory votes on executive compensation. The board subsequently formalized the annual advisory vote schedule.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "At the 2023 Annual Meeting, a majority of shareholders voted in favor of holding future advisory votes on the compensation of named executive officers annually.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "a majority of the votes cast on this proposal were cast in favor of holding such an advisory vote annually."
+  },
+  {
+   "id": "F2",
+   "statement": "The Board of Directors decided that future advisory votes on the compensation of named executive officers will occur annually.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "that future advisory votes on the compensation of our named executive officers will occur annually."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "58cdf860ca5d31cac999a98fd84289dae6a8fea4393f92983dec1920355d9586"
+ ]
+}

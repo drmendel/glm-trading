@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000021665-25-000052",
+ "form": "8-K",
+ "accepted_utc": "2025-10-31T11:57:12.000Z",
+ "ok": true,
+ "summary": "Colgate-Palmolive disclosed a new three‑year productivity program that will generate significant pre‑tax charges through 2028. The filing also notes the issuance of a press release reporting earnings for the September 2025 quarter.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board approved on July 31, 2025 a three‑year Strategic Growth and Productivity Program expected to generate cumulative pre‑tax charges of $200‑$300 million.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "The Strategic Growth and Productivity Program is estimated to result in cumulative pre-tax charges, once all initiatives are approved and implemented, totaling between $200 and $300 million"
+  },
+  {
+   "id": "F2",
+   "statement": "The program's charges are estimated to be 65%‑75% employee‑related (severance and termination) and 25%‑35% asset‑related (depreciation, write‑offs, contract termination).",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "employee-related costs, including severance and other termination benefits (65% to 75%) and asset-related costs and other charges (25% to 35%), which include accelerated depreciation, asset write-offs, contract termination and other exit costs"
+  },
+  {
+   "id": "F3",
+   "statement": "Approximately 75%‑85% of the cumulative charges will result in cash expenditures.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "It is estimated that approximately 75% to 85% of the charges will result in cash expenditures"
+  },
+  {
+   "id": "F4",
+   "statement": "Substantially all charges from the program will be incurred by December 31, 2028.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "substantially all charges resulting from the program will be incurred by December 31, 2028"
+  },
+  {
+   "id": "F5",
+   "statement": "The cumulative pretax charges will be allocated across regions: North America 15‑20%, Latin America 15‑20%, Europe 10‑15%, Asia Pacific 10‑15%, Africa/Eurasia 5‑10%, Hill’s Pet Nutrition 10‑15% and Corporate 10‑15%.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "the cumulative pretax charges, once all projects are approved and implemented, will relate to initiatives undertaken in North America (15% to 20%), Latin America (15% to 20%), Europe (10% to 15%), Asia Pacific (10% to 15%), Africa/Eurasia (5% to 10%), Hill’s Pet Nutrition (10% to 15%) and Corporate (10% to 15%)"
+  },
+  {
+   "id": "F6",
+   "statement": "On October 31, 2025 the Company issued a press release announcing its earnings for the quarter ended September 30, 2025.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "On October 31, 2025, Colgate-Palmolive Company (the “Company”) issued a press release announcing its earnings for the quarter ended September 30, 2025"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "45724d07a23b5fc36fd2f0cf3eb0971f655a0d4ddb2a2b4a1ce29f12fb3a6ddd"
+ ]
+}

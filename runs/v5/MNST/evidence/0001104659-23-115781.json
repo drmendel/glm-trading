@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001104659-23-115781",
+ "form": "8-K",
+ "accepted_utc": "2023-11-08T21:43:10.000Z",
+ "ok": true,
+ "summary": "The filing announces a new $500 million share repurchase authorization and notes that $282.8 million remains available under the prior program. No other price‑relevant information is provided.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board authorized a new share repurchase program for up to $500.0 million of outstanding common stock.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "authorized a new repurchase program for the repurchase of up to $500.0 million of the Company’s outstanding shares of common stock."
+  },
+  {
+   "id": "F2",
+   "statement": "As of November 7, 2023, approximately $282.8 million remained available for repurchase under the previously authorized program.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "approximately $282.8 million remained available for repurchase under the Company’s previously authorized repurchase program."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "485c17afacfa738b45222d3a61ad4dfca3c6a7e26bdf076c94810da9cba6b138"
+ ]
+}

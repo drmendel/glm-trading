@@ -1,0 +1,49 @@
+{
+ "filing_id": "0000021665-25-000022",
+ "form": "8-K",
+ "accepted_utc": "2025-05-14T20:41:05.000Z",
+ "ok": true,
+ "summary": "The filing reports the election of ten directors, ratification of the auditor, and results of several shareholder votes. Notably, the advisory compensation vote was approved while proposals on board independence and plastic packaging were rejected.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "John P. Bilbrey was elected a director at the Annual Meeting, receiving 604,681,989 votes for, 30,398,427 against, and 1,204,419 abstentions.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "John P. Bilbrey 604,681,989 30,398,427 1,204,419 64,013,603"
+  },
+  {
+   "id": "F2",
+   "statement": "PricewaterhouseCoopers LLP was ratified as the Company’s independent registered public accounting firm for the year ending December 31, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The selection of PricewaterhouseCoopers LLP as the Company’s independent registered public accounting firm for the year ending December 31, 2025 was ratified."
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholders approved a non-binding advisory vote on the Company’s executive compensation.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "A non-binding advisory vote on the Company’s executive compensation was approved."
+  },
+  {
+   "id": "F4",
+   "statement": "The stockholder proposal to support an independent Board Chairman was not approved.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "A stockholder proposal entitled “Support an independent Board Chairman” was not approved."
+  },
+  {
+   "id": "F5",
+   "statement": "The stockholder proposal to revisit plastic packaging policies was not approved.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "A stockholder proposal entitled “Revisit plastic packaging policies” was not approved."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "536d798e56a9336ddac1a79b576e0d502613f0e30d003d5f59db1a971d6d12e4"
+ ]
+}

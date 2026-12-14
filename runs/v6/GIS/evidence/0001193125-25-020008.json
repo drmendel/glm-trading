@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001193125-25-020008",
+ "form": "8-K",
+ "accepted_utc": "2025-02-04T21:01:29.000Z",
+ "ok": true,
+ "summary": "The filing reports the departure of a board member, C. Kim Goodwin, who will not seek reelection. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "C. Kim Goodwin informed the Company that she has decided not to stand for reelection to the Board of Directors.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "C. Kim Goodwin informed the Company that she has decided not to stand for reelection to the Board of Directors"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "443617dfe9ee58772e1d67a4e1f7688bac97414c4b4eb21da56c773bec00e678"
+ ]
+}

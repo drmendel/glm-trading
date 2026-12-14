@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000909832-24-000036",
+ "form": "8-K",
+ "accepted_utc": "2024-07-10T20:19:12.000Z",
+ "ok": true,
+ "summary": "The filing reports a quarterly dividend, strong sales growth and upcoming membership fee increases. It also provides operational scale data and comparable sales metrics.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board declared a quarterly cash dividend of $1.16 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Board of Directors declared a quarterly cash dividend on the Company's common stock of $1.16 per share."
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales were $24.48 billion for the five‑week period ending July 7 2024, a 7.4 % increase from $22.78 billion a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net sales of $24.48 billion for the retail month of June, the five weeks ended July 7, 2024, an increase of 7.4 percent from $22.78 billion last year."
+  },
+  {
+   "id": "F3",
+   "statement": "Net sales for the first 44 weeks of the fiscal year were $210.55 billion, up 6.9 % from $196.93 billion in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the first 44 weeks were $210.55 billion, an increase of 6.9 percent from $196.93 billion last year."
+  },
+  {
+   "id": "F4",
+   "statement": "Comparable sales for the total company rose 5.3 % over the five‑week period and 5.4 % over the 44‑week period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Comparable sales were as follows: 5 Weeks 44 Weeks U.S. 5.6% 4.4% Canada 5.2% 7.3% Other International 4.3% 8.5% Total Company 5.3% 5.4% E-commerce 18.4% 15.2%"
+  },
+  {
+   "id": "F5",
+   "statement": "Comparable sales excluding gasoline and foreign‑exchange impacts grew 6.9 % over the five‑week period and 5.6 % over the 44‑week period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Comparable sales excluding the impacts from changes in gasoline prices and foreign exchange were as follows: 5 Weeks 44 Weeks U.S. 6.3% 4.8% Canada 8.4% 8.1% Other International 8.7% 8.1% Total Company 6.9% 5.6% E-commerce 19.1% 15.2%"
+  },
+  {
+   "id": "F7",
+   "statement": "Executive membership fees in the U.S. and Canada will rise from $120 to $130, increasing the primary fee to $65 and the executive upgrade to $65.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "annual fees for Executive Memberships in the U.S. and Canada will increase from $120 to $130 (Primary membership of $65, plus the Executive upgrade of $65)"
+  },
+  {
+   "id": "F8",
+   "statement": "Costco operates 882 warehouses worldwide, including 609 in the United States and Puerto Rico.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Costco currently operates 882 warehouses, including 609 in the United States and Puerto Rico, 108 in Canada, 40 in Mexico, 33 in Japan, 29 in the United Kingdom, 18 in Korea, 15 in Australia, 14 in Taiwan, seven in China, four in Spain, two in France, and one each in Iceland, New Zealand and Sweden."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "Effective September 1 2024, annual membership fees will increase by $5 for U.S. and Canada Gold Star, Business and Business add‑on members.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "effective September 1, 2024, it will increase annual membership fees by $5 for U.S. and Canada Gold Star (individual), Business, and Business add‑on members.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "ce84ef04575719ab39ba8f97d893ab34ed54b81285007af0e50e7208a3519871"
+ ]
+}

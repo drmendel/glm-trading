@@ -1,0 +1,38 @@
+{
+ "filing_id": "0001104659-25-059938",
+ "form": "8-K",
+ "accepted_utc": "2025-06-16T21:01:14.000Z",
+ "ok": true,
+ "summary": "The 8‑K reports the outcomes of the June 12, 2025 annual meeting, including the re‑election of ten directors, ratification of Ernst & Young as auditor, and advisory approval of executive compensation. No other material operational or financial information was disclosed.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "Ernst & Young LLP was ratified as the independent registered public accounting firm for the fiscal year ending December 31, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "In accordance with the results below, the appointment of Ernst & Young LLP was ratified and approved."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Ten directors were re‑elected at the June 12, 2025 annual meeting, each receiving the number of votes shown.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "In accordance with the results below, the following individuals were re‑elected as directors of the Company and received the number of votes set opposite their respective names.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholders approved, on a non‑binding advisory basis, the compensation of the Company’s named executive officers.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "In accordance with the results below, the compensation of the Company’s named executive officers was approved on a non‑binding, advisory basis.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "8199c316adf819f56ec78b23f31de1b3bce6a5cc3e7c3e671a50ee483c7863f0"
+ ]
+}

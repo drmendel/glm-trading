@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000909832-25-000005",
+ "form": "8-K",
+ "accepted_utc": "2025-01-27T21:26:57.000Z",
+ "ok": true,
+ "summary": "The filing reports the declaration of a quarterly cash dividend and the outcomes of the annual shareholder meeting. It also provides operational data on the number of Costco warehouses worldwide.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board declared a quarterly cash dividend of $1.16 per share on January 23, 2025, payable February 21, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The dividend of $1.16 per share declared on January 23, 2025, is payable February 21, 2025"
+  },
+  {
+   "id": "F2",
+   "statement": "Shareholders elected Susan L. Decker as a director with 274,157,896 votes in favor.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Susan L. Decker 274,157,896 15,586,916 472,590"
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholders ratified the selection of KPMG LLP as the Company’s independent auditors for fiscal year 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Ratification of the Selection of Auditors: For Against Abstain 337,431,489 14,385,412 601,423"
+  },
+  {
+   "id": "F4",
+   "statement": "Shareholders approved, on an advisory basis, the compensation of the Company’s executive officers for fiscal year 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Advisory Vote on Executive Compensation: For Against Abstain Broker Non-Votes 273,942,963 15,312,907 961,532 62,200,922"
+  },
+  {
+   "id": "F5",
+   "statement": "Shareholders rejected the proposal requesting a report on the risks of maintaining DEI efforts.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Shareholder proposal requesting report on the risks of maintaining DEI efforts: For Against Abstain Broker Non-Votes 4,857,195 281,267,612 4,092,595 62,200,922"
+  },
+  {
+   "id": "F6",
+   "statement": "Costco currently operates 897 warehouses worldwide, including 617 in the United States and Puerto Rico and 109 in Canada.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "Costco currently operates 897 warehouses, including 617 in the United States and Puerto Rico, 109 in Canada"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "c5cc86cc0f285f49a06630106e10c8581c014cdbbb907d5946ec51e5e309cda2"
+ ]
+}

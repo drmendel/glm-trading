@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000080424-24-000073",
+ "form": "8-K",
+ "accepted_utc": "2024-07-30T14:20:29.000Z",
+ "ok": true,
+ "summary": "The Form 8‑K filing only announces that Procter & Gamble issued a press release and conference call for its fourth‑quarter results and provides informational slides. No specific financial or operational data are disclosed in the filing text.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0b80f9b1303349030b34a5d13230453fba2cdf51653d86a25cd0c1299265ba16"
+ ]
+}

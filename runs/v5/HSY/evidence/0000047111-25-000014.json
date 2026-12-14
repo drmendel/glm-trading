@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000047111-25-000014",
+ "form": "10-K",
+ "accepted_utc": "2025-02-18T15:55:47.000Z",
+ "ok": true,
+ "summary": "The Hershey Company reported modest sales growth and strong improvements in profitability, margins, earnings per share, and dividends in 2024. Debt increased modestly while share repurchases and cash flow from operations rose.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $11,202.3 million in 2024, up 0.3% from $11,165.0 million in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 11,202.3 $ 11,165.0 $ 10,419.3 0.3 % 7.2 %"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross margin increased to 47.3% in 2024 from 44.8% in 2023, an improvement of 250 basis points.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross margin 47.3 % 44.8 % 43.2 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income increased to $2,221.2 million in 2024, up 19.3% from $1,861.8 million in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 2,221.2 $ 1,861.8 $ 1,644.8 19.3 % 13.2 %"
+  },
+  {
+   "id": "F5",
+   "statement": "Diluted earnings per share rose to $10.92 in 2024, up 20.5% from $9.06 in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income per share—diluted $ 10.92 $ 9.06 $ 7.96 20.5 % 13.8 %"
+  },
+  {
+   "id": "F6",
+   "statement": "Dividends per share of Common Stock increased 23.0% to $5.480 per share in 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Dividends per share of Common Stock increased 23.0% to $5.480 per share in 2024"
+  },
+  {
+   "id": "F7",
+   "statement": "Cash used for total share repurchases (excluding excise tax) was $494.2 million in 2024, up from $264.9 million in 2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Cash used for total share repurchases (excluding excise tax) $ 494.2 $ 264.9 $ 389.0"
+  },
+  {
+   "id": "F8",
+   "statement": "Total short- and long-term debt increased to $5.1 billion at December 31, 2024 from $4.8 billion at December 31, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Our total short- and long-term debt was $5.1 billion and $4.8 billion at December 31, 2024 and December 31, 2023, respectively."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Operating profit rose to $2,898.2 million in 2024, up 13.2% from $2,560.9 million in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit $ 2,898.2 $ 2,560.9 $ 2,260.8 13.2 % 13.3 %",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "9f3b6673038392d6ff5fb8359127642d17382b3c182ee62879437b30025a9fce"
+ ]
+}

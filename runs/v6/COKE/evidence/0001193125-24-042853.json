@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001193125-24-042853",
+ "form": "8-K",
+ "accepted_utc": "2024-02-22T21:19:08.000Z",
+ "ok": true,
+ "summary": "The filing reports cash awards approved for several senior officers on February 20, 2024. The awards recognize the officers’ sustained leadership and contributions.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On February 20, 2024, the Compensation Committee approved cash awards of $4,250,000 to J. Frank Harrison, III, $350,000 to F. Scott Anthony, $1,000,000 to David M. Katz, $350,000 to Robert G. Chambless, and $350,000 to E. Beauregarde Fisher III.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "cash payments to J. Frank Harrison, III, F. Scott Anthony, David M. Katz, Robert G. Chambless and E. Beauregarde Fisher III in the amounts of $4,250,000, $350,000, $1,000,000, $350,000 and $350,000"
+  },
+  {
+   "id": "F2",
+   "statement": "The cash awards were given in recognition of the officers’ sustained leadership and contributions over the past five years to the Company.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "The achievement recognition award cash payments are in recognition of the officers’ sustained leadership and contributions over the past five years to the Company"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9e1740bd5d3926808d27071665bf14623fdc51c1d0b11baaa021ac6eaec05f01"
+ ]
+}

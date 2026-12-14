@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000055785-24-000053",
+ "form": "8-K",
+ "accepted_utc": "2024-04-23T11:05:23.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark reported mixed Q1 2024 results with modest sales decline but strong earnings growth. The company also increased shareholder returns and maintained its debt level.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $5.1 billion, down 1% year over year, while organic sales grew 6% versus the prior year.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Net sales of $5.1 billion were down 1 percent, with organic sales growth of 6 percent versus the prior year."
+  },
+  {
+   "id": "F2",
+   "statement": "Diluted earnings per share were $1.91, up 14% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted earnings per share were $1.91; adjusted earnings per share were $2.01, up 20 percent versus prior year"
+  },
+  {
+   "id": "F3",
+   "statement": "Adjusted earnings per share were $2.01, up 20% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted earnings per share were $1.91; adjusted earnings per share were $2.01, up 20 percent versus prior year"
+  },
+  {
+   "id": "F4",
+   "statement": "Gross margin was 37.1%, up 390 basis points versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross margin was 37.1 percent, up 390 basis points versus the prior year, driven by organic net sales growth and gross productivity gains."
+  },
+  {
+   "id": "F5",
+   "statement": "First‑quarter operating profit was $853 million, up 8% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "First quarter operating profit was $853 million, including $45 million of costs related to the company's transformation initiative, compared to $787 million last year."
+  },
+  {
+   "id": "F6",
+   "statement": "Year‑to‑date capital spending was $194 million, down from $201 million last year.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Year-to-date capital spending was $194 million compared to $201 million last year."
+  },
+  {
+   "id": "F7",
+   "statement": "Total debt was $8.0 billion as of March 31 2024, unchanged from the prior period.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Total debt was $8.0 billion as of March 31, 2024, consistent with December 31, 2023, levels."
+  },
+  {
+   "id": "F8",
+   "statement": "The company returned $452 million to shareholders through dividends and repurchases of common stock.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The company returned $452 million to shareholders through dividends and repurchases of common stock."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "08862ee4b18b8f66e06f761e7a4b3d9d98a4b11a8e226dffd790844405b8eae7"
+ ]
+}

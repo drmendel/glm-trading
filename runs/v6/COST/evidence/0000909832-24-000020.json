@@ -1,0 +1,65 @@
+{
+ "filing_id": "0000909832-24-000020",
+ "form": "8-K",
+ "accepted_utc": "2024-04-10T20:38:33.000Z",
+ "ok": true,
+ "summary": "Costco reported strong March sales growth and increased its quarterly dividend. The company also highlighted comparable sales gains, e‑commerce growth, a favorable Easter timing shift, and expanded its warehouse footprint.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board declared a quarterly cash dividend of $1.16 per share, up from $1.02, payable May 10, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Board of Directors declared a quarterly cash dividend on the Company's common stock and approved an increase to $1.16 per share, or $4.64 annually."
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales for the five weeks ended April 7, 2024 were $23.48 billion, up 9.4% from $21.46 billion last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "reported net sales of $23.48 billion for the retail month of March, the five weeks ended April 7, 2024, an increase of 9.4 percent from $21.46 billion last year."
+  },
+  {
+   "id": "F3",
+   "statement": "Net sales for the first 31 weeks were $146.64 billion, up 6.4% from $137.77 billion last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the first 31 weeks were $146.64 billion, an increase of 6.4 percent from $137.77 billion last year."
+  },
+  {
+   "id": "F4",
+   "statement": "Comparable sales for the total company were 7.7% over the five‑week period and 5.2% over the 31‑week period ending April 7, 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Total Company 7.7% 5.2% E-commerce 28.3% 14.8%"
+  },
+  {
+   "id": "F5",
+   "statement": "E‑commerce comparable sales increased 28.3% over the five‑week period and 14.8% over the 31‑week period ending April 7, 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Total Company 7.7% 5.2% E-commerce 28.3% 14.8%"
+  },
+  {
+   "id": "F6",
+   "statement": "The shift in timing of Easter positively impacted total and comparable sales by approximately one‑half percent.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The shift positively impacted total and comparable sales by approximately one-half percent."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "Costco operates 876 warehouses worldwide, including 604 in the United States and Puerto Rico, 108 in Canada, and 40 in Mexico.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Costco currently operates 876 warehouses, including 604 in the United States and Puerto Rico, 108 in Canada, 40 in Mexico.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "27c32e09387e317eabc22cfe8cc16f64358ced970928e9c28ad38f6471ad623e"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "filing_id": "0000764180-25-000128",
+ "form": "8-K",
+ "accepted_utc": "2025-10-30T11:03:10.000Z",
+ "ok": true,
+ "summary": "Altria reported mixed Q3 results with lower revenues but higher adjusted EPS, and announced an expanded share buyback and higher full‑year EPS guidance. The company also provided guidance on capital spending, tax rate and depreciation.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Q3 2025 net revenues decreased 3.0% to $6.1 billion versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net revenues decreased 3.0% to $6.1 billion,"
+  },
+  {
+   "id": "F2",
+   "statement": "Adjusted diluted EPS for Q3 2025 increased 3.6% to $1.45 versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted diluted EPS increased 3.6% to $1.45"
+  },
+  {
+   "id": "F3",
+   "statement": "Altria raised the lower end of its 2025 full‑year adjusted diluted EPS guidance to a range of $5.37 to $5.45.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "We are raising the lower-end of our 2025 full-year guidance and now expect to deliver adjusted diluted EPS in a range of $5.37 to $5.45."
+  },
+  {
+   "id": "F5",
+   "statement": "Altria paid $1.7 billion in Q3 dividends and $5.2 billion for the first nine months, after a 3.9% quarterly dividend increase.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "We paid dividends of $1.7 billion and $5.2 billion in the third quarter and first nine months, respectively."
+  },
+  {
+   "id": "F8",
+   "statement": "Altria projects 2025 depreciation and amortization expenses to be approximately $290 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "our 2025 depreciation and amortization expenses to be approximately $290 million."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "The Board expanded the share repurchase program from $1 billion to $2 billion, now expiring on December 31 2026.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Board authorized the expansion of our existing share repurchase program from $1 billion to $2 billion, which now expires on December 31, 2026.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "Altria expects 2025 capital expenditures to be between $175 million and $225 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "We continue to expect our 2025 capital expenditures to be between $175 million and $225 million.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Altria expects its 2025 full‑year adjusted effective tax rate to be in a range of 23% to 24%.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "We continue to expect our 2025 full-year adjusted effective tax rate to be in a range of 23% to 24%.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "32cf3962c0206f14d76c09e0b9683cc0ba6370175b02ce83c8dd125db4fd06f9"
+ ]
+}

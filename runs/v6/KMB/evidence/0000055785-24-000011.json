@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000055785-24-000011",
+ "form": "8-K",
+ "accepted_utc": "2024-01-30T21:20:30.000Z",
+ "ok": true,
+ "summary": "The filing reports the appointment of new senior executives at Kimberly-Clark. No financial or operational information that could affect the share price is disclosed.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4b539fb6befacf58af8e589ac4d22053447f287c5faf1961441d6fb653c7b135"
+ ]
+}

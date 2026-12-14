@@ -1,0 +1,35 @@
+{
+ "filing_id": "0000077476-23-000064",
+ "form": "8-K",
+ "accepted_utc": "2023-11-06T14:06:00.000Z",
+ "ok": true,
+ "summary": "The filing reports the resignation of Hugh F. Johnston and the appointment of James Caulfield as CFO, with no compensation agreement entered. These are management changes.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Hugh F. Johnston will resign from PepsiCo, effective November 30, 2023.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On November 1, 2023, Hugh F. Johnston notified PepsiCo, Inc. (the “Company”) of his intent to resign from the Company, effective November 30, 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "James \"Jamie\" Caulfield will become Executive Vice President and Chief Financial Officer of PepsiCo, effective November 30, 2023.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On November 5, 2023, the Company appointed James (“Jamie”) Caulfield, 64, currently Senior Vice President, Chief Financial Officer, PepsiCo Foods North America, to assume the role of Executive Vice President and Chief Financial Officer of the Company, effective November 30, 2023."
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo has not entered into any compensation arrangements with James Caulfield in connection with his appointment.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "At the time of this report, the Company has not entered into any compensation arrangements with Mr. Caulfield in connection with the announcement described above."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "6adbefcab8e99c9a4180fd161e950dfc2cfea8388be0740db3eeefacda913971"
+ ]
+}

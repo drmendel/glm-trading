@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000104169-24-000033",
+ "form": "8-K",
+ "accepted_utc": "2024-02-23T22:07:45.000Z",
+ "ok": true,
+ "summary": "Walmart filed a Certificate of Amendment to effect a 3‑for‑1 forward stock split, increasing authorized shares and the total share count. Trading on a split‑adjusted basis is slated to begin on February 26, 2024.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board of Directors authorized a 3-for-1 forward split of Walmart common stock.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "authorized a 3-for-1 forward split (the “Stock Split”) of its common stock"
+  },
+  {
+   "id": "F2",
+   "statement": "The stock split became effective upon acceptance of the filing by the Delaware Secretary of State on February 23, 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "became effective upon acceptance of the filing by the Secretary of State of the State of Delaware"
+  },
+  {
+   "id": "F3",
+   "statement": "The amendment increased the number of authorized common shares from 11 billion to 33 billion.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "increased the number of shares of authorized Common Stock from 11,000,000,000 to 33,000,000,000"
+  },
+  {
+   "id": "F4",
+   "statement": "Each holder of record as of February 22, 2024 will receive two additional shares after the close of trading on February 23, 2024.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "expected receive two additional shares of Common Stock after the close of trading on February 23, 2024"
+  },
+  {
+   "id": "F5",
+   "statement": "Trading in Walmart common stock is expected to commence on a split‑adjusted basis on February 26, 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Trading in the Common Stock is expected to commence on a split-adjusted basis on February 26, 2024"
+  },
+  {
+   "id": "F6",
+   "statement": "Based on 2.68 billion shares outstanding on February 22, 2024, the company expects approximately 8.05 billion shares outstanding after the split on February 23, 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Based on 2,684,264,089 shares of Common Stock outstanding as of February 22, 2024, the Company calculates that there will be approximately 8,052,792,267 shares"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "57c55a212421b6715fcb9b3a9b3004c8f878d904f0b4bb5e3ea1154d6932f35f"
+ ]
+}

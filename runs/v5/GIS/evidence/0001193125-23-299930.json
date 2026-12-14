@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-23-299930",
+ "form": "10-Q",
+ "accepted_utc": "2023-12-20T21:09:22.000Z",
+ "ok": true,
+ "summary": "The filing reports mixed Q2 fiscal 2024 performance with lower net sales but higher operating profit and margins. Liquidity improved with higher cash from operations and increased share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales fell 2 percent in the second quarter of fiscal 2024 compared with the same quarter a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales in the second quarter of fiscal 2024 decreased 2 percent compared to the same period in fiscal 2023"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit rose 2 percent to $812 million in the second quarter of fiscal 2024 versus the same quarter in fiscal 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit increased 2 percent to $812 million"
+  },
+  {
+   "id": "F3",
+   "statement": "Adjusted operating profit increased 13 percent to $989 million on a constant‑currency basis in the second quarter of fiscal 2024 versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted operating profit of $989 million increased 13 percent on a constant- currency basis"
+  },
+  {
+   "id": "F4",
+   "statement": "SG&A expenses decreased $64 million to $830 million in the second quarter of fiscal 2024 compared with the same period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "SG&A expenses decreased $64 million to $830 million in the second quarter of fiscal 2024"
+  },
+  {
+   "id": "F5",
+   "statement": "The company recorded a $117 million non‑cash goodwill impairment charge in the second quarter of fiscal 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "In the second quarter of fiscal 2024, we recorded a $117 million non-cash goodwill impairment charge"
+  },
+  {
+   "id": "F6",
+   "statement": "Net interest expense rose $26 million to $118 million in the second quarter of fiscal 2024 versus the same quarter in fiscal 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Interest, net for the second quarter of fiscal 2024 totaled $118 million, up $26 million from the second quarter of fiscal 2023"
+  },
+  {
+   "id": "F7",
+   "statement": "The effective tax rate for the second quarter of fiscal 2024 was 19.0 percent, down from 20.2 percent a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The effective tax rate for the second quarter of fiscal 2024 was 19.0 percent compared to 20.2 percent for the second quarter of fiscal 2023"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash provided by operations increased to $1,496 million in the six‑month period ended November 26, 2023, from $1,201 million in the comparable prior period.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "cash provided by operations was $1,496 million compared to $1,201 million in the same period last year"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5a0ab2f9e744293b55afde5753035ced51839448509d4fe41803760831be7618"
+ ]
+}

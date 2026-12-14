@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000080424-23-000114",
+ "form": "8-K",
+ "accepted_utc": "2023-12-13T14:17:27.000Z",
+ "ok": true,
+ "summary": "The filing announces the appointment of Ashley McEvoy as a director of Procter & Gamble and her service on two board committees. No other material financial information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board appointed Ashley McEvoy as a Director of the Company effective December 12, 2023.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointed Ashley McEvoy, former Executive Vice President, Worldwide Chairman of MedTech at Johnson & Johnson, as a Director of the Company"
+  },
+  {
+   "id": "F2",
+   "statement": "Ms. McEvoy will serve on the Compensation & Leadership Development and Innovation & Technology Committees.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Ms. McEvoy will serve on the Compensation & Leadership Development and Innovation & Technology Committees."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "364e273006a821a8d4289a635cf39d18931602ab99de1d53a208ccab882e40a9"
+ ]
+}

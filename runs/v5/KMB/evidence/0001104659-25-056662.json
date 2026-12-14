@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001104659-25-056662",
+ "form": "8-K",
+ "accepted_utc": "2025-06-05T11:06:25.000Z",
+ "ok": true,
+ "summary": "Kimberly‑Clark disclosed a $1.7 billion sale of a 51% stake in its International Family Care and Professional business to Suzano, with closing expected in mid‑2026. The transaction is projected to be modestly dilutive to adjusted EPS in the first full year, while providing cash that the company plans to use for share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Kimberly‑Clark agreed to sell a 51% interest in its International Family Care and Professional business for a purchase price of approximately $1.7 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "Buyer will acquire a fifty-one percent (51%) interest in the Company, for a purchase price of approximately $1.7 billion, subject to certain post-Closing adjustments."
+  },
+  {
+   "id": "F2",
+   "statement": "The transaction is expected to close in mid‑2026, subject to customary closing conditions and regulatory approvals.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The transaction is expected to close in mid-2026, subject to the satisfaction or waiver of customary closing conditions, including receipt of required regulatory approvals, completion of certain aspects of the pre-Closing reorganization and certain employee consultation requirements."
+  },
+  {
+   "id": "F3",
+   "statement": "The transaction is expected to be approximately $0.30‑$0.40 dilutive to Adjusted Earnings Per Share in the first full year after closing.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "the transaction is expected to be approximately $0.30-0.40 dilutive to Adjusted Earnings Per Share 2 in the first full year following close"
+  },
+  {
+   "id": "F4",
+   "statement": "The IFP business contributed roughly $3.3 billion of net sales in 2024.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "The business Kimberly-Clark is contributing to the venture generated approximately $3.3 billion of net sales in 2024."
+  },
+  {
+   "id": "F5",
+   "statement": "The transaction implies a current enterprise value of about $3.4 billion for the IFP business.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "The transaction contemplates an implied current enterprise value for the business of approximately $3.4 billion, subject to certain purchase price adjustments at closing."
+  },
+  {
+   "id": "F6",
+   "statement": "Kimberly‑Clark will retain a 49% ownership interest in the new joint‑venture entity.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "Kimberly-Clark will retain a forty-nine percent (49%) interest in the Company."
+  },
+  {
+   "id": "F7",
+   "statement": "Kimberly‑Clark plans to return the cash proceeds from the transaction to shareholders through share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Kimberly-Clark will receive meaningful upfront cash proceeds that it expects to return to shareholders through share repurchases following the close of the transaction."
+  },
+  {
+   "id": "F8",
+   "statement": "The IFP businesses will be classified as discontinued operations beginning with the second‑quarter earnings release.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "The Company also noted its expectation to classify the IFP businesses included in the transaction as discontinued operations within its financial disclosures beginning with its second quarter earnings results."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7410894827b98d9482436a61813be098e851d782b19fcdfbed90aca8fe19ece7"
+ ]
+}

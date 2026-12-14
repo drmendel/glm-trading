@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000909832-25-000107",
+ "form": "8-K",
+ "accepted_utc": "2025-10-20T21:00:26.000Z",
+ "ok": true,
+ "summary": "The filing reports the Board’s approval of fiscal 2026 executive bonus criteria, including specific bonus amounts for the CEO and other officers and new environmental and social performance metrics. No other price‑relevant events are disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "For fiscal 2026, the Compensation Committee approved bonus criteria for executive officers, including environmental and social performance metrics.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On October 14, 2025, the Compensation Committee of the Board of Directors approved the fiscal 2026 criteria for bonuses to executive officers, with the Nominating and Governance Committee of the Board also approving the environmental and social performance criteria."
+  },
+  {
+   "id": "F2",
+   "statement": "For fiscal 2026, executive officers other than the Chief Executive Officer are eligible to receive bonuses up to $371,200.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Executive officers other than the Chief Executive Officer are eligible to receive bonuses up to $371,200."
+  },
+  {
+   "id": "F3",
+   "statement": "For fiscal 2026, the base bonus amounts for non‑CEO executives include $128,000 tied to sales targets and $128,000 tied to pre‑tax income targets.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The base amounts include $128,000 based on targets relating to sales and $128,000 based on targets relating to pre-tax income."
+  },
+  {
+   "id": "F4",
+   "statement": "For fiscal 2026, non‑CEO executives can earn up to $64,000 for meeting environmental and social objectives.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "In addition, up to $64,000 can be earned relating to environmental and social objectives based on quantitative performance metrics (including those concerning human capital and environmental-related areas)."
+  },
+  {
+   "id": "F5",
+   "statement": "For fiscal 2026, the Chief Executive Officer is eligible to receive a bonus of up to $1.12 million.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "For fiscal 2026, the Chief Executive Officer is eligible to receive a bonus of up to $1.12 million."
+  },
+  {
+   "id": "F6",
+   "statement": "For fiscal 2026, the CEO’s base bonus amounts include $400,000 tied to sales targets and $400,000 tied to pre‑tax income targets.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The base amounts include $400,000 based on targets relating to sales and $400,000 based on targets relating to pre-tax income."
+  },
+  {
+   "id": "F7",
+   "statement": "For fiscal 2026, the CEO can earn an additional $160,000 for meeting environmental and social performance metrics.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "In addition, $160,000 can be earned relating to environmental and social metrics (as discussed above)."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7451d0e7efd90eb427f9bd3d5ab660ea5894d93eaa2d55baa736b3a485a4d98f"
+ ]
+}

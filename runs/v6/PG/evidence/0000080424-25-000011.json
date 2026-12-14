@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000080424-25-000011",
+ "form": "8-K",
+ "accepted_utc": "2025-01-22T15:11:24.000Z",
+ "ok": true,
+ "summary": "The filing is a Form 8‑K that only furnishes a press release and slide deck announcing the company's second‑quarter results, without providing any quantitative data. No price‑relevant financial or operational facts are disclosed.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "885df813b9a14d4ef4156650ca81a57c04a7d9cec2064a5d60f970cbb591e0cb"
+ ]
+}

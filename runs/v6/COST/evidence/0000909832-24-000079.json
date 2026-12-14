@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000909832-24-000079",
+ "form": "10-Q",
+ "accepted_utc": "2024-12-18T23:09:53.000Z",
+ "ok": true,
+ "summary": "Costco reported solid growth in net sales, membership fees, gross margin and net income for the first quarter of 2025, while SG&A expense ratio rose. The company also declared a dividend, continued share repurchases and increased capital spending.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 8% to $60,985 in the first quarter of 2025, driven by comparable sales and 26 net new warehouses.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 8% to $60,985, driven by an increase in comparable sales and sales at 26 net new warehouses opened since the end of the first quarter of 2024;"
+  },
+  {
+   "id": "F2",
+   "statement": "Membership fee revenue increased 8% to $1,166 in the first quarter of 2025, driven by new member sign‑ups and Executive Membership upgrades.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Membership fee revenue increased 8% to $1,166, driven by new member sign-ups and upgrades to Executive Membership;"
+  },
+  {
+   "id": "F3",
+   "statement": "Gross margin percentage increased 24 basis points to 11.28% in the first quarter of 2025.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Gross margin percentage increased 24 basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "SG&A expenses as a percentage of net sales increased 14 basis points to 9.59% in the first quarter of 2025.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "SG&A expenses as a percentage of net sales increased 14 basis points."
+  },
+  {
+   "id": "F5",
+   "statement": "Net income was $1,798, or $4.04 per diluted share, compared with $1,589, or $3.58 per diluted share in 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income was $1,798, $4.04 per diluted share, compared to $1,589, $3.58 per diluted share in 2024;"
+  },
+  {
+   "id": "F6",
+   "statement": "A quarterly cash dividend of $1.16 per share was declared on October 16, 2024, and paid on November 15, 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "A quarterly cash dividend of $1.16 per share was declared on October 16, 2024, and paid on November 15, 2024."
+  },
+  {
+   "id": "F7",
+   "statement": "Costco repurchased 230,000 shares at an average price of $899.23 per share in the first quarter of 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "we repurchased 230,000 and 288,000 shares of common stock, at an average price per share of $899.23 and $564.06"
+  },
+  {
+   "id": "F8",
+   "statement": "In the first quarter of 2025, Costco spent $1,264 million on capital expenditures, planning about $5,000 million for fiscal 2025.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In the first quarter of 2025, we spent $1,264 on capital expenditures, and it is our current intention to spend a total of approximately $5,000 during fiscal 2025."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "442203cf1a49b9cdd68fe2897013b418210f56bd7b9d7b22a1e31eab38435999"
+ ]
+}

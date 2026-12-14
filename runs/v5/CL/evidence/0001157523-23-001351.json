@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001157523-23-001351",
+ "form": "8-K",
+ "accepted_utc": "2023-08-18T20:30:28.000Z",
+ "ok": true,
+ "summary": "The filing reports the resignation of a board member. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Michael B. Polk resigned from Colgate-Palmolive Company's Board of Directors on August 18, 2023 for personal reasons.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On August 18, 2023, Michael B. Polk resigned from Colgate-Palmolive Company’s Board of Directors for personal reasons."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "47eba229b8dcc1f46b09c15f9b8b3f769debd0f23a51b8dea72ad82a652bc81e"
+ ]
+}

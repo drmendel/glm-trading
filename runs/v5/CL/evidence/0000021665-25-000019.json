@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021665-25-000019",
+ "form": "8-K",
+ "accepted_utc": "2025-04-25T11:57:06.000Z",
+ "ok": true,
+ "summary": "The 8‑K filing only announces that a press release containing the quarter‑ended March 31 2025 earnings has been attached. No financial or operational details are disclosed in the filing itself.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "8612e11276c1f33bf550e8fff489e5445e44a33d7f6b656b5866c9e143f1778c"
+ ]
+}

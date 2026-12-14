@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-23-268327",
+ "form": "8-K",
+ "accepted_utc": "2023-11-01T21:11:58.000Z",
+ "ok": true,
+ "summary": "Altria Group reported the issuance of two senior unsecured note series totaling $1 billion. The filing details the terms, guarantees, interest schedule, and maturity dates of the new debt.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On November 1, 2023, Altria Group issued $500,000,000 aggregate principal amount of its 6.200% Notes due 2028.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "On November 1, 2023, Altria Group, Inc. (the “Company”) issued $500,000,000 aggregate principal amount of its 6.200% Notes due 2028 (the “2028 Notes”)"
+  },
+  {
+   "id": "F2",
+   "statement": "On November 1, 2023, Altria Group issued $500,000,000 aggregate principal amount of its 6.875% Notes due 2033.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "and $500,000,000 aggregate principal amount of its 6.875% Notes due 2033 (the “2033 Notes”"
+  },
+  {
+   "id": "F3",
+   "statement": "The Notes are the Company’s senior unsecured obligations and rank equally in right of payment with all of the Company’s existing and future senior unsecured indebtedness.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Notes are the Company’s senior unsecured obligations and rank equally in right of payment with all of the Company’s existing and future senior unsecured indebtedness."
+  },
+  {
+   "id": "F4",
+   "statement": "Each series of the Notes is guaranteed by Philip Morris USA Inc.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Each series of Notes is guaranteed by PM USA."
+  },
+  {
+   "id": "F5",
+   "statement": "Interest on the Notes is payable semiannually on May 1 and November 1 of each year, commencing May 1, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Interest on the Notes is payable semiannually on May 1 and November 1 of each year, commencing May 1, 2024, to holders of record on the preceding April 15 or October 15, as the case may be."
+  },
+  {
+   "id": "F6",
+   "statement": "The 2028 Notes will mature on November 1, 2028 and the 2033 Notes will mature on November 1, 2033.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The 2028 Notes will mature on November 1, 2028 and the 2033 Notes will mature on November 1, 2033."
+  },
+  {
+   "id": "F7",
+   "statement": "Altria filed a Prospectus dated October 26, 2023 and a Prospectus Supplement dated October 30, 2023 with the SEC for the public offering of the Notes.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "The Company has filed a Prospectus, dated October 26, 2023 (Registration No. 333-275173), and a Prospectus Supplement, dated October 30, 2023, with the Securities and Exchange Commission in connection with the public offering of the Notes."
+  },
+  {
+   "id": "F8",
+   "statement": "On October 30, 2023, Altria and PM USA entered into a Terms Agreement with Barclays Capital, Citigroup Global Markets and Mizuho Securities as underwriters for the Notes.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "On October 30, 2023, the Company and PM USA entered into a Terms Agreement (the “Terms Agreement”) with Barclays Capital Inc., Citigroup Global Markets Inc. and Mizuho Securities USA LLC, as representatives of the several underwriters named therein (the “Underwriters”), pursuant to which the Company agreed to issue and sell the Notes to the Underwriters."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "c42f25b5dbec6f8f4bc10b704e393884ad0d669189f3d3a86906a1a79fe68ba7"
+ ]
+}

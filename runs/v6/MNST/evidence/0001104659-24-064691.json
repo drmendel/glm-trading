@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001104659-24-064691",
+ "form": "8-K",
+ "accepted_utc": "2024-05-23T20:13:35.000Z",
+ "ok": true,
+ "summary": "Monster Beverage entered into a credit agreement providing $750 million term and revolving loan facilities, with various guarantees and sublimits. The facilities mature in 2027 and 2029, with options to increase borrowing.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On May 22, 2024, Monster Beverage Corporation entered into a credit agreement that provides a three-year unsecured delayed draw term loan facility of $750 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "a three-year unsecured delayed draw term loan facility in an aggregate principal amount of $750 million (the “Term Loan Facility”)"
+  },
+  {
+   "id": "F2",
+   "statement": "The credit agreement includes a five-year unsecured revolving credit facility of $750 million, with a $50 million sublimit for letters of credit.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "a five-year unsecured revolving credit facility in an aggregate principal amount of $750 million, including a $50 million sublimit for the issuance of letters of credit"
+  },
+  {
+   "id": "F3",
+   "statement": "The revolving facility provides a $75 million sublimit for swingline loans.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "a $75 million sublimit for swingline loans"
+  },
+  {
+   "id": "F4",
+   "statement": "The term loan facility is guaranteed by Monster Energy Company.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "the Term Loan Facility is guaranteed by MEC"
+  },
+  {
+   "id": "F5",
+   "statement": "The revolving facility is guaranteed by Monster Beverage Corporation and Monster Energy Company.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "the Revolving Facility is guaranteed by the Company and MEC"
+  },
+  {
+   "id": "F7",
+   "statement": "Outstanding revolving facility borrowings mature on May 22, 2029.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "All outstanding amounts under the Credit Agreement advanced pursuant to the Revolving Facility are due and payable on May 22, 2029"
+  },
+  {
+   "id": "F8",
+   "statement": "Term loan facility borrowings mature on May 22, 2027.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "All outstanding amounts under the Credit Agreement advanced pursuant to the Term Loan Facility are due and payable on May 22, 2027"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "The company can request to increase the facilities by up to $750 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Company may request an increase in the principal amounts of the Facilities ... up to $750 million",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "914635bed963261f27f44c059207cc838ee0db9ae33cead850f72e041e5a30ec"
+ ]
+}

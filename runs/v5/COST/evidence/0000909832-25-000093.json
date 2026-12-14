@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000909832-25-000093",
+ "form": "8-K",
+ "accepted_utc": "2025-09-25T20:16:57.000Z",
+ "ok": true,
+ "summary": "Costco reported solid growth in sales, earnings and cash generation for Q4 and FY 2025. The company also increased capital spending, share repurchases and its warehouse footprint.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the quarter increased 8.0 percent to $84.4 billion from $78.2 billion last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the quarter increased 8.0 percent, to $84.4 billion, from $78.2 billion last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales for the fiscal year increased 8.1 percent to $269.9 billion from $249.6 billion last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the fiscal year increased 8.1 percent, to $269.9 billion, from $249.6 billion last year."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income for the fourth quarter was $2.610 billion, $5.87 per diluted share, up from $2.354 billion, $5.29 per diluted share last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the fourth quarter was $2.610 billion, $5.87 per diluted share, compared to $2.354 billion, $5.29 per diluted share, last year."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income for the fiscal year was $8.099 billion, $18.21 per diluted share, up from $7.367 billion, $16.56 per diluted share last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the fiscal year was $8.099 billion, $18.21 per diluted share, compared to $7.367 billion, $16.56 per diluted share, last year."
+  },
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents rose to $14,161 million from $9,906 million at year‑end.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 14,161 $ 9,906"
+  },
+  {
+   "id": "F6",
+   "statement": "Repurchases of common stock amounted to $903 million, higher than $700 million in the prior year.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Repurchases of common stock (903) (700)"
+  },
+  {
+   "id": "F7",
+   "statement": "Additions to property and equipment were $5,498 million, up from $4,710 million a year earlier.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Additions to property and equipment (5,498) (4,710)"
+  },
+  {
+   "id": "F8",
+   "statement": "Costco currently operates 914 warehouses worldwide.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Costco currently operates 914 warehouses"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "6e38ec814d53ce2081233469eb8dc2d1efeb87c2b995f4034c87911b5811bdc7"
+ ]
+}

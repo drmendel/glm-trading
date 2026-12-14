@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000909832-24-000075",
+ "form": "8-K",
+ "accepted_utc": "2024-12-12T21:18:05.000Z",
+ "ok": true,
+ "summary": "Costco reported strong first‑quarter FY2025 results, with higher sales, comparable sales and net income versus the prior year. The company also increased cash, reduced long‑term debt, continued share repurchases, while dividend payments fell.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the first quarter of fiscal 2025 increased 7.5% to $60.99 billion, up from $56.72 billion in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the first quarter increased 7.5 percent, to $60.99 billion from $56.72 billion last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Comparable sales for the quarter were up 5.2% (7.1% adjusted) versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Total Company 5.2% 7.1% E-commerce 13.0% 13.2%"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income rose to $1,798 million, or $4.04 per diluted share, compared with $1,589 million and $3.58 per diluted share last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the quarter was $1,798 million, $4.04 per diluted share, compared to $1,589 million, $3.58 per diluted share, last year."
+  },
+  {
+   "id": "F4",
+   "statement": "Cash and cash equivalents grew to $10,907 million from $9,906 million at the end of the prior period.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 10,907 $ 9,906"
+  },
+  {
+   "id": "F5",
+   "statement": "Long‑term debt decreased to $5,745 million from $5,794 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Long-term debt, excluding current portion 5,745 5,794"
+  },
+  {
+   "id": "F6",
+   "statement": "The company repurchased $207 million of common stock during the quarter, higher than $162 million in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Repurchases of common stock (207) (162)"
+  },
+  {
+   "id": "F7",
+   "statement": "Cash dividend payments fell to $515 million from $905 million in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash dividend payments (515) (905)"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5a81905ac89d6d1045c654469dae0b627c0319e815319f60eba4afd9aa6b51ca"
+ ]
+}

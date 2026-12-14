@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000909832-24-000052",
+ "form": "8-K",
+ "accepted_utc": "2024-10-17T20:55:10.000Z",
+ "ok": true,
+ "summary": "Costco announced a quarterly cash dividend of $1.16 per share. The dividend is payable on November 15, 2024 to shareholders of record on November 1, 2024.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board of Directors declared a quarterly cash dividend of $1.16 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Board of Directors declared a quarterly cash dividend on the Company's common stock of $1.16 per share."
+  },
+  {
+   "id": "F2",
+   "statement": "The dividend is payable November 15, 2024 to shareholders of record at the close of business on November 1, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The dividend was declared on October 16, 2024, and is payable November 15, 2024, to shareholders of record at the close of business on November 1, 2024."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "1c056141c8d93e8a07ca61ce4084e7261a97399ca4813dd498347f764293317d"
+ ]
+}

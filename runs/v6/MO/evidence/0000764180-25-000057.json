@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000764180-25-000057",
+ "form": "8-K",
+ "accepted_utc": "2025-05-19T12:41:28.000Z",
+ "ok": true,
+ "summary": "The filing reports a controller retirement and new appointment, approval of equity incentive plans, and shareholder voting results from the recent annual meeting. No immediate financial performance data were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Steven D’Ambrosia announced his retirement as Vice President and Controller effective July 31, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Steven D’Ambrosia, Vice President and Controller of Altria Group, Inc. (“Altria”), announced his intention to retire as Vice President and Controller effective July 31, 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "Katie F. Patterson was elected Vice President and Controller, effective August 1, 2025, with an annual base salary of $300,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Katie F. Patterson to become Vice President and Controller of Altria, effective upon Mr. D’Ambrosia’s retirement."
+  },
+  {
+   "id": "F3",
+   "statement": "The Compensation and Talent Development Committee set Patterson’s annual base salary at $300,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "set her annual base salary at $300,000, which is consistent with salaries for band F employees and market positioning for the role."
+  },
+  {
+   "id": "F4",
+   "statement": "Altria reserved twenty‑five million shares of common stock for awards under the 2025 Performance Incentive Plan.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Twenty-five million shares of Altria’s common stock are reserved for awards under the 2025 PIP."
+  },
+  {
+   "id": "F5",
+   "statement": "Altria reserved one million shares of common stock for awards under the 2025 Stock Compensation Plan for Non‑Employee Directors.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "One million shares of Altria’s common stock are reserved for awards under the 2025 Non-Employee Director Plan."
+  },
+  {
+   "id": "F6",
+   "statement": "There were 1,387,662,634 shares, representing 82.28% of outstanding shares, represented in person or by proxy at the Annual Meeting.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There were 1,387,662,634 shares of Altria’s common stock represented in person or by proxy at the Annual Meeting, constituting 82.28% of outstanding shares on March 25, 2025, the record date for the Annual Meeting."
+  },
+  {
+   "id": "F7",
+   "statement": "All nominees were duly elected as directors of Altria.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "All nominees were duly elected as directors of Altria."
+  },
+  {
+   "id": "F8",
+   "statement": "The selection of the independent registered public accounting firm was ratified.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The selection of the independent registered public accounting Firm was ratified."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5b47ccd363228cf14488a13da4589c3accb81e39c89bcd2b4a323a149836b2d5"
+ ]
+}

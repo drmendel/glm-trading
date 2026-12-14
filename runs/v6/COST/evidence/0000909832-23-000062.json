@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000909832-23-000062",
+ "form": "8-K",
+ "accepted_utc": "2023-12-14T21:39:35.000Z",
+ "ok": true,
+ "summary": "Costco reported higher sales, income and cash generation in its first quarter of fiscal 2024 and announced a $15 special cash dividend. The company also saw increases in cash balances, total assets and operating cash flow.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the first quarter of fiscal 2024 were $56.72 billion, a 6.1 % increase from $53.44 billion in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net sales of $56.72 billion, an increase of 6.1 percent from $53.44 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "Net income for the quarter was $1,589 million, or $3.58 per diluted share, up from $1,364 million, $3.07 per diluted share last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the quarter was $1,589 million, $3.58 per diluted share, compared to $1,364 million, $3.07 per diluted share, last year."
+  },
+  {
+   "id": "F3",
+   "statement": "The Board declared a special cash dividend of $15 per share, payable January 12 2024, with an aggregate payment of approximately $6.7 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "special cash dividend on Costco common stock of $15 per share, payable January 12, 2024"
+  },
+  {
+   "id": "F4",
+   "statement": "Cash and cash equivalents were $17.011 billion at quarter end, up from $13.700 billion on September 3 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 17,011 $ 13,700"
+  },
+  {
+   "id": "F5",
+   "statement": "Total assets increased to $73.723 billion from $68.994 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "TOTAL ASSETS $ 73,723 $ 68,994"
+  },
+  {
+   "id": "F6",
+   "statement": "Net cash provided by operating activities rose to $4.651 billion versus $2.610 billion in the prior quarter.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Net cash provided by operating activities 4,651 2,610"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "6cb6742aa574645569fe4459469573ff0131a2b983e8cf6a0b9ac96ce69b4d5d"
+ ]
+}

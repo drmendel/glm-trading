@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000317540-24-000030",
+ "form": "8-K",
+ "accepted_utc": "2024-05-06T20:14:29.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported modest improvements in Q1 2024 operating results and announced a $3.1 billion share repurchase plan. The company also increased dividend payouts while cash balances fell and liabilities declined.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In the first quarter of 2024, income from operations was $215 million, up $9 million, or 5%, versus the first quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations for the first quarter of 2024 was $215 million, up $9 million, or 5%, versus the first quarter of 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating margin for the first quarter of 2024 was 13.5% compared with 13.1% in the first quarter of 2023, an increase of 40 basis points.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the first quarter of 2024 was 13.5% as compared to 13.1% for the first quarter of 2023, an increase of 40 basis points."
+  },
+  {
+   "id": "F3",
+   "statement": "Net sales increased 1% to $1.6 billion in the first quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 1% (a) to $1.6 billion in the first quarter of 2024."
+  },
+  {
+   "id": "F4",
+   "statement": "In the first quarter of 2024, the company invested $77 million in capital expenditures to enhance its supply chain and support future growth.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In the first quarter of 2024, we invested $77 million in capital expenditures as we continue to enhance our supply chain and invest for future growth."
+  },
+  {
+   "id": "F5",
+   "statement": "During the first quarter of 2024, dividend payments totaled $155 million, including a special dividend of $150 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the first quarter of 2024, we made dividend payments of $155 million, which included a special dividend payment of $150 million."
+  },
+  {
+   "id": "F7",
+   "statement": "Cash and cash equivalents fell to $401.3 million at quarter‑end, down from $635.3 million at the end of 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents $ 401,260 $ 635,269"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "The company intends to repurchase up to $3.1 billion of its common stock through a Dutch‑auction tender offer and a separate share purchase agreement.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Company announced its intention to repurchase up to $3.1 billion of its Common Stock through both a modified “Dutch auction” tender offer for up to $2.0 billion of its Common Stock and a separate share purchase agreement.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Total liabilities decreased to $2.70 billion in the quarter, compared with $2.85 billion at year‑end 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total liabilities $ 2,695,906 $ 2,853,344",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "7bf6c1b8eaafafb2ae4879967d1c82fd2abb375989c301a682978f3f807fd963"
+ ]
+}

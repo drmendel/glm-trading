@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-25-057150",
+ "form": "8-K",
+ "accepted_utc": "2025-03-19T11:10:04.000Z",
+ "ok": true,
+ "summary": "General Mills reported lower sales and earnings in its fiscal Q3 2025, while gross margin improved and a divestiture gain was recorded. The company also lowered its full‑year guidance and reduced capital spending.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Third-quarter net sales of $4.8 billion were down 5 percent, and organic net sales were also down 5 percent, including approximately 4 points of headwinds from retailer inventory reductions.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Third-quarter net sales of $4.8 billion were down 5 percent; organic net sales 1 were also down 5 percent, including approximately 4 points of headwinds from retailer inventory reductions"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit of $891 million was down 2 percent, driven primarily by lower gross profit dollars and higher SG&A expenses, partially offset by a divestiture gain.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit of $891 million was down 2 percent, driven primarily by lower gross profit dollars and higher selling, general, and administrative (SG&A) expenses, partially offset by a divestiture gain."
+  },
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share (EPS) of $1.12 were down 4 percent.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted earnings per share (EPS) of $1.12 were down 4 percent"
+  },
+  {
+   "id": "F4",
+   "statement": "Gross margin was up 40 basis points to 33.9 percent of net sales, driven primarily by Holistic Margin Management cost savings and favorable mark‑to‑market effects, partially offset.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross margin was up 40 basis points to 33.9 percent of net sales, driven primarily by Holistic Margin Management (HMM) cost savings and favorable mark-to-market effects, partially offset"
+  },
+  {
+   "id": "F5",
+   "statement": "Divestiture gain totaled $96 million in the third quarter related to the sale of the Canada yogurt business.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "Divestiture gain totaled $96 million in the third quarter related to the sale of the Canada yogurt business"
+  },
+  {
+   "id": "F6",
+   "statement": "Organic net sales are now expected to be down 2 percent to down 1.5 percent.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "Organic net sales are now expected to be down 2 percent to down 1.5 percent"
+  },
+  {
+   "id": "F7",
+   "statement": "Adjusted operating profit and adjusted diluted EPS are now expected to be down 8 percent to down 7 percent in constant currency.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "Adjusted operating profit and adjusted diluted EPS are now expected to be down 8 percent to down 7 percent in constant currency"
+  },
+  {
+   "id": "F8",
+   "statement": "Capital investments totaled $405 million compared to $486 million a year ago.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "Capital investments totaled $405 million compared to $486 million a year ago"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ad75466c941f28b0c8e09b22e99edd882ff0a78fc30665a872cfa42fcec68e47"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001193125-24-067555",
+ "form": "8-K",
+ "accepted_utc": "2024-03-14T14:39:33.000Z",
+ "ok": true,
+ "summary": "Altria announced a $2.4 billion increase to its share repurchase program and raised its 2024 EPS guidance. The company also detailed the ABI secondary offering and related ownership changes.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Altria announced a $2.4 billion increase to its existing $1 billion share repurchase program, bringing the total to $3.4 billion to be completed by Dec 31 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "In connection with the pricing of the offering, we announce a $2.4 billion increase to our existing $1 billion share repurchase program."
+  },
+  {
+   "id": "F2",
+   "statement": "Altria expects to enter into an estimated $2.4 billion accelerated share repurchase (ASR) program as part of the expanded buyback.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "As part of the expanded share repurchase program, we expect to enter into an estimated $2.4 billion accelerated share repurchase (ASR) program."
+  },
+  {
+   "id": "F3",
+   "statement": "Altria raised its 2024 full‑year adjusted diluted EPS guidance to a range of $5.05 to $5.17.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "we raise our guidance for 2024 full-year adjusted diluted EPS to be in a range of $5.05 to $5.17"
+  },
+  {
+   "id": "F4",
+   "statement": "Altria expects cash savings from the elimination of future dividend payments on the repurchased shares.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "We expect cash savings from the elimination of future dividend payments on the repurchased shares."
+  },
+  {
+   "id": "F6",
+   "statement": "Altria’s remaining ownership of ABI after the offering and the share repurchase by ABI will be approximately 8.1%.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "Our remaining ownership of ABI after the offering and the share repurchase by ABI will be approximately 8.1%"
+  },
+  {
+   "id": "F7",
+   "statement": "Altria expects to maintain two seats on ABI’s board of directors through ABI’s 2025 annual general meeting.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "We expect to maintain two seats on ABI’s board of directors through ABI’s 2025 annual general meeting."
+  },
+  {
+   "id": "F8",
+   "statement": "The 2024 EPS guidance excludes estimated net income of approximately $0.2 billion (or $0.12 per share) expected to be recorded in Q1 2024 from the partial ABI sale.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "estimated net income of approximately $0.2 billion (or $0.12 per share) that we expect to record in the first quarter of 2024"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "Altria is selling 35 million ABI shares at $61.50 per ADS, with the total offering and ABI repurchase valued at approximately $2.4 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "at a price of $61.50 per ADS, corresponding to €56.17 per ABI ordinary share. The aggregate amount of the offering and repurchase by ABI is approximately $2.4 billion.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "4dc36e3ce14b19412ed55d4b377327ccc9316b370739e8bc9e80ec6c71226255"
+ ]
+}

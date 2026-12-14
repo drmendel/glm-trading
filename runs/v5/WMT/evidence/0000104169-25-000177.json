@@ -1,0 +1,35 @@
+{
+ "filing_id": "0000104169-25-000177",
+ "form": "8-K",
+ "accepted_utc": "2025-11-20T11:58:46.000Z",
+ "ok": true,
+ "summary": "Walmart announced that it will release its quarterly and nine‑month results on November 20, 2025. It also disclosed that its NYSE listing will end on December 8, 2025 and the shares and notes will begin trading on Nasdaq on December 9, 2025.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company will issue a press release and financial presentation on November 20, 2025 that will disclose its results of operations and cash flows for the three and nine months ended October 31, 2025.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "The Press Release and the Financial Presentation will disclose information regarding the Company's results of operations and cash flows for the three and nine months ended October 31, 2025"
+  },
+  {
+   "id": "F2",
+   "statement": "The Company expects the NYSE listing and trading of its common stock and notes to end at market close on December 8, 2025, with trading to begin on Nasdaq on December 9, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Company expects that the listing and trading of the Common Stock and the Company Notes on the NYSE will end at market close on December 8, 2025"
+  },
+  {
+   "id": "F3",
+   "statement": "The Common Stock and the Company Notes have been approved for listing on Nasdaq and will continue to trade under their current symbols.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Common Stock and the Company Notes have been approved for listing on Nasdaq, where they will continue to trade under their current symbols"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7ce203830de4ca9f854d5f9f7dc8d0603c6c9a1372bad79d70fbcda9bb43502d"
+ ]
+}

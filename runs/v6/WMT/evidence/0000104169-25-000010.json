@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000104169-25-000010",
+ "form": "8-K",
+ "accepted_utc": "2025-02-20T11:57:00.000Z",
+ "ok": true,
+ "summary": "The filing only announces that Walmart will issue a press release and financial presentation covering its results for the quarter and fiscal year ended January 31, 2025. No specific financial or operational data are disclosed in the filing itself.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0b44fb9fcc5035c5ec8a591d0892a364338f3b803f58ae653b6edf455ad72a7c"
+ ]
+}

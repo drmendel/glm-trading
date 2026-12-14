@@ -1,0 +1,35 @@
+{
+ "filing_id": "0000021344-24-000051",
+ "form": "8-K",
+ "accepted_utc": "2024-10-17T18:14:59.000Z",
+ "ok": true,
+ "summary": "The filing reports a board expansion to 12 members with the election of Bela Bajaria and the declaration of a regular quarterly dividend. These items may influence investor perception in the short term.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On October 17, 2024, The Coca-Cola Company increased its Board to 12 members and elected Bela Bajaria as a director, effective immediately.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On October 17, 2024, the Board of Directors (the “Board”) of The Coca-Cola Company (the “Company”) increased the size of the Board to 12 members and elected Bela Bajaria as a Director of the Company, effective immediately."
+  },
+  {
+   "id": "F2",
+   "statement": "Ms. Bajaria will receive $90,000 in cash and $200,000 in deferred share units as her 2024 director compensation.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Ms. Bajaria will participate in The Coca-Cola Company Directors’ Plan (the “Compensation Plan”), pursuant to which in 2024 she will be entitled to a prorated portion of the annual compensation paid to non-employee Directors, consisting of $90,000 to be paid in quarterly installments in cash and $200,000 to be paid in deferred share units."
+  },
+  {
+   "id": "F3",
+   "statement": "The company declared a regular quarterly dividend of $0.485 per share, payable December 16, 2024 to shareholders of record on November 29, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The company declared a regular quarterly dividend of 48.5 cents per common share, payable Dec. 16 to shareowners of record of the company as of the close of business Nov. 29."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "46e972e6f979eff4910c159205fe829731ea164daa98dd2a2f7633d808ffb637"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000909832-25-000061",
+ "form": "8-K",
+ "accepted_utc": "2025-07-16T20:18:04.000Z",
+ "ok": true,
+ "summary": "The filing announces a quarterly cash dividend of $1.30 per share, payable on August 15, 2025. No other material financial information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board of Directors declared a quarterly cash dividend of $1.30 per share, payable August 15, 2025 to shareholders of record on August 1, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "quarterly cash dividend on the Company's common stock of $1.30 per share."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "c7a2a9ec71f1f0ab5f83bd37ec73472d3d2605b8a8ffac95e491bc95e3c22e01"
+ ]
+}

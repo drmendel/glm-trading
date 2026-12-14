@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000047111-25-000047",
+ "form": "8-K",
+ "accepted_utc": "2025-05-06T14:00:36.000Z",
+ "ok": true,
+ "summary": "The 8‑K filing announces that The Hershey Company will host its 2025 Annual Meeting of Stockholders via live webcast and includes the presentation materials as Exhibit 99.1. No financial, operational, or other price‑relevant information is disclosed.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "f504b5dd471f9da0e200ef28be5aa12cf1cdbd3354199ba861600da5d9393ccd"
+ ]
+}

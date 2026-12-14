@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000764180-25-000009",
+ "form": "8-K",
+ "accepted_utc": "2025-01-30T12:23:23.000Z",
+ "ok": true,
+ "summary": "Altria reported higher earnings, increased dividends and share repurchases, and a gain from the IQOS sale, while cash fell and a trademark impairment was recorded. Debt also decreased modestly.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net earnings for 2024 were $11,264 million, up from $8,130 million in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net earnings $ 11,264 $ 8,130 $ 5,764"
+  },
+  {
+   "id": "F2",
+   "statement": "Basic and diluted earnings per share were $6.54 in 2024, compared with $4.57 in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Basic and diluted earnings per share $ 6.54 $ 4.57 $ 3.19"
+  },
+  {
+   "id": "F3",
+   "statement": "Cash and cash equivalents decreased to $3,127 million at year‑end 2024 from $3,686 million at year‑end 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents $ 3,127 $ 3,686"
+  },
+  {
+   "id": "F4",
+   "statement": "Current portion of long‑term debt fell to $1,527 million in 2024 from $1,121 million in 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Current portion of long-term debt $ 1,527 $ 1,121"
+  },
+  {
+   "id": "F5",
+   "statement": "Dividends paid on common stock increased to $6,845 million in 2024 from $6,779 million in 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Dividends paid on common stock (6,845) (6,779) (6,599)"
+  },
+  {
+   "id": "F6",
+   "statement": "Repurchases of common stock rose to $3,400 million in 2024 from $1,000 million in 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Repurchases of common stock (3,400) (1,000) (1,825)"
+  },
+  {
+   "id": "F7",
+   "statement": "Altria recorded a pre‑tax gain of $2,700 million from the sale of IQOS System commercialization rights in 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gain on the sale of IQOS System commercialization rights (2,700) — —"
+  },
+  {
+   "id": "F8",
+   "statement": "A non‑cash impairment of $354 million was recorded for the Skoal trademark in 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "impairment of the Skoal trademark of $354 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "817d4f46d752ca7ef3f58836acd004ffb4516e1a69c56deef175a89d577589b7"
+ ]
+}

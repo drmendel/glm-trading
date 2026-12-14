@@ -1,0 +1,69 @@
+{
+ "filing_id": "0000080424-23-000090",
+ "form": "8-K",
+ "accepted_utc": "2023-10-13T20:28:05.000Z",
+ "ok": true,
+ "summary": "The 8‑K reports the results of the 2023 Annual Meeting, including director elections, ratification of the auditor, and several shareholder votes. Several governance proposals were rejected, while the board and auditor were reaffirmed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The 2023 Annual Meeting elected all nominated directors to serve a one-year term on the Board.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Allen, B. Marc 1,654,346,944 19,382,073 9,012,730 360,945,057"
+  },
+  {
+   "id": "F4",
+   "statement": "Shareholders voted for a 1‑year frequency for the executive compensation advisory vote.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "1 Year 2 Years 3 Years Abstentions Broker Non-Votes 1,639,065,316 8,532,914 26,152,175 8,991,342 360,945,057"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Shareholders approved the ratification of the appointment of the independent registered public accounting firm.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The proposal was approved. Votes For 1,928,688,100 Votes Against 105,496,681 Abstentions 9,502,023 Broker Non-Votes 0",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholders approved the advisory vote on the Company’s executive compensation (Say on Pay).",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The proposal was approved. Votes For 1,519,533,030 Votes Against 150,575,576 Abstentions 12,633,141 Broker Non-Votes 360,945,057",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "The shareholder proposal for a civil rights audit of reverse discrimination was not approved.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "The proposal was not approved. Votes For 67,377,739 Votes Against 1,584,826,828 Abstentions 30,537,180 Broker Non-Votes 360,945,057",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "The shareholder proposal for an annual report on operations in China was not approved.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "The proposal was not approved. Votes For 70,423,856 Votes Against 1,576,215,752 Abstentions 36,102,130 Broker Non-Votes 360,945,057",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "The shareholder proposal to require shareholder approval for certain future amendments to company regulations was not approved.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "The proposal was not approved. Votes For 712,274,429 Votes Against 949,273,321 Abstentions 21,193,997 Broker Non-Votes 360,945,057",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "a77d8a0b1cdff6b8fed614e3bc7df8aa39ac4ae9f9ac32d0ee59ea1390e7d873"
+ ]
+}

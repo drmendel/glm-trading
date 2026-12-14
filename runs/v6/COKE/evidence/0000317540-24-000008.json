@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000317540-24-000008",
+ "form": "8-K",
+ "accepted_utc": "2024-02-21T21:14:37.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported higher sales, margins and operating income for fiscal 2023, while net income fell modestly. Cash flow, liquidity and dividend payments improved, and capital spending was reduced.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Fiscal year 2023 net sales increased 7% to $6.65 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "For fiscal year 2023, net sales increased 7% to $6.65 billion."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating margin for fiscal year 2023 was 12.5% as compared to 10.3% for fiscal year 2022, an increase of 220 basis points.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for fiscal year 2023 was 12.5% as compared to 10.3% for fiscal year 2022, an increase of 220 basis points."
+  },
+  {
+   "id": "F3",
+   "statement": "For fiscal year 2023, income from operations increased $193.4 million to $834.5 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "For fiscal year 2023, income from operations increased $193.4 million to $834.5 million."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income in fiscal year 2023 was $408.4 million, compared to $430.2 million in fiscal year 2022, a decline of $21.8 million.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income in fiscal year 2023 was $408.4 million, compared to $430.2 million in fiscal year 2022, a decline of $21.8 million."
+  },
+  {
+   "id": "F5",
+   "statement": "Cash flows provided by operations for fiscal year 2023 were $810.7 million, compared to $554.5 million for fiscal year 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash flows provided by operations for fiscal year 2023 were $810.7 million, compared to $554.5 million for fiscal year 2022."
+  },
+  {
+   "id": "F7",
+   "statement": "Cash dividends paid increased to $46.868 million in fiscal 2023 from $9.374 million in fiscal 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash dividends paid $ (46,868) $ (9,374)"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents rose to $635,269 thousand at year‑end 2023 from $197,648 thousand at year‑end 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 635,269 $ 197,648"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "In the fourth quarter and fiscal year 2023, we invested approximately $130 million and $282 million, respectively, in capital expenditures.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In the fourth quarter and fiscal year 2023, we invested approximately $130 million and $282 million, respectively, in capital expenditures.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "cf8cbe06cd647398d9748f9ae6ff3ca6a116b2f6b38f1a2260858aa438c0a3cf"
+ ]
+}

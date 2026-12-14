@@ -1,0 +1,22 @@
+{
+ "filing_id": "0000080424-24-000029",
+ "form": "8-K",
+ "accepted_utc": "2024-04-09T20:20:23.000Z",
+ "ok": true,
+ "summary": "The filing reports a quarterly dividend of $1.0065 per share declared on April 9, 2024. No other price‑relevant information is disclosed.",
+ "facts": [],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "The Company declared a quarterly dividend of $1.0065 per share, payable on or after May 15, 2024, to shareholders of record on April 19, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "declared a quarterly dividend of $1.0065 per share on the Common Stock, payable on or after May 15, 2024, to Common Stock shareholders of record on April 19, 2024.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "bb19097bc076640128f79091af8f16b9d5233af200aeacf3b2abdf6878300621"
+ ]
+}

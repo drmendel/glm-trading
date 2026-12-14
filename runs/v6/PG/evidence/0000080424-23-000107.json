@@ -1,0 +1,42 @@
+{
+ "filing_id": "0000080424-23-000107",
+ "form": "8-K",
+ "accepted_utc": "2023-12-05T14:00:45.000Z",
+ "ok": true,
+ "summary": "The filing announces significant restructuring and impairment charges expected in upcoming fiscal periods. These charges are projected to be largely non‑cash and will reduce earnings.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company expects to record incremental restructuring charges of $1.0 to $1.5 billion after tax.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "expects to record incremental restructuring charges of $1.0 to 1.5 billion after tax, including foreign currency translation losses"
+  },
+  {
+   "id": "F2",
+   "statement": "These restructuring charges will be recognized in the fiscal years ending June 30 2024 and 2025, with initial charges in the quarter ending December 31 2023.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "will be recognized in the fiscal years ending June 30, 2024 and 2025, with initial charges recognized in the quarter ending December 31, 2023."
+  },
+  {
+   "id": "F3",
+   "statement": "Combining restructuring and impairment, the Company anticipates total charges of approximately $2.0 billion to $2.5 billion after tax over the periods described.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "Combining the restructuring program with an impairment charge described further below, the Company anticipates total charges of approximately $2.0 billion to $2.5 billion after tax over the periods described."
+  },
+  {
+   "id": "F4",
+   "statement": "The Company will record an approximately $1.3 billion before tax ($1.0 billion after tax) noncash impairment charge in the quarter ending December 31 2023 on Gillette intangible assets.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "will record an approximately $1.3 billion before tax ($1.0 billion after tax) noncash impairment charge in the quarter ending December 31, 2023"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "27c9bee34dd5923b805efd62c815fceff4b7e8ba1b4ebad7c473e1cd6cb057af"
+ ]
+}

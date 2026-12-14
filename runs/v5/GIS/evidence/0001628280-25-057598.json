@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001628280-25-057598",
+ "form": "10-Q",
+ "accepted_utc": "2025-12-17T20:06:05.000Z",
+ "ok": true,
+ "summary": "General Mills reported declines in net sales, operating profit, adjusted operating profit and diluted EPS for the second quarter of fiscal 2026, while International sales grew modestly. Cash flow from operations and dividend payments also fell year‑over‑year.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In the second quarter of fiscal 2026, net sales were $4,860.8 million, a 7% decrease year over year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales $ 4,860.8 (7) %"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit in the second quarter of fiscal 2026 was $728.0 million, down 32% from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit 728.0 (32) %"
+  },
+  {
+   "id": "F3",
+   "statement": "Adjusted operating profit for the quarter ended Nov. 23, 2025 (fiscal 2026) was $847.7 million, a 20% decline versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Adjusted operating profit (a) 847.7 (20) %"
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share in the second quarter of fiscal 2026 fell to $0.78, a 45% decrease from the prior year.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "Diluted earnings per share $ 0.78 (45) %"
+  },
+  {
+   "id": "F6",
+   "statement": "International net sales increased 6 percent in the second quarter of fiscal 2026.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "International net sales increased 6 percent in the second quarter of fiscal 2026 ,"
+  },
+  {
+   "id": "F7",
+   "statement": "Cash provided by operations in the six-month period ended November 23, 2025 was $1,216 million, down from $1,775 million a year earlier.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "cash provided by operations was $1,216 million compared to $1,775 million in the same period last year."
+  },
+  {
+   "id": "F8",
+   "statement": "Dividends paid in the six-month period ended November 23, 2025 were $659 million, lower than $676 million in the comparable prior period.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "We paid $659 million of dividends in the six-month period ended November 23, 2025 , compared to $676 million in the same period last year."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "North America Retail net sales decreased 13 percent in the second quarter of fiscal 2026, driven by lower volume growth.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "North America Retail net sales decreased 13 percent in the second quarter of fiscal 2026 , driven by a decrease",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "294525126cc0b23c319dec7b934f64985c67b3da71aa0288f8994a18063142ee"
+ ]
+}

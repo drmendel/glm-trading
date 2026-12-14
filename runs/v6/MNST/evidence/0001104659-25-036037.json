@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001104659-25-036037",
+ "form": "8-K",
+ "accepted_utc": "2025-04-17T20:28:27.000Z",
+ "ok": true,
+ "summary": "The filing reports the departure of a long‑time director. No other material events are disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Gary P. Fayard will not stand for reelection at the 2025 Annual Meeting and will remain a director until that meeting.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "provided notice to the Board and management of the Company of his intention not to stand for reelection at the 2025 Annual Meeting"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a411f9effa7058ab27e4eefa4b93045432d4beee7c0027796c8b751873a3fa30"
+ ]
+}

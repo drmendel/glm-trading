@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000104169-25-000120",
+ "form": "8-K",
+ "accepted_utc": "2025-08-21T10:59:09.000Z",
+ "ok": true,
+ "summary": "The 8‑K filing only announces the forthcoming press release and financial presentation and does not contain any quantitative results or other price‑relevant information. Therefore, no extractable facts relevant to the share price are present.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "f11787d46b132447f2248e732ab5c7b04c364d2294253f5d5720ab88d0be9bc4"
+ ]
+}

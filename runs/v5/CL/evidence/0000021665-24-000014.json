@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021665-24-000014",
+ "form": "8-K",
+ "accepted_utc": "2024-04-26T12:00:26.000Z",
+ "ok": true,
+ "summary": "The Form 8‑K reports that Colgate‑Palmolive issued a press release announcing its quarter‑ended March 31 2024 earnings, but no specific financial results are disclosed in the filing text. Consequently, no price‑relevant facts can be extracted.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0c8e8e541d0e60ef27b0074c0643dc6944cb873f0bfa0cc4b361ff949c1f88e5"
+ ]
+}

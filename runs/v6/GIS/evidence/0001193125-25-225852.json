@@ -1,0 +1,52 @@
+{
+ "filing_id": "0001193125-25-225852",
+ "form": "8-K",
+ "accepted_utc": "2025-10-01T11:05:34.000Z",
+ "ok": true,
+ "summary": "The filing announces a multi-year restructuring initiative that will generate significant charges through 2029. It details expected costs, timing, and facility closures.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "General Mills expects to incur approximately $82 million of restructuring charges, including about $17 million in cash, as part of its multi-year supply-chain initiative.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "we expect to incur approximately $82 million of restructuring charges, of which approximately $17 million will be cash."
+  },
+  {
+   "id": "F4",
+   "statement": "General Mills approved the closure of its North America Foodservice pizza crust plant in St. Charles, Missouri, and two North America Pet facilities in Joplin, Missouri.",
+   "category": "acquisitions_divestitures",
+   "direction": "negative",
+   "quote": "the closure of our North America Foodservice pizza crust manufacturing facility in St. Charles, Missouri, (ii) the closure of two of our North America Pet manufacturing facilities in Joplin, Missouri"
+  },
+  {
+   "id": "F5",
+   "statement": "General Mills expects the restructuring actions to be completed by the end of fiscal 2029.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "We expect these actions to be completed by the end of fiscal 2029."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "The restructuring charges are expected to consist of roughly $64 million in asset write‑offs and $18 million in other costs, including severance.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "These charges are expected to consist of approximately $64 million of asset write‑offs and $18 million of other costs, including severance.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "General Mills expects to recognize $43 million of asset write‑offs and $6 million of other costs, including severance, in the second quarter of fiscal 2026.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "We expect to recognize $43 million of asset write‑offs and $6 million of other costs, including severance, in the second quarter of fiscal 2026.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "e6dd61d648aafddb802fb849dd09f1e59727d4fde9d2e5b57ef0ad7384e7d20d"
+ ]
+}

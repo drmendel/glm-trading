@@ -1,0 +1,63 @@
+{
+ "filing_id": "0001193125-24-220459",
+ "form": "8-K",
+ "accepted_utc": "2024-09-17T18:58:32.000Z",
+ "ok": true,
+ "summary": "General Mills disclosed a $2.1 billion cash sale of its North American Yogurt business, with proceeds earmarked for share repurchases. The transaction is expected to close in 2025 and will be about 3 % dilutive to adjusted EPS in the first year.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "General Mills entered definitive agreements to sell its North American Yogurt business in cash transactions valued at $2.1 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "in cash transactions valued at an aggregate $2.1 billion USD."
+  },
+  {
+   "id": "F2",
+   "statement": "The North American Yogurt business contributed approximately $1.5 billion to General Mills’ fiscal 2024 net sales.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "contributed approximately $1.5 billion USD to General Mills’ fiscal 2024 net sales."
+  },
+  {
+   "id": "F3",
+   "statement": "The combined transactions are expected to be about 3 percent dilutive to adjusted earnings per share in the first 12 months after the close.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "will be approximately 3 percent dilutive to adjusted earnings per share in the first 12 months after the close"
+  },
+  {
+   "id": "F4",
+   "statement": "General Mills expects to use the net proceeds from the transactions for share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "expects to use the net proceeds from the transactions for share repurchases."
+  },
+  {
+   "id": "F5",
+   "statement": "The proposed transactions are expected to close in calendar 2025, subject to regulatory approvals.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "expected to close in calendar 2025, subject to receipt of requisite regulatory approvals"
+  },
+  {
+   "id": "F6",
+   "statement": "Upon completion, the divestitures will turn over nearly 30 percent of General Mills’ net sales base since fiscal 2018.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "turned over nearly 30 percent of our net sales base since fiscal 2018."
+  },
+  {
+   "id": "F7",
+   "statement": "General Mills generated fiscal 2024 net sales of $20 billion.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "generated fiscal 2024 net sales of U.S. $20 billion."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "af0466596372193f043b5e12b13aa7bc3a8e841e09f6db9030a591c5bfbb2f5e"
+ ]
+}

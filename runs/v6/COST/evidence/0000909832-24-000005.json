@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000909832-24-000005",
+ "form": "8-K/A",
+ "accepted_utc": "2024-01-22T22:14:15.000Z",
+ "ok": true,
+ "summary": "The amendment reports that the Board appointed Helena Buonanno Foulkes to two board committees. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On January 18, 2024, the Board appointed Helena Buonanno Foulkes to the Audit Committee and the Nominating and Governance Committee.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On January 18, 2024, the Board appointed Ms. Foulkes to the Audit Committee and the Nominating and Governance Committee."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "50782a557c9ae9a1b2fb907d82d2da569ae6cdb4bd9943d8447bedb459930e67"
+ ]
+}

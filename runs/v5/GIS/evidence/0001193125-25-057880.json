@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-25-057880",
+ "form": "10-Q",
+ "accepted_utc": "2025-03-19T20:26:49.000Z",
+ "ok": true,
+ "summary": "General Mills reported declines in net sales and operating profit for the third quarter of fiscal 2025, while operating profit margin improved modestly. The company recorded a divestiture gain, completed a large acquisition, and reduced cash outflows for share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales decreased 5 percent YoY in the third quarter of fiscal 2025 to $4,842.2 million.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales $ 4,842.2 (5) %"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit decreased 2 percent YoY in the third quarter of fiscal 2025 to $891.4 million.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit 891.4 (2) %"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit margin increased 50 basis points to 18.4 percent in the third quarter of fiscal 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit margin of 18.4 percent increased 50 basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted operating profit decreased 13 percent on a constant‑currency basis to $800.8 million in the third quarter of fiscal 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Adjusted operating profit (a) 800.8 (12) %"
+  },
+  {
+   "id": "F5",
+   "statement": "Divestiture gain of $96 million was recorded in the third quarter of fiscal 2025 from the sale of the Canada yogurt business.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "Divestiture gain of $96 million in the third quarter of fiscal 2025, related to the sale of our Canada yogurt business"
+  },
+  {
+   "id": "F6",
+   "statement": "General Mills acquired Whitebridge Pet Brands for $1,410 million cash in the third quarter of fiscal 2025.",
+   "category": "acquisitions_divestitures",
+   "direction": "negative",
+   "quote": "we acquired Whitebridge Pet Brands for $1,410 million cash, net of cash acquired."
+  },
+  {
+   "id": "F7",
+   "statement": "Cash used by investing activities rose to $1,579 million in the nine‑month period ended February 23, 2025, up from $508 million a year earlier.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "Cash used by investing activities during the nine-month period ended February 23, 2025, was $1,579 million compared to $508 million for the same period in fiscal 2024."
+  },
+  {
+   "id": "F8",
+   "statement": "Share repurchases totaled $902 million in the nine‑month period ended February 23, 2025, down from $1,602 million in the comparable prior period.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "We paid $902 million for purchases of common stock for treasury in the nine-month period ended February 23, 2025, compared to $1,602 million in the same period in fiscal 2024."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ee99ee18ecfdf159341008a6abf1cb0d79f4c4faa657a5c0f60a9f123cb4e632"
+ ]
+}

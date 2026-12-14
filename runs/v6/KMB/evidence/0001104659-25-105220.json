@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001104659-25-105220",
+ "form": "8-K",
+ "accepted_utc": "2025-11-03T12:04:15.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark announced a definitive merger agreement to acquire Kenvue, including financing, consideration and expected synergies. The filing also details a bridge loan commitment and a potential termination fee.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On November 2, 2025, Kimberly-Clark Corporation entered into an Agreement and Plan of Merger with Kenvue Inc.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "On November 2, 2025, Kimberly-Clark Corporation, a Delaware corporation (“ K-C ”), entered into an Agreement and Plan of Merger (the “ Merger Agreement ”) with Kenvue Inc."
+  },
+  {
+   "id": "F2",
+   "statement": "JPMorgan Chase Bank has committed to provide bridge financing in an amount of $7.7 billion to K‑C.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "the Bank has committed to provide bridge financing (the “ Bridge Facility ”) in an amount of $7.7 billion to K-C"
+  },
+  {
+   "id": "F3",
+   "statement": "Kenvue shareholders will receive $3.50 per share in cash as well as 0.14625 Kimberly‑Clark shares for each Kenvue share held at closing.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "Kenvue shareholders will receive $3.50 per share in cash as well as 0.14625 Kimberly-Clark shares for each Kenvue share held at closing"
+  },
+  {
+   "id": "F4",
+   "statement": "The total consideration to Kenvue shareholders is $21.01 per share.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "total consideration to Kenvue shareholders of $21.01 per share"
+  },
+  {
+   "id": "F5",
+   "statement": "The transaction values Kenvue at an enterprise value of approximately $48.7 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "enterprise value of approximately $48.7 billion"
+  },
+  {
+   "id": "F6",
+   "statement": "The deal reflects an acquisition multiple of approximately 14.3× Kenvue’s LTM adjusted EBITDA.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "acquisition multiple of approximately 14.3x Kenvue’s LTM adjusted EBITDA"
+  },
+  {
+   "id": "F7",
+   "statement": "Total anticipated run‑rate synergies are projected at $2.1 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "Total Anticipated Run-Rate Synergies of $2.1 Billion"
+  },
+  {
+   "id": "F8",
+   "statement": "If the merger is terminated under certain conditions, a termination fee of $1,136,000,000 in cash is payable.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "termination fee equal to $1,136,000,000 in cash"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "fdc0210589383b0d60ef25d6eabfd5852610df01764079474647b4e5d99aac92"
+ ]
+}

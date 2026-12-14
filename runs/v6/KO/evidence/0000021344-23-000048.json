@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000021344-23-000048",
+ "form": "10-Q",
+ "accepted_utc": "2023-07-27T15:49:13.000Z",
+ "ok": true,
+ "summary": "The filing reports higher net operating revenues, gross margin, interest income and operating income for the recent quarter, while SG&A and interest expense rose. Volume growth was modest and foreign‑currency effects were negative.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net operating revenues were $11,972 million, compared to $11,325 million during the three months ended July 1, 2022, an increase of $647 million, or 6 percent.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $11,972 million, compared to $11,325 million during the three months ended July 1, 2022, an increase of $647 million, or 6 percent."
+  },
+  {
+   "id": "F2",
+   "statement": "Our gross profit margin increased to 59.0 percent for the three months ended June 30, 2023, compared to 57.3 percent for the three months ended July 1, 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Our gross profit margin increased to 59.0 percent for the three months ended June 30, 2023, compared to 57.3 percent for the three months ended July 1, 2022."
+  },
+  {
+   "id": "F4",
+   "statement": "Interest income was $224 million, compared to $100 million during the three months ended July 1, 2022, an increase of $124 million, or 124 percent.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "interest income was $224 million, compared to $100 million during the three months ended July 1, 2022, an increase of $124 million, or 124 percent."
+  },
+  {
+   "id": "F5",
+   "statement": "Interest expense was $374 million, compared to $198 million during the three months ended July 1, 2022, an increase of $176 million, or 88 percent.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "interest expense was $374 million, compared to $198 million during the three months ended July 1, 2022, an increase of $176 million, or 88 percent."
+  },
+  {
+   "id": "F6",
+   "statement": "Operating income was $2,401 million, compared to $2,341 million during the three months ended July 1, 2022, an increase of $60 million, or 3 percent.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating income was $2,401 million, compared to $2,341 million during the three months ended July 1, 2022, an increase of $60 million, or 3 percent."
+  },
+  {
+   "id": "F7",
+   "statement": "Worldwide concentrate sales volume increased 1 percent in the three months ended June 30, 2023 versus the same period in 2022, while unit case volume was unchanged.",
+   "category": "production",
+   "direction": "neutral",
+   "quote": "During the three months ended June 30, 2023, worldwide concentrate sales volume increased 1 percent and unit case volume was even compared to the three months ended July 1, 2022."
+  },
+  {
+   "id": "F8",
+   "statement": "Fluctuations in foreign currency exchange rates decreased our consolidated net operating revenues by 4 percent.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Fluctuations in foreign currency exchange rates decreased our consolidated net operating revenues by 4 percent."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Selling, general and administrative expenses increased $118 million, or 4 percent, and increased $336 million, or 5 percent, respectively, versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "During the three months ended June 30, 2023, selling, general and administrative expenses increased $118 million, or 4 percent, and increased $336 million, or 5 percent, respectively, versus the prior year.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "620fd3a8b2f168837c9e2d351eebe1c0b329893fc7d13b5bd49869f3058bb932"
+ ]
+}

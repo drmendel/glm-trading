@@ -1,0 +1,68 @@
+{
+ "filing_id": "0000021665-25-000025",
+ "form": "8-K",
+ "accepted_utc": "2025-05-29T20:30:51.000Z",
+ "ok": true,
+ "summary": "The filing reports several executive appointments and compensation arrangements, including the hiring of Shane Grant as COO of the Americas and promotions of other senior leaders. It also details the retirement of Group President Prabha Parameswaran and associated compensation packages.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Shane Grant was elected as the Company’s Chief Operating Officer, Americas, effective June 16, 2025.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Shane Grant as the Company’s Chief Operating Officer, Americas, reporting to Chairman, President and Chief Executive Officer, Noel R. Wallace, effective June 16, 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "Mr. Grant will receive a base salary of $1,100,000.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "Mr. Grant will receive a base salary of $1,100,000."
+  },
+  {
+   "id": "F5",
+   "statement": "The Board has elected Ms. Parameswaran Vice Chair of the Company, effective June 16, 2025, following her announced retirement.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The Board has elected Ms. Parameswaran Vice Chair of the Company, effective June 16, 2025."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "He will be eligible for an annual cash bonus for 2025 with a target award of 115% of base salary.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "He will be eligible to receive an annual cash bonus for 2025 with a target award of 115% of base salary.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "He will also receive a one-time sign‑on bonus of $1,000,000 and a transition allowance of $1,500,000, payable in two equal installments.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "He will also receive a one-time sign-on bonus of $1,000,000 and a transition allowance of $1,500,000, payable in two equal installments.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "The Board approved the promotion of Panagiotis Tsourapas to Chief Operating Officer, Europe, Asia Pacific, Africa Eurasia, Skin Health & Global Customer Development, effective June 16, 2025.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "The Board also approved the promotion of Panagiotis Tsourapas to the position of Chief Operating Officer, Europe, Asia Pacific, Africa Eurasia, Skin Health & Global Customer Development, effective June 16, 2025.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "The Board approved the promotion of John Hazlin to Chief Growth Officer, effective June 16, 2025.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "The Board also approved the promotion of John Hazlin to the position of Chief Growth Officer, effective June 16, 2025.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "72260ca184c2f988ad6a11f97abd66df597820c01cf1749a18513fb0b7f96974"
+ ]
+}

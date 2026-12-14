@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001193125-25-264728",
+ "form": "8-K",
+ "accepted_utc": "2025-11-04T21:16:00.000Z",
+ "ok": true,
+ "summary": "The filing reports that Procter & Gamble closed a $258.9 million public offering of long‑term floating‑rate notes on November 4 2025. Legal opinions for the notes were provided as exhibits.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company closed an underwritten public offering of $258,889,000 aggregate principal amount of Floating Rate Notes due November 4, 2075 on November 4, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "closed an underwritten public offering of $258,889,000 aggregate principal amount of Floating Rate Notes due November 4, 2075"
+  },
+  {
+   "id": "F2",
+   "statement": "Legal opinions related to the Floating Rate Notes were attached as Exhibits (5)(a) and (5)(b).",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Legal opinions related to these notes are attached hereto as Exhibits (5)(a) and (5)(b) and are incorporated herein by reference."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a2b980a2df6e4162e2de66829e975186af059fa3e630c8ad34c134feb507f939"
+ ]
+}

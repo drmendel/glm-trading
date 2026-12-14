@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000317540-23-000041",
+ "form": "10-Q",
+ "accepted_utc": "2023-08-02T20:16:30.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported strong second‑quarter sales and profit growth, while cash flow improved and dividends increased. Capital spending fell and debt remained flat.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 9.0% to $1.74 billion in the second quarter of 2023 versus $1.60 billion in the second quarter of 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $143.6 million, or 9.0%, to $1.74 billion in the second quarter of 2023, as compared to $1.60 billion in the second quarter of 2022."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit rose 22% to $671.6 million in Q2 2023, up $120.9 million from Q2 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the second quarter of 2023 was $671.6 million, an increase of $120.9 million, or 22%"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating margin improved to 13.4% in Q2 2023 from 9.2% in Q2 2022, a gain of 420 basis points.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the second quarter of 2023 was 13.4% as compared to 9.2% in the second quarter of 2022, an increase of 420 basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income increased $22.8 million to $122.3 million in Q2 2023 versus $99.6 million in Q2 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the second quarter of 2023 was $122.3 million, compared to $99.6 million in the second quarter of 2022, an improvement of $22.8 million."
+  },
+  {
+   "id": "F5",
+   "statement": "Cash provided by operating activities was $383.3 million for the first half of 2023, up $139.8 million from the first half of 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash provided by operating activities was $383.3 million, which was an increase of $139.8 million as compared to the first half of 2022."
+  },
+  {
+   "id": "F8",
+   "statement": "Total long‑term debt was $598.992 million at June 30 2023, essentially unchanged from $598.817 million at December 31 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Total long-term debt $ 598,992 $ 598,817"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "Additions to property, plant and equipment were $92.9 million in the first half of 2023, down from $145.2 million in the first half of 2022.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Additions to property, plant and equipment $ 92.9 million ... during the first half of 2023 and $145.2 million during the first half of 2022.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Dividend payments rose to $37.5 million in the first half of 2023, compared with $4.7 million in the first half of 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "dividend payments of $37.5 million during the first half of 2023, as compared to $4.7 million during the first half of 2022.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "9dc87802c263b0d5920d6a7deea8bf3ee01fcb927f64eb3ea5da1aae3407b047"
+ ]
+}

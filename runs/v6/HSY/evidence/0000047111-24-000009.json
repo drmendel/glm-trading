@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000047111-24-000009",
+ "form": "10-K",
+ "accepted_utc": "2024-02-20T14:13:52.000Z",
+ "ok": true,
+ "summary": "The 2023 Form 10-K shows higher net sales, gross margin, operating profit and dividend per share, while share repurchases and cash from operations fell modestly. Capital spending rose and debt remained stable.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $11,165.0 million in 2023 compared to $10,419.3 million in 2022, an increase of $745.7 million, or 7.2%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales were $11,165.0 million in 2023 compared to $10,419.3 million in 2022, an increase of $745.7 million, or 7.2%."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross margin was 44.8% in 2023 compared with 43.2% in 2022, an increase of 160 basis points.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross margin was 44.8% in 2023 compared with 43.2% in 2022, an increase of 160 basis points."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit was $2,560.9 million in 2023 compared to $2,260.8 million in 2022, an increase of $300.1 million, or 13.3%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit was $2,560.9 million in 2023 compared to $2,260.8 million in 2022, an increase of $300.1 million, or 13.3%."
+  },
+  {
+   "id": "F5",
+   "statement": "Cash used for total share repurchases (excluding excise tax) $ 267.3 million in 2023 versus $ 389.0 million in 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash used for total share repurchases (excluding excise tax) $ 267.3 $ 389.0 $ 458.0"
+  },
+  {
+   "id": "F6",
+   "statement": "Capital expenditures, including capitalized software, primarily to support our ERP system implementation, capacity expansion, innovation and cost savings, were $771.1 million in 2023, $519.5 million in 2022.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Capital expenditures, including capitalized software, primarily to support our ERP system implementation, capacity expansion, innovation and cost savings, were $771.1 million in 2023, $519.5 million in 2022"
+  },
+  {
+   "id": "F7",
+   "statement": "Our total short- and long-term debt was $4.8 billion at December 31, 2023 and December 31, 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Our total short- and long-term debt was $4.8 billion at December 31, 2023 and December 31, 2022."
+  },
+  {
+   "id": "F8",
+   "statement": "We generated cash of $2.32 billion from operating activities in 2023, a decrease of $4.6 million compared to $2.33 billion in 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "We generated cash of $2.32 billion from operating activities in 2023, a decrease of $4.6 million compared to $2.33 billion in 2022."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Dividends per share of Common Stock increased 15.0% to $4.456 per share in 2023 compared to $3.874 per share in 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Dividends per share of Common Stock increased 15.0% to $4.456 per share in 2023 compared to $3.874 per share in 2022.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "6d21bf82685c2f4d2ab63dcf26ee520f7174faa43684b98218a8634b64ed1293"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000764180-24-000015",
+ "form": "8-K",
+ "accepted_utc": "2024-02-26T21:39:15.000Z",
+ "ok": true,
+ "summary": "The filing reports the immediate retirement of director Jacinto J. Hernandez and a new five‑year consulting agreement with him at $300,000 per year. No other financial or operational information was disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Jacinto J. Hernandez retired from Altria's Board of Directors effective immediately on February 23, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Jacinto J. Hernandez, a director of Altria Group, Inc. (“Altria”), notified Altria of his decision to retire from service on its Board of Directors effective immediately."
+  },
+  {
+   "id": "F2",
+   "statement": "Altria entered into a five‑year consulting agreement with former director Jacinto J. Hernandez, agreeing to pay him an annual fee of $300,000.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Mr. Hernandez will provide strategic advisory services to Altria for a period of five years, and Altria will pay him an annual consulting fee of $300,000."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "25ad8a139bcd6790e42b6bba3f812161096c8feb84793a08f79f35cec62fa419"
+ ]
+}

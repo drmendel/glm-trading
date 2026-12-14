@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001628280-26-009057",
+ "form": "10-K",
+ "accepted_utc": "2026-02-18T21:17:15.000Z",
+ "ok": true,
+ "summary": "The filing reports modest growth in net sales and operating income, offset by lower margins and higher expenses. It also details significant cash flows, capital spending, and share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 4.8% to $7.23 billion in 2025, with standard physical case volume up 0.3% when compared to the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 4.8% to $7.23 billion in 2025, with standard physical case volume up 0.3% when compared to the prior year."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross margin decreased 20 basis points to 39.7% in 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "gross margin decreased 20 basis points to 39.7%."
+  },
+  {
+   "id": "F3",
+   "statement": "SD&A expenses increased $88.9 million, or 4.8%, to $1.92 billion in 2025, as compared to $1.83 billion in 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses increased $88.9 million, or 4.8%, to $1.92 billion in 2025, as compared to $1.83 billion in 2024."
+  },
+  {
+   "id": "F4",
+   "statement": "Income from operations in 2025 increased $30.3 million to $950.7 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in 2025 increased $30.3 million to $950.7 million"
+  },
+  {
+   "id": "F5",
+   "statement": "Net income in 2025 declined $62.5 million to $570.6 million, as compared to 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "net income in 2025 declined $62.5 million to $570.6 million, as compared to 2024."
+  },
+  {
+   "id": "F6",
+   "statement": "Cash flows from operations for 2025 were $931.9 million, compared to $876.4 million for 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Cash flows from operations for 2025 were $931.9 million, compared to $876.4 million for 2024."
+  },
+  {
+   "id": "F7",
+   "statement": "The Company invested $312.3 million in capital expenditures in 2025 and expects approximately $300 million in 2026.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In 2025, we invested $312.3 million in capital expenditures as we continue to optimize our supply chain and invest for future growth. In fiscal year 2026, we expect capital expenditures to be approximately $300 million."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "In the fourth quarter of 2025, the Company repurchased all remaining shares owned by The Coca‑Cola Company for approximately $2.4 billion.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "In the fourth quarter of 2025, we repurchased all of the remaining shares of our Common Stock previously owned by The Coca‑Cola Company for approximately $2.4 billion.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "aef1d3ee43f8f9a1c9cc96411fe974bc3e844e17536581d1cb5e52332798ddb9"
+ ]
+}

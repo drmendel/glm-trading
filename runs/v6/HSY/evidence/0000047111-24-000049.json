@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000047111-24-000049",
+ "form": "8-K",
+ "accepted_utc": "2024-09-05T12:45:10.000Z",
+ "ok": false,
+ "summary": "",
+ "facts": [],
+ "rejected": [],
+ "error": "identity mismatch: ticker=HSY filing_id=0000047111-24-0000",
+ "llm_keys": [
+  "b814c7d358225d1a2484c00eabd2affc07d67cf9dcc88cc73e947f70e5c5e23b"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000077476-25-000059",
+ "form": "8-K",
+ "accepted_utc": "2025-12-08T21:34:02.000Z",
+ "ok": true,
+ "summary": "PepsiCo’s December 8, 2025 8‑K disclosed its preliminary 2026 outlook, highlighting modest organic revenue growth, EPS improvements and a disciplined capital allocation plan. The filing also noted expected contributions from recent acquisitions, favorable foreign‑exchange effects and continued dividend increases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "For 2026, the Company preliminarily expects organic revenue to increase between 2 and 4 percent.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Organic revenue to increase between 2 and 4 percent;"
+  },
+  {
+   "id": "F2",
+   "statement": "For 2026, the Company preliminarily expects core constant currency EPS to increase between 4 and 6 percent.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Core constant currency EPS to increase between 4 and 6 percent;"
+  },
+  {
+   "id": "F3",
+   "statement": "Core EPS is expected to grow approximately 5 to 7 percent in fiscal 2026.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "core EPS growth of approximately 5 to 7 percent in fiscal 2026"
+  },
+  {
+   "id": "F4",
+   "statement": "Capital spending is expected to be below 5 percent of net revenue in 2026.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "capital spending expected to be below 5 percent of net revenue in 2026;"
+  },
+  {
+   "id": "F5",
+   "statement": "Free cash flow conversion is expected to be at least 80 percent in 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "free cash flow conversion ratio of at least 80 percent in 2026"
+  },
+  {
+   "id": "F6",
+   "statement": "PepsiCo plans to pay and increase annual dividends, continuing 53 consecutive years of increases, subject to Board approval.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Pay and increase annual dividends (following 53 consecutive years of increases), subject to Board approval;"
+  },
+  {
+   "id": "F7",
+   "statement": "Acquisitions net of divestitures that occurred in 2025 are expected to contribute 1 percentage point to reported net revenue growth in 2026.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "acquisitions net of divestitures that occurred in 2025 are expected to contribute 1 percentage point to reported net revenue growth in 2026."
+  },
+  {
+   "id": "F8",
+   "statement": "Foreign currency translation is expected to benefit reported net revenue growth by approximately 1 percentage point in fiscal 2026.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "foreign currency translation is also expected to benefit reported net revenue growth by approximately 1 percentage point in fiscal 2026."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "64ea48a2996de638329aa0544e536a3dc3c4b0f809fb79aa754284a62c52b6a7"
+ ]
+}

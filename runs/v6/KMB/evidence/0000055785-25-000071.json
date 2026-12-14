@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000055785-25-000071",
+ "form": "8-K",
+ "accepted_utc": "2025-07-25T13:07:30.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark disclosed a joint‑venture transaction with Suzano and provided recast historical financials reflecting the IFP Business as discontinued. The recast data show mixed performance, with lower sales but higher earnings and improved margins.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Kimberly-Clark will acquire a 51% interest in the joint venture for a purchase price of approximately $1.7 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "will acquire a 51% interest in the joint venture for a purchase price of approximately $1.7 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "Effective in the second quarter of fiscal 2025, the results of the IFP Business are reported as discontinued operations.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "effective in the second quarter of fiscal 2025, the results of the IFP Business are reported as discontinued operations"
+  },
+  {
+   "id": "F3",
+   "statement": "Net sales for 2024 were $16,805 million, down from $17,146 million in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net Sales $ 16,805 $ 17,146"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income attributable to Kimberly‑Clark increased to $2,545 million in 2024 from $1,764 million in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Income Attributable to Kimberly-Clark Corporation $ 2,545 $ 1,764"
+  },
+  {
+   "id": "F5",
+   "statement": "Basic earnings per share for continuing operations rose to $6.43 in 2024 from $4.32 in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Basic: Continuing operations $ 6.43 $ 4.32"
+  },
+  {
+   "id": "F6",
+   "statement": "Adjusted operating profit for 2024 was $2,727 million, up from $2,542 million in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted Operating Profit $ 2,727 $ 2,542"
+  },
+  {
+   "id": "F7",
+   "statement": "Organic sales growth for 2024 was 3.9%, compared with 4.8% in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Organic Sales Growth (a) 3.9 4.8"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "The adjusted effective tax rate for the quarter ended March 31 2025 was 20.7%, lower than the prior‑year rate.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Effective Tax Rate: As Adjusted 20.7 %",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "aa126c90632dfa7e623562e37636c3c12bf0c8c0189ef3fb33b0a888051912ec"
+ ]
+}

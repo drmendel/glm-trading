@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000909832-24-000017",
+ "form": "10-Q",
+ "accepted_utc": "2024-03-13T21:23:57.000Z",
+ "ok": true,
+ "summary": "Costco reported solid growth in net sales, membership fees, and earnings for the quarter ended February 18, 2024, alongside modest improvements in gross margin and tax rate. The company also declared a regular dividend, continued share repurchases, and outlined its capital spending plans for fiscal 2024.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 6% to $57,331 million for the quarter ended February 18, 2024 versus $54,239 million in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 6% to $57,331, driven by an increase in comparable sales and sales at 26 net new warehouses opened since the end of the second quarter of 2023;"
+  },
+  {
+   "id": "F2",
+   "statement": "Membership fee revenue increased 8% to $1,111 million for the quarter, driven by new sign‑ups, upgrades and higher renewal rates.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Membership fee revenue increased 8% in both the second quarter and first half of 2024, driven by new member sign-ups, upgrades to Executive Membership, and a higher renewal rate."
+  },
+  {
+   "id": "F3",
+   "statement": "Gross margin percentage increased eight basis points to 10.80% for the quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross margin percentage increased eight basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income was $1,743 million, $3.92 per diluted share, compared with $1,466 million, $3.30 per diluted share in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income was $1,743, $3.92 per diluted share, compared to $1,466, $3.30 per diluted share in 2023."
+  },
+  {
+   "id": "F5",
+   "statement": "A quarterly cash dividend of $1.02 per share was declared on January 18, 2024 and paid on February 16, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "A quarterly cash dividend of $1.02 per share was declared on January 18, 2024, and paid on February 16, 2024."
+  },
+  {
+   "id": "F6",
+   "statement": "During the first half of 2024 the company repurchased 528,000 shares at an average price of $609.51, compared with 579,000 shares at $492.06 in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the first half of 2024 and 2023, we repurchased 528,000 and 579,000 shares of common stock, at an average price per share of $609.51 and $492.06, totaling approximately $322 and $285."
+  },
+  {
+   "id": "F7",
+   "statement": "Capital expenditures were $2,071 million in the first half of 2024, with a total FY 2024 target of $4.4‑$4.6 billion.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In the first half of 2024, we spent $2,071 on capital expenditures, and it is our current intention to spend a total of approximately $4,400 to $4,600 during fiscal 2024."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "The effective tax rate for the first half of 2024 was 22.1%, down from 26.1% in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The effective tax rate for the first half of 2024 was 22.1 % ...",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "4a384e882d09ffec4c35db8ca3058c3ab30a38fd5fb49097aefe8f68f15fd2d8"
+ ]
+}

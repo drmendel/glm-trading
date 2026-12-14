@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000047111-23-000055",
+ "form": "8-K",
+ "accepted_utc": "2023-07-27T10:51:32.000Z",
+ "ok": true,
+ "summary": "The Hershey Company reported solid second‑quarter 2023 results with higher sales, earnings and margins, while reaffirming its full‑year outlook. The company also announced a dividend increase and outlined capital‑spending plans.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Consolidated net sales increased 5.0% to $2,490.3 million in the second quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Consolidated net sales increased 5.0% to $2,490.3 million in the second quarter of 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "Reported net income of $407.0 million, or $1.98 per share-diluted, an increase of 29.4%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported net income of $407.0 million, or $1.98 per share-diluted, an increase of 29.4%."
+  },
+  {
+   "id": "F3",
+   "statement": "Adjusted earnings per share-diluted of $2.01, an increase of 11.7%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted earnings per share-diluted of $2.01, an increase of 11.7%."
+  },
+  {
+   "id": "F4",
+   "statement": "Reported gross margin was 45.5% in the second quarter of 2023, compared to 42.1% in the second quarter of 2022, an increase of 340 basis points.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported gross margin was 45.5% in the second quarter of 2023, compared to 42.1% in the second quarter of 2022, an increase of 340 basis points"
+  },
+  {
+   "id": "F5",
+   "statement": "The reported effective tax rate in the second quarter of 2023 was 7.4%, a decrease of 1,440 basis points versus the second quarter of 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The reported effective tax rate in the second quarter of 2023 was 7.4%, a decrease of 1,440 basis points versus the second quarter of 2022."
+  },
+  {
+   "id": "F7",
+   "statement": "Capital expenditures of approximately $800 million to $850 million, driven by core confection capacity expansion.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital expenditures of approximately $800 million to $850 million, driven by core confection capacity expansion"
+  },
+  {
+   "id": "F8",
+   "statement": "The Company is reiterating its net sales growth ~8% for the full year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales growth ~8% ~8%"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "The company raised its full‑year adjusted earnings outlook and increase our dividend 15%.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "raised its full-year adjusted earnings outlook and increase our dividend 15%",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "15f82a09ed3ef6fc0e3113c0b89ae8386fb5eeaf0ea8cce9e8ccad1a862fdf58"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001104659-25-022230",
+ "form": "8-K",
+ "accepted_utc": "2025-03-10T21:26:56.000Z",
+ "ok": true,
+ "summary": "The filing reports the resignation of Co-CEO Rodney C. Sacks and the appointment of Hilton H. Schlosberg as sole CEO, along with details of Sacks' continued board role and compensation. Additional management and compensation arrangements are disclosed for the upcoming transition period.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Rodney C. Sacks will resign as Co-Chief Executive Officer of the Company, effective as of 11:59 p.m. on June 12, 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "he will resign as Co-Chief Executive Officer of the Company, effective as of 11:59 p.m. on June 12, 2025"
+  },
+  {
+   "id": "F2",
+   "statement": "Effective June 13, 2025, Hilton H. Schlosberg will serve as the Company’s sole Chief Executive Officer.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Effective June 13, 2025, Hilton H. Schlosberg will serve as the Company’s sole Chief Executive Officer (the “CEO”)."
+  },
+  {
+   "id": "F3",
+   "statement": "Mr. Sacks will continue to serve as Chairman of the Board, subject to his re‑election at each of the 2025 and 2026 annual meetings of stockholders of the Company.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Mr. Sacks will continue to serve as Chairman of the Board, subject to his re-election at each of the 2025 and 2026 annual meetings of stockholders of the Company"
+  },
+  {
+   "id": "F4",
+   "statement": "Mr. Sacks will receive a base salary at an annual rate of $900,000, effective July 1, 2025.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "Mr. Sacks will receive a base salary at an annual rate of $900,000, effective July 1, 2025"
+  },
+  {
+   "id": "F5",
+   "statement": "He will also be eligible for 2025 and 2026 target annual incentive award opportunities, long‑term incentive award grants and certain additional benefits described in the Transition Letter.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "as well as 2025 and 2026 target annual incentive award opportunities, long-term incentive award grants and certain additional benefits described in the Transition Letter"
+  },
+  {
+   "id": "F6",
+   "statement": "Mr. Sacks will continue to be eligible to vest in, and exercise, any outstanding long‑term incentive awards previously granted to him under the Company’s incentive plans.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Mr. Sacks will also continue to be eligible to vest in, and exercise, any outstanding long-term incentive awards previously granted to him under the Company’s incentive plans"
+  },
+  {
+   "id": "F8",
+   "statement": "He will be responsible for strategic direction over the Company’s marketing, innovation and litigation efforts until his retirement as a Company employee, effective December 31, 2026.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "for strategic direction over the Company’s marketing, innovation and litigation efforts until his retirement as a Company employee, effective December 31, 2026"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "Following the Retirement Date, Mr. Sacks will serve as a non‑employee director on the Board through and including the date of the 2027 annual meeting of stockholders.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Mr. Sacks will serve as a non-employee director on the Board through and including the date of the 2027 annual meeting of stockholders",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "c8be3852c43ae4616142c77c943f7f2e6eaf8e8b2a6695e8edbcc00f3b1feb66"
+ ]
+}

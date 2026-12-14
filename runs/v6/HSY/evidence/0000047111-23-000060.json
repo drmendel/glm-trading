@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000047111-23-000060",
+ "form": "8-K/A",
+ "accepted_utc": "2023-08-11T20:06:27.000Z",
+ "ok": true,
+ "summary": "The filing reports that shareholders at the 2023 Annual Meeting preferred annual advisory votes on executive compensation, and the Board subsequently approved this frequency on August 9, 2023. No other price‑relevant information was disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "At the 2023 Annual Meeting of Stockholders held on May 16, 2023, shareholders indicated a preference to hold advisory votes on named executive officer compensation every year.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "indicated a preference to hold advisory votes on named executive officer compensation every year."
+  },
+  {
+   "id": "F2",
+   "statement": "On August 9, 2023, the Board approved holding future advisory votes on named executive officer compensation on an annual basis.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "the Board approved holding future advisory votes on named executive officer compensation on an annual basis"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4b731728952d2c2b56232b852c63214966dd2e1c466c18a03ad0bc79710ee560"
+ ]
+}

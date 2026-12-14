@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021344-25-000011",
+ "form": "10-K",
+ "accepted_utc": "2025-02-20T20:17:12.000Z",
+ "ok": true,
+ "summary": "The filing reports modest growth in net operating revenues and unit case volume for 2024, while highlighting a significant decline in Bottling Investments volume and adverse currency effects. Guidance indicates further negative currency impact on 2025 results.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net operating revenues were $47,061 million in 2024, an increase of $1,307 million, or 3%, from $45,754 million in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net operating revenues were $47,061 million in 2024, compared to $45,754 million in 2023, an increase of $1,307 million, or 3%."
+  },
+  {
+   "id": "F2",
+   "statement": "Price, product and geographic mix contributed an 11% favorable impact to consolidated net operating revenues in 2024.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "Price, product and geographic mix had an 11% favorable impact on our consolidated net operating revenues."
+  },
+  {
+   "id": "F3",
+   "statement": "Fluctuations in foreign currency exchange rates decreased consolidated net operating revenues by 5% in 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Fluctuations in foreign currency exchange rates decreased our consolidated net operating revenues by 5%."
+  },
+  {
+   "id": "F4",
+   "statement": "Unit case volume for Bottling Investments decreased 23% in 2024, primarily due to refranchising in the Philippines, Bangladesh and parts of India.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Unit case volume for Bottling Investments decreased 23%, which primarily reflects the impact of refranchising our bottling operations in the Philippines, Bangladesh and certain territories in India."
+  },
+  {
+   "id": "F5",
+   "statement": "The Coca-Cola system sold 33.7 billion unit cases in 2024, up from 33.3 billion in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The Coca-Cola system sold 33.7 billion and 33.3 billion unit cases of our products in 2024 and 2023, respectively."
+  },
+  {
+   "id": "F6",
+   "statement": "Worldwide concentrate sales volume grew 1% in 2024 compared to 2023.",
+   "category": "production",
+   "direction": "positive",
+   "quote": "In 2024, worldwide concentrate sales volume and unit case volume both grew 1% compared to 2023."
+  },
+  {
+   "id": "F7",
+   "statement": "Management expects foreign currency exchange rate fluctuations to have an unfavorable impact on full‑year 2025 net operating revenues.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "Based on current spot rates and our hedging coverage in place, we expect foreign currency exchange rate fluctuations will have an unfavorable impact on our full year 2025 net operating revenues."
+  },
+  {
+   "id": "F8",
+   "statement": "Unit case volume for Global Ventures increased 2% in 2024, driven by growth in energy drinks.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Unit case volume for Global Ventures increased 2%, driven by growth in energy drinks, partially offset by a 6% decline in water, sports, coffee and tea."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9861ec1b8a2e6e31d2a2b343a509461920de95fc51a1d5dc12811c433234a0af"
+ ]
+}

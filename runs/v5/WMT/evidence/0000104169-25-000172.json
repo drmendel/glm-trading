@@ -1,0 +1,68 @@
+{
+ "filing_id": "0000104169-25-000172",
+ "form": "8-K",
+ "accepted_utc": "2025-11-14T13:00:30.000Z",
+ "ok": true,
+ "summary": "The filing reports the retirement of CEO Doug McMillon and the appointment of John R. Furner as the new president and CEO, along with related compensation and covenant details. It also discloses compensation for a relative of an executive and other governance arrangements.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Doug McMillon will retire from his position as president and chief executive officer, effective on the close of business on January 31, 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "he will retire from his position as president and chief executive officer, effective on the close of business on January 31, 2026."
+  },
+  {
+   "id": "F2",
+   "statement": "John R. Furner was appointed president and chief executive officer of the Company, effective February 1, 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "the Board appointed Mr. John R. Furner, age 51, as president and chief executive officer of the Company, effective February 1, 2026."
+  },
+  {
+   "id": "F7",
+   "statement": "There were no compensatory arrangements entered into in connection with Mr. Furner’s election to the Board.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "there were no compensatory arrangements entered into in connection with his election to the Board."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Beginning February 1, 2026, Mr. McMillon’s salary will be $1.5 million on an annual basis.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Beginning February 1, 2026, Mr. McMillon’s salary will be $1.5 million on an annual basis.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "The Company will accelerate certain restricted stock grants for 11,524 shares to instead vest on January 31, 2027.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The Company will accelerate certain restricted stock grants for 11,524 shares to instead vest on January 31, 2027.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "For fiscal 2025, Walmart paid Mr. Turner a salary of approximately $111,350, a cash incentive of approximately $26,600, and other benefits totaling approximately $7,300.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Walmart paid Mr. Turner a salary of approximately $111,350, a payment pursuant to the cash incentive plan of approximately $26,600, and other benefits totaling approximately $7,300.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "The Agreement extends the non‑competition provisions through January 31, 2029, and the non‑solicitation provisions through six months after January 31, 2027.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Agreement ... extends the non-competition provisions through January 31, 2029, and the non-solicitation provisions through the date that is six (6) months following January 31, 2027.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "dbe15c4a7327c8d6bee0e41a7767749f7bf1469d879ffd30873ad455238cd82f"
+ ]
+}

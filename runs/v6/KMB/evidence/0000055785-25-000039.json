@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000055785-25-000039",
+ "form": "10-Q",
+ "accepted_utc": "2025-04-22T15:36:55.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark reported declines in sales, profit and earnings for the first quarter of 2025 versus the prior year, while capital spending and share repurchases increased. Debt levels fell slightly and operating cash flow decreased.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the three months ended March 31, 2025 were $4,840 million, a 6.0% decline from $5,149 million in 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net Sales $ 4,840 $ 5,149 (6.0)"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit for the three months ended March 31, 2025 was $769 million, down 9.8% from $853 million in 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating Profit 769 853 (9.8)"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income attributable to Kimberly-Clark for the three months ended March 31, 2025 was $567 million, a 12.4% decrease from $647 million in 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net Income Attributable to Kimberly-Clark Corporation 567 647 (12.4)"
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share for the three months ended March 31, 2025 were $1.70, an 11.0% decline from $1.91 in 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted Earnings per Share 1.70 1.91 (11.0)"
+  },
+  {
+   "id": "F5",
+   "statement": "Capital spending during the three months ended March 31, 2025 was $204 million, up from $194 million in the prior year.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "During the three months ended March 31, 2025, our capital spending was $204 compared to $194 in the prior year."
+  },
+  {
+   "id": "F6",
+   "statement": "Total debt was $7.2 billion as of March 31, 2025, down from $7.4 billion on December 31, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "As of March 31, 2025 and December 31, 2024, total debt was $7.2 billion and $7.4 billion, respectively."
+  },
+  {
+   "id": "F7",
+   "statement": "Cash provided by operations for the three months ended March 31, 2025 was $327 million, lower than $438 million in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash provided by operations was $327 during the three months ended March 31, 2025 compared to $438 in the prior year."
+  },
+  {
+   "id": "F8",
+   "statement": "The company repurchased a total of 457,623 shares of common stock during the quarter.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "February 1 to February 28 146,499 134.86 8,432,508 31,567,492 March 1 to March 31 154,848 141.01 8,587,356 31,412,644 Total 457,623 (a)"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "51b9b7b8bcdbc48db5c1e18f4fba85c19d0693cba8a09767a13b5c402023e14a"
+ ]
+}

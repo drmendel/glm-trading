@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001410578-25-001620",
+ "form": "10-Q",
+ "accepted_utc": "2025-08-08T00:04:18.000Z",
+ "ok": true,
+ "summary": "The filing reports solid growth in sales, profit and cash resources for the quarter ended June 30, 2025. It also notes a reduction in interest income and modest capital‑expenditure plans.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $2.11 billion for the three‑months ended June 30, 2025, an increase of approximately $211.0 million, or 11.1% higher than net sales of $1.90 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales were $2.11 billion for the three-months ended June 30, 2025, an increase of approximately $211.0 million, or 11.1% higher than net sales of $1.90 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit was $1.18 billion for the three‑months ended June 30, 2025, an increase of approximately $156.9 million, or 15.4% higher than the gross profit of $1.02 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit was $1.18 billion for the three-months ended June 30, 2025, an increase of approximately $156.9 million, or 15.4% higher than the gross profit of $1.02 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income was $631.6 million for the three‑months ended June 30, 2025, an increase of approximately $104.5 million, or 19.8% higher than operating income of $527.2 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income was $631.6 million for the three-months ended June 30, 2025, an increase of approximately $104.5 million, or 19.8% higher than operating income of $527.2 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income was $488.8 million for the three‑months ended June 30, 2025, an increase of $63.4 million, or 14.9% higher than net income of $425.4 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income was $488.8 million for the three-months ended June 30, 2025, an increase of $63.4 million, or 14.9% higher than net income of $425.4 million"
+  },
+  {
+   "id": "F5",
+   "statement": "At June 30, 2025, the company held $1.93 billion in cash and cash equivalents.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "At June 30, 2025, we had $1.93 billion in cash and cash equivalents"
+  },
+  {
+   "id": "F6",
+   "statement": "No borrowings were outstanding as of June 30, 2025 and the revolving credit facility had $750.0 million of remaining availability.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "As of June 30, 2025, no borrowings were outstanding under the Credit Facilities, and the Revolving Credit Facility had remaining availability of $750.0 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "Interest and other income, net, fell to $15.1 million for the three‑months ended June 30, 2025, down from $24.4 million a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Interest and other income, net, was $15.1 million for the three-months ended June 30, 2025, as compared to $24.4 million for the three-months ended June 30, 2024",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "The company expects capital expenditures (excluding share repurchases) to be less than $250.0 million through June 30, 2026.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Based on our current plans, we estimate that capital expenditures (exclusive of common stock repurchases) are likely to be less than $250.0 million through June 30, 2026",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "1c109ca9df6ea251323a97ddcca8090842c26289072e44cb919c1e61a98b48c7"
+ ]
+}

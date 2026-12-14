@@ -1,0 +1,35 @@
+{
+ "filing_id": "0000080424-25-000111",
+ "form": "8-K",
+ "accepted_utc": "2025-08-14T14:00:31.000Z",
+ "ok": true,
+ "summary": "The filing announces the retirement of Alexandra Keith, CEO – Beauty, effective February 20, 2026, with no cash severance and retention of certain equity awards. No other price‑relevant events are disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Alexandra Keith, currently Chief Executive Officer – Beauty, announced her intention to retire from the Company effective February 20, 2026, after more than 36 years of service.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On August 12, 2025, Alexandra Keith, currently Chief Executive Officer – Beauty, announced her intention to retire from the Company effective February 20, 2026, after more than 36 years of service."
+  },
+  {
+   "id": "F2",
+   "statement": "At the time of her retirement, Ms. Keith will not receive any cash severance payment but will retain the remainder of her special equity award scheduled to vest in August 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "will not provide any cash severance payment, but will allow her to retain the remainder of her special equity award scheduled to vest in August 2026."
+  },
+  {
+   "id": "F3",
+   "statement": "All other equity awards will be retained or pro‑rated as described in the applicable Award Agreement.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "All other equity awards will be retained or pro-rated as described in the applicable Award Agreement."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a5bdeadd7da32b6f1758ad9f4a04c48faf91e89cfa728b78389ad71d7912ff85"
+ ]
+}

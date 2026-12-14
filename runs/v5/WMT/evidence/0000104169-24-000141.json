@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000104169-24-000141",
+ "form": "10-Q",
+ "accepted_utc": "2024-08-30T20:50:41.000Z",
+ "ok": true,
+ "summary": "The filing reports modest growth in comparable sales and operating income, while free cash flow fell and debt was reduced. Dividend increases, share repurchases and a JD.com divestiture provide additional shareholder returns.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Comparable sales in the U.S., including fuel, increased 4.3% and 4.6% for the three and six months ended July 31, 2024, respectively.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Comparable sales in the U.S., including fuel, increased 4.3% and 4.6% for the three and six months ended July 31, 2024, respectively"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating income increased $1.2 billion, or 9.0%, for the six months ended July 31 2024 versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income increased $0.6 billion or 8.5% and $1.2 billion or 9.0% for the three and six months ended July 31, 2024"
+  },
+  {
+   "id": "F3",
+   "statement": "Free cash flow for the six months ended July 31 2024 was $5.9 billion, which represents a decrease of $3.1 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Free cash flow for the six months ended July 31, 2024 was $5.9 billion, which represents a decrease of $3.1 billion"
+  },
+  {
+   "id": "F4",
+   "statement": "The Company approved a fiscal 2025 annual dividend of $0.83 per share, up from $0.76 per share for fiscal 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Effective February 20, 2024, the Company approved the fiscal 2025 annual dividend of $0.83 per share, an increase over the fiscal 2024 annual dividend of $0.76 per share."
+  },
+  {
+   "id": "F5",
+   "statement": "During the six months ended July 31 2024 the Company repurchased 33.3 million shares for $2.072 billion at an average price of $62.15 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total number of shares repurchased 33.3 23.9 Average price paid per share $ 62.15 $ 49.06 Total amount paid for share repurchases $ 2,072"
+  },
+  {
+   "id": "F6",
+   "statement": "Total capital expenditures for the six months ended July 31 2024 were $10.5 billion, up from $9.2 billion a year earlier.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Total Capital Expenditures $ 10,507 $ 9,216"
+  },
+  {
+   "id": "F7",
+   "statement": "Total outstanding long-term debt decreased $2.7 billion to $36.9 billion during the six months ended July 31 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the six months ended July 31, 2024, our total outstanding long-term debt decreased $2.7 billion primarily due to maturities of certain long-term debt."
+  },
+  {
+   "id": "F8",
+   "statement": "The Company sold its investment in JD.com, receiving $3.6 billion in net proceeds classified as cash provided by investing activities.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "The Company received $3.6 billion in net proceeds which will be classified as cash provided by investing activities"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "155a0ed7cabcf68ea1f3b6bfb06f3d39636d092a037a615fde04bcdc6a94431e"
+ ]
+}

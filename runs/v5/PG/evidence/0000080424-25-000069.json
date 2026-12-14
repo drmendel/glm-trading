@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000080424-25-000069",
+ "form": "8-K",
+ "accepted_utc": "2025-07-29T14:51:39.000Z",
+ "ok": true,
+ "summary": "The filing reports that Procter & Gamble issued a press release and conference call to announce its fourth‑quarter and fiscal‑year 2025 results and provided related informational slides. No specific financial metrics or other price‑relevant details are disclosed in the filing.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "f13cca22cd8149334c581a0abf76002ff806346283b8cb5c79e94aedf020ba21"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "filing_id": "0000080424-25-000050",
+ "form": "8-K",
+ "accepted_utc": "2025-06-05T10:03:25.000Z",
+ "ok": true,
+ "summary": "The filing announces a two‑year non‑core restructuring program that includes up to 7,000 job cuts and a projected $1.0‑$1.6 billion pre‑tax charge, with 25% of the charge expected to be non‑cash. The program also foresees brand exits in some markets.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company expects to record a total non‑core charge of $1.0 billion to $1.6 billion before tax over the two‑year program.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "In connection with this announcement, the Company expects to record a total non-core charge of $1.0 to $1.6 billion before tax over the course of the two-year program."
+  },
+  {
+   "id": "F2",
+   "statement": "The Company also expects to reduce up to 7,000 roles, or approximately 15% of its current non‑manufacturing workforce.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "The Company also expects to reduce up to 7,000 roles, or approximately 15% of our current non-manufacturing workforce."
+  },
+  {
+   "id": "F3",
+   "statement": "The Company expects 25% of these charges to be non‑cash.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "The Company expects 25% of these charges to be non-cash."
+  },
+  {
+   "id": "F5",
+   "statement": "The program will include brand exits in certain markets, with details to be announced later.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "The program will include brand exits in certain markets, the details of which will be announced at a later date."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "The Procter & Gamble Company announced today a 2‑year, non‑core restructuring program.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "The Procter & Gamble Company announced today a 2-year, non-core restructuring program while presenting at the Deutsche Bank’s dbAccess Global Consumer Conference.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "ce27011857bc6d6ea95a1c2127fab9511d150ded24d822f895ea3c7c67bd9d74"
+ ]
+}

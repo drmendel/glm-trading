@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000055785-24-000006",
+ "form": "8-K",
+ "accepted_utc": "2024-01-24T12:05:11.000Z",
+ "ok": true,
+ "summary": "Kimberly‑Clark reported modest growth in 2023 sales but declines in earnings and operating profit. The company lowered debt, increased cash flow and set a modest organic sales outlook for 2024.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Full-year 2023 net sales were $20.4 billion, up 1 percent versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "In 2023, sales of $20.4 billion increased 1 percent"
+  },
+  {
+   "id": "F2",
+   "statement": "Full-year diluted earnings per share were $5.21, down from $5.72 a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "In 2023, diluted earnings per share were $5.21 compared to $5.72 last year."
+  },
+  {
+   "id": "F3",
+   "statement": "Full-year operating profit fell to $2.34 billion from $2.68 billion in 2022.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Full-year operating profit was $2.34 billion in 2023 versus $2.68 billion in 2022."
+  },
+  {
+   "id": "F4",
+   "statement": "Full-year cash provided by operations increased to $3.5 billion from $2.7 billion the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Full-year cash provided by operations was $3.5 billion compared to $2.7 billion last year."
+  },
+  {
+   "id": "F5",
+   "statement": "Total debt declined to $8.0 billion as of December 31, 2023, down from $8.4 billion at the end of 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total debt was $8.0 billion as of December 31, 2023 compared to $8.4 billion at the end of 2022."
+  },
+  {
+   "id": "F6",
+   "statement": "Capital spending for 2023 was $766 million, lower than $876 million in 2022.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "2023 capital spending was $766 million compared to $876 million last year."
+  },
+  {
+   "id": "F7",
+   "statement": "The company repurchased 1.8 million shares at a cost of $225 million in 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "share repurchases of 1.8 million shares at a cost of $225 million in 2023."
+  },
+  {
+   "id": "F8",
+   "statement": "The company expects a low‑to‑mid single‑digit percentage increase in organic net sales for 2024 versus the prior year.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "The company currently expects to deliver a low-to-mid single digit percentage increase in 2024 Organic Net Sales versus the prior year period"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "57c2cda597550be7ab5f379c4d475c4d3fd563c74c309862fe3591d93e5a0a73"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000104169-24-000019",
+ "form": "8-K",
+ "accepted_utc": "2024-02-20T11:59:55.000Z",
+ "ok": true,
+ "summary": "The 8‑K filing only announces that a press release and financial presentation will be posted, without providing any financial numbers or other price‑relevant information. Consequently, no extractable facts relevant to the share price are present in the document.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4764cee88b5fa4ac8b2ba579e30a2982bd010509c377da0d08863d45b7a7bfcf"
+ ]
+}

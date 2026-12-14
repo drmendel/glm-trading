@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000080424-25-000052",
+ "form": "8-K",
+ "accepted_utc": "2025-06-09T20:19:17.000Z",
+ "ok": true,
+ "summary": "The filing reports the appointment of Craig Arnold as a director of Procter & Gamble effective June 9, 2025. He will receive the same compensation as other non‑employee directors, including a pro‑rated RSU grant.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On June 9, 2025, the Board appointed Craig Arnold as a director, effective that date, and he will receive the same compensation as other non‑employee directors, including a pro‑rated annual RSU grant.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Arnold will receive the same compensation as the other non-employee members of the Board of Directors, including a pro-rated annual RSU grant that reflects his June appointment date."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "464040f5f834768faeef206cbb30a3cdd185e0002d69a1c2ed90523d6b43acdc"
+ ]
+}

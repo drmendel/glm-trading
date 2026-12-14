@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000104169-24-000039",
+ "form": "8-K",
+ "accepted_utc": "2024-02-28T21:35:08.000Z",
+ "ok": true,
+ "summary": "Walmart disclosed that its U.S. CEO John Furner entered a new Rule 10b5-1 stock trading plan. The filing outlines the planned share sales and related compliance details.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "John Furner entered into a new Rule 10b5-1 stock trading plan on February 28, 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "John Furner, Executive Vice President, President and Chief Executive Officer, Walmart U.S., entered into a stock trading plan designed to comply with Rule 10b5-1"
+  },
+  {
+   "id": "F2",
+   "statement": "Under the plan, Mr. Furner will sell 13,125 shares of Walmart common stock each month from May 31, 2024 through February 27, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Mr. Furner will sell 13,125 shares of the Company’s common stock on a specified date each month beginning on May 31, 2024, and continuing through February 27, 2025."
+  },
+  {
+   "id": "F3",
+   "statement": "The plan allows a maximum of 131,250 shares to be sold under the plan.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Accordingly, the maximum number of shares to be sold under the Plan is 131,250."
+  },
+  {
+   "id": "F4",
+   "statement": "His previous Rule 10b5-1 plan entered on March 6, 2023 will expire when the last trade is executed in March 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Mr. Furner’s existing Rule 10b5-1 plan, which was entered into on March 6, 2023 (the “Old Plan”) expires when the last trade under the Old Plan is executed in March 2024."
+  },
+  {
+   "id": "F5",
+   "statement": "Mr. Furner must hold Walmart stock equal in value to at least five times his base salary per the company's stock ownership guidelines.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "he is required to hold Company stock equal in value to at least five times his base salary."
+  },
+  {
+   "id": "F6",
+   "statement": "Transactions under the plan will be disclosed publicly through Form 144 and Form 4 filings with the SEC.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Any transactions under the Plan will be disclosed publicly through Form 144 and Form 4 filings with the Securities and Exchange Commission to the extent required by law."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "77ce908b3d46d1f9a062810e96ea9063c5a95df1413fc0d5ee8d3be14e627fa5"
+ ]
+}

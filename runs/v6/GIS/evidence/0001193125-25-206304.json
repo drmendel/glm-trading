@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-25-206304",
+ "form": "10-Q",
+ "accepted_utc": "2025-09-17T20:55:05.000Z",
+ "ok": true,
+ "summary": "The quarter showed mixed performance with sales down but operating profit and EPS up, while adjusted profit and cash flow declined. The company also executed a sizable share repurchase and paid dividends.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales decreased 7 percent in the first quarter of fiscal 2026 compared to the same period in fiscal 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "net sales decreased 7 percent , including the net impact of the divestitures of our North American yogurt businesses (Divestitures), partially offset by the acquisition of Whitebridge Pet Brands (Acquisition)."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit increased 108 percent to $1,726 million in the first quarter of fiscal 2026.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit increased 108 percent to $1,726 million, primarily driven by a divestiture gain related to the sale of our United States yogurt business"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit margin rose to 38.2 percent, an increase of 2,100 basis points.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit margin of 38.2 percent increased 2,100 basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted operating profit of $711 million decreased 18 percent on a constant-currency basis.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Adjusted operating profit of $711 million decreased 18 percent on a constant-currency basis"
+  },
+  {
+   "id": "F5",
+   "statement": "Diluted earnings per share of $2.22 increased 116 percent in the first quarter of fiscal 2026.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted earnings per share of $2.22 increased 116 percent in the first quarter of fiscal 2026."
+  },
+  {
+   "id": "F6",
+   "statement": "Adjusted diluted earnings per share of $0.86 decreased 20 percent on a constant-currency basis.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Adjusted diluted earnings per share of $0.86 decreased 20 percent on a constant-currency basis compared to the first quarter of fiscal 2025."
+  },
+  {
+   "id": "F7",
+   "statement": "Cash provided by operations was $397 million, down from $624 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "cash provided by operations was $397 million compared to $624 million in the same period last year."
+  },
+  {
+   "id": "F8",
+   "statement": "The company repurchased $500 million of common stock for treasury in the first quarter of fiscal 2026.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "We paid $500 million for purchases of common stock for treasury in the first quarter of fiscal 2026"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "95ca64a26ca7a736be4a19e41935d8b4585940716f005847aa5de8aa617a5952"
+ ]
+}

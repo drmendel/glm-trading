@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000080424-25-000035",
+ "form": "8-K",
+ "accepted_utc": "2025-04-24T15:06:18.000Z",
+ "ok": true,
+ "summary": "The filing is a Form 8‑K providing Regulation FD disclosure of a press release and conference call about the company's third‑quarter results, and includes informational slides as exhibits. No quantitative financial or operational information was disclosed, so no price‑relevant facts could be extracted.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "cf0947430e1d47f34678f1314a84bcc03c2e65dd41f01252629d5184b9d579a2"
+ ]
+}

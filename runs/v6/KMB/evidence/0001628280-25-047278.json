@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001628280-25-047278",
+ "form": "8-K",
+ "accepted_utc": "2025-10-30T10:32:53.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark reported mixed third‑quarter results with flat net sales and lower earnings, while continuing to invest in capital projects. The company also disclosed higher tax rates and increased debt‑related expenses.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "Adjusted gross margin fell to 36.8 percent, down 170 basis points versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "adjusted gross margin was 36.8 percent, down 170 basis points versus the prior year"
+  },
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share were $1.34, down from $2.69 in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted EPS attributable to Kimberly-Clark in the quarter were $1.34 on a reported basis, down from $2.69 in the prior year"
+  },
+  {
+   "id": "F4",
+   "statement": "Third‑quarter operating profit was $621 million, inclusive of $62 million transformation charges; adjusted operating profit was $683 million, in line with the prior year.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Third quarter operating profit was $621 million. This was inclusive of 2024 Transformation Initiative charges totaling $62 million."
+  },
+  {
+   "id": "F5",
+   "statement": "Net interest expense increased to $59 million versus $49 million in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Net interest expense was $59 million versus $49 million in the prior year"
+  },
+  {
+   "id": "F6",
+   "statement": "The third‑quarter effective tax rate rose to 45.4 percent, compared with 19.4 percent in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "The third quarter effective tax rate was 45.4 percent, compared to 19.4 percent in the prior year"
+  },
+  {
+   "id": "F7",
+   "statement": "Cash and cash equivalents declined to $617 million from $1,010 million at the end of the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents $ 617 $ 1,010"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Third‑quarter net sales were $4.2 billion, in line with the prior year, with organic sales up 2.5 percent driven by volume growth.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Net sales of $4.2 billion were in line with prior year ... Organic sales increased 2.5 percent driven by 2.4 percent volume growth",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Year‑to‑date capital spending was $741 million, up from $512 million in the prior year.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Year-to-date capital spending was $741 million compared to $512 million last year",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "33e0d6145786a30777c2b2536cbcec2692413e0eb6d596e14d654d68e63aee13"
+ ]
+}

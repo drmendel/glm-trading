@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001104659-24-029425",
+ "form": "10-K",
+ "accepted_utc": "2024-02-29T21:55:57.000Z",
+ "ok": true,
+ "summary": "The 2023 Form 10‑K reports record net sales and improved profitability driven by pricing actions and the Bang Energy acquisition. Liquidity remains strong with higher operating cash flow and modest capital‑expenditure guidance.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $7.14 billion for the year ended December 31, 2023, a record annual amount.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Our net sales of $7.14 billion for the year ended December 31, 2023 represented record annual net sales."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit as a percentage of net sales increased to 53.1% for 2023 from 50.3% in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit as a percentage of net sales increased to 53.1% for the year ended December 31, 2023 from 50.3% for the year ended December 31, 2022."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income rose to $1.95 billion in 2023, a 23.3% increase over 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income as a percentage of net sales increased to 27.4% for the year ended December 31, 2023 from 25.1% for the year ended December 31, 2022."
+  },
+  {
+   "id": "F5",
+   "statement": "Capital expenditures (excluding stock repurchases) are expected to be less than $500 million through December 31, 2024.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Based on our current plans, capital expenditures (exclusive of common stock repurchases) are likely to be less than $500.0 million through December 31, 2024."
+  },
+  {
+   "id": "F6",
+   "statement": "The Bang Energy acquisition was completed on July 31, 2023.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "On July 31, 2023, we completed the Bang Transaction."
+  },
+  {
+   "id": "F7",
+   "statement": "Pricing actions positively impacted gross profit margins in 2023.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "The Pricing Actions positively impacted gross profit margins in 2023."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Cash provided by operating activities was $1.72 billion in 2023, up from $887.7 million in 2022.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Cash provided by operating activities was $1.72 billion for the year ended December 31, 2023, as compared with $887.7 million for the year ended December 31, 2022.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash used in financing activities fell to $542.6 million in 2023 from $706.9 million in 2022, reflecting lower stock repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Cash used in financing activities was $542.6 million for the year ended December 31, 2023 as compared to $706.9 million for the year ended December 31, 2022.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "016b98f1cc85e0e31bc801d17f08737e9a3861339f8896440c6b4267ce03d11f"
+ ]
+}

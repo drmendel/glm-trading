@@ -1,0 +1,77 @@
+{
+ "filing_id": "0001628280-25-046054",
+ "form": "10-Q",
+ "accepted_utc": "2025-10-23T18:39:30.000Z",
+ "ok": true,
+ "summary": "The filing reports several financial performance metrics for the three and nine months ended September 26, 2025, including revenue growth, margin expansion, and expense reductions, alongside a $760 million impairment charge on the BodyArmor trademark. Operating income and equity income rose, while interest income fell.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company recorded an impairment charge of $760 million on the BodyArmor trademark.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded an impairment charge of $760 million."
+  },
+  {
+   "id": "F4",
+   "statement": "Gross profit margin increased to 61.5% for the three months ended September 26, 2025, compared to 60.7% for the same period in 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "gross profit margin increased to 61.5% for the three months ended September 26, 2025, compared to 60.7% for the three months ended September 27, 2024."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Net operating revenues were $12,455 million, compared to $11,854 million, an increase of $601 million, or 5% for the three months ended September 26, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $12,455 million, compared to $11,854 million, an increase of $601 million, or 5%.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Net operating revenues were $36,119 million, compared to $35,517 million, an increase of $602 million, or 2% for the nine months ended September 26, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $36,119 million, compared to $35,517 million, an increase of $602 million, or 2%.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Selling, general and administrative expenses were $3,618 million, compared to $3,636 million, a decrease of $18 million for the three months ended September 26, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "selling, general and administrative expenses were $3,618 million, compared to $3,636 million, a decrease of $18 million.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "Operating income was $3,982 million, compared to $2,510 million, an increase of $1,472 million, or 59% for the three months ended September 26, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating income was $3,982 million, compared to $2,510 million, an increase of $1,472 million, or 59%.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Interest income was $185 million, compared to $263 million, a decrease of $78 million, or 30% for the three months ended September 26, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "interest income was $185 million, compared to $263 million, a decrease of $78 million, or 30%.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Equity income was $644 million, compared to $541 million, an increase of $103 million, or 19% for the three months ended September 26, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "equity income was $644 million, compared to equity income of $541 million, an increase of $103 million, or 19%.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "6437332afa915a614fa95ce25afb8d98fa91fa42da997e5ebdada6b5c534738a"
+ ]
+}

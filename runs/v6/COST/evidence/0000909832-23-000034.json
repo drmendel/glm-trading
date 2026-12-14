@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000909832-23-000034",
+ "form": "8-K",
+ "accepted_utc": "2023-08-09T23:44:41.000Z",
+ "ok": true,
+ "summary": "The filing announces a quarterly cash dividend of $1.02 per share and reports amendments to Costco’s bylaws effective August 9 2023. Both items are disclosed without forward‑looking guidance.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board declared a quarterly cash dividend of $1.02 per share on August 9, 2023, payable September 8, 2023 to shareholders of record on August 25, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The dividend of $1.02 per share declared on August 9, 2023, is payable September 8, 2023, to shareholders of record at the close of business on August 25, 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "The Board amended and restated Costco’s Bylaws, effective August 9, 2023, adding new proxy solicitation requirements and indemnification provisions.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Board of Directors of Costco Wholesale Corporation amended and restated the Company’s Bylaws, effective August 9, 2023."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "48a383bc3773b850d4e5c40414f853e29158a19f0abd8f81016646e40a3ca4e6"
+ ]
+}

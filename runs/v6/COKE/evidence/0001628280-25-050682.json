@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-25-050682",
+ "form": "8-K",
+ "accepted_utc": "2025-11-07T21:32:52.000Z",
+ "ok": true,
+ "summary": "The company completed a $2.4 billion share repurchase funded with cash and a $1.2 billion bridge loan, and amended several agreements to avoid change‑of‑control defaults. Additional actions included termination of a stock rights agreement, a board resignation, and covenant requirements for the new debt.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company agreed to purchase all of the Seller’s shares for a cash payment in the aggregate amount of approximately $2.4 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "negative",
+   "quote": "for a cash payment in the aggregate amount of approximately $2.4 billion (the “Repurchase”)."
+  },
+  {
+   "id": "F2",
+   "statement": "The Company borrowed $1.2 billion under the Bridge Facility, the full amount available, to fund the Repurchase.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Also on November 7, 2025, the Company borrowed $1.2 billion under the Bridge Facility, the full amount available under the Bridge Facility."
+  },
+  {
+   "id": "F3",
+   "statement": "Based on the Company’s current Debt Rating, the applicable rate for Term SOFR rate loans will be 1.000%.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Based on the Company’s current Debt Rating, the applicable rate for Term SOFR rate loans will be 1.000%."
+  },
+  {
+   "id": "F4",
+   "statement": "The consolidated cash flow/fixed charges ratio requires the Company to maintain a ratio of 1.5 to 1.0 or higher.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The consolidated cash flow/fixed charges ratio requires the Company to maintain a consolidated adjusted operating cash flow to consolidated adjusted fixed charges ratio of 1.5 to 1.0 or higher."
+  },
+  {
+   "id": "F5",
+   "statement": "Amendment No. 1 to the Credit Agreement changes the definition of “Change in Control” so the Repurchase will not trigger an Event of Default.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "to change the definition of “Change in Control” such that consummation of the Repurchase will not result in an “Event of Default” pursuant to the Credit Agreement."
+  },
+  {
+   "id": "F6",
+   "statement": "In connection with the Repurchase, the SRRA was terminated, effective as of the Repurchase Closing Date.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "In connection with the Repurchase, the SRRA was terminated, effective as of the Repurchase Closing Date."
+  },
+  {
+   "id": "F7",
+   "statement": "Elaine Bowers Coventry provided notice of her resignation from the Board, effective as of the Repurchase Closing Date.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On November 7, 2025, Elaine Bowers Coventry provided notice of her decision to resign from the Board, effective as of the Repurchase Closing Date."
+  },
+  {
+   "id": "F8",
+   "statement": "The loans under the Bridge Facility will mature 364 days after the Repurchase Closing Date.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The loans under the Bridge Facility will mature on the date that is 364 days after the Repurchase Closing Date."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "b2b178c29b7e0f77678f9771dead87916b89cbcef91a7e072961a2fd74546051"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000080424-23-000059",
+ "form": "8-K",
+ "accepted_utc": "2023-07-28T11:02:06.000Z",
+ "ok": true,
+ "summary": "The filing reports modest FY2023 sales and earnings growth and a strong Q4 performance. Management also provided FY2024 guidance for sales, earnings and capital spending.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Fiscal year 2023 net sales were $82.0 billion, up 2% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Fiscal year 2023 net sales of $82.0 billion, an increase of two percent versus the prior year."
+  },
+  {
+   "id": "F2",
+   "statement": "Fiscal year 2023 organic sales increased 7% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Organic sales, which exclude the impacts of foreign exchange and acquisitions and divestitures, increased seven percent."
+  },
+  {
+   "id": "F3",
+   "statement": "Fiscal year 2023 diluted earnings per share were $5.90, up 2% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted net earnings per share were $5.90, an increase of two percent versus prior year."
+  },
+  {
+   "id": "F4",
+   "statement": "Fourth quarter 2023 net sales were $20.6 billion, up 5% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The Company reported fiscal year 2023 fourth quarter net sales of $20.6 billion, an increase of five percent versus the prior year."
+  },
+  {
+   "id": "F5",
+   "statement": "Fourth quarter 2023 diluted earnings per share were $1.37, up 13% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted net earnings per share were $1.37, an increase of 13% versus prior year."
+  },
+  {
+   "id": "F6",
+   "statement": "Fiscal year 2024 all‑in sales growth is expected to be 3%–4% versus the prior year.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "P&G expects fiscal year 2024 all-in sales growth in the range of three to four percent versus the prior year."
+  },
+  {
+   "id": "F7",
+   "statement": "Fiscal year 2024 diluted EPS is expected to grow 6%–9% versus fiscal 2023 EPS of $5.90.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "P&G expects fiscal 2024 diluted net earnings per share growth in the range of six to nine percent versus fiscal 2023 EPS of $5.90."
+  },
+  {
+   "id": "F8",
+   "statement": "Capital spending for fiscal 2024 is estimated at approximately 5% of net sales.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital spending is estimated to be approximately five percent of fiscal 2024 net sales."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e84c59788198f88718d654846d15b3bb411f66c6c25911800c23840eed3fd493"
+ ]
+}

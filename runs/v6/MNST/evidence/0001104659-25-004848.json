@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001104659-25-004848",
+ "form": "8-K",
+ "accepted_utc": "2025-01-21T19:41:14.000Z",
+ "ok": true,
+ "summary": "The filing announces an upcoming investor meeting and provides recent financial and operational highlights. It also details a share repurchase, sales growth, expanded distribution and a new product launch.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On January 21, 2025, the company will host an investor meeting to provide an update on its business and operations.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "will host an investor meeting to provide an update on the Company’s business and operations."
+  },
+  {
+   "id": "F2",
+   "statement": "For the nine months ended September 30, 2024, the company repurchased approximately 72.2 million shares at an average price of $52.70 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "REPURCHASED APPROXIMATELY 72.2 MILLION SHARES OF ITS COMMON STOCK AT AN AVERAGE PRICE OF $52.70 PER SHARE."
+  },
+  {
+   "id": "F3",
+   "statement": "In 2023, Monster achieved $7.1 billion in net sales, up 13.1% from $6.3 billion in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "ACHIEVED $7.1 BILLION IN NET SALES IN 2023 UP 13.1% OVER NET SALES OF $6.3 BILLION IN 2022."
+  },
+  {
+   "id": "F4",
+   "statement": "In 2023, Monster achieved $1.6 billion in net income, up 36.9% from $1.2 billion in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "ACHIEVED $1.6 BILLION IN NET INCOME IN 2023 UP 36.9% OVER NET INCOME OF $1.2 BILLION IN 2022."
+  },
+  {
+   "id": "F5",
+   "statement": "In 2023, Monster’s diluted earnings per share were $1.54, up 38.0% from $1.12 in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "ACHIEVED $1.54 IN DILUTED EARNINGS PER SHARE IN 2023 UP 38.0% OVER DILUTED EARNINGS PER SHARE OF $1.12 IN 2022."
+  },
+  {
+   "id": "F6",
+   "statement": "For the nine months ended September 30, 2024, Monster’s net sales were $5.7 billion, up 5.0% from $5.4 billion in the same period 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "FOR THE NINE MONTHS ENDED SEPTEMBER 30, 2024, ACHIEVED $5.7 BILLION IN NET SALES UP 5.0% OVER NET SALES OF $5.4 BILLION FOR THE SAME PERIOD IN 2023."
+  },
+  {
+   "id": "F7",
+   "statement": "Monster is now distributed in 142 countries and territories.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "MONSTER IS NOW DISTRIBUTED IN 142 COUNTRIES AND TERRITORIES."
+  },
+  {
+   "id": "F8",
+   "statement": "The successful launch of Ultra Vice Guava in October 2024 generated market share gains for Monster Ultra and the broader MEC portfolio.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The successful launch of Ultra Vice Guava in October 2024 has resulted in market share gains for Monster Ultra and the broader MEC portfolio in recent periods."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e37c9a66f3cde9a0f3fc190c481ecfe164c2d908a6b95d2f511620130051690b"
+ ]
+}

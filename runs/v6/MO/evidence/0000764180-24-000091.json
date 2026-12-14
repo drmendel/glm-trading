@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000764180-24-000091",
+ "form": "8-K",
+ "accepted_utc": "2024-07-31T11:02:01.000Z",
+ "ok": true,
+ "summary": "Altria reported mixed Q2 results with revenue decline but strong EPS growth and narrowed full‑year guidance. The company also continued share repurchases, dividend payouts, and made a $250 million cash payment related to NJOY FDA approvals.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "Q2 2024 net revenues decreased 4.6% to $6.2 billion.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net revenues decreased 4.6% to $6.2 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "Reported diluted EPS rose 85.7% to $2.21 in the second quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported diluted EPS increased 85.7% to $2.21"
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted diluted EPS was unchanged at $1.31 for the second quarter.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Adjusted diluted EPS was unchanged at $1.31"
+  },
+  {
+   "id": "F5",
+   "statement": "Altria completed its $2.4 billion accelerated share repurchase program, buying back 53.9 million shares at an average price of $44.50.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "repurchased 53.9 million shares at an average price of $44.50"
+  },
+  {
+   "id": "F6",
+   "statement": "The company paid dividends of $1.7 billion in Q2 and $3.4 billion for the first half of 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "We paid dividends of $1.7 billion and $3.4 billion in the second quarter and first half, respectively."
+  },
+  {
+   "id": "F7",
+   "statement": "Altria made cash payments totaling $250 million after the FDA granted marketing orders for NJOY menthol e‑vapor products.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "cash payments totaling $250 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Total debt fell to $25,023 million from $26,233 million at the end of 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total debt $ 25,023 $ 26,233"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Altria now expects adjusted diluted EPS for 2024 to be $5.07 to $5.15, a 2.5%‑4.0% increase from the 2023 base of $4.95.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "we now expect to deliver adjusted diluted EPS in a range of $5.07 to $5.15, representing a growth rate of 2.5% to 4.0% from a base of $4.95 in 2023.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "001b0642023b0c8b51b11cf1efa817f5aa2a51e7a6e4fa660cbddf8febee359f"
+ ]
+}

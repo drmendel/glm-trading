@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000055785-24-000018",
+ "form": "10-K",
+ "accepted_utc": "2024-02-08T19:51:14.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark reported modest revenue growth but a decline in operating profit and earnings per share for 2023. The company increased its dividend, repurchased shares, reduced debt and generated higher cash flow.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales of $20.4 billion increased 1 percent in 2023 versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales of $20.4 billion increased 1 percent compared to the year ago period."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit was $2,344 million in 2023, down 13 percent from $2,681 million in 2022.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit was $2,344 in 2023 and $2,681 in 2022."
+  },
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share fell to $5.21 in 2023 from $5.72 in 2022, a 9 percent decline.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted earnings per share were $5.21 in 2023 and $5.72 in 2022."
+  },
+  {
+   "id": "F5",
+   "statement": "The dividend was raised 2 percent in 2023, marking the 51st consecutive annual increase.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "We raised our dividend in 2023 by 2 percent, the 51st consecutive annual increase in our dividend."
+  },
+  {
+   "id": "F6",
+   "statement": "Kimberly-Clark repurchased 1.8 million shares for $225 million in 2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "During 2023, we repurchased 1.8 million shares of our common stock at a cost of $225 through a broker in the open market."
+  },
+  {
+   "id": "F7",
+   "statement": "Total debt decreased to $8.0 billion at year‑end 2023 from $8.4 billion at year‑end 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "At December 31, 2023, total debt was $8.0 billion compared to $8.4 billion at December 31, 2022."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Cash provided by operations rose to $3.542 billion in 2023 from $2.733 billion in 2022.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Cash provided by operations was $3.542 in 2023 compared to $2,733 in 2022.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Capital spending was $766 million in 2023, down from $876 million in 2022.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Our capital spending was $766 in 2023 and $876 in 2022.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "07a24f7a0263a93627383dc228b99d322dc1b53cd6675f64b0c328b480fab759"
+ ]
+}

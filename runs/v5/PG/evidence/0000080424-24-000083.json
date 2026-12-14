@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000080424-24-000083",
+ "form": "10-K",
+ "accepted_utc": "2024-08-05T20:16:53.000Z",
+ "ok": true,
+ "summary": "Procter & Gamble reported modest growth in sales, earnings and cash generation for fiscal 2024, while recording a large non‑cash impairment and restructuring costs. The company’s free‑cash‑flow productivity improved to over 100%.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 2% to $84.0 billion in fiscal 2024 versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 2% to $84.0 billion versus the prior year."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating income increased 2% to $18.5 billion in fiscal 2024, up $411 million from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income increased $411 million, or 2%, to $18.5 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "Core earnings per share rose 12% to $6.59 in fiscal 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Core earnings per share 6.59 5.90 12 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Operating cash flow was $19.8 billion in 2024, an 18% increase versus the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Operating cash flow was $19.8 billion in 2024, an 18% increase versus the prior year."
+  },
+  {
+   "id": "F5",
+   "statement": "Adjusted free cash flow rose 21% to $16.9 billion in fiscal 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Adjusted free cash flow was $16.9 billion in 2024, an increase of 21% versus the prior year."
+  },
+  {
+   "id": "F7",
+   "statement": "The company recorded a $1.3 billion before‑tax non‑cash impairment charge on the Gillette indefinite‑lived intangible asset in fiscal 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded a $1.3 billion before tax ($1.0 billion after tax) non-cash impairment charge"
+  },
+  {
+   "id": "F8",
+   "statement": "Restructuring costs totaled $659 million before tax in fiscal 2024, including a $216 million non‑cash foreign‑currency translation loss.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "incurred before tax restructuring costs of $659 million, which include foreign currency translation losses recognized as a non-cash charge of approximately $216 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "Adjusted free cash flow productivity reached 105% in 2024, up from 95% the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "adjusted free cash flow productivity, ... was 105% in 2024.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "ec91a2af5a021eb787042858107f337f5bb7402443ea67401693c10dbcb1b453"
+ ]
+}

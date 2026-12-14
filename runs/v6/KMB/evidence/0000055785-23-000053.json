@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000055785-23-000053",
+ "form": "8-K",
+ "accepted_utc": "2023-07-25T11:51:03.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark reported modest sales growth and margin expansion in Q2 2023, while earnings per share declined on a reported basis due to impairment charges. The company also reduced debt, lowered capital spending, and raised its dividend.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the second quarter of 2023 were $5.1 billion, up 1 percent versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Delivered net sales of $5.1 billion, up 1 percent, with organic sales growth of 5 percent."
+  },
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share fell 77 percent to $0.30 in Q2 2023, driven by impairment charges.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted EPS decreased 77 percent to $0.30 on a reported basis, largely driven by non-cash charges related to impairment of intangible assets."
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted earnings per share were $1.65 in Q2 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "on an adjusted basis, earnings per share were $1.65."
+  },
+  {
+   "id": "F5",
+   "statement": "Year‑to‑date cash provided by operations reached $1.4 billion, up from $944 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Year-to-date cash provided by operations was $1.4 billion compared to $944 million last year."
+  },
+  {
+   "id": "F6",
+   "statement": "Year‑to‑date capital spending decreased to $389 million from $470 million in the prior year.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "Year-to-date capital spending was $389 million compared to $470 million last year."
+  },
+  {
+   "id": "F7",
+   "statement": "Total debt declined to $8.1 billion as of June 30 2023, down from $8.4 billion at end‑2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total debt was $8.1 billion as of June 30, 2023 compared to $8.4 billion at the end of 2022."
+  },
+  {
+   "id": "F8",
+   "statement": "The company declared a cash dividend of $1.18 per share, a 2 percent increase from $1.16.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash Dividends Declared $ 1.18 $ 1.16 +2 %"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Gross margin for Q2 2023 was 33.7 percent, an increase of 350 basis points from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross margin was 33.7 percent, up 350 basis points; adjusted gross margin was 34.0 percent, up 380 basis points versus the prior year.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "b61a8c3bd3ef38564f366502cac08f1f71923273aa04a7ac6ef65e89eb15ff2b"
+ ]
+}

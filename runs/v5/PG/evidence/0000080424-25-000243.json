@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000080424-25-000243",
+ "form": "8-K",
+ "accepted_utc": "2025-10-24T14:10:46.000Z",
+ "ok": true,
+ "summary": "The filing only announces that the company issued a press release and conference call for its first quarter results and provides informational slides. No specific financial numbers or other price‑relevant details are disclosed.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a0cebb8bf2b7d6b3fdbcc780c7dd639a475c4bff628558664b2591fe330c6dc7"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001193125-24-044433",
+ "form": "8-K/A",
+ "accepted_utc": "2024-02-23T20:23:00.000Z",
+ "ok": true,
+ "summary": "General Mills amended its prior 8‑K to disclose a change in its advisory voting policy for executive compensation. The amendment indicates the company will now hold such votes annually.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company decided to hold an advisory vote on executive compensation annually, based on the board’s recommendation at the 2023 Annual Meeting held on September 26, 2023.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "the Company has determined to hold an advisory vote on executive compensation annually."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "eb2bafd630e57bd128a37c804d7b51950b726ba9dffae7260fadc6c625da7e7c"
+ ]
+}

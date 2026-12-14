@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000764180-24-000057",
+ "form": "10-Q",
+ "accepted_utc": "2024-04-25T11:12:36.000Z",
+ "ok": true,
+ "summary": "Altria reported higher net earnings but lower adjusted earnings and revenue in Q1 2024. Operating costs rose and interest expense increased, while discount share of cigarettes grew modestly.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Reported net earnings of $2,129 million increased $342 million (19.1%) for the three months ended March 31, 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported net earnings of $2,129 million increased $342 million (19.1%)"
+  },
+  {
+   "id": "F2",
+   "statement": "Adjusted net earnings of $2,022 million decreased $96 million (4.5%) for the three months ended March 31, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Adjusted net earnings of $2,022 million decreased $96 million (4.5%)"
+  },
+  {
+   "id": "F3",
+   "statement": "Net revenues, which include excise taxes billed to customers, decreased $143 million (2.5%) for the three months ended March 31, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net revenues, which include excise taxes billed to customers, decreased $143 million (2.5%)"
+  },
+  {
+   "id": "F4",
+   "statement": "Excise taxes on products decreased $97 million (10.1%) for the three months ended March 31, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Excise taxes on products decreased $97 million (10.1%)"
+  },
+  {
+   "id": "F5",
+   "statement": "Marketing, administration and research costs increased $34 million (5.9%) for the three months ended March 31, 2024.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "Marketing, administration and research costs increased $34 million (5.9%)"
+  },
+  {
+   "id": "F6",
+   "statement": "Operating income decreased $83 million (3.0%) for the three months ended March 31, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating income decreased $83 million (3.0%)"
+  },
+  {
+   "id": "F7",
+   "statement": "Interest and other debt expense, net increased $25 million (10.9%) for the three months ended March 31, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Interest and other debt expense, net increased $25 million (10.9%)"
+  },
+  {
+   "id": "F8",
+   "statement": "The discount share of the cigarette category was 29.1%, an increase of 0.4 share points sequentially in the first quarter of 2024.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "the discount share of the cigarette category was 29.1%, an increase of 0.4 share points sequentially"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "53585ec2260905a257f0b7763ee814f05b559c912291b06276701056c395e1f6"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000764180-25-000130",
+ "form": "10-Q",
+ "accepted_utc": "2025-10-30T11:21:52.000Z",
+ "ok": true,
+ "summary": "The filing reports declines in premium cigarette market share and earnings, offset by modest growth in nicotine pouch share and adjusted earnings. It also notes a large goodwill impairment and losses on ABI investments.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "For the third quarter of 2025, the discount share of the cigarette category reached 32.2%, an increase of 2.4 share points versus the third quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "For the third quarter of 2025, the discount share of the cigarette category reached 32.2%, an increase of 2.4 share points versus the third quarter of 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "Total estimated domestic cigarette industry volume declined by 8% in the third quarter of 2025 versus the third quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "total estimated domestic cigarette industry volume declined by 8% in the third quarter of 2025 versus the third quarter of 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "PM USA’s domestic cigarette shipment volume declined by an estimated 9% in the third quarter of 2025 versus the third quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "PM USA’s domestic cigarette shipment volume declined by an estimated 9% in the third quarter of 2025 versus the third quarter of 2024."
+  },
+  {
+   "id": "F4",
+   "statement": "The U.S. nicotine pouch category grew to 55.7% of the U.S. oral tobacco category, an increase of 11.1 share points versus the third quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "to 55.7% of the U.S. oral tobacco category, an increase of 11.1 share points versus the third quarter of 2024."
+  },
+  {
+   "id": "F5",
+   "statement": "Reported net earnings of $5,830 million decreased $2,395 million (29.1%) for the nine months ended September 30, 2025 versus 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Reported net earnings of $5,830 million decreased $2,395 million (29.1%)"
+  },
+  {
+   "id": "F6",
+   "statement": "Adjusted net earnings of $6,966 million increased $244 million (3.6%) for the nine months ended September 30, 2025 versus 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted net earnings of $6,966 million increased $244 million (3.6%)"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "A non‑cash impairment charge of $873 million reduced the carrying value of the e‑vapor reporting unit goodwill for the nine months ended September 30, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "non‑cash impairment charge of $873 million to reduce the carrying value of the e‑vapor reporting unit goodwill",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Net pre‑tax losses of $36 million and $34 million were recorded from the ABI investment for the nine months ended September 30, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "net pre‑tax losses of $36 million and $34 million from our investment in ABI for the nine",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "ff70ef6b0c0056747bab46e3f9d654713cb22c37f7f9eb8ffb531fd0063cc98c"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000021665-23-000031",
+ "form": "10-Q",
+ "accepted_utc": "2023-07-28T12:06:46.000Z",
+ "ok": true,
+ "summary": "The filing reports solid top‑line growth and margin expansion in Q2 2023, but higher tax rates and one‑time costs reduced net income. Several legal and tax items increased expenses.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $4,822 million in Q2 2023, up 7.5% from Q2 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Three Months Worldwide Net sales were $4,822 in the second quarter of 2023, up 7.5% from the second quarter of 2022"
+  },
+  {
+   "id": "F2",
+   "statement": "Worldwide gross profit margin increased to 57.8% in Q2 2023 from 57.0% in Q2 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Worldwide Gross profit margin increased to 57.8% in the second quarter of 2023 from 57.0% in the second quarter of 2022."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit rose 10% to $974 million in Q2 2023 versus $884 million in Q2 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit increased 10% to $974 in the second quarter of 2023 from $884 in the second quarter of 2022."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income attributable to Colgate‑Palmolive fell to $502 million in Q2 2023 from $603 million in Q2 2022.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income attributable to Colgate-Palmolive Company in the second quarter of 2023 decreased to $502 from $603 in the second quarter of 2022,"
+  },
+  {
+   "id": "F5",
+   "statement": "The effective income tax rate was 39.8% for Q2 2023 compared with 24.0% for Q2 2022.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "The effective income tax rate was 39.8% for the second quarter of 2023 as compared to 24.0% for the second quarter of 2022."
+  },
+  {
+   "id": "F6",
+   "statement": "A change in tax position of $148 was recorded as a discrete item in Q2 2023 income tax expense.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "The cumulative effect of the change in tax position of $148 is reflected as a discrete item in the current period’s income tax expense"
+  },
+  {
+   "id": "F8",
+   "statement": "Charges from the 2022 Global Productivity Initiative were $21 million pretax in Q2 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "For the three months ended June 30, 2023, charges resulting from the 2022 Global Productivity Initiative were $21 pretax ($16 aftertax)."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "The voluntary recall cost $25, reducing operating profit for the six months ended June 30 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "The costs associated with the voluntary recall had a $25 impact on the our Operating profit for the six months ended June 30, 2023.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "80ad8e87d508ed8927d88cd218a781899b48922d16d423a446c626737b08dfbb"
+ ]
+}

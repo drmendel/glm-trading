@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001628280-25-055617",
+ "form": "8-K",
+ "accepted_utc": "2025-12-05T21:37:54.000Z",
+ "ok": true,
+ "summary": "The Hershey Company filed an 8‑K reporting amendments to its bylaws on December 5, 2025. The changes relate to corporate governance provisions and do not include new financial information.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On December 5, 2025, the Board removed language stating that Michele Buck may hold the position of Chairman of the Board.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Remove language stating that Michele Buck may hold the position of Chairman of the Board."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7b11dbbd99a31d79803f2db7c9c29048c6d50f376c8ee01926f3ff573116cd7e"
+ ]
+}

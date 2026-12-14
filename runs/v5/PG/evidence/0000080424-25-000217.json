@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000080424-25-000217",
+ "form": "8-K",
+ "accepted_utc": "2025-10-14T14:55:51.000Z",
+ "ok": true,
+ "summary": "The filing announces a quarterly dividend of $1.0568 per share and confirms the election of fourteen directors to the Board. No other price‑relevant information is provided.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company declared a quarterly dividend of $1.0568 per share on the Common Stock and on the Series A and Series B ESOP Convertible Class A Preferred Stock of the Company.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "declared a quarterly dividend of $1.0568 per share on the Common Stock and on the Series A and Series B ESOP Convertible Class A Preferred Stock of the Company"
+  },
+  {
+   "id": "F2",
+   "statement": "The Company's fourteen Director nominees were elected to the Board of Directors at the Annual Meeting of Shareholders, according to preliminary voting results.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "according to preliminary voting results, the Company's fourteen Director nominees were elected to the Company's Board of Directors at the Annual Meeting of Shareholders"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7a917c326ca228c4dce89af9d7565302ddd3bb1abc0cd39aefe95a500b466cb9"
+ ]
+}

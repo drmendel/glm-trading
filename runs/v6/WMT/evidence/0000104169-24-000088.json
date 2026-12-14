@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000104169-24-000088",
+ "form": "8-K",
+ "accepted_utc": "2024-05-16T10:59:59.000Z",
+ "ok": true,
+ "summary": "The filing only announces that Walmart will issue a press release and financial presentation on May 16, 2024 covering results for the quarter ended April 30, 2024. No specific financial or operational figures are disclosed.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e417b7dae79e68d75336456ab4d99faad288d93528a5011cf7adc31999b5e6f3"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-23-263116",
+ "form": "8-K",
+ "accepted_utc": "2023-10-25T20:40:03.000Z",
+ "ok": true,
+ "summary": "Altria entered a new $3 billion revolving credit facility and retained a guarantee from its subsidiary, while a long‑time director resigned. The filing also outlines credit covenants and extension options.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Altria entered a 5‑year revolving credit facility that provides for borrowings up to an aggregate principal amount of $3 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "provides for borrowings up to an aggregate principal amount of $3 billion."
+  },
+  {
+   "id": "F2",
+   "statement": "Altria presently has no borrowings outstanding under the Credit Agreement.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Altria presently has no borrowings outstanding under the Credit Agreement."
+  },
+  {
+   "id": "F3",
+   "statement": "The Credit Agreement requires Altria to maintain a ratio of consolidated earnings before interest, taxes, depreciation and amortization to consolidated interest expense of not less than 4.0 to 1.0.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "not less than 4.0 to 1.0."
+  },
+  {
+   "id": "F4",
+   "statement": "Altria’s prior $3 billion revolving credit agreement was terminated effective October 24, 2023 with no borrowings outstanding.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "was terminated effective October 24, 2023. At termination, there were no borrowings outstanding under the Terminated Agreement."
+  },
+  {
+   "id": "F5",
+   "statement": "Director Nabil Y. Sakkab (age 76), a director of Altria since 2008, submitted his written resignation to the Board.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Nabil Y. Sakkab (age 76), a director of Altria since 2008, submitted his written resignation to the Board"
+  },
+  {
+   "id": "F6",
+   "statement": "Altria’s Board retirement guidelines require a director who will have attained the age of 75 to tender a written resignation at least six months before the next annual meeting.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "require a director who will have attained the age of 75 as of the date of the next annual meeting of Altria’s shareholders to tender his or her written resignation to the Board at least six months prior to that annual meeting."
+  },
+  {
+   "id": "F7",
+   "statement": "Altria’s obligations under the Credit Agreement are guaranteed by Philip Morris USA Inc., a wholly owned subsidiary of Altria.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Altria’s obligations under the Credit Agreement are guaranteed by Philip Morris USA Inc. (“PM USA”), a wholly owned subsidiary of Altria."
+  },
+  {
+   "id": "F8",
+   "statement": "The Credit Agreement includes an option, subject to certain conditions, for Altria to extend the facility for two additional one‑year periods.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "includes an option, subject to certain conditions, for Altria to extend the Credit Agreement for two additional one-year periods."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5d7c1683b0d16cbfedcbf1b15249f1a5595aecdd98cf56e18283bde98df66a81"
+ ]
+}

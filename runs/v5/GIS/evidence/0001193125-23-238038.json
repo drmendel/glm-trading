@@ -1,0 +1,74 @@
+{
+ "filing_id": "0001193125-23-238038",
+ "form": "8-K",
+ "accepted_utc": "2023-09-20T11:10:56.000Z",
+ "ok": true,
+ "summary": "General Mills reported modest top‑line growth but a decline in operating profit and earnings per share for the first quarter. The company increased dividends and maintained share repurchases while cash and debt positions shifted.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 4 percent to $4.9 billion in the first quarter, driven by favorable net price realization and mix.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 4 percent to $4.9 billion, with favorable net price realization and mix partially offset by lower pound volume."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit of $930 million was down 14 percent, driven by net gains on divestitures in the prior year and higher SG&A expenses.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit of $930 million was down 14 percent, driven by net gains on divestitures in the prior year and higher selling, general, and administrative (SG&A) expenses"
+  },
+  {
+   "id": "F3",
+   "statement": "Adjusted operating profit of $899 million increased 2 percent in constant currency, driven by higher adjusted gross profit dollars.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted operating profit of $899 million increased 2 percent in constant currency, driven by higher adjusted gross profit dollars, partially offset by higher adjusted SG&A expenses"
+  },
+  {
+   "id": "F7",
+   "statement": "Dividends paid increased 7 percent to $348 million in the quarter.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Dividends paid increased 7 percent to $348 million."
+  },
+  {
+   "id": "F8",
+   "statement": "General Mills repurchased approximately 6.4 million shares for a total of $500 million, similar to the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "General Mills repurchased approximately 6.4 million shares of common stock in the first quarter for a total of $500 million compared to $501 million in share repurchases a year ago."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share (EPS) of $1.14 was down 16 percent, primarily due to lower operating profit and higher net interest expense.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted earnings per share (EPS) of $1.14 was down 16 percent, driven primarily by lower operating profit and higher net interest expense, partially offset by lower net shares outstanding",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents fell to $490.9 million, down from $594.4 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents $490.9 $594.4 $585.5",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "Long‑term debt rose to $10,523.5 million from $8,474.6 million a year ago.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-term debt $10,523.5 $8,474.6",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "1a50401cd74d0f02980e5ff537aa1567fab8f4301285924830bb97eaae135676"
+ ]
+}

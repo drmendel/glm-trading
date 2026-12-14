@@ -1,0 +1,46 @@
+{
+ "filing_id": "0001628280-25-055209",
+ "form": "8-K",
+ "accepted_utc": "2025-12-04T11:06:16.000Z",
+ "ok": true,
+ "summary": "The filing announces a $1.7 billion joint‑venture transaction with Suzano that will be reflected as discontinued operations starting Q2 FY2025. It also recasts the 2024 Form 10‑K to incorporate this change, with no other revisions made.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "Effective in the second quarter of fiscal 2025, the results of the IFP Business are reported as discontinued operations.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "effective in the second quarter of fiscal 2025, the results of the IFP Business are reported as discontinued operations"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Kimberly‑Clark announced that Suzano and its subsidiaries will acquire a 51% interest in the joint venture for a purchase price of approximately $1.7 billion.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "Suzano along with certain of its wholly‑owned subsidiaries will acquire a 51% interest in the joint venture for a purchase price of approximately $1.7 billion",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "The company is recasting certain financial information and related disclosures from its 2024 Form 10‑K to reflect the IFP Business as discontinued operations.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "to recast certain financial information and related disclosures included in the Corporation's Annual Report on Form 10‑K for the fiscal year ended December 31, 2024",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Except for reflecting the IFP Business as discontinued operations, no revisions have been made to the 2024 Form 10‑K for other information.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Except as specifically set forth herein to reflect the IFP Business as discontinued operations, no revisions have been made to our 2024 Form 10‑K to update for other information",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "ff8d319a7cd78d331105f98175874fe6e607258552fcd2447bc8e602d57bd567"
+ ]
+}

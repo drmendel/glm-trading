@@ -1,0 +1,74 @@
+{
+ "filing_id": "0001193125-24-168511",
+ "form": "8-K",
+ "accepted_utc": "2024-06-26T11:10:04.000Z",
+ "ok": true,
+ "summary": "The filing reports FY 2024 results with modest declines in net sales and flat operating profit, while adjusted metrics and shareholder returns improved. It also notes a debt increase, a new European pet‑food acquisition and higher share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for fiscal 2024 were $19.9 billion, a 1 percent decrease from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales of $19.9 billion decreased 1 percent from the prior year;"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit for fiscal 2024 was $3.4 billion, essentially matching year‑ago results.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Operating profit of $3.4 billion essentially matched year-ago results;"
+  },
+  {
+   "id": "F5",
+   "statement": "The board declared a quarterly dividend of $0.60 per share, a 2 percent increase from the prior $0.59.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "The General Mills board of directors declared a quarterly dividend of $0.60 per share, payable August 1, 2024, to shareholders of record July 10, 2024. This represents a 2 percent increase from the previous quarterly rate of $0.59 per share."
+  },
+  {
+   "id": "F6",
+   "statement": "General Mills repurchased about 29 million shares for $2.0 billion in fiscal 2024, up from $1.4 billion a year earlier.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "General Mills repurchased approximately 29 million shares of common stock in fiscal 2024 for a total of $2.0 billion compared to $1.4 billion in share repurchases a year ago."
+  },
+  {
+   "id": "F8",
+   "statement": "During Q4 FY2024 the company acquired a European pet‑food business for $434 million, net of cash acquired.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "During the fourth quarter of fiscal 2024, we acquired a pet food business in Europe for a purchase price of $434 million, net of cash acquired."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Adjusted operating profit for fiscal 2024 rose 4 percent in constant currency to $3.6 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "adjusted operating profit of $3.6 billion was up 4 percent in constant currency;",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted diluted EPS for fiscal 2024 increased 6 percent in constant currency to $4.52.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "adjusted diluted EPS of $4.52 was up 6 percent in constant currency;",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Long‑term debt increased to $11,304.2 million from $9,965.1 million a year ago.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-term debt $11,304.2 million, up from $9,965.1 million.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "5556ccc97e566ea56f985ee3cee1741c9b3298b5bef0256839fb94ab0876933e"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001104659-25-107944",
+ "form": "10-Q",
+ "accepted_utc": "2025-11-06T23:48:10.000Z",
+ "ok": true,
+ "summary": "Monster Beverage reported strong growth in sales, profit and earnings for the three months ended September 30, 2025. The company also highlighted pricing actions, ample liquidity, a reduced credit facility capacity and modest capital spending guidance.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "Gross profit was $1.22 billion for the three-months ended September 30, 2025, an increase of approximately $224.7 million, or 22.5% higher than the gross profit of $999.8 million for the three-months ended September 30, 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit was $1.22 billion for the three-months ended September 30, 2025, an increase of approximately $224.7 million, or 22.5% higher than the gross profit of $999.8 million for the three-months ended September 30, 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income was $675.4 million for the three-months ended September 30, 2025, an increase of approximately $195.4 million, or 40.7% higher than operating income of $479.9 million for the three-months ended September 30, 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income was $675.4 million for the three-months ended September 30, 2025, an increase of approximately $195.4 million, or 40.7% higher than operating income of $479.9 million for the three-months ended September 30, 2024."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income was $524.5 million for the three-months ended September 30, 2025, an increase of $153.5 million, or 41.4% higher than net income of $370.9 million for the three-months ended September 30, 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income was $524.5 million for the three-months ended September 30, 2025, an increase of $153.5 million, or 41.4% higher than net income of $370.9 million for the three-months ended September 30, 2024."
+  },
+  {
+   "id": "F5",
+   "statement": "The Pricing Actions positively impacted gross profit margins in 2025 as compared to 2024.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "The Pricing Actions positively impacted gross profit margins in 2025 as compared to 2024."
+  },
+  {
+   "id": "F6",
+   "statement": "The Company’s aggregate borrowing capacity under the Revolving Credit Facility has been reduced to $500.0 million, and no borrowings were outstanding as of September 30, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "the Company ’ s aggregate borrowing capacity under the Revolving Credit Facility has been reduced to $500.0 million."
+  },
+  {
+   "id": "F8",
+   "statement": "Based on current plans, capital expenditures (exclusive of common stock repurchases) are expected to be less than $250.0 million through September 30, 2026.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Based on our current plans, we estimate that capital expenditures (exclusive of common stock repurchases) are likely to be less than $250.0 million through September 30, 2026."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $2.20 billion for the three-months ended September 30, 2025, an increase of approximately $316.2 million, or 16.8% higher than net sales of $1.88 billion for the three-months ended September 30, 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Our net sales were $2.20 billion for the three-months ended September 30, 2025, an increase of approximately $316.2 million, or 16.8% higher than net sales of $1.88 billion for the three-months ended September 30, 2024.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "At September 30, 2025, the company had $2.29 billion in cash and cash equivalents.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "At September 30, 2025, we had $2.29 billion in cash and cash equivalents, $286.4 million in short-term investments, and $359.2 million in long-term investments.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "3b76829e87b4b860d90d90f6dfc271f0dddd4e60c22dba7803567ac99b5291d3"
+ ]
+}

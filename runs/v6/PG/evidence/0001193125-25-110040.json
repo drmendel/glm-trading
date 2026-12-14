@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001193125-25-110040",
+ "form": "8-K",
+ "accepted_utc": "2025-05-01T20:35:08.000Z",
+ "ok": true,
+ "summary": "Procter & Gamble reported the closing of a $1.25 billion debt offering consisting of two series of notes. Legal opinions for the notes were filed as exhibits with the report.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company closed an underwritten public offering of $700 million 4.050% Notes due 2030 and $550 million 4.600% Notes due 2035 on May 1, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "closed an underwritten public offering of $700,000,000 aggregate principal amount of 4.050% Notes due May 1, 2030 and $550,000,000 aggregate principal amount of 4.600% Notes due May 1, 2035"
+  },
+  {
+   "id": "F2",
+   "statement": "Legal opinions related to the newly issued notes are attached as Exhibits (5)(a) and (5)(b).",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Legal opinions related to these notes are attached hereto as Exhibits (5)(a) and (5)(b) and are incorporated herein by reference."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "2c384b46ecec3fcc9be325d9c463874ee9040cb9b538f6dae1581215a0c7d5be"
+ ]
+}

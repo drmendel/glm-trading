@@ -1,0 +1,65 @@
+{
+ "filing_id": "0000104169-24-000132",
+ "form": "8-K",
+ "accepted_utc": "2024-08-15T11:00:35.000Z",
+ "ok": true,
+ "summary": "The filing announces the appointment of Robert E. Moritz, Jr. to Walmart’s board of directors and outlines his related compensation. No other material financial changes are disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Effective August 15, 2024, Walmart appointed Robert E. Moritz, Jr. as a member of its Board of Directors.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Effective as of August 15, 2024, the Board of Directors (the \"Board\") of Walmart Inc. (\"Walmart\") appointed Robert E. Moritz, Jr. as a member of the Board."
+  },
+  {
+   "id": "F2",
+   "statement": "Mr. Moritz will serve on the Audit Committee and the Technology and eCommerce Committee of the Board.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Moritz will become a member of the Audit Committee and the Technology and eCommerce Committee of the Board."
+  },
+  {
+   "id": "F3",
+   "statement": "As part of his non‑management director compensation, on August 15, 2024, Mr. Moritz will receive a prorated portion of the $200,000 annual stock award.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "As part of his non-management director compensation, on August 15, 2024, Mr. Moritz will receive a prorated portion of the $200,000 annual stock award."
+  },
+  {
+   "id": "F4",
+   "statement": "He will also receive a prorated portion of the $100,000 annual retainer payable to non‑management directors.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "He will also be entitled to receive a prorated portion of the $100,000 annual retainer payable to non-management directors."
+  },
+  {
+   "id": "F5",
+   "statement": "There is no arrangement or understanding between Mr. Moritz and any other persons or entities related to his appointment as a director.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There is no arrangement or understanding between Mr. Moritz and any other persons or entities pursuant to which Mr. Moritz was appointed as a director."
+  },
+  {
+   "id": "F6",
+   "statement": "The components of Walmart’s non‑management director compensation were disclosed in the proxy statement dated April 25, 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The components of Walmart’s non-management director compensation were disclosed in Walmart’s proxy statement dated April 25, 2024 relating to the Annual Shareholders’ Meeting held on June 5, 2024."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "The annual retainer will be paid in arrears through the 2025 Annual Shareholders’ Meeting, and Mr. Moritz may elect to receive these retainers in cash or Walmart common stock.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The annual retainer will be paid in arrears through the 2025 Annual Shareholders’ Meeting, and Mr. Moritz may elect to receive these retainers in cash or Walmart common stock.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "95a0e1cec773c6675cc2a6232b4c0fc091aa322672fa6d209c778172ae21c0a4"
+ ]
+}

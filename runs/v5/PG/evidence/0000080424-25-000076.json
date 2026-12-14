@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000080424-25-000076",
+ "form": "10-K",
+ "accepted_utc": "2025-08-04T20:20:16.000Z",
+ "ok": true,
+ "summary": "The filing reports modest growth in net sales, operating income and earnings per share for fiscal 2025, while cash flow and free cash flow declined. It also details significant restructuring charges and a planned restructuring program, plus a forthcoming cash proceeds from the Glad joint venture termination.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased to $84,284 million in fiscal 2025 versus $84,039 million in fiscal 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 84,284 $ 84,039 — %"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating income rose 10% to $20,451 million in fiscal 2025 from $18,545 million in fiscal 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income 20,451 18,545 10 %"
+  },
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share increased 8% to $6.51 in fiscal 2025 from $6.02 in fiscal 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted net earnings per common share 6.51 6.02 8 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Cash flow from operating activities declined 10% to $17,817 million in fiscal 2025 from $19,846 million in fiscal 2024.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "Cash flow from operating activities 17,817 19,846 (10) %"
+  },
+  {
+   "id": "F5",
+   "statement": "Adjusted free cash flow fell 14% to $14,606 million in fiscal 2025 versus $16,946 million in fiscal 2024.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "Adjusted Free Cash Flow 14,606 16,946"
+  },
+  {
+   "id": "F6",
+   "statement": "The company recorded incremental restructuring charges of $801 million after tax related to the liquidation of operations in Argentina.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded incremental restructuring charges of $801 million after tax"
+  },
+  {
+   "id": "F7",
+   "statement": "The company expects to incur approximately $1.5 to $2.0 billion in before-tax restructuring costs over the next two years.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "expects to incur approximately $1.5 to $2.0 billion in before-tax restructuring costs"
+  },
+  {
+   "id": "F8",
+   "statement": "The Glad joint venture termination is expected to generate cash proceeds of about $500 million and an after‑tax gain of $250‑$300 million in Q3 FY2026.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "cash proceeds of approximately $500 million and record an after-tax gain"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "cdb5e0119a9b341851f8db8fac51c92b79e4560c7fa1b7d7ee0bff5aff53c503"
+ ]
+}

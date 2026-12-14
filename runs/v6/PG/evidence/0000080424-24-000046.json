@@ -1,0 +1,65 @@
+{
+ "filing_id": "0000080424-24-000046",
+ "form": "8-K",
+ "accepted_utc": "2024-04-19T10:59:33.000Z",
+ "ok": true,
+ "summary": "Procter & Gamble reported modest sales growth and strong earnings improvement in Q3 FY2024, while raising its EPS guidance and returning cash to shareholders. The company also noted a foreign‑exchange headwind but expects a commodity cost benefit for the year.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the third quarter of fiscal 2024 were $20.2 billion, up one percent versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The Procter & Gamble Company (NYSE:PG) reported third quarter fiscal year 2024 net sales of $20.2 billion, an increase of one percent versus the prior year."
+  },
+  {
+   "id": "F2",
+   "statement": "Diluted earnings per share for the quarter were $1.52, an increase of 11% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted net earnings per share were $1.52, an increase of 11% versus prior year."
+  },
+  {
+   "id": "F3",
+   "statement": "The company returned $3.3 billion to shareholders, comprising about $2.3 billion of dividends and $1 billion of share repurchases.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Company returned $3.3 billion of cash to shareowners via approximately $2.3 billion of dividend payments and $1 billion of share repurchases."
+  },
+  {
+   "id": "F4",
+   "statement": "The dividend increase marks the 68th consecutive year P&G has raised its dividend.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The dividend increase declared earlier this month marks the 68th consecutive year that P&G has increased its dividend and the 134th consecutive year that P&G has paid a dividend since its incorporation in 1890."
+  },
+  {
+   "id": "F5",
+   "statement": "P&G raised its fiscal 2024 diluted EPS growth guidance to a range of one to two percent versus fiscal 2023.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "P&G raised its fiscal 2024 diluted net earnings per share growth from a range of -1% to inline to a range of one to two percent versus fiscal 2023 EPS of $5.90."
+  },
+  {
+   "id": "F7",
+   "statement": "P&G expects a favorable commodity‑cost benefit of about $900 million after tax for fiscal 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The Company now expects a benefit of approximately $900 million after tax from favorable commodity costs for fiscal year 2024."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "The company expects an unfavorable foreign‑exchange impact of approximately $600 million after tax for fiscal 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "P&G now expects a headwind of approximately $600 million after tax.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "e4165cd92e02957d74558759e578091b0c37c1adab68e5661b110399ad68d415"
+ ]
+}

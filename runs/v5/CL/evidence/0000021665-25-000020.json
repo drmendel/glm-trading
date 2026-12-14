@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000021665-25-000020",
+ "form": "10-Q",
+ "accepted_utc": "2025-04-25T12:31:34.000Z",
+ "ok": true,
+ "summary": "The filing reports mixed financial performance for the first quarter of 2025, with modest sales decline but improvements in margins and earnings. It also notes a higher dividend, a new share repurchase program, an acquisition, and a rise in total debt.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "Worldwide Gross profit margin increased to 60.8% in the first quarter of 2025 from 60.0% in the first quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Worldwide Gross profit margin increased to 60.8% in the first quarter of 2025 from 60.0% in the first quarter of 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit increased 3% to $1,076 in the first quarter of 2025 from $1,047 in the first quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit increased 3% to $1,076 in the first quarter of 2025 from $1,047 in the first quarter of 2024."
+  },
+  {
+   "id": "F5",
+   "statement": "The Company increased the quarterly common stock dividend to $0.52 per share from $0.50 per share, effective in the second quarter of 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "In the first quarter of 2025, the Company increased the quarterly common stock dividend to $0.52 per share from $0.50 per share previously, effective in the second quarter of 2025."
+  },
+  {
+   "id": "F6",
+   "statement": "The Board authorized the repurchase of shares of the Company’s common stock having an aggregate purchase price of up to $5 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "the Board authorized the repurchase of shares of the Company’s common stock having an aggregate purchase price of up to $5 billion"
+  },
+  {
+   "id": "F7",
+   "statement": "The Company announced that it has agreed to acquire Care TopCo Pty Ltd, owner of the Prime100 pet food brand.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "the Company announced that it has agreed to acquire Care TopCo Pty Ltd, owner of the Prime100 pet food brand."
+  },
+  {
+   "id": "F8",
+   "statement": "Total debt increased to $8,269 as of March 31, 2025, compared to $7,949 as of December 31, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Total debt increased to $8,269 as of March 31, 2025, compared to $7,949 as of December 31, 2024."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Worldwide Net sales were $4,911 in the first quarter of 2025, down 3.1% from the first quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Worldwide Net sales were $4,911 in the first quarter of 2025, down 3.1% from the first quarter of 2024.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income attributable to Colgate-Palmolive Company in the first quarter of 2025 increased to $690 from $683 in the first quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income attributable to Colgate-Palmolive Company in the first quarter of 2025 increased to $690 from $683 in the first quarter of 2024.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "d04798475545f2471a8947d94eb377a9c311e2fdf9b0b657c6d4fcafec1d1c82"
+ ]
+}

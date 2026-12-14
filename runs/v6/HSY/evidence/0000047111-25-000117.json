@@ -1,0 +1,44 @@
+{
+ "filing_id": "0000047111-25-000117",
+ "form": "8-K",
+ "accepted_utc": "2025-08-04T20:19:56.000Z",
+ "ok": true,
+ "summary": "The filing reports the appointment of Chris Brandt to The Hershey Company's Board of Directors and related governance details. No financial or operational data were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Chris Brandt was appointed to the Board of The Hershey Company, effective August 11, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointed Chris Brandt to serve as a member of the Board, effective August 11, 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "Mr. Brandt will serve on the Compensation and Human Capital and Finance and Risk Management Committees of the Board.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Brandt will serve as a member of the Compensation and Human Capital and Finance and Risk Management Committees of the Board."
+  },
+  {
+   "id": "F3",
+   "statement": "The Board determined that Mr. Brandt qualifies as an independent director under NYSE listing standards.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The Board has determined that Mr. Brandt qualifies as an independent director under the New York Stock Exchange listing standards."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "There is no arrangement or understanding between Mr. Brandt and any other persons regarding his selection as a director.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There is no arrangement or understanding between Mr. Brandt and any other persons pursuant to which Mr. Brandt was selected as a director.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "4f19f0d6141fc34143fbc96240d502f51929719a469346508fcb5e7e8056599f"
+ ]
+}

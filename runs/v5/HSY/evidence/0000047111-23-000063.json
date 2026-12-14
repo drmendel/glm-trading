@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000047111-23-000063",
+ "form": "8-K",
+ "accepted_utc": "2023-10-26T10:49:51.000Z",
+ "ok": true,
+ "summary": "The Hershey Company reported strong third‑quarter 2023 results, with double‑digit sales growth and higher earnings. The company also reaffirmed its 2023 outlook and disclosed its capital spending and debt levels.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Consolidated net sales increased 11.1% to $3,030.0 million in the third quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Consolidated net sales increased 11.1% to $3,030.0 million in the third quarter of 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "Reported net income was $518.6 million, or $2.52 per share‑diluted, an increase of 29.9% versus the third quarter of 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported net income of $518.6 million, or $2.52 per share-diluted, an increase of 29.9%."
+  },
+  {
+   "id": "F3",
+   "statement": "Adjusted earnings per share‑diluted were $2.60, up 19.8% from the comparable prior‑year quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted earnings per share-diluted of $2.60, an increase of 19.8%."
+  },
+  {
+   "id": "F4",
+   "statement": "The company reaffirmed its 2023 net sales growth outlook of approximately 8%.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Net sales growth ~8%"
+  },
+  {
+   "id": "F5",
+   "statement": "Capital expenditures for 2023 are expected to be approximately $800 million to $850 million, driven by capacity expansion and digital infrastructure investments.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital expenditures of approximately $800 million to $850 million, driven by core confection capacity expansion and continued investments in digital infrastructure"
+  },
+  {
+   "id": "F6",
+   "statement": "As of October 1, 2023, long‑term debt was $4,086.1 million, up from $3,344.0 million at year‑end 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-term debt 4,086,087 3,343,977"
+  },
+  {
+   "id": "F7",
+   "statement": "The company projects interest expense of approximately $155 million for 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Interest expense of approximately $155 million;"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "499c8755cbdbfd2631268aa54cdd69062d4dd5f489da935f6786c80d626a852a"
+ ]
+}

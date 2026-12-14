@@ -1,0 +1,22 @@
+{
+ "filing_id": "0001193125-24-137317",
+ "form": "8-K",
+ "accepted_utc": "2024-05-13T21:00:55.000Z",
+ "ok": true,
+ "summary": "The filing reports a board member departure. No other price‑relevant information is disclosed.",
+ "facts": [],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "On May 8, 2024, R. Kerry Clark informed the Company that he has decided not to stand for reelection to the Board of Directors at the Company’s 2024 Annual Meeting of Shareholders.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "R. Kerry Clark informed the Company that he has decided not to stand for reelection to the Board of Directors at the Company’s 2024 Annual Meeting of Shareholders.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "d153f89680bbe8ede96b37537584e9b962093eedb3c6e4aeedc481c1694af59e"
+ ]
+}

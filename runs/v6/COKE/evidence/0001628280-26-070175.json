@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-26-070175",
+ "form": "10-Q",
+ "accepted_utc": "2026-11-04T21:18:52.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported higher net sales and net income in the third quarter of 2026, while gross margin and interest expense worsened. Debt levels fell and the company retained cash and share‑repurchase capacity.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 5.4% to $2.0 billion in the third quarter of 2026 versus the third quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 5.4% to $2.0 billion in the third quarter of 2026."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross margin in the third quarter of 2026 decreased 80 basis points to 38.8% compared with the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross margin in the third quarter of 2026 decreased 80 basis points to 38.8%."
+  },
+  {
+   "id": "F3",
+   "statement": "Interest expense, net increased $24.2 million to $28.8 million in the third quarter of 2026, compared with $4.7 million in the third quarter of 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Interest expense, net increased $24.2 million to $28.8 million in the third quarter of 2026, as compared to $4.7 million in the third quarter of 2025."
+  },
+  {
+   "id": "F4",
+   "statement": "Total long‑term debt decreased to $2.41 billion at October 2, 2026 from $2.69 billion at December 31, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total long-term debt $ 2,413,934 $ 2,686,009"
+  },
+  {
+   "id": "F5",
+   "statement": "During the first nine months of 2026, the Company invested approximately $219 million in capital expenditures.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "During the first nine months of 2026, we invested approximately $219 million in capital expenditures."
+  },
+  {
+   "id": "F6",
+   "statement": "As of October 2, 2026, the Company had $311.9 million in cash and cash equivalents.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "As of October 2, 2026, the Company had $311.9 million in cash and cash equivalents."
+  },
+  {
+   "id": "F7",
+   "statement": "As of October 2, 2026, the total remaining authorization under the Share Repurchase Program was $136.3 million.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "As of October 2, 2026, the total remaining authorization under the Share Repurchase Program was $136.3 million."
+  },
+  {
+   "id": "F8",
+   "statement": "Net income in the third quarter of 2026 was $175.9 million, compared to $142.3 million in the third quarter of 2025, an increase of $33.5 million, or 23.6%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the third quarter of 2026 was $175.9 million, compared to $142.3 million in the third quarter of 2025, an increase of $33.5 million, or 23.6%."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "964e3600dd8ce9971b51f748c5d10995d5bf47d8177bf091df005ec6d6e2b9d8"
+ ]
+}

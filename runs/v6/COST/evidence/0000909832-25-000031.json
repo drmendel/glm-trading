@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000909832-25-000031",
+ "form": "8-K",
+ "accepted_utc": "2025-05-29T20:24:57.000Z",
+ "ok": true,
+ "summary": "Costco reported double‑digit growth in net sales and earnings for the quarter and year‑to‑date, with higher cash balances and increased share repurchases. The results indicate continued operational strength and returning capital to shareholders.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the quarter increased 8.0 percent, to $61.96 billion, from $57.39 billion last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the quarter increased 8.0 percent, to $61.96 billion, from $57.39 billion last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales for the first 36 weeks increased 8.2 percent, to $185.48 billion, from $171.44 billion last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the first 36 weeks increased 8.2 percent, to $185.48 billion, from $171.44 billion last year."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income for the quarter was $1.90 billion, $4.28 per diluted share, compared to $1.68 billion, $3.78 per diluted share, last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the quarter was $1.90 billion, $4.28 per diluted share, compared to $1.68 billion, $3.78 per diluted share, last year."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income for the first 36 weeks was $5.49 billion, $12.34 per diluted share, compared to $5.01 billion, $11.27 per diluted share, last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the first 36 weeks was $5.49 billion, $12.34 per diluted share, compared to $5.01 billion, $11.27 per diluted share, last year."
+  },
+  {
+   "id": "F5",
+   "statement": "E‑commerce comparable sales grew 14.8 percent in the quarter and 16.4 percent for the first 36 weeks.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "E-commerce 14.8% 15.7% 16.4% 17.2%"
+  },
+  {
+   "id": "F6",
+   "statement": "Cash and cash equivalents increased to $13,836 million from $9,906 million in the prior period.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 13,836 $ 9,906"
+  },
+  {
+   "id": "F7",
+   "statement": "Repurchases of common stock amounted to $623 million, up from $484 million in the prior period.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Repurchases of common stock (623) (484)"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ebf59333a1d428ca83130b559b553a99238b539582457893af9440b7615ff57e"
+ ]
+}

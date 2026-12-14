@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000909832-25-000169",
+ "form": "10-Q",
+ "accepted_utc": "2025-12-17T22:12:42.000Z",
+ "ok": true,
+ "summary": "Costco reported solid growth in net sales, membership fees, gross margin and net income for the first quarter of 2026, along with higher operating cash flow and a dividend declaration. The company also increased capital spending and continued share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 8% to $65,978 in the first quarter of 2026.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 8% to $65,978, driven by an increase in comparable sales and sales at 25 net new warehouses opened since the end of the first quarter of 2025;"
+  },
+  {
+   "id": "F3",
+   "statement": "Gross margin as a percentage of net sales increased by four basis points in the first quarter of 2026.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross margin as a percentage of net sales increased by four basis points, and increased by the same amount when excluding the impact of gasoline price deflation."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income increased to $2,001, $4.50 per diluted share, compared to $1,798, $4.04 per diluted share in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income increased to $2,001, $4.50 per diluted share, compared to $1,798, $4.04 per diluted share;"
+  },
+  {
+   "id": "F5",
+   "statement": "A quarterly cash dividend of $1.30 per share was declared on October 15, 2025, and paid on November 14, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "A quarterly cash dividend of $1.30 per share was declared on October 15, 2025, and paid on November 14, 2025."
+  },
+  {
+   "id": "F6",
+   "statement": "During the first quarter of 2026, Costco repurchased 225,000 shares at an average price of $932.02 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the first quarter of 2026 and 2025, we repurchased 225,000 and 230,000 shares of common stock, at an average price per share of $932.02 and $899.23, totaling approximately $210 and $206."
+  },
+  {
+   "id": "F7",
+   "statement": "In the first quarter of 2026, Costco spent $1,526 million on capital expenditures and plans to spend about $6,500 million in fiscal 2026.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In the first quarter of 2026, we spent $1,526 on capital expenditures, and it is our current intention to spend approximately $6,500 during fiscal 2026."
+  },
+  {
+   "id": "F8",
+   "statement": "Net cash provided by operating activities totaled $4,688 million in the first quarter of 2026, up from $3,260 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Net cash provided by operating activities totaled $4,688 in the first quarter of 2026, compared to $3,260 in the first quarter of 2025."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Membership fee revenue increased 14% to $1,329 in the first quarter of 2026.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Membership fee revenue increased 14% to $1,329, primarily driven by membership fee increases and new member sign-ups.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "0f08e0301d672d16075ad9f720ae3eeae116623ef01ac9aedac05e6916cc9506"
+ ]
+}

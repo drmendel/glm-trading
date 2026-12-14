@@ -1,0 +1,46 @@
+{
+ "filing_id": "0000080424-24-000100",
+ "form": "8-K",
+ "accepted_utc": "2024-10-10T20:27:24.000Z",
+ "ok": true,
+ "summary": "The 2024 Annual Meeting resulted in the election of all director nominees and the approval of several governance proposals. A shareholder proposal on pay‑gap reporting was rejected.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "All director nominees were elected at the 2024 Annual Meeting, each receiving over 1.6 billion votes for.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Allen, B. Marc 1,666,920,007 32,812,139 6,246,904 358,360,142"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Shareholders ratified the appointment of the independent registered public accounting firm, with 1.93 billion votes for and 128 million against.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The proposal was approved. Votes For 1,926,154,615",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "The advisory 'Say on Pay' vote was approved, receiving 1.53 billion votes for and 158 million against.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The proposal was approved. Votes For 1,534,591,770",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "The shareholder proposal on pay‑gap reporting was not approved, with only 508 million votes for and 1.18 billion against.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "The proposal was not approved. Votes For 508,010,796",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "3b2e04c1eed193276ccd3e3466b6705daa9b5be55c8bd8a022038d345ed62291"
+ ]
+}

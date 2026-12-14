@@ -2,9 +2,41 @@
 
 An LLM-assisted, weekly decision workflow for a single stock. It combines SEC filings, technical indicators, explicit risk rules and an LLM that reads verified filing facts. It was built for the final project of *Generative Language Models in Stock Trading* (Óbuda University, MSc Business Informatics, Pathway C).
 
-The current version is **workflow v4 on Coca-Cola Consolidated (Nasdaq: COKE)**, tested on two holdout stocks (KO, PEP). **The full specification, with every piece of information collected, every LLM rule and every decision rule, is [`docs/WORKFLOW.md`](docs/WORKFLOW.md).** Versions v1–v3 are kept below and in `runs/` for the record. The PDF report, [`report/report.pdf`](report/report.pdf), still describes v2. Domain terms are in [`GLOSSARY.md`](GLOSSARY.md), and design decisions in [`docs/adr/`](docs/adr/).
+The current version is **workflow v6**, built on Coca-Cola Consolidated (Nasdaq: COKE) and judged once on nine consumer-staples stocks it had never seen (PG, CL, KMB, GIS, HSY, MO, MNST, WMT, COST). **The full specification, with every piece of information collected, every LLM rule and every decision rule, is [`docs/WORKFLOW.md`](docs/WORKFLOW.md).** Versions v1–v5 are kept below and in `runs/` for the record. The PDF report, [`report/report.pdf`](report/report.pdf), still describes v2. Domain terms are in [`GLOSSARY.md`](GLOSSARY.md), and design decisions in [`docs/adr/`](docs/adr/).
 
-## Workflow v4: result
+## Workflow v6: result
+
+Goal: a better risk-adjusted return than buy-and-hold with a maximum drawdown of about 5–10 %. **Rule:** hold min(100 %, 5 % / the stock's 60-day volatility) of capital in the stock and the rest in T-bills; an LLM reads the company's new SEC filings every week and can veto the stock for a week after a severe negative surprise; bad inputs give NO_TRADE. Rules, candidates and success tests were written down and committed before the holdout was run ([`research/v5_protocol.md`](research/v5_protocol.md)).
+
+| Nine unseen staples, Jul 2024 – Dec 2025 | **v6** | v5 | Buy-and-hold |
+|---|---|---|---|
+| Mean return | **+6.1 %** | +4.3 % | +4.8 % |
+| Higher return than buy-and-hold | **6 of 9** | 3 of 9 | |
+| Mean Sharpe ratio | **0.69** | 0.07 | 0.09 |
+| Mean / worst max drawdown | **−5.6 % / −9.6 %** | −33.0 % / −46.5 % | −25.9 % / −39.5 % |
+| Average exposure | 25 % | 120 % | 100 % |
+
+- **v6 passed its pre-registered test** (drawdown within 10 % on 9 of 9, Calmar ratio 1.03 vs 0.26) and also beat buy-and-hold's mean return in this window, when six of the nine stocks fell.
+- **It lags in strong rises:** WMT +20.7 % vs +61.7 %, MNST +18.6 % vs +51.7 %, COKE +9.9 % vs +36.4 %. Over 2003 – June 2024 it earned about half of buy-and-hold's return (4.1 % vs 8.9 % a year) with a far smaller drawdown (−11 % vs −43 %, 2008 included).
+- **v5 failed its test.** Sizing by the market's calm, up to 150 %, was the best of 14 candidate rules on 2003 – June 2024 but borrowed into falling staples in 2024–25.
+- **The LLM veto is neutral on returns:** 702 weekly checks on the holdout, 7 vetoes (mostly guidance cuts), 4 of them before a falling week; no invalid answers.
+
+Every number, rule and prompt is in [`docs/WORKFLOW.md`](docs/WORKFLOW.md); the decisions behind them are in [`docs/adr/`](docs/adr/).
+
+```bash
+glm-trading --ticker PG fetch                         # prices, T-bill yield, SEC filings
+glm-trading --ticker PG run --period test --replay    # replays the frozen run from runs/llm_cache/ (workflow v6)
+glm-trading --ticker PG run --period test --replay --no-llm-veto
+glm-trading --ticker PG evaluate --period test        # -> runs/v6/PG/test/summary.json
+glm-trading --workflow v5 --ticker PG evaluate --period test
+python research/holdout_verdict.py v6                 # the pre-registered holdout tests (also v5)
+python research/v5_research.py                        # the 14 candidate rules on 2003 - June 2024
+python research/v6_research.py                        # the drawdown-limit candidates
+```
+
+## Workflow v4 (superseded): result
+
+v4's code is commit `c965d98`; run its commands below after `git checkout c965d98`.
 
 Rules and prompts were frozen and committed (`325d4e0`) before any Test Period run. The LLM (knowledge cutoff June 2024) is never run on earlier dates, and a probe shows it does not know COKE's prices or 2025 events. The look-ahead audit is clean in every run.
 

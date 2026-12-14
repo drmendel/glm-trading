@@ -1,0 +1,44 @@
+{
+ "filing_id": "0001628280-25-006795",
+ "form": "8-K",
+ "accepted_utc": "2025-02-20T21:42:14.000Z",
+ "ok": true,
+ "summary": "The Hershey Company entered into a pricing agreement to issue $2 billion of new senior notes and disclosed how the proceeds will be used. The filing also announced the pricing of the notes on February 19, 2025.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Hershey announced the pricing of $500,000,000 4.550% notes due 2028, $500,000,000 4.750% notes due 2030, $500,000,000 4.950% notes due 2032 and $500,000,000 5.100% notes due 2035.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "ANNOUNCES PRICING OF $500,000,000 4.550% NOTES DUE 2028, $500,000,000 4.750% NOTES DUE 2030, $500,000,000 4.950% NOTES DUE 2032 and $500,000,000 5.100% NOTES DUE 2035"
+  },
+  {
+   "id": "F2",
+   "statement": "The company intends to use the net proceeds to repay all of its outstanding 0.900% Senior Notes due 2025 and 3.200% Senior Notes due 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "use the net proceeds of the offering to repay all of its outstanding 0.900% Senior Notes due 2025 and 3.200% Senior Notes due 2025"
+  },
+  {
+   "id": "F4",
+   "statement": "The pricing of the notes was announced on February 19, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "On February 19, 2025, the Registrant issued a press release announcing the pricing of the Notes in a public offering"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "The offering will be made under the Registrant’s Registration Statement on Form S-3 (File No. 333-279759).",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "offering under the Registrant’s Registration Statement on Form S-3 (File No. 333-279759)",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "95b10ad051214ff57519fd3cee5a7c1d596663f78a7b62b9747ac51f7cc66a20"
+ ]
+}

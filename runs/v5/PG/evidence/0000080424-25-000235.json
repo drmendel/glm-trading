@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000080424-25-000235",
+ "form": "8-K",
+ "accepted_utc": "2025-10-16T20:25:14.000Z",
+ "ok": true,
+ "summary": "The 8‑K reports approval of the 2025 Stock Plan and election of directors at the annual meeting. A shareholder proposal on plastic packaging reporting was rejected.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The 2025 Stock Plan authorizes the award of up to 175,000,000 shares of common stock.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "The 2025 Stock Plan authorizes the award of up to 175,000,000 shares of the Company's common stock."
+  },
+  {
+   "id": "F2",
+   "statement": "The 2025 Stock Plan permits the award of any shares that remain available under the 2019 Stock and Incentive Compensation Plan.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "The 2025 Stock Plan permits the award of any shares that remain available under The Procter & Gamble 2019 Stock and Incentive Compensation Plan, approved"
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholders did not approve the proposal requesting additional reporting on plastic packaging, with 230,471,871 votes for and 1,423,774,151 votes against.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Proposal 5 -  Shareholder Proposal Requesting Additional Reporting on Plastic Packaging. The proposal was not approved. Votes For Votes Against Abstentions Broker Non-Votes 230,471,871 1,423,774,151 24,133,319 353,456,701"
+  },
+  {
+   "id": "F4",
+   "statement": "Allen, B. Marc was elected to the Board of Directors, receiving 1,641,593,836 votes for.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Allen, B. Marc 1,641,593,836 30,733,501 6,052,004 353,456,701"
+  },
+  {
+   "id": "F5",
+   "statement": "The ratification of the independent registered public accounting firm was approved, receiving 1,894,297,538 votes for and 126,992,854 votes against.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Proposal 2- Ratify Appointment of the Independent Registered Public Accounting Firm. The proposal was approved. Votes For Votes Against Abstentions Broker Non-Votes 1,894,297,538 126,992,854 10,545,650 0"
+  },
+  {
+   "id": "F6",
+   "statement": "The advisory ‘Say on Pay’ vote was approved, with 1,534,984,603 votes for and 129,176,624 votes against.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Proposal 3 - Advisory Vote to Approve the Company’s Executive Compensation (the “Say on Pay” Vote). The proposal was approved. Votes For Votes Against Abstentions Broker Non-Votes 1,534,984,603 129,176,624 14,218,114 353,456,701"
+  },
+  {
+   "id": "F7",
+   "statement": "The 2025 Stock and Incentive Compensation Plan was approved, with 1,586,240,525 votes for and 81,892,084 votes against.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Proposal 4 - Approval of The Procter & Gamble 2025 Stock and Incentive Compensation Plan. The proposal was approved. Votes For Votes Against Abstentions Broker Non-Votes 1,586,240,525 81,892,084 10,246,732 353,456,701"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ce106daef22f07feffe451ad12670f5470289d3535688d4ae60404b55053a960"
+ ]
+}

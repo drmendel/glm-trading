@@ -1,0 +1,76 @@
+{
+ "filing_id": "0000104169-24-000103",
+ "form": "8-K",
+ "accepted_utc": "2024-06-07T20:39:29.000Z",
+ "ok": true,
+ "summary": "Walmart held its annual shareholders’ meeting, electing all directors and approving executive compensation and auditor ratification. Several shareholder proposals were rejected, with high attendance and a total of over 8 billion shares outstanding.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "There were 8,059,794,418 shares of Walmart common stock outstanding as of the record date, each share entitled to one vote.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "there were 8,059,794,418 shares of the Company’s common stock outstanding, with each share entitled to one vote."
+  },
+  {
+   "id": "F2",
+   "statement": "Shareholders representing 7,330,831,364 shares (90.96%) were present in person or by proxy at the meeting.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The holders of 7,330,831,364 (90.96%) shares of the Company’s common stock were present in person or represented by proxy during the Meeting."
+  },
+  {
+   "id": "F3",
+   "statement": "Walmart shareholders elected all eleven nominated directors for one‑year terms.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "the Company’s shareholders elected for one-year terms all eleven persons nominated for election as directors"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Shareholders approved, by advisory vote, the named executive officer compensation with 6,186,027,386 votes for and 501,360,064 against.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The votes on this proposal were as follows: For 6,186,027,386 Against 501,360,064",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Shareholders ratified Ernst & Young LLP as Walmart’s independent registered accountants for FY ending Jan 31 2025, with 7,200,820,178 votes for and 121,712,575 against.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The votes on this proposal were as follows: For 7,200,820,178 Against 121,712,575",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "Shareholders rejected the proposal to limit political contributions by WALPAC, receiving 49,618 votes for and 6,699,836,148 against.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The votes on this proposal were as follows: For 49,618 Against 6,699,836,148",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Shareholders rejected the proposal to publish targets for transitioning from gestation crates in the pork supply chain, with 837,664,219 votes for and 5,828,630,107 against.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The votes on this proposal were as follows: For 837,664,219 Against 5,828,630,107",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Shareholders rejected the proposal for a racial equity audit, receiving 1,030,165,512 votes for and 5,643,611,334 against.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The votes on this proposal were as follows: For 1,030,165,512 Against 5,643,611,334",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "7e28af4e1ff08872cff956640c5454c0b562a1c49e844fdd727ad187c1ebcf88"
+ ]
+}

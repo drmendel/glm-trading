@@ -1,0 +1,58 @@
+{
+ "filing_id": "0001193125-23-289613",
+ "form": "8-K",
+ "accepted_utc": "2023-12-06T14:17:03.000Z",
+ "ok": true,
+ "summary": "General Mills filed an 8‑K announcing several senior leadership changes and reporting fiscal 2023 net sales of $20.1 billion. The filing contains no other price‑relevant information.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Jon Nudi was appointed Group President, Pet and International, effective January 1, 2024, overseeing the company's two largest growth areas.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Jon Nudi is appointed to a new role as Group President, Pet and International , where he will be accountable for the two largest growth areas for the company."
+  },
+  {
+   "id": "F2",
+   "statement": "Dana McNabb was promoted to Group President, North America Retail, General Mills’ largest and most profitable segment, effective January 1, 2024.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Dana McNabb is promoted to Group President, North America Retail , General Mills’ largest and most profitable segment."
+  },
+  {
+   "id": "F3",
+   "statement": "Bethany Quam was appointed President, U.S. Morning Foods, joining the North America Retail leadership team, effective January 1, 2024.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Bethany Quam is appointed President, U.S. Morning Foods , and will join the NAR leadership team, reporting to McNabb."
+  },
+  {
+   "id": "F5",
+   "statement": "Sean Walker, Group President, International, will retire after more than three decades of service, effective February 28, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Sean Walker, who currently serves as Group President, International, will retire after more than three decades of service, effective Feb. 28, 2024."
+  },
+  {
+   "id": "F6",
+   "statement": "General Mills generated fiscal 2023 net sales of $20.1 billion.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "General Mills generated fiscal 2023 net sales of U.S. $20.1 billion."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "CFO Kofi Bruce will temporarily oversee the Strategy and Growth organization during the external search for a new Chief Strategy and Growth Officer, effective January 1, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Kofi Bruce, Chief Financial Officer, will oversee the Strategy and Growth organization on an interim basis while the company conducts an external search.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "da3dcc34e3080ba5a893ddcc6c50ac88b3406651eb117bf5f4a34415c90cfc4f"
+ ]
+}

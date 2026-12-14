@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000764180-25-000019",
+ "form": "10-K",
+ "accepted_utc": "2025-02-26T19:13:50.000Z",
+ "ok": true,
+ "summary": "Altria reported a strong increase in net earnings and EPS for 2024, while revenue and operating income declined modestly. The company recorded a trademark impairment but expects significant cost‑saving initiatives and sees growth in the e‑vapor market.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Reported net earnings of $11,264 million increased $3,134 million (38.5%) for the year ended December 31, 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported net earnings of $11,264 million increased $3,134 million (38.5%)"
+  },
+  {
+   "id": "F2",
+   "statement": "Reported basic and diluted EPS of $6.54 each increased by 43.1% for the year ended December 31, 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported basic and diluted EPS of $6.54, each increased by 43.1%"
+  },
+  {
+   "id": "F3",
+   "statement": "Adjusted diluted EPS of $5.12 increased by 3.4% for the year ended December 31, 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted diluted EPS of $5.12 increased by 3.4%"
+  },
+  {
+   "id": "F4",
+   "statement": "Net revenues, which include excise taxes billed to customers, decreased $465 million (1.9%) for the year ended December 31, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net revenues, which include excise taxes billed to customers, decreased $465 million (1.9%)"
+  },
+  {
+   "id": "F5",
+   "statement": "Operating income decreased $306 million (2.7%) for the year ended December 31, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating income decreased $306 million (2.7%)"
+  },
+  {
+   "id": "F6",
+   "statement": "Altria recorded a non‑cash, pre‑tax impairment of the Skoal trademark of $354 million for the year ended December 31, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "We recorded a non-cash, pre-tax impairment of the Skoal trademark of $354 million for the year ended December 31, 2024"
+  },
+  {
+   "id": "F7",
+   "statement": "The Initiative is expected to deliver at least $600 million in cumulative cost savings over the next five years.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "we expect the initial phases of the Initiative will deliver at least $600 million in cumulative cost savings over the next five years"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "For the 12 months ended December 31, 2024, the e‑vapor category grew approximately 30% versus the prior 12‑month period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "For the 12 months ended December 31, 2024, we estimate the e‑vapor category grew approximately 30% versus the prior 12‑month period",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "c802e634d4555d80b60c2df7fb6ee83e55c6863e79d416952b3ef6591c1d6aa3"
+ ]
+}

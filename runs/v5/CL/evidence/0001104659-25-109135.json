@@ -1,0 +1,49 @@
+{
+ "filing_id": "0001104659-25-109135",
+ "form": "8-K",
+ "accepted_utc": "2025-11-10T21:06:11.000Z",
+ "ok": true,
+ "summary": "Colgate-Palmolive Company reported the issuance of €600 million of 3.250% senior notes due 2035. The filing provides details of the underwriting agreement and related documentation.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company issued €600,000,000 aggregate principal amount of its 3.250% Senior Notes due 2035 on November 10, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "€600,000,000 aggregate principal amount of its 3.250% Senior Notes due 2035"
+  },
+  {
+   "id": "F2",
+   "statement": "The Underwriting Agreement was executed on November 3, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "On November 3, 2025, Colgate-Palmolive Company (the “Company”) executed an underwriting agreement"
+  },
+  {
+   "id": "F3",
+   "statement": "The public offering of the Notes was made pursuant to the Company’s automatic shelf registration statement on Form S-3 (File No. 333-275201).",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "automatic shelf registration statement on Form S-3 (File No. 333-275201)"
+  },
+  {
+   "id": "F4",
+   "statement": "The Notes were issued on November 10, 2025 under an Indenture dated as of November 15, 1992.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Notes were issued on November 10, 2025 under an Indenture"
+  },
+  {
+   "id": "F5",
+   "statement": "A Prospectus Supplement dated November 3, 2025 was filed with the SEC on November 5, 2025 in connection with the public offering of the Notes.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "On November 5, 2025, the Company filed with the SEC a Prospectus Supplement, dated November 3, 2025"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "c24ac4d22bad9ee1044cb82178a2f4be2538f510d6691ee9925572c7ab8742c6"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "filing_id": "0000047111-25-000019",
+ "form": "8-K",
+ "accepted_utc": "2025-02-25T21:31:19.000Z",
+ "ok": true,
+ "summary": "The Hershey Company approved retention awards of restricted stock units for three senior executives. The awards vest if the executives remain employed through March 19, 2027.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Steven E. Voskuil, Senior Vice President and CFO, received a contingent grant of 30,507 RSUs.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "Mr. Voskuil receiving a contingent grant of 30,507 RSUs"
+  },
+  {
+   "id": "F2",
+   "statement": "Jason R. Reiman, Senior Vice President and Chief Supply Chain Officer, received a contingent grant of 15,254 RSUs.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "Mr. Reiman receiving a contingent grant of 15,254 RSUs"
+  },
+  {
+   "id": "F3",
+   "statement": "Deepak Bhatia, Senior Vice President and Chief Technology Officer, received a contingent grant of 12,203 RSUs.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "Mr. Bhatia receiving a contingent grant of 12,203 RSUs"
+  },
+  {
+   "id": "F4",
+   "statement": "The RSUs will vest if the recipient remains employed by the Company as of March 19, 2027.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "the RSUs will vest in the event the recipient remains employed by the Company as of March 19, 2027"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7cec93b2f563b8efbe21ae87375e4a8b801d3d7cde0eab9888f35634312e91e8"
+ ]
+}

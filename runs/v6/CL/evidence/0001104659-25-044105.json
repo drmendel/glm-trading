@@ -1,0 +1,56 @@
+{
+ "filing_id": "0001104659-25-044105",
+ "form": "8-K",
+ "accepted_utc": "2025-05-02T20:05:29.000Z",
+ "ok": true,
+ "summary": "Colgate-Palmolive reported the issuance of $500 million of 4.200% senior notes due 2030 and related underwriting activities. The filing includes details of the underwriting agreement, prospectus supplement, and the use of its shelf registration.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company issued $500,000,000 aggregate principal amount of its 4.200% Senior Notes due 2030.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "the issuance and sale by the Company of $500,000,000 aggregate principal amount of its 4.200% Senior Notes due 2030"
+  },
+  {
+   "id": "F2",
+   "statement": "On April 28, 2025, Colgate-Palmolive Company executed an underwriting agreement.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "On April 28, 2025, Colgate-Palmolive Company (the “Company”) executed an underwriting agreement"
+  },
+  {
+   "id": "F3",
+   "statement": "The Notes were issued on May 2, 2025 under an Indenture.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Notes were issued on May 2, 2025 under an Indenture"
+  },
+  {
+   "id": "F4",
+   "statement": "The Underwriting Agreement includes customary representations, warranties and covenants by the Company.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Underwriting Agreement includes customary representations, warranties and covenants by the Company."
+  },
+  {
+   "id": "F5",
+   "statement": "The public offering of the Notes was made pursuant to the Company’s automatic shelf registration statement on Form S-3.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "public offering of the Notes was made pursuant to the Company’s automatic shelf registration statement on Form S-3"
+  },
+  {
+   "id": "F6",
+   "statement": "On April 30, 2025, the Company filed with the SEC a Prospectus Supplement dated April 28, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "On April 30, 2025, the Company filed with the SEC a Prospectus Supplement, dated April 28, 2025"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "58b60e6035d4f30de8047073c59e6f119782b0637238f82c66263df490459858"
+ ]
+}

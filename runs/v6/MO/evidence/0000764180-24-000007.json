@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000764180-24-000007",
+ "form": "8-K",
+ "accepted_utc": "2024-02-01T12:07:35.000Z",
+ "ok": true,
+ "summary": "Altria reported strong 2023 earnings and provided guidance for 2024, including EPS growth and a new share repurchase program. The company also announced the retirement of its EVP and General Counsel and outlined capital and tax expectations for the coming year.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Altria expects 2024 full-year adjusted diluted EPS of $5.00 to $5.15, a 1%‑4% increase from the 2023 base of $4.95.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "We expect to deliver 2024 full-year adjusted diluted EPS in a range of $5.00 to $5.15, representing a growth rate of 1% to 4% from a $4.95 base in 2023."
+  },
+  {
+   "id": "F3",
+   "statement": "Executive Vice President and General Counsel Murray R. Garnick will retire effective April 1, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Murray R. Garnick, Altria’s Executive Vice President and General Counsel, announced his intention to retire effective April 1, 2024."
+  },
+  {
+   "id": "F4",
+   "statement": "Full‑year 2023 net earnings were $8.130 billion, up 41.0% from 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net earnings $ 8,130 $ 5,764 41.0 %"
+  },
+  {
+   "id": "F6",
+   "statement": "Altria projects its 2024 adjusted effective tax rate to be between 24.5% and 25.5%.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "We expect our 2024 full-year adjusted effective tax rate to be in a range of 24.5% to 25.5%"
+  },
+  {
+   "id": "F7",
+   "statement": "Capital expenditures for 2024 are expected to be $175 million to $225 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "our 2024 capital expenditures to be between $175 million and $225 million"
+  },
+  {
+   "id": "F8",
+   "statement": "At year‑end 2023 the debt‑to‑EBITDA ratio was 2.2×.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "At year end, our debt-to-consolidated net earnings ratio was 3.2x and our debt-to-EBITDA ratio was 2.2x"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "The Board authorized a new $1 billion share repurchase program.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Our Board of Directors (the “Board”) authorized a new $1 billion share repurchase program",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Full‑year 2023 adjusted diluted EPS was $4.57, up 43.3% from $3.19 in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted EPS $ 4.57 $ 3.19 43.3 %",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "4cfd2f825e2676a5697b828ec4a83d69a32d2b493d54d201c98144a26cd16d27"
+ ]
+}

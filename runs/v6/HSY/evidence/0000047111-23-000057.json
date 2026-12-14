@@ -1,0 +1,75 @@
+{
+ "filing_id": "0000047111-23-000057",
+ "form": "10-Q",
+ "accepted_utc": "2023-07-27T14:24:45.000Z",
+ "ok": true,
+ "summary": "The filing reports higher sales, income and dividend payments for the first half of 2023, along with a lower effective tax rate and increased operating margin. It also notes a decline in cash balances, higher capital spending and the acquisition of Weaver assets.",
+ "facts": [
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents as of July 2, 2023 were $446.2 million, a decrease of $17.7 million from the 2022 year‑end balance.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "At July 2, 2023, our cash and cash equivalents totaled $446.2 million, a decrease of $17.7 million compared to the 2022 year-end balance."
+  },
+  {
+   "id": "F6",
+   "statement": "Capital expenditures in the first six months of 2023 were $330.5 million, up from $241.0 million in the same period 2022.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "were $330.5 million in the first six months of 2023 compared to $241.0 million in the same period of 2022."
+  },
+  {
+   "id": "F7",
+   "statement": "Total dividend payments in the first six months of 2023 were $413.5 million, $52.5 million higher than the $361.0 million paid in the same period 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "were $413.5 million during the first six months of 2023, an increase of $52.5 million compared to $361.0 million in the same period of 2022."
+  },
+  {
+   "id": "F8",
+   "statement": "In May 2023, Hershey completed the acquisition of Weaver assets for a cash purchase price of $165.8 million.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "In May 2023, we acquired Weaver for an initial cash purchase price of $165.8 million."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the first six months ended July 2, 2023 increased 8.7% to $5,477.9 million from $5,038.8 million in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 5,477.9 $ 5,038.8 8.7 %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F2",
+   "statement": "Net income for the first six months ended July 2, 2023 rose 17.1% to $994.2 million from $849.0 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 994.2 $ 849.0 17.1 %",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Effective income tax rate for the first six months ended July 2, 2023 was 17.1%, down from 21.4% in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Effective income tax rate 17.1% 21.4%",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Operating profit margin for the first six months ended July 2, 2023 rose to 24.8% from 23.4% a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit margin 24.8 % 23.4 %",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "2787e7063d58e166651eccee8d22720341710391c6fc0e3c38e1dba7b07acf1e"
+ ]
+}

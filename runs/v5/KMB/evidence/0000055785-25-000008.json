@@ -1,0 +1,35 @@
+{
+ "filing_id": "0000055785-25-000008",
+ "form": "8-K",
+ "accepted_utc": "2025-01-28T21:18:14.000Z",
+ "ok": true,
+ "summary": "The filing reports a change in the corporation's senior finance leadership. A new Vice President and Controller has been elected, with compensation details pending.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Andrew Scribner will be elected Vice President and Controller of Kimberly-Clark effective June 1, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On January 28, 2025, Kimberly-Clark Corporation (the “Corporation”) announced that Andrew Scribner, 46, will be elected Vice President and Controller of the Corporation, effective June 1, 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "Current Vice President and Controller Andrew S. Drexler will assume a transitional role until his retirement on June 6, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On that date, the current Vice President and Controller, Andrew S. Drexler, will assume a transitional role until he begins his retirement on June 6, 2025."
+  },
+  {
+   "id": "F3",
+   "statement": "Compensation for Mr. Scribner’s role as Vice President and Controller has not yet been determined.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "The compensation associated with Mr. Scribner’s role as Vice President and Controller has not yet been determined."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "48aef16cd3684398eb3f16e6a70f9dbeb644d09e2f17c4e82ea79a48e38cb7ea"
+ ]
+}

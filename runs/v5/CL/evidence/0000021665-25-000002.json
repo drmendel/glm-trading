@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000021665-25-000002",
+ "form": "8-K/A",
+ "accepted_utc": "2025-01-24T21:57:11.000Z",
+ "ok": true,
+ "summary": "The filing amends the prior 8‑K to add Item 2.02 for the September 30, 2024 earnings press release and details a segment reporting realignment. Both disclosures have no immediate impact on the company’s consolidated financial results.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Effective July 1, 2024, the Company realigned the reporting structure of its skin health business, moving it from the Europe segment to the North America segment, with no impact on consolidated results.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "In connection with management changes, the Company realigned the reporting structure of its skin health business effective July 1, 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "The amendment adds Item 2.02 to the Form 8‑K to reflect the earnings press release for the quarter ended September 30, 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "solely to ensure an additional item number tag (Item 2.02) is reflected in the EDGAR system"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "04aa89d987d328e54e3aa86117973c9a6a6830e66ad87e55aae8aa6a9f8612b8"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000047111-25-000095",
+ "form": "8-K",
+ "accepted_utc": "2025-07-08T13:02:37.000Z",
+ "ok": true,
+ "summary": "The filing announces Kirk Tanner as the new President and CEO with a detailed compensation package and notes the retirement of current CEO Michele Buck. These management changes are presented without explicit performance implications.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company appointed Kirk Tanner as President and Chief Executive Officer, effective August 18, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointed Kirk Tanner to serve as the Company’s President and Chief Executive Officer (“CEO”), effective as of August 18, 2025"
+  },
+  {
+   "id": "F2",
+   "statement": "The Employment Agreement provides Mr. Tanner with an annual base salary of $1,250,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "an annual base salary of $1,250,000;"
+  },
+  {
+   "id": "F3",
+   "statement": "Mr. Tanner is eligible to earn a cash incentive award targeted at 180% of his base salary.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "eligible to earn a cash incentive award targeted at 180% of his base salary"
+  },
+  {
+   "id": "F4",
+   "statement": "Mr. Tanner will receive a restricted stock unit award with an aggregate value of $7,000,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "a restricted stock unit award having an aggregate value of $7,000,000"
+  },
+  {
+   "id": "F5",
+   "statement": "He will also receive a performance stock unit award with an aggregate value of $4,000,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "a performance stock unit award having an aggregate value of $4,000,000"
+  },
+  {
+   "id": "F6",
+   "statement": "He will receive an additional restricted stock unit award with an aggregate value of $1,181,250.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "an additional restricted stock unit award having an aggregate value of $1,181,250"
+  },
+  {
+   "id": "F7",
+   "statement": "He will receive an additional performance stock unit award with an aggregate value of $2,193,750.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "an additional performance stock unit award having an aggregate value of $2,193,750"
+  },
+  {
+   "id": "F8",
+   "statement": "Ms. Buck’s retirement from her role as President and CEO and her resignation from the Board will each be effective as of the Effective Date.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Ms. Buck’s retirement from her role as President and CEO and her resignation from the Board will each be effective as of the Effective Date."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5448241e98073bddd3c33de066e24a92e4b120e35942d31d29e65123acaaa201"
+ ]
+}

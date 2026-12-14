@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001193125-24-175619",
+ "form": "8-K",
+ "accepted_utc": "2024-07-05T20:20:29.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated reported completing a share repurchase of 598,619 shares at $925 per share, totaling about $553.7 million. The buyback reduces outstanding shares and is generally viewed positively by shareholders.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On July 5, 2024, the Company completed the purchase of 598,619 shares at $925 per share for an aggregate price of approximately $553.7 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "at a purchase price of $925 per share, for an aggregate purchase price of approximately $553.7 million."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "86e2c29c5dc7470ac98f8b9289a924c8fe9c0f310eaef28d126deb487d20f737"
+ ]
+}

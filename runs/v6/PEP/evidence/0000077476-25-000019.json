@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000077476-25-000019",
+ "form": "10-Q",
+ "accepted_utc": "2025-04-23T22:01:40.000Z",
+ "ok": true,
+ "summary": "The filing reports ongoing share repurchases under a $10 billion buyback program and notes a pending lawsuit with no expected material impact. It also confirms no changes to risk factors, no new Rule 10b5‑1 arrangements, and lists senior note exhibits.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "During the 12 weeks ended March 22, 2025, PepsiCo repurchased 1.3 million shares at an average price of $150.05 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total 1.3 $ 150.05 1.3 $ 6,305"
+  },
+  {
+   "id": "F2",
+   "statement": "The repurchases were made under the $10 billion share repurchase program authorized by the Board of Directors.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "All shares were repurchased pursuant to the $10 billion share repurchase program authorized by our Board of Directors"
+  },
+  {
+   "id": "F3",
+   "statement": "Earlier period: On October 29, 2024, a lawsuit was filed against PepsiCo alleging public nuisance related to plastic pollution.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "filed a lawsuit against PepsiCo, Inc., Pepsi Bottling Ventures LLC, and two other unrelated parties"
+  },
+  {
+   "id": "F4",
+   "statement": "There have been no material changes to the risk factors disclosed in the 2024 Form 10‑K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There have been no material changes with respect to the risk factors disclosed in our 2024 Form 10-K."
+  },
+  {
+   "id": "F5",
+   "statement": "During the 12 weeks ended March 22, 2025, none of PepsiCo’s directors or executive officers adopted, modified, or terminated a Rule 10b5‑1 trading arrangement.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "none of our directors or executive officers adopted , modified or terminated a “Rule 10b5-1 trading arrangement”"
+  },
+  {
+   "id": "F6",
+   "statement": "PepsiCo listed Forms of senior notes due 2027, 2028, 2030 and 2035 as exhibits to the filing.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Exhibit 4.1 Form of 4.400% Senior Note due 2027"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e4d69e8a2c3e268a215e5f944216f3b425551c095be63da8b6a7f0acef4e3ee4"
+ ]
+}

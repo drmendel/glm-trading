@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000764180-23-000113",
+ "form": "10-Q",
+ "accepted_utc": "2023-08-01T11:20:09.000Z",
+ "ok": true,
+ "summary": "The filing reports a new $1.0 billion share repurchase program and details of quarterly share buybacks, the completion of the NJOY acquisition, and several legal challenges. It also notes a compensation change involving phantom stock units.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In January 2023, Altria authorized a $1.0 billion share repurchase program to be completed by December 31 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "In January 2023, our Board of Directors authorized a new $1.0 billion share repurchase program, which we expect to complete by December 31, 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "In April 2023, Altria purchased 2,057,702 shares at an average price of $45.44 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "April 1-30, 2023 2,057,702 $ 45.44 2,057,702 $ 906,500,416"
+  },
+  {
+   "id": "F3",
+   "statement": "In May 2023, Altria purchased 4,778,153 shares at an average price of $45.85 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "May 1-31, 2023 4,778,153 $ 45.85 4,778,153 $ 687,402,101"
+  },
+  {
+   "id": "F4",
+   "statement": "In June 2023, Altria purchased 3,570,317 shares at an average price of $44.67 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "June 1-30, 2023 3,570,317 $ 44.67 3,570,317 $ 527,900,556"
+  },
+  {
+   "id": "F6",
+   "statement": "Effective June 1 2023, Altria transferred non‑Altria phantom stock into Altria phantom stock units, acquiring 3,149 units.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "resulting in the acquisition of 3,149 Altria phantom stock units."
+  },
+  {
+   "id": "F7",
+   "statement": "The ITC banned the importation of IQOS devices, Marlboro HeatSticks and component parts into the United States.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "the ITC banned the importation of IQOS devices, Marlboro HeatSticks and component parts into the United States"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "In June 2023, Altria completed the NJOY Transaction, gaining full global ownership of NJOY’s e‑vapor product portfolio, including NJOY ACE.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "In June 2023, we completed the NJOY Transaction, which provided us full global ownership of NJOY’s e‑vapor product portfolio, including NJOY ACE.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "A Federal Government lawsuit resulted in the court ordering non‑monetary remedies, including the issuance of corrective statements.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "the district court did not impose monetary penalties but ordered significant non‑monetary remedies, including the issuance of “corrective statements.”",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "f5d3732280092cd98b7f960b5d6ad32f1d5295e3db69fb10406d124ac0419872"
+ ]
+}

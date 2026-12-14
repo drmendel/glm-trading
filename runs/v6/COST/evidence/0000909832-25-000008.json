@@ -1,0 +1,35 @@
+{
+ "filing_id": "0000909832-25-000008",
+ "form": "8-K",
+ "accepted_utc": "2025-02-03T21:33:01.000Z",
+ "ok": true,
+ "summary": "The filing announces the retirement of Richard Galanti from senior executive and board positions at Costco. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Richard Galanti retired as Executive Vice President of the Company on January 30, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On January 30, 2025, Richard Galanti retired as Executive Vice President of the Company."
+  },
+  {
+   "id": "F2",
+   "statement": "Earlier period: Mr. Galanti retired as the Company’s Chief Financial Officer effective March 15, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Galanti retired as the Company’s Chief Financial Officer effective March 15, 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "Earlier period: Mr. Galanti also served as a member of the Company’s Board of Directors until the 2025 Annual Meeting.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Galanti also served as a member of the Company’s Board of Directors until the 2025 Annual Meeting."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9db8373168cb314ce173f2faaae2c809ae3368fd81bc9bd84c3ae15e2b0db4c2"
+ ]
+}

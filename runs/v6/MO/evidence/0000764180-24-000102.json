@@ -1,0 +1,74 @@
+{
+ "filing_id": "0000764180-24-000102",
+ "form": "10-Q",
+ "accepted_utc": "2024-10-31T11:25:38.000Z",
+ "ok": true,
+ "summary": "Altria reported a strong increase in net earnings and EPS for the nine months ended September 30, 2024, while adjusted earnings fell slightly and a trademark impairment was recorded. The company also highlighted growth in e‑vapor sales, a discount‑share rise, and a cost‑saving initiative.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "Adjusted net earnings for the nine months ended September 30, 2024 fell 1.5% to $6,637 million, mainly because of lower adjusted OCI.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Adjusted net earnings of $6,637 million decreased $102 million (1.5%), due primarily to lower adjusted OCI."
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share for the nine months ended September 30, 2024 rose 39.7% to $4.75, helped by higher net earnings and fewer shares outstanding.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported basic and diluted EPS of $4.75, each increased by 39.7% due to higher reported net earnings and fewer shares outstanding."
+  },
+  {
+   "id": "F5",
+   "statement": "The Optimize & Accelerate initiative is projected to generate at least $600 million of cumulative cost savings over the next five years.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "We expect the initial phases of the Initiative will deliver at least $600 million in cumulative cost savings over the next five years, which we plan to reinvest in our businesses in support of our Vision and 2028 Goals."
+  },
+  {
+   "id": "F7",
+   "statement": "The discount share of the cigarette market reached 29.8% in Q3 2024, up 0.5 percentage points sequentially and 1.5 points year‑over‑year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "For the third quarter of 2024, the discount share of the cigarette category reached 29.8%, an increase of 0.5 share points sequentially and an increase of 1.5 share points versus the third quarter of 2023."
+  },
+  {
+   "id": "F8",
+   "statement": "Net interest expense increased $24 million (3.2%) for the nine months ended September 30, 2024, primarily due to interest income from the IQOS rights sale.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Interest and other debt expense, net increased $24 million (3.2%), due primarily to 2023 interest income associated with the sale of the IQOS System commercialization rights, partially offset by 2023 interest expense and fees for the term loan facility associated with the NJOY Transaction."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Reported net earnings for the nine months ended September 30, 2024 increased 35.5% to $8,225 million, driven by the IQOS rights sale, equity investments and tax items.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported net earnings of $8,225 million increased $2,155 million (35.5%) due primarily to the gain on the sale of the IQOS System commercialization rights, favorable results from our investments in equity securities and favorable income tax items, partially offset by lower operating income.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "The company recorded a non‑cash pre‑tax impairment of $354 million on the Skoal trademark for the nine months ended September 30, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "We recorded a non-cash, pre-tax impairment of $354 million for the nine months ended September 30, 2024 in our oral tobacco products segment.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "The e‑vapor product category grew approximately 30% in the twelve months ended September 30, 2024 versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "For the 12 months ended September 30, 2024, we estimate the e‑vapor category grew approximately 30% versus the prior 12‑month period, driven by the growth of illicit flavored disposable products.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "4c3ec9722dea334d2877e7cf466d270531ac0bec3b6f6d7827e18c3885045a4d"
+ ]
+}

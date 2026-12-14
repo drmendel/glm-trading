@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001104659-25-070029",
+ "form": "8-K",
+ "accepted_utc": "2025-07-23T20:30:57.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced a multi‑tranche senior notes offering that generated approximately $3.5 billion in net proceeds. The proceeds will be used for general corporate purposes, including repayment of commercial paper.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo received net proceeds of approximately $3,484 million from the senior notes offering.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "PepsiCo received net proceeds of approximately $3,484 million, after deducting underwriting discounts and estimated offering expenses payable by PepsiCo."
+  },
+  {
+   "id": "F2",
+   "statement": "The offering included $750,000,000 aggregate principal amount of 4.100% Senior Notes due 2029.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$750,000,000 aggregate principal amount of its 4.100% Senior Notes due 2029"
+  },
+  {
+   "id": "F3",
+   "statement": "The offering included $650,000,000 aggregate principal amount of 4.300% Senior Notes due 2030.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$650,000,000 aggregate principal amount of its 4.300% Senior Notes due 2030"
+  },
+  {
+   "id": "F4",
+   "statement": "The offering included $850,000,000 aggregate principal amount of 4.650% Senior Notes due 2032.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$850,000,000 aggregate principal amount of its 4.650% Senior Notes due 2032"
+  },
+  {
+   "id": "F5",
+   "statement": "The offering included $1,250,000,000 aggregate principal amount of 5.000% Senior Notes due 2035.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$1,250,000,000 aggregate principal amount of its 5.000% Senior Notes due 2035"
+  },
+  {
+   "id": "F6",
+   "statement": "The 2029 Notes were priced to the public at 99.879% of par.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Price to Public: 99.879% 99.822% 99.970% 99.984%"
+  },
+  {
+   "id": "F7",
+   "statement": "The net proceeds will be used for general corporate purposes, including the repayment of commercial paper.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The net proceeds will be used for general corporate purposes, including the repayment of commercial paper."
+  },
+  {
+   "id": "F8",
+   "statement": "Prior to December 15, 2028, the 2029 Notes may be redeemed at a make‑whole call at Treasury Rate plus 5 basis points; thereafter they may be redeemed at par.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Prior to December 15, 2028, make-whole call at Treasury Rate plus 5 basis points; par call at any time on or after December 15, 2028"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "c5581659d3d93ae193deb8542b6d5cba22e385068d5618a7e1e79067387a8ee5"
+ ]
+}

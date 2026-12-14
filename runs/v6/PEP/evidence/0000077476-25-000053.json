@@ -1,0 +1,35 @@
+{
+ "filing_id": "0000077476-25-000053",
+ "form": "10-Q",
+ "accepted_utc": "2025-10-08T23:09:22.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported a $10 billion share repurchase program activity of 1.9 million shares at an average price of $139.75 during the 12‑week period ended September 6 2025. The company also noted the dismissal of most Baltimore litigation claims and that its disclosed risk factors remain unchanged.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "During the 12 weeks ended September 6, 2025 PepsiCo repurchased a total of 1.9 million shares at an average price of $139.75, representing a $5,740 million dollar value.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total 1.9 $ 139.75 1.9 $ 5,740"
+  },
+  {
+   "id": "F2",
+   "statement": "On July 21, 2025 the Circuit Court for Baltimore City dismissed with prejudice all claims against PepsiCo except for public nuisance, and the case is stayed pending other matters.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "On July 21, 2025, the Circuit Court for Baltimore City, Maryland dismissed with prejudice all claims except for public nuisance."
+  },
+  {
+   "id": "F3",
+   "statement": "There have been no material changes with respect to the risk factors disclosed in PepsiCo's 2024 Form 10‑K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There have been no material changes with respect to the risk factors disclosed in our 2024 Form 10-K."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "764bf7f72c09f62aef780e236e58f420dc37465db1f0fc98df60f34130118cad"
+ ]
+}

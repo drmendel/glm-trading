@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021665-25-000008",
+ "form": "10-K",
+ "accepted_utc": "2025-02-13T21:04:47.000Z",
+ "ok": true,
+ "summary": "The filing reports modest revenue growth, higher margins and earnings, a lower effective tax rate, and ongoing restructuring and litigation impacts. Management also noted a reporting change with no effect on consolidated results.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $20,101 in 2024, up 3.3% from 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales were $20,101 in 2024, up 3.3% from 2023"
+  },
+  {
+   "id": "F2",
+   "statement": "Worldwide Gross profit margin increased to 60.5% in 2024 from 58.2% in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Worldwide Gross profit margin increased to 60.5% in 2024 from 58.2% in 2023."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit increased 7% to $4,268 in 2024 from $3,984 in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit increased 7% to $4,268 in 2024 from $3,984 in 2023."
+  },
+  {
+   "id": "F4",
+   "statement": "Net income attributable to Colgate-Palmolive Company was $2,889, or $3.51 per share on a diluted basis, in 2024, an increase from $2,300, or $2.77 per share on a diluted basis, in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income attributable to Colgate-Palmolive Company was $2,889, or $3.51 per share on a diluted basis, in 2024"
+  },
+  {
+   "id": "F5",
+   "statement": "The effective income tax rate was 22.9% in 2024 and 27.6% in 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The effective income tax rate was 22.9% in 2024 and 27.6% in 2023."
+  },
+  {
+   "id": "F6",
+   "statement": "Total 2022 Global Productivity Initiative charges, pretax, were $85 million in 2024 versus $32 million in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Total 2022 Global Productivity Initiative charges, pretax $ 85 $ 32"
+  },
+  {
+   "id": "F7",
+   "statement": "During the quarter ended March 31, 2023, the Company recorded a charge of $267 million related to an ERISA litigation matter that may require a cash contribution in 2025.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "recorded a charge of $267 as a result of a decision of the United States Court of Appeals for the Second Circuit"
+  },
+  {
+   "id": "F8",
+   "statement": "The skin health reporting structure was realigned effective July 1, 2024, with no impact on the Company's consolidated results of operations or financial position.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "with no impact on the Company's consolidated results of operations or financial position."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "f189dc67ca4d1c50702474b752f6cc95076c2631ec1bb23088af597762032568"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "filing_id": "0000055785-23-000057",
+ "form": "8-K",
+ "accepted_utc": "2023-09-13T20:23:37.000Z",
+ "ok": true,
+ "summary": "The filing reports the election of Deeptha Khanna to Kimberly‑Clark’s board, increasing the board size and adding her to the Audit Committee. It also notes the company’s continued recognition as a top ethical firm.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On September 13, 2023, the size of the Board will be increased from twelve to thirteen members.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "the size of the Board will be increased from twelve to thirteen members."
+  },
+  {
+   "id": "F2",
+   "statement": "On September 13, 2023, the Board of Directors elected Deeptha Khanna, 47, as an independent member of the Board.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "On September 13, 2023, the Board of Directors (the “Board”) of Kimberly-Clark Corporation (the “Corporation”) elected Deeptha Khanna, 47, as an independent member of the Board"
+  },
+  {
+   "id": "F3",
+   "statement": "On September 13, 2023, Deeptha Khanna was appointed to the Board’s Audit Committee, effective immediately.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "and also appointed her to the Board’s Audit Committee, effective immediately."
+  },
+  {
+   "id": "F4",
+   "statement": "Deeptha Khanna serves as the Executive Vice President and Chief Business Leader, Personal Health, of Royal Philips, a leading health technology company.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Ms. Khanna serves as the Executive Vice President and Chief Business Leader, Personal Health, of Royal Philips, a leading health technology company, while also serving on the Philips Executive Committee."
+  },
+  {
+   "id": "F5",
+   "statement": "Kimberly‑Clark is recognized as one of the World’s Most Ethical Companies for the fifth year in a row.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "We are proud to be recognized as one of the World’s Most Ethical Companies ® by Ethisphere for the fifth year in a row."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "03a1cf9a69889f9207263d0c7a5b0196b39094b0ed47e13c893dc0d8e54e52a9"
+ ]
+}

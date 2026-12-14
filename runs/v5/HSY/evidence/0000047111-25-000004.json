@@ -1,0 +1,51 @@
+{
+ "filing_id": "0000047111-25-000004",
+ "form": "8-K",
+ "accepted_utc": "2025-01-13T21:21:35.000Z",
+ "ok": true,
+ "summary": "The filing reports the departure of Kristen J. Riggs as President of Salty Snacks and the appointment of new presidents for the Salty Snacks and U.S. Confection divisions. These leadership changes are the primary material items disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Kristen J. Riggs will step down as President of Salty Snacks on February 3, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Ms. Riggs will step down from her President, Salty Snacks role on February 3, 2025, and will assist with the transition of her responsibilities until her departure."
+  },
+  {
+   "id": "F2",
+   "statement": "Veronica Villasenor will become President of Salty Snacks effective February 3, 2025.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Andrew Archambault has been named President, U.S. Confection, and Veronica Villasenor has been named President, Salty Snacks. Both appointments are effective February 3, 2025."
+  },
+  {
+   "id": "F3",
+   "statement": "Andrew Archambault will become President of U.S. Confection effective February 3, 2025.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Andrew Archambault has been named President, U.S. Confection, and Veronica Villasenor has been named President, Salty Snacks. Both appointments are effective February 3, 2025."
+  },
+  {
+   "id": "F5",
+   "statement": "Veronica Villasenor, a Hershey veteran of 22 years, will be part of Hershey’s Executive Committee.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Archambault, who joins Hershey from Keurig Dr Pepper (KDP), and Villasenor, who is a Hershey veteran of 22 years, will be part of Hershey’s Executive Committee"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Both new presidents will join Hershey’s Executive Committee.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Andrew Archambault, who joins Hershey from Keurig Dr Pepper (KDP), and Villasenor, who is a Hershey veteran of 22 years, will be part of Hershey’s Executive Committee",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "307418bbc683d4a68e8efa9b2bb4a3a9518a3e8d8459d51bbdf82d63648a92ff"
+ ]
+}

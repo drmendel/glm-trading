@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-23-299294",
+ "form": "8-K",
+ "accepted_utc": "2023-12-20T12:12:03.000Z",
+ "ok": true,
+ "summary": "General Mills reported mixed Q2 results with sales down but profit and earnings per share up, and it lowered its full‑year organic sales outlook. The company also raised its dividend payout. These items could influence the stock over the next few weeks.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $5.1 billion, down 2 percent in the second quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales of $5.1 billion were down 2 percent in the second quarter"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit was $812 million, up 2 percent year‑over‑year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit of $812 million was up 2 percent"
+  },
+  {
+   "id": "F3",
+   "statement": "Adjusted operating profit was $989 million, increasing 13 percent in constant currency.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "adjusted operating profit of $989 million increased 13 percent in constant currency"
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share were $1.02, up 1 percent.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted earnings per share (EPS) of $1.02 was up 1 percent"
+  },
+  {
+   "id": "F5",
+   "statement": "Adjusted diluted EPS was $1.25, up 14 percent in constant currency.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "adjusted diluted EPS of $1.25 increased 14 percent in constant currency"
+  },
+  {
+   "id": "F6",
+   "statement": "Full‑year organic net sales are now expected to be down 1 percent to flat, versus the prior 3‑4 percent growth outlook.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "Organic net sales are now expected to range between down 1 percent and flat, compared to the previous range of 3 to 4 percent growth"
+  },
+  {
+   "id": "F7",
+   "statement": "Adjusted operating profit growth is now expected to be 4‑5 percent in constant currency, a slight reduction from the prior 4‑6 percent range.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "Adjusted operating profit and adjusted diluted EPS are now expected to increase 4 to 5 percent in constant currency, compared to the previous range of 4 to 6 percent growth"
+  },
+  {
+   "id": "F8",
+   "statement": "Dividends paid increased 7 percent to $691 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Dividends paid increased 7 percent to $691 million."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "773b26f258ba1c97fece17b3e61c41316a3f31b7cce79d814317258715fde1d2"
+ ]
+}

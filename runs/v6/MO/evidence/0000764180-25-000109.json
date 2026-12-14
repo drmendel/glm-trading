@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000764180-25-000109",
+ "form": "8-K",
+ "accepted_utc": "2025-07-30T11:03:56.000Z",
+ "ok": true,
+ "summary": "Altria reported a modest decline in Q2 net revenues but an increase in adjusted EPS, and it narrowed its full‑year EPS guidance upward. The company also returned capital through share repurchases and dividends while reducing debt and outlining capex expectations.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In the second quarter, net revenues decreased 1.7% to $6.1 billion.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net revenues decreased 1.7% to $6.1 billion,"
+  },
+  {
+   "id": "F2",
+   "statement": "In the second quarter, adjusted diluted EPS increased 8.3% to $1.44.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted diluted EPS increased 8.3% to $1.44,"
+  },
+  {
+   "id": "F3",
+   "statement": "Altria now expects 2025 adjusted diluted EPS in a range of $5.35 to $5.45.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "We are raising the lower-end of our 2025 full-year guidance and now expect to deliver adjusted diluted EPS in a range of $5.35 to $5.45"
+  },
+  {
+   "id": "F4",
+   "statement": "In the second quarter, the company repurchased 4.7 million shares at an average price of $58.63, costing $274 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "In the second quarter, we repurchased 4.7 million shares at an average price of $58.63, for a total cost of $274 million."
+  },
+  {
+   "id": "F5",
+   "statement": "Through the first half, it repurchased 10.4 million shares at an average price of $57.71, costing $600 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Through the first half, we repurchased 10.4 million shares at an average price of $57.71, for a total cost of $600 million."
+  },
+  {
+   "id": "F6",
+   "statement": "It paid dividends of $1.7 billion in the second quarter and $3.5 billion in the first half.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "We paid dividends of $1.7 billion and $3.5 billion in the second quarter and first half, respectively."
+  },
+  {
+   "id": "F7",
+   "statement": "Total debt was $24,720 million, down from $24,926 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total debt $ 24,720 $ 24,926"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "Altria expects 2025 capital expenditures to be between $175 million and $225 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "we expect our 2025 capital expenditures to be between $175 million and $225 million",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "c25ca37079a5b604125355c92cda00ab42d80a7693bd63594f40cdde05c89aad"
+ ]
+}

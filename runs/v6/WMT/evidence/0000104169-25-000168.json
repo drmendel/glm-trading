@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000104169-25-000168",
+ "form": "8-K",
+ "accepted_utc": "2025-10-22T20:20:22.000Z",
+ "ok": true,
+ "summary": "Walmart reported several senior finance leadership changes and associated compensation arrangements. The filing also includes a severance provision that could affect future cash outlays.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Dwayne Milum was appointed Senior Vice President and Controller, effective February 1, 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "On October 22, 2025, Dwayne Milum, age 50, was appointed Senior Vice President and Controller of Walmart Inc. (“Walmart” or the “Company”), effective February 1, 2026."
+  },
+  {
+   "id": "F2",
+   "statement": "Milum will receive an annual base salary of $600,000, subject to annual adjustment.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "He will receive an annual base salary of $600,000, subject to annual adjustment."
+  },
+  {
+   "id": "F3",
+   "statement": "For fiscal 2027, Milum’s target annual cash incentive under the MIP will be 50% of his base salary.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "For the Company’s fiscal year ending January 31, 2027 (“fiscal 2027”), Mr. Milum’s target annual cash incentive payment under the MIP will be 50% of his base salary."
+  },
+  {
+   "id": "F4",
+   "statement": "Milum will receive performance‑based restricted stock units valued at $1,125,000 for fiscal 2027.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "For fiscal 2027, Mr. Milum will receive performance-based restricted stock units with a target value of $1,125,000, which provide the right to receive shares of the Company’s common stock, par value $0.10 per share, vesting on January 31, 2030, if performance goals for fiscal 2027 established by the CMDC are achieved."
+  },
+  {
+   "id": "F5",
+   "statement": "Milum will also receive restricted stock valued at $375,000, vesting over three years for fiscal 2027.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "For fiscal 2027, Mr. Milum will also receive restricted stock valued at $375,000, vesting over a three-year period."
+  },
+  {
+   "id": "F6",
+   "statement": "David Chojnowski will serve as Senior Vice President and Controller until January 31, 2026, then transition to Senior Vice President, Treasurer and Tax.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "David Chojnowski will continue to serve as the Company’s Senior Vice President and Controller until the close of business on January 31, 2026, at which time he will transition to the role of Senior Vice President, Treasurer and Tax."
+  },
+  {
+   "id": "F7",
+   "statement": "If Milum’s employment is terminated for reasons other than policy violation, Walmart will continue to pay his base salary for up to one year.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "The Non-Compete Agreement will also provide that, if Mr. Milum’s employment is terminated by the Company for any reason other than for a violation of the Company’s policies, the Company will continue to pay his base salary for up to one year following termination of employment."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e8c5dba05f58cee99dd69f02d05ab8559ecaf462e6544bd856bc1da7b2265fb2"
+ ]
+}

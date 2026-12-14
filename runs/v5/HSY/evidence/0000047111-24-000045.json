@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000047111-24-000045",
+ "form": "10-Q",
+ "accepted_utc": "2024-08-01T15:14:06.000Z",
+ "ok": true,
+ "summary": "The filing reports declines in net sales, gross margin, operating profit margin and a higher effective tax rate for Q2 2024 versus 2023. It also notes higher cash balances, modestly increased capital spending, larger dividend payments and increased share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the second quarter of 2024 decreased 16.7% to $2,074.5 million compared with $2,490.3 million in the same quarter of 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales $ 2,074.5 $ 2,490.3 (16.7) %"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross margin fell to 40.2% in the second quarter of 2024 from 45.5% in the second quarter of 2023, a decline of 530 basis points.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross margin 40.2 % 45.5 %"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit margin dropped to 13.9% in the second quarter of 2024 versus 22.5% in the second quarter of 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit margin 13.9 % 22.5 %"
+  },
+  {
+   "id": "F4",
+   "statement": "The effective income tax rate increased to 26.4% for the second quarter of 2024 from 7.4% in the second quarter of 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Effective income tax rate 26.4% 7.4% 20.6%"
+  },
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents totaled $467.1 million at June 30, 2024, an increase of $65.1 million compared to the 2023 year‑end balance.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "cash and cash equivalents totaled $467.1 million, an increase of $65.1 million compared to the 2023 year-end balance"
+  },
+  {
+   "id": "F6",
+   "statement": "Capital expenditures were $343.5 million in the first six months of 2024 compared to $330.5 million in the same period of 2023.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "were $343.5 million in the first six months of 2024 compared to $330.5 million"
+  },
+  {
+   "id": "F7",
+   "statement": "Total dividend payments were $543.9 million during the first six months of 2024, an increase of $130.4 million over the same period in 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "were $543.9 million during the first six months of 2024, an increase of $130.4 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash used for total share repurchases (excluding excise tax) was $494.2 million in the first six months of 2024 versus $239.9 million in the same period of 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash used for total share repurchases (excluding excise tax) $ 494.2 $ 239.9"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7b10a3776bf6f7097954198bd5245e22f19fd347160a939a4c6f1458c207faaf"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "filing_id": "0001193125-25-047345",
+ "form": "8-K",
+ "accepted_utc": "2025-03-05T22:11:33.000Z",
+ "ok": true,
+ "summary": "The filing reports a senior executive retirement and a promotion, and provides fiscal 2024 sales figures. It also highlights past performance improvements under the retiring executive.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Jonathan J. Nudi, Group President, North America Pet, International, and North America Foodservice, will retire from the Company effective June 30, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Jonathan J. Nudi, Group President, North America Pet, International, and North America Foodservice, will retire from the Company effective June 30, 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "Liz Mascolo, currently President for North America Blue Buffalo, will be promoted to Segment President, North America Pet and join the General Mills Senior Leadership Team effective March 16, 2025.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Liz Mascolo, currently President for North America Blue Buffalo, will be promoted to Segment President, North America Pet and join the General Mills Senior Leadership Team effective March 16, 2025."
+  },
+  {
+   "id": "F3",
+   "statement": "General Mills generated fiscal 2024 net sales of U.S. $20 billion.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "General Mills generated fiscal 2024 net sales of U.S. $20 billion."
+  },
+  {
+   "id": "F4",
+   "statement": "The company’s share of non-consolidated joint venture net sales totaled U.S. $1 billion.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "the company’s share of non-consolidated joint venture net sales totaled U.S. $1 billion."
+  },
+  {
+   "id": "F5",
+   "statement": "Nudi drove a significant improvement in performance, including strong growth in net sales and segment operating profit, as well as market share gains across the majority of NAR categories.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "where he drove a significant improvement in performance, including strong growth in net sales and segment operating profit, as well as market share gains across the majority of NAR categories."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5ff7cf32eb9dc8b32283e92bddf1b376debc247d262b1c4e7522ce1c8214dedf"
+ ]
+}

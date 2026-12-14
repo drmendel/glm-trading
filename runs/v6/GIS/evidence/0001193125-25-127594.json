@@ -1,0 +1,42 @@
+{
+ "filing_id": "0001193125-25-127594",
+ "form": "8-K",
+ "accepted_utc": "2025-05-27T20:29:41.000Z",
+ "ok": true,
+ "summary": "General Mills disclosed a multi-year transformation plan that will incur roughly $130 million in charges, including $70 million expected in Q4 2025. The initiative is slated for completion by fiscal 2028.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company anticipates total charges of approximately $130 million, of which approximately $120 million will be cash.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "total charges of approximately $130 million, of which approximately $120 million will be cash"
+  },
+  {
+   "id": "F2",
+   "statement": "The Company expects to record approximately $70 million of the total anticipated charges in the fourth quarter of fiscal 2025, primarily reflecting severance expenses.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "record approximately $70 million of the total anticipated charges in the fourth quarter of fiscal 2025, primarily reflecting severance expenses"
+  },
+  {
+   "id": "F3",
+   "statement": "The transformation initiative actions are expected to be substantially completed by the end of fiscal 2028.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "substantially completed by the end of fiscal 2028"
+  },
+  {
+   "id": "F4",
+   "statement": "On May 20, 2025, General Mills approved a multi-year global transformation initiative.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "On May 20, 2025, General Mills, Inc. (the “Company”) approved a multi-year global transformation initiative"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "51ee30d2ef4cd10bc2bc8dc09ea619e51a4f8ca66f764187c6ac9691f16df6bf"
+ ]
+}

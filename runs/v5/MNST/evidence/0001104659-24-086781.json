@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001104659-24-086781",
+ "form": "8-K",
+ "accepted_utc": "2024-08-07T20:23:54.000Z",
+ "ok": true,
+ "summary": "Monster Beverage reported modest improvements in sales, earnings and margins for Q2 2024, while expenses rose and the company continued active share repurchases. The tender offer and additional buybacks left significant cash for future repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the 2024 second quarter increased 2.5 percent to $1.90 billion, from $1.85 billion in the same period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the 2024 second quarter increased 2.5 percent to $1.90 billion, from $1.85 billion in the same period last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Net income for the 2024 second quarter increased 2.8 percent to $425.4 million, from $413.9 million in the 2023 second quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the 2024 second quarter increased 2.8 percent to $425.4 million, from $413.9 million in the 2023 second quarter."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income per diluted share for the 2024 second quarter increased 5.0 percent to $0.41, from $0.39 in the second quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income per diluted share for the 2024 second quarter increased 5.0 percent to $0.41, from $0.39 in the second quarter of 2023."
+  },
+  {
+   "id": "F4",
+   "statement": "Gross profit as a percentage of net sales for the 2024 second quarter was 53.6 percent, compared with 52.5 percent in the 2023 second quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit as a percentage of net sales for the 2024 second quarter was 53.6 percent, compared with 52.5 percent in the 2023 second quarter."
+  },
+  {
+   "id": "F5",
+   "statement": "Operating expenses for the 2024 second quarter were $492.3 million, compared with $450.4 million in the 2023 second quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating expenses for the 2024 second quarter were $492.3 million, compared with $450.4 million in the 2023 second quarter."
+  },
+  {
+   "id": "F6",
+   "statement": "The Company accepted for purchase approximately 56.6 million shares of common stock at a purchase price of $53.00 per share for an aggregate purchase price of approximately $3.0 billion.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "The Company accepted for purchase approximately 56.6 million shares of common stock at a purchase price of $53.00 per share for an aggregate purchase price of approximately $3.0 billion"
+  },
+  {
+   "id": "F7",
+   "statement": "The Company repurchased approximately 2.2 million shares of its common stock at an average purchase price of $49.55 per share for total consideration of approximately $107.7 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "the Company repurchased approximately 2.2 million shares of its common stock at an average purchase price of $49.55 per share for total consideration of approximately $107.7 million"
+  },
+  {
+   "id": "F8",
+   "statement": "As of August 6, 2024, approximately $342.4 million remained available for repurchase under the previously authorized repurchase program.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "As of August 6, 2024, approximately $342.4 million remained available for repurchase under the previously authorized repurchase program."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "8a8cf64784eff4b11cd54b60cef568255c1b3415f419fc726f554a827b7a486a"
+ ]
+}

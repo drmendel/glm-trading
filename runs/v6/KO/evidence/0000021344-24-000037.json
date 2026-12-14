@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-24-000037",
+ "form": "8-K",
+ "accepted_utc": "2024-07-23T10:58:02.000Z",
+ "ok": true,
+ "summary": "The 8‑K filing only references a press release of Q2 2024 results without providing any financial numbers or other price‑relevant information. No actionable facts for shareholders are disclosed in the text.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "6bd19a4e01fe9cf44a4a52f8c1948c9d15e91191f5c11ba702aa383669246116"
+ ]
+}

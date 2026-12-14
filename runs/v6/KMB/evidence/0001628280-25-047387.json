@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001628280-25-047387",
+ "form": "10-Q",
+ "accepted_utc": "2025-10-30T15:28:36.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark reported modest net sales growth but significant declines in operating profit and a higher effective tax rate for the quarter. Cash flow from operations fell while capital spending and share repurchases increased.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the three months ended September 30, 2025 were $4,150 million, up 0.1% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Sales $ 4,150 $ 4,144 0.1 %"
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales for the nine months ended September 30, 2025 were $12,367 million, down 2.6% versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "$ 12,367 $ 12,701 (2.6) %"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit for the three months ended September 30, 2025 was $621 million, a decline of 39.5% from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating Profit 621 1,026 (39.5) %"
+  },
+  {
+   "id": "F5",
+   "statement": "The effective tax rate for the three and nine months ended September 30, 2025 was 45.4% and 30.6%, respectively, compared to 19.4% and 19.1% in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "The effective tax rate for the three and nine months ended September 30, 2025 was 45.4% and 30.6%, respectively, compared to 19.4% and 19.1% in the prior year."
+  },
+  {
+   "id": "F6",
+   "statement": "Cash provided by operations for the nine months ended September 30, 2025 was $1.8 billion, down from $2.4 billion in the prior year.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "Cash provided by operations was $1.8 billion during the nine months ended September 30, 2025 compared to $2.4 billion in the prior year."
+  },
+  {
+   "id": "F7",
+   "statement": "Capital spending for the nine months ended September 30, 2025 increased to $741 million from $512 million in the prior year.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "During the nine months ended September 30, 2025, our capital spending was $741 compared to $512 in the prior year."
+  },
+  {
+   "id": "F8",
+   "statement": "The company repurchased 1.1 million shares for a total cost of $140 during the nine months ended September 30, 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "During the nine months ended September 30, 2025, we repurchased 1.1 million shares of our common stock pursuant to our publicly announced share repurchase programs at a total cost of $140 through a broker in the open market."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Operating profit for the nine months ended September 30, 2025 was $1,844 million, a decline of 19.1% from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating Profit 1,844 2,280 (19.1) %",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "24b02a7b696f6a5e55c1d2e3a6d42b97d297c9741a60cb24bfb2ca2712565660"
+ ]
+}

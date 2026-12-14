@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000104169-24-000056",
+ "form": "10-K",
+ "accepted_utc": "2024-03-15T20:54:48.000Z",
+ "ok": true,
+ "summary": "Walmart reported solid growth in sales, operating income and free cash flow for fiscal 2024, while increasing its dividend and capital spending. Debt rose modestly and share repurchases were lower than the prior year.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Comparable sales in the U.S., including fuel, increased 4.9% in fiscal 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Comparable sales in the U.S., including fuel, increased 4.9% and 8.2% in fiscal 2024 and 2023, respectively,"
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales were $642,637 million in fiscal 2024, up 6.1% from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 642,637 $ 605,881 Percentage change from comparable period 6.1 % 6.7 %"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income rose to $27,012 million in fiscal 2024, a 32% increase over fiscal 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income $ 27,012 $ 20,428 Operating income as a percentage of net sales 4.2 % 3.4 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Free cash flow increased to $15.1 billion in fiscal 2024 from $12.0 billion in fiscal 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "We generated free cash flow of $15.1 billion, $12.0 billion and $11.1 billion for fiscal 2024, 2023 and 2022, respectively."
+  },
+  {
+   "id": "F5",
+   "statement": "The company approved a fiscal 2025 dividend of $0.83 per share, up from $0.76 for fiscal 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Effective February 20, 2024, the Company approved the fiscal 2025 annual dividend of $0.83 per share, an increase over the fiscal 2024 annual dividend of $0.76 per share."
+  },
+  {
+   "id": "F6",
+   "statement": "Total capital expenditures rose to $20.6 billion in fiscal 2024 from $16.9 billion in fiscal 2023.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Total capital expenditures $ 20,606 $ 16,857"
+  },
+  {
+   "id": "F7",
+   "statement": "Total outstanding long‑term debt increased by $0.7 billion to $39.6 billion at the end of fiscal 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Our total outstanding long-term debt increased $0.7 billion during fiscal 2024, primarily due to the issuance of new long-term debt"
+  },
+  {
+   "id": "F8",
+   "statement": "In fiscal 2024 the company repurchased 54.6 million shares of its common stock.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Total number of shares repurchased 54.6 221.8 209.1"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d2c9d3f7f062240345f36edf5d2bf6155df0da744b66e3881adfe51647541a49"
+ ]
+}

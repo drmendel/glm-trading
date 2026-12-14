@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001193125-23-268205",
+ "form": "8-K",
+ "accepted_utc": "2023-11-01T20:12:57.000Z",
+ "ok": true,
+ "summary": "The filing reports that Procter & Gamble closed a $256.5 million floating‑rate note offering due 2073. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company closed an underwritten public offering of $256,534,000 aggregate principal amount of Floating Rate Notes due November 1, 2073.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "closed an underwritten public offering of $256,534,000 aggregate principal amount of Floating Rate Notes due November 1, 2073"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "11d539388f656d5c009ed43fdbae5a70d1c1eea460cda84f6e890fc9a35cad68"
+ ]
+}

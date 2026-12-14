@@ -1,0 +1,75 @@
+{
+ "filing_id": "0000077476-24-000010",
+ "form": "8-K",
+ "accepted_utc": "2024-02-08T23:01:49.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported higher 2023 revenue and earnings, raised its 2024 guidance, and announced a dividend increase and share buyback. The company also increased cash balances while taking on more long‑term debt.",
+ "facts": [
+  {
+   "id": "F5",
+   "statement": "The company plans to repurchase approximately $1 billion worth of shares.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "we plan to repurchase approximately $1 billion worth of shares."
+  },
+  {
+   "id": "F6",
+   "statement": "Cash and cash equivalents increased to $9,711 million at year‑end, up from $4,954 million the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 9,711 $ 4,954"
+  },
+  {
+   "id": "F7",
+   "statement": "Long‑term debt obligations rose to $37,595 million from $35,657 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-Term Debt Obligations 37,595 35,657"
+  },
+  {
+   "id": "F8",
+   "statement": "Capital spending for 2023 was $5,518 million, compared with $5,207 million in 2022.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital spending (5,518) (5,207)"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Full-year 2023 net revenue was $91,471 million, up from $86,392 million in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Revenue $ 91,471 $ 86,392",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F2",
+   "statement": "Full-year 2023 diluted earnings per share were $6.56, compared with $6.42 in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 6.56 $ 6.42",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "For 2024, the Company now expects to deliver at least 4 percent organic revenue growth and at least 8 percent core constant currency EPS growth.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "For 2024, the Company now expects to deliver at least 4 percent organic revenue growth and at least 8 percent core constant currency EPS growth.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "PepsiCo announced a 7 percent increase in its annualized dividend to $5.42 per share, its 52nd consecutive annual dividend increase.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "We also announced a 7 percent increase in its annualized dividend to $5.42 per share, which represents the Company’s 52 nd consecutive annual dividend per share increase.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "e694a6edd82210828ee2d37bb5920018e29dc6bf45204318f5941641fd606aa3"
+ ]
+}

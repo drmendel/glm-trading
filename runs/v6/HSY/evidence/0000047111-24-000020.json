@@ -1,0 +1,75 @@
+{
+ "filing_id": "0000047111-24-000020",
+ "form": "8-K",
+ "accepted_utc": "2024-05-03T10:51:23.000Z",
+ "ok": true,
+ "summary": "The Hershey Company reported strong first‑quarter 2024 results with higher sales, income and margins, while providing guidance on capital spending and noting increased debt. The filing also disclosed cash growth, acquisition activity and other operational details.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Consolidated net sales increased 8.9% to $3,252.7 million in the first quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Consolidated net sales increased 8.9% to $3,252.7 million in the first quarter of 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "Reported net income was $797.5 million, or $3.89 per share-diluted, an increase of 36.5% in the first quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported net income of $797.5 million, or $3.89 per share-diluted, an increase of 36.5%."
+  },
+  {
+   "id": "F7",
+   "statement": "Cash and cash equivalents increased to $520.4 million, up from $401.9 million at the end of 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 520,404 $ 401,902"
+  },
+  {
+   "id": "F8",
+   "statement": "During Q1 2024 the company incurred costs related to the acquisition of two manufacturing plants from Weaver Popcorn Manufacturing, Inc.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "acquisition of two manufacturing plants from Weaver Popcorn Manufacturing, Inc."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Reported gross margin rose to 51.5% in Q1 2024, up 520 basis points from 46.3% a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported gross margin was 51.5% in the first quarter of 2024, compared to 46.3% in the first quarter of 2023, an increase of 520 basis points.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted gross margin fell to 44.9% in Q1 2024, a decrease of 170 basis points versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Adjusted gross margin was 44.9% in the first quarter of 2024, a decrease of 170 basis points compared to the first quarter of 2023.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "The company projects 2024 capital expenditures of approximately $600 million to $650 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital expenditures of approximately $600 million to $650 million, driven by core confection capacity expansion and investments in a digital infrastructure including the build and upgrade of a new ERP system.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "Short-term debt rose to $1,289.6 million at quarter‑end, up from $719.8 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Short-term debt $ 1,289,648 $ 719,839",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "22b48ba81860d1d833bdc551a2425553437d0c0af0f885a1237110faa30ff775"
+ ]
+}

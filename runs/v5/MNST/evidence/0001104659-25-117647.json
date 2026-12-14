@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001104659-25-117647",
+ "form": "8-K",
+ "accepted_utc": "2025-12-02T19:45:40.000Z",
+ "ok": true,
+ "summary": "Monster Beverage announced an investor meeting and related webcast events in early December 2025. The filing also highlighted distribution reach, sales growth, and a market forecast for energy drinks.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company will host an investor meeting to provide an update on the Company’s business and operations.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "will host an investor meeting to provide an update on the Company’s business and operations."
+  },
+  {
+   "id": "F2",
+   "statement": "The Company’s presentation will be open to all interested parties as a live webcast at approximately 4:45 p.m. Eastern Time on the “Events & Presentation” section of the Company’s website.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Company’s presentation will be open to all interested parties as a live webcast at approximately 4:45 p.m. Eastern Time on the “Events & Presentation” section of the Company’s website"
+  },
+  {
+   "id": "F3",
+   "statement": "The Management Team will participate in a fireside chat at the Morgan Stanley Global Consumer & Retail Conference on December 3, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "the Management Team will participate in a fireside chat at the Morgan Stanley Global Consumer & Retail Conference on December 3, 2025."
+  },
+  {
+   "id": "F4",
+   "statement": "Monster is now distributed in 138 countries and territories.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "MONSTER IS NOW DISTRIBUTED IN 138 COUNTRIES AND TERRITORIES."
+  },
+  {
+   "id": "F5",
+   "statement": "One or more of the Company’s energy drinks are distributed in a total of 158 countries and territories worldwide.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "ONE OR MORE OF THE COMPANY’S ENERGY DRINKS ARE DISTRIBUTED IN A TOTAL OF 158 COUNTRIES AND TERRITORIES WORLDWIDE."
+  },
+  {
+   "id": "F6",
+   "statement": "Monster recorded $1,738,970,209 in sales, up 12.4% year‑over‑year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "MONSTER $1,738,970,209 12.4% 500,469,706 7.3% 28.8 0.4 27.7 -0.1"
+  },
+  {
+   "id": "F7",
+   "statement": "Over the most recent 52‑week period, the U.S. non‑alcoholic ready‑to‑drink beverage market achieved $122 billion in retail sales.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Over the most recent 52-week period, the U.S. non-alcoholic ready-to-drink beverage market achieved $122 billion in retail sales."
+  },
+  {
+   "id": "F8",
+   "statement": "GlobalData forecasts a 5‑year CAGR of 8.0% for global off‑trade retail sales of energy drinks through 2030.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "GlobalData forecasts a 5-year compound annual growth rate (CAGR) of 8.0% of global off-trade retail sales of energy drinks through 2030."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "2468f1759b98ef2bfeadcd9901afd9f8f5eef6c53b2c06aad28f1e91be08bb0b"
+ ]
+}

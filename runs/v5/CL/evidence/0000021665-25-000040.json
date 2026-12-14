@@ -1,0 +1,45 @@
+{
+ "filing_id": "0000021665-25-000040",
+ "form": "8-K",
+ "accepted_utc": "2025-08-01T12:00:52.000Z",
+ "ok": true,
+ "summary": "The filing announces a new three‑year productivity program that will generate pre‑tax charges of $200‑$300 million, with most costs incurred by the end of 2028. It also references a press release of the company’s June‑2025 quarter earnings.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "The productivity program charges are expected to be incurred by December 31, 2028.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "It is expected that substantially all charges resulting from the Productivity Program will be incurred by December 31, 2028."
+  },
+  {
+   "id": "F4",
+   "statement": "On August 1, 2025 the Company issued a press release announcing its earnings for the quarter ended June 30, 2025.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "On August 1, 2025, Colgate-Palmolive Company (the “Company”) issued a press release announcing its earnings for the quarter ended June 30, 2025."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "The Board approved a three‑year Productivity Program projected to incur cumulative pre‑tax charges of $200 million to $300 million.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "The Productivity Program is projected to result in cumulative pre-tax charges totaling between $200 and $300 million over the course of the three-year program.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Charges from the Productivity Program will be recorded in the Corporate segment and excluded from internal segment operating performance measures.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Charges related to the Productivity Program will be recorded in the Corporate segment and are not included in internal measures of segment operating performance.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "8985ce49b44d89210488f1dae693f9d986a3115334a47485671def58d6fbc243"
+ ]
+}

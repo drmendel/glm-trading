@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-24-281288",
+ "form": "10-Q",
+ "accepted_utc": "2024-12-18T21:09:15.000Z",
+ "ok": true,
+ "summary": "The filing reports modest net sales growth and strong profit improvements in the second quarter of fiscal 2025, while SG&A expenses rose and debt issuance increased. Cash flow from operations also improved year‑over‑year.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In the second quarter of fiscal 2025, net sales increased 2 percent to $5,240.1 million compared to the same period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 5,240.1 2 %"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit rose 33 percent to $1,077.9 million in the second quarter of fiscal 2025 versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit 1,077.9 33 %"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit margin reached 20.6 percent, up 480 basis points in the second quarter of fiscal 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit margin of 20.6 percent increased 480 basis points"
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted operating profit of $1,064 million increased 7 percent on a constant‑currency basis in the second quarter of fiscal 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted operating profit of $1,064 million increased 7 percent on a constant-currency basis"
+  },
+  {
+   "id": "F5",
+   "statement": "Diluted earnings per share were $1.42, up 39 percent in the second quarter of fiscal 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted earnings per share $ 1.42 39 %"
+  },
+  {
+   "id": "F6",
+   "statement": "SG&A expenses increased $22 million to $852 million in the second quarter of fiscal 2025, primarily due to higher compensation and the addition of a pet food business in Europe.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SG&A expenses increased $22 million to $852 million in the second quarter of fiscal 2025"
+  },
+  {
+   "id": "F7",
+   "statement": "Net debt issuances rose to $1,754 million in the six‑month period ended November 24, 2024, compared with $867 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "We had $1,754 million of net debt issuances in the six-month period ended November 24, 2024, compared to $867 million of net debt issuances in the same period a year ago"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash provided by operations increased to $1,775 million in the six‑month period ended November 24, 2024, up from $1,496 million in the comparable prior period.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "cash provided by operations was $1,775 million compared to $1,496 million in the same period last year"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "bd9d464a93da8a1c8117f6b5f4711edd0518e63b3eca1c96c26069a93794afe9"
+ ]
+}

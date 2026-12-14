@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000104169-25-000191",
+ "form": "10-Q",
+ "accepted_utc": "2025-12-03T21:45:34.000Z",
+ "ok": true,
+ "summary": "The filing reports modest sales growth, higher free cash flow and dividend increases, but also a decline in operating income, higher tax rates and increased debt. Share repurchases rose sharply, indicating continued capital return to shareholders.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Comparable sales in the U.S., including fuel, increased 4.5% for the three months and 4.0% for the nine months ended October 31, 2025 versus the prior fiscal year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Comparable sales in the U.S., including fuel, increased 4.5% and 4.0% for the three and nine months ended October 31, 2025, respectively, when compared to the same periods in the previous fiscal year."
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales for the nine months ended October 31, 2025 were $517,500 million, up 4.4% from $495,708 million in the same period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 177,769 $ 168,003 $ 517,500 $ 495,708 Percentage change from comparable period 5.8 % 5.4 % 4.4 % 5.3 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Free cash flow for the nine months ended October 31, 2025 was $8.8 billion, an increase of $2.6 billion versus the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Free cash flow for the nine months ended October 31, 2025 was $8.8 billion, which represents an increase of $2.6 billion when compared to the same period in the previous fiscal year."
+  },
+  {
+   "id": "F5",
+   "statement": "The company approved a fiscal 2026 annual dividend of $0.94 per share, a 13% increase over the fiscal 2025 dividend of $0.83 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Effective February 20, 2025, the Company approved the fiscal 2026 annual dividend of $0.94 per share, a 13% increase over the fiscal 2025 annual dividend of $0.83 per share."
+  },
+  {
+   "id": "F6",
+   "statement": "During the nine months ended October 31, 2025, Walmart repurchased $7.0 billion of its common stock, $4.0 billion more than the same period last year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the nine months ended October 31, 2025, the Company repurchased $7.0 billion in shares of its common stock, an increase of $4.0 billion as compared to the same period in the previous fiscal year."
+  },
+  {
+   "id": "F7",
+   "statement": "Total outstanding long‑term debt increased by $2.0 billion during the nine months ended October 31, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "During the nine months ended October 31, 2025, our total outstanding long-term debt increased $2.0 billion, primarily due to the issuance of new long-term debt in April 2025 less current year debt repayments."
+  },
+  {
+   "id": "F8",
+   "statement": "Effective income tax rate rose to 25.6% for the three months and 23.9% for the nine months ended October 31, 2025, up from 22.7% and 23.8% respectively in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Our effective income tax rate was 25.6% and 23.9% for the three and nine months ended October 31, 2025, respectively, compared to 22.7% and 23.8% for the same periods in the previous fiscal year."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Operating income for the nine months ended October 31, 2025 declined 1.7% to $21,117 million from $21,489 million a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating income $ 21,117 $ 21,489 Percentage change from comparable period (1.7) %",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "9a6e26d0d014d8c9930c11e171a3d2a95811a8939f68255f61fdf07313bd1b50"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000764180-24-000021",
+ "form": "8-K",
+ "accepted_utc": "2024-02-28T22:09:51.000Z",
+ "ok": true,
+ "summary": "The filing reports the retirement of Executive Vice President and General Counsel Murray R. Garnick and outlines the cash payments associated with his departure. It also details the forfeiture of his unvested equity awards.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Murray R. Garnick, Executive Vice President and General Counsel, announced his intention to retire effective April 1, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Murray R. Garnick, Executive Vice President and General Counsel, of Altria Group, Inc. (“Altria”) announced his intention to retire effective April 1, 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "The Committee approved a pro-rated payment under the annual incentive award plan of $244,700.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "The Committee approved a pro-rated payment under the annual incentive award plan of $244,700,"
+  },
+  {
+   "id": "F3",
+   "statement": "The aggregate estimated cash payment for the RSUs is $1,066,279.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "the aggregate estimated cash payment for the RSUs is $1,066,279"
+  },
+  {
+   "id": "F4",
+   "statement": "The aggregate estimated payment for the PSUs at a target business performance, which also includes target dividend equivalents, is $798,665.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "the aggregate estimated payment for the PSUs at a target business performance, which also includes target dividend equivalents, is $798,665."
+  },
+  {
+   "id": "F5",
+   "statement": "Mr. Garnick will forfeit all his unvested restricted stock unit (RSU) awards and unvested performance share unit (PSU) awards, specifically those granted in 2022 and 2023.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Garnick will forfeit all his unvested restricted stock unit (“RSU”) awards and unvested performance share unit (“PSU”) awards, specifically those granted in 2022 and 2023,"
+  },
+  {
+   "id": "F6",
+   "statement": "Mr. Garnick did not receive any stock awards in 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Mr. Garnick did not receive any stock awards in 2024."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "755f7044ddc88373a590957e29180be650a12e9b8a17ff3541ac5b284eea07c9"
+ ]
+}

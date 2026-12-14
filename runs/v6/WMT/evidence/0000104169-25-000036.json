@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000104169-25-000036",
+ "form": "8-K",
+ "accepted_utc": "2025-04-09T10:57:50.000Z",
+ "ok": true,
+ "summary": "The Form 8‑K filed on April 9, 2025 only announces the issuance of a press release related to investment community meetings and lists exhibit documents. No financial or operational information that could affect Walmart’s share price is disclosed.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "08ad04961c9d0aafbe0e8b095a5341421b5375b58797e207fb955043e9a15606"
+ ]
+}

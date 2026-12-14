@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000080424-23-000088",
+ "form": "8-K",
+ "accepted_utc": "2023-10-10T20:16:52.000Z",
+ "ok": true,
+ "summary": "The filing announces a quarterly dividend of $0.9407 per share and the election of a new board member along with incumbent directors. Both items are disclosed under Regulation FD and Item 9.01 of the Form 8‑K.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company declared a quarterly dividend of $0.9407 per share, payable on or after November 15, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "declared a quarterly dividend of $0.9407 per share on the Common Stock"
+  },
+  {
+   "id": "F2",
+   "statement": "The Company elected Brett Biggs and its thirteen incumbent director nominees to its Board of Directors at the Annual Meeting of Shareholders.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Brett Biggs, former Executive Vice President and Chief Financial Officer of Walmart, Inc, and the Company’s thirteen incumbent Director nominees were elected to the Company’s Board of Directors"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9bcb4476ae209b0b7c25759984c44e97abcc07e2c8a5af62ddd6d27a1b063483"
+ ]
+}

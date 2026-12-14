@@ -1,0 +1,49 @@
+{
+ "filing_id": "0001193125-25-174546",
+ "form": "8-K",
+ "accepted_utc": "2025-08-06T20:57:40.000Z",
+ "ok": true,
+ "summary": "Altria Group issued $1 billion of new senior unsecured notes in August 2025. The notes carry fixed interest rates and mature in 2030 and 2035.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On August 6, 2025, Altria issued $500,000,000 of 4.500% notes due 2030.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "$500,000,000 aggregate principal amount of its 4.500% Notes due 2030"
+  },
+  {
+   "id": "F2",
+   "statement": "On August 6, 2025, Altria issued $500,000,000 of 5.250% notes due 2035.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "$500,000,000 aggregate principal amount of its 5.250% Notes due 2035"
+  },
+  {
+   "id": "F3",
+   "statement": "The notes are senior unsecured obligations that rank equally with all existing and future senior unsecured indebtedness of the Company.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Notes are the Company’s senior unsecured obligations and rank equally in right of payment with all of the Company’s existing and future senior unsecured indebtedness."
+  },
+  {
+   "id": "F4",
+   "statement": "Interest on the 2030 notes will be payable semiannually on February 6 and August 6 each year starting February 6, 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Interest on the 2030 Notes is payable semiannually on February 6 and August 6 of each year, commencing February 6, 2026"
+  },
+  {
+   "id": "F5",
+   "statement": "The 2030 notes will mature on August 6, 2030 and the 2035 notes will mature on August 6, 2035.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The 2030 Notes will mature on August 6, 2030 and the 2035 Notes will mature on August 6, 2035."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "21071a4ca8ae0a96743eaf8e1cdd996832e0fd6e6186fddfaf41075294a4c893"
+ ]
+}

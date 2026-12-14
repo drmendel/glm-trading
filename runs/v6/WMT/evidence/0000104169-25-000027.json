@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000104169-25-000027",
+ "form": "8-K",
+ "accepted_utc": "2025-03-17T20:43:00.000Z",
+ "ok": true,
+ "summary": "Walmart disclosed that its U.S. CEO John Furner entered a new Rule 10b5-1 trading plan that will result in periodic share sales. The filing also outlines the plan’s parameters, related ownership requirements, and disclosure obligations.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "John Furner will sell 13,125 shares of Walmart common stock each month from June 2025 through May 2026 under his new Rule 10b5-1 trading plan.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Mr. Furner will sell 13,125 shares of the Company’s common stock on a specified date each month from June 2025 and continuing through May 2026."
+  },
+  {
+   "id": "F2",
+   "statement": "The maximum number of shares to be sold under Mr. Furner’s new plan is 157,500.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Accordingly, the maximum number of shares to be sold under the Plan is 157,500."
+  },
+  {
+   "id": "F3",
+   "statement": "Mr. Furner’s previous Rule 10b5-1 plan expired after the last trade was executed on February 27, 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "expired when the last trade under the Old Plan was executed on February 27, 2025."
+  },
+  {
+   "id": "F4",
+   "statement": "Mr. Furner must hold Walmart stock equal in value to at least five times his base salary under the company’s stock ownership guidelines.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "he is required to hold Company stock equal in value to at least five times his base salary."
+  },
+  {
+   "id": "F5",
+   "statement": "Any transactions under Mr. Furner’s plan will be publicly disclosed through Form 144 and Form 4 filings with the SEC.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Any transactions under the Plan will be disclosed publicly through Form 144 and Form 4 filings with the Securities and Exchange Commission to the extent required by law."
+  },
+  {
+   "id": "F6",
+   "statement": "The new trading plan is intended for Mr. Furner’s long‑term asset diversification, tax, and financial planning strategy.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Mr. Furner’s Plan provides for sales of Company securities as part of his long-term asset diversification, tax, and financial planning strategy"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "3cbd8ada4fdf5d4aad0f72c911d4b1ddca5f0757a7f8cc0484162aa3efc3ab1d"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000080424-24-000108",
+ "form": "8-K",
+ "accepted_utc": "2024-10-18T11:02:32.000Z",
+ "ok": true,
+ "summary": "Procter & Gamble reported a modest decline in net sales and diluted EPS for Q1 FY2025, while core earnings and cash returns to shareholders improved. The company maintained its FY2025 guidance and increased its dividend per share.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the first quarter of fiscal year 2025 were $21.7 billion, a decrease of one percent versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "reported first quarter fiscal year 2025 net sales of $21.7 billion, a decrease of one percent versus the prior year."
+  },
+  {
+   "id": "F2",
+   "statement": "Organic sales, which excludes foreign exchange and acquisitions/divestitures, increased two percent in the quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Organic sales, which excludes the impacts of foreign exchange and acquisitions and divestitures, increased two percent,"
+  },
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share were $1.61, a decrease of 12% versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted net earnings per share were $1.61, a decrease of 12% versus prior year due to higher non-core restructuring charges."
+  },
+  {
+   "id": "F4",
+   "statement": "Core earnings per share were $1.93, an increase of five percent versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Core earnings per share were $1.93, an increase of five percent versus prior year."
+  },
+  {
+   "id": "F5",
+   "statement": "The company returned nearly $4.4 billion to shareholders, including over $2.4 billion in dividends and over $1.9 billion in share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "The Company returned nearly $4.4 billion of cash to shareowners via over $2.4 billion of dividend payments and over $1.9 billion of share repurchases."
+  },
+  {
+   "id": "F6",
+   "statement": "P&G maintained its FY2025 all‑in sales growth guidance at 2% to 4% versus the prior year.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "P&G maintained its guidance range for fiscal 2025 all-in sales growth to be in the range of two to four percent versus the prior year."
+  },
+  {
+   "id": "F7",
+   "statement": "Dividends per common share increased to $1.0065 from $0.9407 in the prior year.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Dividends per common share $ 1.0065 $ 0.9407"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents at period end rose to $12.156 billion from $9.733 billion a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "CASH, CASH EQUIVALENTS AND RESTRICTED CASH, END OF PERIOD $ 12,156 $ 9,733"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4bd08bcd77387c7fbec46739510e51d0de6b2f29f2ead5b4358d92a1d2fed429"
+ ]
+}

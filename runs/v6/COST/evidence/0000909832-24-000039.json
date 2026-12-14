@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000909832-24-000039",
+ "form": "8-K",
+ "accepted_utc": "2024-09-19T21:44:28.000Z",
+ "ok": true,
+ "summary": "Costco Wholesale Corporation filed an 8‑K reporting that its Board amended and restated the company’s Bylaws, effective September 16, 2024. The changes introduce a cure process for deficiencies in shareholder director nomination notices.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board of Directors of Costco Wholesale Corporation amended and restated the Company's Bylaws, effective September 16, 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Board of Directors of Costco Wholesale Corporation amended and restated the Company's Bylaws, effective September 16, 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "The amendments implement a cure process for certain deficiencies in director nomination notices submitted by shareholders.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The amendments implement a cure process for certain deficiencies in director nomination notices submitted by shareholders."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d12da84705f067ad593aeefae05124eca9e5fbe47a219606f397c2f920a4983d"
+ ]
+}

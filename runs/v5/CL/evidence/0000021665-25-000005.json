@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021665-25-000005",
+ "form": "8-K",
+ "accepted_utc": "2025-01-31T13:00:40.000Z",
+ "ok": true,
+ "summary": "The filing only references a press release and exhibits without providing any financial details or other price‑relevant information. No extractable facts were found.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9a5ea77e837520ca528ebcfbfab8f1aec3f0892b4c0ad7056cc15c63653d273a"
+ ]
+}

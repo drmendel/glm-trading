@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000055785-23-000061",
+ "form": "8-K",
+ "accepted_utc": "2023-10-24T11:53:38.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark reported solid third‑quarter results and improved liquidity, while also raising its full‑year outlook. The company also reduced debt and returned cash to shareholders through buybacks.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Quarter ended September 30, 2023 net sales were $5.1 billion, up 2 percent versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Delivered net sales of $5.1 billion, up 2 percent, with organic sales growth of 5 percent."
+  },
+  {
+   "id": "F2",
+   "statement": "Quarter ended September 30, 2023 gross margin was 35.8 percent, up 530 basis points versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross margin was 35.8 percent, up 530 basis points versus the prior year"
+  },
+  {
+   "id": "F3",
+   "statement": "Quarter ended September 30, 2023 diluted earnings per share were $1.73, up 25 percent versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted EPS increased 25 percent to $1.73 on a reported basis."
+  },
+  {
+   "id": "F4",
+   "statement": "Quarter ended September 30, 2023 operating profit was $774 million, up 18 percent versus the prior year, yielding a 15.1 percent operating margin.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Third quarter operating profit was $774 million compared to $655 million last year, resulting in an operating margin of 15.1 percent."
+  },
+  {
+   "id": "F5",
+   "statement": "Year-to-date through September 30, 2023 cash provided by operations was $2.3 billion, compared with $1.7 billion in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Year-to-date cash provided by operations was $2.3 billion compared to $1.7 billion last year."
+  },
+  {
+   "id": "F6",
+   "statement": "Total debt as of September 30, 2023 was $8.1 billion, down from $8.4 billion at the end of 2022.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total debt was $8.1 billion as of September 30, 2023 compared to $8.4 billion at the end of 2022."
+  },
+  {
+   "id": "F7",
+   "statement": "During the first nine months of 2023 the company repurchased 740 thousand shares at a cost of $97 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "The company completed share repurchases of 740 thousand shares at a cost of $97 million during the first nine months of the year."
+  },
+  {
+   "id": "F8",
+   "statement": "The company raised its 2023 outlook to 4‑5 percent organic sales growth and 15‑17 percent adjusted EPS growth.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Raised 2023 outlook for organic growth to 4% - 5%, and for adjusted earnings per share growth of 15% - 17%"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "86a38ef63dc7179088d2ab35245b2dad3f79ae00bcd2ee51613189985fbe5dc5"
+ ]
+}

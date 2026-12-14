@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000080424-25-000061",
+ "form": "8-K",
+ "accepted_utc": "2025-07-28T21:03:12.000Z",
+ "ok": true,
+ "summary": "The filing reports several executive leadership changes and associated compensation arrangements. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Jon Moeller will transition to Executive Chairman of the Board effective January 1, 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Jon Moeller, Chairman of the Board, President and Chief Executive Officer, will transition into the role of Executive Chairman of the Board, effective January 1, 2026"
+  },
+  {
+   "id": "F2",
+   "statement": "Shailesh Jejurikar will become President and Chief Executive Officer effective January 1, 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Shailesh Jejurikar (age 58), currently Chief Operating Officer, has been elected President and Chief Executive Officer, effective January 1, 2026"
+  },
+  {
+   "id": "F3",
+   "statement": "Jejurikar's annual base salary will be $1.6 million with a target incentive award equal to 200% of base salary.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "annual base salary of U.S. $1.6 million and will participate in the Company's annual incentive program with a target award equal to 200% of base salary"
+  },
+  {
+   "id": "F4",
+   "statement": "Moeller's annual base salary will be $1.2 million with a target incentive award equal to 150% of base salary.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "annual base salary of U.S. $1.2 million and will participate in the Company's annual incentive program with a target award equal to 150% of base salary"
+  },
+  {
+   "id": "F5",
+   "statement": "The Board approved a long‑term incentive award for Jejurikar valued at $14 million, with about 50% in the Performance Stock Program.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "long-term incentive award valued at $14 million, with approximately 50% of the long-term incentive value in the Company’s Performance Stock Program"
+  },
+  {
+   "id": "F6",
+   "statement": "The Board approved a long‑term incentive award for Moeller valued at $15 million, with about 50% in the Performance Stock Program.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "long-term incentive award valued at $15 million, with approximately 50% of the long-term incentive value in the Company’s Performance Stock Program"
+  },
+  {
+   "id": "F7",
+   "statement": "If elected to the Board, Jejurikar will not receive any fees for board service.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "If elected to the Board by shareholders in October 2025, Mr. Jejurikar will not receive any fees for his service on the Board of Directors"
+  },
+  {
+   "id": "F8",
+   "statement": "The company issued a news release on July 28, 2025 announcing the executive changes, filed as Exhibit 99.1 under Regulation FD.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The Company issued a news release on July 28, 2025, announcing the election of Mr. Jejurikar and the changes to Mr. Moeller’s role."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "f80ea1c4b01880e3824eb19b8652666da21c6d0837306c93f03c395a9120458a"
+ ]
+}

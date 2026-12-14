@@ -1,0 +1,49 @@
+{
+ "filing_id": "0001193125-24-025992",
+ "form": "8-K",
+ "accepted_utc": "2024-02-07T14:10:06.000Z",
+ "ok": true,
+ "summary": "The filing reports several senior leadership changes, including a retirement, a promotion and expanded responsibilities for a group president. It also restates fiscal 2023 net sales of $20.1 billion and joint‑venture sales of $1.0 billion.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Effective February 16, 2024, Jonathan J. Nudi will serve as Group President, Pet, International, and North America Foodservice.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Effective February 16, 2024, Mr. Nudi will serve as Group President, Pet, International, and North America Foodservice."
+  },
+  {
+   "id": "F2",
+   "statement": "Shawn O’Grady, Group President of North America Foodservice, will retire and move into a Senior Advisor role until his retirement early this summer.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "General Mills (NYSE: GIS) today announced the retirement of Shawn O’Grady, Group President, North America Foodservice (NAF)."
+  },
+  {
+   "id": "F3",
+   "statement": "Pankaj Sharma will be promoted to Segment President of North America Foodservice effective February 16, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Pankaj Sharma, currently President, U.S. Meals & Baking Solutions operating unit, will be promoted to Segment President, NAF."
+  },
+  {
+   "id": "F4",
+   "statement": "General Mills generated fiscal 2023 net sales of U.S. $20.1 billion.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "General Mills generated fiscal 2023 net sales of U.S. $20.1 billion."
+  },
+  {
+   "id": "F5",
+   "statement": "The company’s share of non-consolidated joint venture net sales totaled U.S. $1.0 billion.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "the company’s share of non-consolidated joint venture net sales totaled U.S. $1.0 billion."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "1c8576384f5672e7fa79113c7bc6a1c2311b9705dddc5008e9ddb3885f8e7788"
+ ]
+}

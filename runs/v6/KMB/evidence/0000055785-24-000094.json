@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000055785-24-000094",
+ "form": "10-Q",
+ "accepted_utc": "2024-10-22T16:06:13.000Z",
+ "ok": true,
+ "summary": "Kimberly-Clark reported lower net sales but higher operating profit and net income for Q3 2024 versus the prior year. The company also recorded transformation charges, realized a gain on the PPE sale, increased cash flow, repurchased shares and reduced total debt.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the three months ended September 30, 2024 were $5.0 billion, a 4% decrease versus the prior year, while organic sales grew 1%.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales of $5.0 billion decreased 4% compared to the prior year, while organic sales grew 1%."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit for the three months ended September 30, 2024 was $1.2 billion, up from $774 million in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating profit was $1.2 billion compared to $774 in the prior year."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income attributable to Kimberly-Clark for the three months ended September 30, 2024 was $907 million, up from $587 million a year earlier, with diluted EPS of $2.69 versus $1.73.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Income Attributable to Kimberly-Clark Corporation was $907 compared to $587 in the prior year, and diluted earnings per share were $2.69 compared to $1.73 in the prior year."
+  },
+  {
+   "id": "F4",
+   "statement": "Transformation initiative charges for the three months ended September 30, 2024 were $124 million pre‑tax ($106 million after‑tax).",
+   "category": "results",
+   "direction": "negative",
+   "quote": "For the three months ended September 30, 2024, total transformation initiative charges were $124 pre-tax ($106 after-tax)."
+  },
+  {
+   "id": "F5",
+   "statement": "The sale of the PPE business generated a pre‑tax gain of $566 million ($453 million after‑tax).",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "Upon closure of the transaction, a pre-tax gain of $566 ($453 after-tax) was recognized in Other (income) and expense, net."
+  },
+  {
+   "id": "F6",
+   "statement": "During the three months ended September 30, 2024 the company repurchased a total of 4,180,230 shares under its authorized share repurchase program.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total 4,180,230 (a) Share repurchases were made pursuant to a share repurchase program authorized by our Board of Directors on January 22, 2021"
+  },
+  {
+   "id": "F7",
+   "statement": "Cash provided by operations for the nine months ended September 30, 2024 was $2.4 billion, up from $2.3 billion a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash provided by operations was $2.4 billion during the nine months ended September 30, 2024 compared to $2.3 billion in the prior year."
+  },
+  {
+   "id": "F8",
+   "statement": "Total debt decreased to $7.5 billion as of September 30, 2024 from $8.0 billion on December 31, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "As of September 30, 2024 and December 31, 2023, total debt was $7.5 billion and $8.0 billion, respectively."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "56a33e638a3b99b712b0fad306d6ee1edf93eb818bb188979e76f6cfcaaa575f"
+ ]
+}

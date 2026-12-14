@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000317540-25-000020",
+ "form": "8-K/A",
+ "accepted_utc": "2025-02-20T21:07:48.000Z",
+ "ok": true,
+ "summary": "The amendment details the consulting agreement for former CFO F. Scott Anthony and the compensation package for new CFO Matthew J. Blickley. These items relate to management changes and compensation.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "During the consulting term from April 1, 2025 through December 31, 2025, the Company will pay Mr. Anthony $20,833.33 per month.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "During the Term of the Consulting Agreement, the Company shall pay Mr. Anthony $20,833.33 per month."
+  },
+  {
+   "id": "F2",
+   "statement": "Effective April 1, 2025, Matthew J. Blickley’s base salary as Executive Vice President and Chief Financial Officer will be $500,000 per year.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "(i) his base salary will be $500,000,"
+  },
+  {
+   "id": "F3",
+   "statement": "Blickley’s target annual bonus under the Annual Bonus Plan will be 75% of his $500,000 base salary.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "he will continue to participate in the Company’s Annual Bonus Plan with a new target bonus award of 75% of his base salary,"
+  },
+  {
+   "id": "F4",
+   "statement": "Blickley’s target award under the Long-Term Performance Plan will be 75% of his base salary.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "he will continue to participate in the Company’s Long-Term Performance Plan, with a new target award of 75% of his base salary,"
+  },
+  {
+   "id": "F5",
+   "statement": "Blickley will receive an executive allowance of $15,000 per year.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "he will continue to receive an executive allowance of $15,000 per year."
+  },
+  {
+   "id": "F6",
+   "statement": "The Consulting Agreement will automatically renew at the end of each term for a further period of one year unless either party provides written notice of termination.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The Consulting Agreement will automatically renew at the end of each Term for a further period of one year, unless Mr. Anthony or the Company provides written notice of termination."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e7862960eaaa91f40544162eb67edb482c3367c56895aaae20728a83dbd4b654"
+ ]
+}

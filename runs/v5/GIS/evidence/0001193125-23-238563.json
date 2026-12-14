@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-23-238563",
+ "form": "10-Q",
+ "accepted_utc": "2023-09-20T20:08:22.000Z",
+ "ok": true,
+ "summary": "General Mills reported modest net sales growth but a decline in operating profit, margin and earnings per share for the first quarter of fiscal 2024. Cash outflows for investing and financing activities fell, while dividend payments rose.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 4 percent to $4,904.7 million in the first quarter of fiscal 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 4,904.7 4 %"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit decreased 14 percent to $930.0 million in the first quarter of fiscal 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit 930.0 (14) %"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit margin fell 400 basis points to 19.0 percent in the first quarter of fiscal 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating profit margin of 19.0 percent decreased 400 basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share declined 16 percent to $1.14 in the first quarter of fiscal 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted earnings per share $ 1.14 (16) %"
+  },
+  {
+   "id": "F5",
+   "statement": "SG&A expenses increased $48 million to $839 million in the first quarter of fiscal 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SG&A expenses increased $48 million to $839 million in the first quarter of fiscal 2024"
+  },
+  {
+   "id": "F6",
+   "statement": "Cash used by investing activities was $136 million in the first quarter of fiscal 2024, down from $266 million in the same quarter of fiscal 2023.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Cash used by investing activities during the first quarter of fiscal 2024 was $136 million compared to cash provided by investing activities of $266 million for the same period in fiscal 2023."
+  },
+  {
+   "id": "F7",
+   "statement": "Cash used by financing activities decreased to $334 million in the first quarter of fiscal 2024 from $609 million in the same quarter of fiscal 2023.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Cash used by financing activities during the first quarter of fiscal 2024 was $334 million compared to $609 million of cash used by financing activities in the same period in fiscal 202 3."
+  },
+  {
+   "id": "F8",
+   "statement": "Dividends paid increased to $348 million in the first quarter of fiscal 2024, up from $325 million in the same period last year.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "We paid $348 million of dividends in the first quarter of fiscal 2024, compared to $325 million in the same period last year."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "f58e80b6d1735f809572c9f2ae87092995d3b9b0431733285a6f5bf1ca7bed48"
+ ]
+}

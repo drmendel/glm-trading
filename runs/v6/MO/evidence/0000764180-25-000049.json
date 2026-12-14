@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000764180-25-000049",
+ "form": "10-Q",
+ "accepted_utc": "2025-04-29T11:26:00.000Z",
+ "ok": true,
+ "summary": "Altria reported a sharp decline in reported net earnings and operating income for Q1 2025, while adjusted earnings showed modest improvement. The company also recorded a large goodwill impairment and noted growth in the e‑vapor market with a high share of illicit products.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "For the three months ended March 31, 2025, Altria recorded a non-cash goodwill impairment of $873 million.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded a non-cash goodwill impairment of $873 million for the three months ended March 31, 2025"
+  },
+  {
+   "id": "F2",
+   "statement": "Reported net earnings of $1,077 million decreased $1,052 million (49.4%) compared with the same period last year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Reported net earnings of $1,077 million decreased $1,052 million (49.4%)"
+  },
+  {
+   "id": "F3",
+   "statement": "Adjusted net earnings of $2,089 million increased $43 million (2.1%) versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted net earnings of $2,089 million increased $43 million (2.1%)"
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted diluted EPS of $1.23 increased by 6.0% versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted diluted EPS of $1.23 increased by 6.0%"
+  },
+  {
+   "id": "F5",
+   "statement": "Net revenues, which include excise taxes billed to customers, decreased $317 million (5.7%) year over year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net revenues, which include excise taxes billed to customers, decreased $317 million (5.7%)"
+  },
+  {
+   "id": "F6",
+   "statement": "Operating income decreased $886 million (33.1%) compared with the same quarter last year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating income decreased $886 million (33.1%)"
+  },
+  {
+   "id": "F7",
+   "statement": "Altria estimates the e‑vapor category grew approximately 30% versus the prior 12‑month period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "we estimate the e-vapor category grew approximately 30% versus the prior 12-month period"
+  },
+  {
+   "id": "F8",
+   "statement": "Illicit products now represent more than 60% of the e‑vapor category.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "illicit products now represent more than 60% of the e-vapor category"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "c1dce743bf9036c847081136a219bc5d568c7f5058fda44d00840d4fb93e66d6"
+ ]
+}

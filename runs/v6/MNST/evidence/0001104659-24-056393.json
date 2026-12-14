@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001104659-24-056393",
+ "form": "8-K",
+ "accepted_utc": "2024-05-02T20:13:14.000Z",
+ "ok": true,
+ "summary": "Monster Beverage reported solid first‑quarter growth, with higher net sales, gross margin and net income, while also announcing a planned $3 billion tender offer and continued share repurchases. Liquidity improved with higher cash balances, though the effective tax rate rose.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the 2024 first quarter increased 11.8 percent to $1.90 billion, from $1.70 billion in the comparable period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the 2024 first quarter increased 11.8 percent to $1.90 billion, from $1.70 billion in the comparable period last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit as a percentage of net sales for the 2024 first quarter was 54.1 percent, compared with 52.8 percent in the 2023 first quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit as a percentage of net sales for the 2024 first quarter was 54.1 percent, compared with 52.8 percent in the 2023 first quarter."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income for the 2024 first quarter increased 11.2 percent to $442.0 million, from $397.4 million in the 2023 first quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the 2024 first quarter increased 11.2 percent to $442.0 million, from $397.4 million in the 2023 first quarter."
+  },
+  {
+   "id": "F4",
+   "statement": "Operating expenses for the 2024 first quarter were $485.1 million, compared with $412.8 million in the 2023 first quarter.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Operating expenses for the 2024 first quarter were $485.1 million, compared with $412.8 million in the 2023 first quarter."
+  },
+  {
+   "id": "F5",
+   "statement": "During the 2024 first quarter, the Company purchased approximately 1.8 million shares of its common stock at an average purchase price of $54.96 per share, for a total amount of $97.2 million (excluding broker commissions).",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "During the 2024 first quarter, the Company purchased approximately 1.8 million shares of its common stock at an average purchase price of $54.96 per share, for a total amount of $97.2 million (excluding broker commissions)."
+  },
+  {
+   "id": "F7",
+   "statement": "Cash and cash equivalents increased to $2,576,524 thousand as of March 31, 2024, from $2,297,675 thousand at the end of 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 2,576,524 $ 2,297,675"
+  },
+  {
+   "id": "F8",
+   "statement": "The effective tax rate for the 2024 first quarter was 23.5 percent, compared with 20.1 percent in the 2023 first quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "The effective tax rate for the 2024 first quarter was 23.5 percent, compared with 20.1 percent in the 2023 first quarter."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "The Company intends to commence a modified “Dutch Auction” tender offer for up to $3.0 billion in value of shares of its common stock.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "The Company intends to commence a modified “Dutch Auction” tender offer for up to $3.0 billion in value of shares of its common stock.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "9a7b9e6e7375d51b8ca82d569fc046f5b466573bd87908f36460e56d53719af9"
+ ]
+}

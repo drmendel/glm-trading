@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000077476-25-000025",
+ "form": "8-K",
+ "accepted_utc": "2025-05-09T20:27:04.000Z",
+ "ok": true,
+ "summary": "PepsiCo’s 2025 Annual Meeting resulted in the election of 15 directors, ratification of its auditor and approval of executive compensation. Shareholders rejected several governance proposals concerning sweetener risk, racial equity, biodiversity and sustainable packaging.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "At the 2025 Annual Meeting, shareholders elected 15 directors, each receiving between 919,746,560 and 998,937,777 votes in favor.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The following 15 persons were elected to serve as directors of PepsiCo: Nominee For Against Abstain Broker Non-Votes Segun Agbaje 997,084,816 6,133,424 3,366,147 175,136,261"
+  },
+  {
+   "id": "F2",
+   "statement": "Shareholders ratified KPMG LLP as the independent registered public accounting firm for fiscal year 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The shareholders ratified the appointment of KPMG LLP as the independent registered public accounting firm for PepsiCo for fiscal year 2025: For 1,093,424,839 Against 85,680,360 Abstain 2,615,449"
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholders approved, on an advisory basis, PepsiCo’s executive compensation at the 2025 Annual Meeting.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "The shareholders approved, on an advisory basis, PepsiCo’s executive compensation: For 866,270,459 Against 131,062,509 Abstain 9,251,419 Broker Non-Votes 175,136,261"
+  },
+  {
+   "id": "F4",
+   "statement": "Shareholders voted against a proposal for a third‑party assessment on non‑sugar sweetener risks.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "The shareholders voted against a shareholder proposal regarding a third-party assessment on non-sugar sweetener risks: For 111,189,815 Against 875,831,227 Abstain 19,563,345 Broker Non-Votes 175,136,261"
+  },
+  {
+   "id": "F5",
+   "statement": "Shareholders voted against a proposal for a third‑party racial equity audit.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "The shareholders voted against a shareholder proposal regarding a third-party racial equity audit: For 176,085,051 Against 811,996,840 Abstain 18,502,496 Broker Non-Votes 175,136,261"
+  },
+  {
+   "id": "F6",
+   "statement": "Shareholders voted against a proposal for a report on biodiversity and nature‑loss risks.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "The shareholders voted against a shareholder proposal regarding a report on risks related to biodiversity and nature loss: For 174,760,012 Against 815,059,599 Abstain 16,764,776 Broker Non-Votes 175,136,261"
+  },
+  {
+   "id": "F7",
+   "statement": "Shareholders voted against a proposal for sustainable packaging policies for plastics.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "The shareholders voted against a shareholder proposal regarding sustainable packaging policies for plastics: For 154,283,732 Against 835,765,524 Abstain 16,535,131 Broker Non-Votes 175,136,261"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9019be7a32d777b2774af20d6aed2c6e69b376731f86bee599e88ce49401e11c"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000764180-25-000111",
+ "form": "10-Q",
+ "accepted_utc": "2025-07-30T11:22:57.000Z",
+ "ok": true,
+ "summary": "The filing reports declines in cigarette volumes and earnings, offset by growth in nicotine pouch share and adjusted earnings. It also notes a large goodwill impairment and ongoing share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The discount share of the cigarette category reached 31.2% in Q2 2025, up 1.9 share points versus Q2 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "For the second quarter of 2025, the discount share of the cigarette category reached 31.2%, an increase of 1.9 share points versus the second quarter of 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "Domestic cigarette industry volume declined 8.5% in Q2 2025 versus Q2 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "total estimated domestic cigarette industry volume declined by 8.5% in the second quarter of 2025 versus the second quarter of 2024."
+  },
+  {
+   "id": "F3",
+   "statement": "U.S. nicotine pouch share grew to 52.0% of the oral tobacco category, up 10.0 share points versus Q2 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "to 52.0% of the U.S. oral tobacco category, an increase of 10.0 share points versus the second quarter of 2024."
+  },
+  {
+   "id": "F4",
+   "statement": "Reported net earnings for the six months ended June 30, 2025 were $3,455 million, down 41.8% from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Reported net earnings of $3,455 million decreased $2,477 million (41.8%)"
+  },
+  {
+   "id": "F5",
+   "statement": "Adjusted net earnings for the six months ended June 30, 2025 increased 4.3% to $4,522 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted net earnings of $4,522 million increased $188 million (4.3%)"
+  },
+  {
+   "id": "F8",
+   "statement": "Fewer shares outstanding were due to share repurchases under the company’s buyback programs.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Fewer shares outstanding were due to shares we repurchased under our share repurchase programs."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "A non‑cash goodwill impairment of $873 million was recorded for the e‑vapor reporting unit in the six months ended June 30, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded a non‑cash impairment charge of $873 million to reduce the carrying value of the e‑vapor reporting unit goodwill",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Asset impairment, exit and implementation costs for the six months ended June 30, 2025 were $903 million, primarily the $873 million goodwill impairment.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "We recorded pre‑tax charges of $903 million, which consisted primarily of a non‑cash impairment charge of $873 million to reduce the carrying value of the e‑vapor reporting unit goodwill",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "b4f6c18c548027aff36e118d06d121b68f624ea3a44828a0d7e3da79d086e349"
+ ]
+}

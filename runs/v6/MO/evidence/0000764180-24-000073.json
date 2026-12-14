@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000764180-24-000073",
+ "form": "8-K",
+ "accepted_utc": "2024-05-20T18:47:54.000Z",
+ "ok": true,
+ "summary": "Altria reported the results of its 2024 Annual Meeting, including director elections, auditor ratification, and shareholder votes. Several shareholder proposals were defeated, indicating support for current management policies.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "There were 1,395,475,191 shares of Altria’s common stock represented in person or by proxy at the Annual Meeting, constituting 81.24% of outstanding shares on March 25, 2024.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "There were 1,395,475,191 shares of Altria’s common stock represented in person or by proxy at the Annual Meeting, constituting 81.24% of outstanding shares on March 25, 2024"
+  },
+  {
+   "id": "F2",
+   "statement": "All nominees were duly elected as directors of Altria.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "All nominees were duly elected as directors of Altria."
+  },
+  {
+   "id": "F3",
+   "statement": "The selection of the Independent Registered Public Accounting Firm was ratified.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The selection of the Independent Registered Public Accounting Firm was ratified."
+  },
+  {
+   "id": "F4",
+   "statement": "The non‑binding advisory vote to approve the compensation of Altria’s named executive officers was approved on an advisory basis.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "The proposal was approved on an advisory basis."
+  },
+  {
+   "id": "F5",
+   "statement": "Shareholder proposal on political and lobbying expenditures was defeated.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "13,973,035 349,041,084 The proposal was defeated."
+  },
+  {
+   "id": "F6",
+   "statement": "Shareholder proposal on extended producer responsibility laws for spent tobacco filters was defeated.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "14,959,594 349,041,084 The proposal was defeated."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "77ab2930ab0ba563c679e30d8e85e024cf7093da93fc51bcea7529501f43dc7c"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000909832-25-000105",
+ "form": "8-K",
+ "accepted_utc": "2025-10-15T20:30:30.000Z",
+ "ok": true,
+ "summary": "Costco's board declared a quarterly cash dividend of $1.30 per share on October 15, 2025, payable on November 14, 2025 to shareholders of record as of October 31, 2025. The announcement provides a positive cash return to shareholders.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board of Directors declared a quarterly cash dividend of $1.30 per share on October 15, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Board of Directors declared a quarterly cash dividend on the Company's common stock of $1.30 per share."
+  },
+  {
+   "id": "F2",
+   "statement": "The dividend is payable on November 14, 2025 to shareholders of record as of October 31, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The dividend was declared on October 15, 2025, and is payable November 14, 2025, to shareholders of record at the close of business on October 31, 2025."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d00db1111a1438b36da572b874ee5b022eb73cfaad305554d75c91bc71349b8a"
+ ]
+}

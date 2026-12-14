@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000047111-25-000008",
+ "form": "8-K",
+ "accepted_utc": "2025-01-15T21:22:38.000Z",
+ "ok": true,
+ "summary": "The filing announces the planned retirement of CEO Michele G. Buck and details her compensation arrangements. It also reaffirms the 2024 outlook and outlines the search for a successor.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Michele G. Buck, Chairman, President and CEO, will retire from Hershey effective June 30, 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Michele G. Buck, the Company’s Chairman of the Board of Directors, President and Chief Executive Officer, intends to retire from the Company effective June 30, 2026."
+  },
+  {
+   "id": "F2",
+   "statement": "Ms. Buck will receive a retention bonus of $8,500,000, with $3,500,000 payable around January 31, 2025 and $5,000,000 payable 60 days after June 30, 2026.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "retention bonus of $8,500,000, of which $3,500,000 will be paid on or about January 31, 2025, and $5,000,000 will be paid 60 days following June 30, 2026"
+  },
+  {
+   "id": "F3",
+   "statement": "Her 2025 target long‑term incentive awards are set at $8,750,000, comprising 35% time‑based RSUs and 65% performance stock units.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Ms. Buck’s 2025 target long-term incentive awards will be $8,750,000, of which 35% will consist of time-based restricted stock units and 65% will consist of performance stock units"
+  },
+  {
+   "id": "F4",
+   "statement": "Her 2026 target long‑term incentive award is $4,375,000, consisting entirely of time‑based restricted stock units.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Ms. Buck’s 2026 target long-term incentive award will be $4,375,000 and will consist of 100% time-based restricted stock units"
+  },
+  {
+   "id": "F5",
+   "statement": "During the consulting period, Ms. Buck will be paid a monthly consulting fee of $41,666.66.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "Ms. Buck will receive a monthly consulting fee of $41,666.66 during the Consulting Period"
+  },
+  {
+   "id": "F6",
+   "statement": "Hershey reaffirms its full‑year 2024 financial outlook and plans to issue its 2025 outlook with the February earnings release.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "Hershey reaffirms its previously announced full-year 2024 financial outlook and intends to provide its 2025 outlook in connection with its regularly scheduled earnings release in February."
+  },
+  {
+   "id": "F7",
+   "statement": "The Board has formed a special committee to conduct the search for Hershey’s next CEO, considering both external and internal candidates.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The Board has appointed a special committee to direct the search for the Company’s next CEO and will consider external and internal candidates"
+  },
+  {
+   "id": "F8",
+   "statement": "Ms. Buck’s current annual base salary is $1,400,000 with an annual target bonus equal to 160% of that salary.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "reflect Ms. Buck’s current annual base salary of $1,400,000 and her current annual target bonus of 160% of base salary"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ba77aad0121cdc74673addc93d871dc8aa8097348b9edf3ac181b3619595b4d8"
+ ]
+}

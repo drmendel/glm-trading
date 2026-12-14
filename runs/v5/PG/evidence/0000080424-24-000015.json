@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000080424-24-000015",
+ "form": "8-K",
+ "accepted_utc": "2024-01-23T15:01:34.000Z",
+ "ok": true,
+ "summary": "The filing only announces the release of second quarter results and provides informational slides, without disclosing any specific financial or operational figures. No price‑relevant facts could be extracted from the provided text.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "da1625b97a449f925ef2c78db5b00af1d8e5d263e956d0ba1d945db21c817e49"
+ ]
+}

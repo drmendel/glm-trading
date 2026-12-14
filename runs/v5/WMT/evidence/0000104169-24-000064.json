@@ -1,0 +1,35 @@
+{
+ "filing_id": "0000104169-24-000064",
+ "form": "8-K",
+ "accepted_utc": "2024-03-28T21:08:43.000Z",
+ "ok": true,
+ "summary": "Walmart disclosed that an executive entered a Rule 10b5-1 stock trading plan that will result in periodic share sales and requires ongoing stock ownership. The plan sets a $4 million aggregate sale limit and a minimum price threshold for each transaction.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Mr. Bartlett will sell $166,667 worth of Walmart common stock each month from June 2024 through May 2026, subject to a minimum stock price threshold.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Mr. Bartlett will sell $166,667 worth of the Company’s common stock on a specified date each month beginning in June 2024 through May 2026, subject to a minimum stock price threshold."
+  },
+  {
+   "id": "F2",
+   "statement": "The maximum aggregate amount of Walmart common stock that may be sold under the plan is $4,000,000.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The maximum aggregate dollar amount of common stock that may be sold under the Plan is $4,000,000."
+  },
+  {
+   "id": "F3",
+   "statement": "Mr. Bartlett must hold Walmart stock equal in value to at least five times his base salary under the company’s stock ownership guidelines.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Mr. Bartlett continues to be subject to the Company’s stock ownership guidelines, under which he is required to hold Company stock equal in value to at least five times his base salary."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "71050c3f8fe679cabe7084ee7a6235af9f45a287a997365ce7f0d0e3a8c632c4"
+ ]
+}

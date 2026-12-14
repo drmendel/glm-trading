@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000909832-25-000164",
+ "form": "8-K",
+ "accepted_utc": "2025-12-11T21:22:04.000Z",
+ "ok": true,
+ "summary": "Costco reported solid growth in sales, earnings and cash generation for Q1 FY2026. The company also saw a modest reduction in its tax benefit and a slight decrease in long‑term debt.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the first quarter increased 8.2 percent, to $65.98 billion, from $60.99 billion last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the first quarter increased 8.2 percent, to $65.98 billion, from $60.99 billion last year."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income for the quarter was $2,001 million, $4.50 per diluted share, compared to $1,798 million, $4.04 per diluted share, last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income for the quarter was $2,001 million, $4.50 per diluted share, compared to $1,798 million, $4.04 per diluted share, last year."
+  },
+  {
+   "id": "F4",
+   "statement": "This year’s results included a tax benefit of $72 million, $0.16 per diluted share, related to stock‑based compensation, which last year was $100 million, $0.22 per diluted share.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "This year’s results included a tax benefit of $72 million, $0.16 per diluted share, related to stock-based compensation, which last year was $100 million, $0.22 per diluted share."
+  },
+  {
+   "id": "F5",
+   "statement": "Operating income rose to $2,463 million from $2,196 million in the prior period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Selling, general and administrative 6,334 5,846 Operating income 2,463 2,196"
+  },
+  {
+   "id": "F6",
+   "statement": "Cash and cash equivalents increased to $16,217 million from $14,161 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 16,217 $ 14,161"
+  },
+  {
+   "id": "F7",
+   "statement": "Long‑term debt, excluding the current portion, decreased to $5,666 million from $5,713 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Long-term debt, excluding current portion 5,666 5,713"
+  },
+  {
+   "id": "F8",
+   "statement": "Digitally‑enabled comparable sales grew 20.5 percent, unchanged after excluding gasoline price and foreign‑exchange impacts.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Digitally-Enabled 20.5% 20.5% *Excluding the impacts from changes in gasoline prices and foreign exchange."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Comparable sales for the first quarter fiscal 2026 were as follows: ... Total Company 6.4% 6.4%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Comparable sales for the first quarter fiscal 2026 were as follows: 12 Weeks Adjusted* U.S. 5.9% 5.9% Canada 6.5% 9.0% Other International 8.8% 6.8% Total Company 6.4% 6.4%",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "c7f8a03f6556c44d6f97da76e088e3b2283dfa1b2a0eba4aec90c3fb555154e9"
+ ]
+}

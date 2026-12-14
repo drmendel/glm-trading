@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000047111-25-000050",
+ "form": "8-K",
+ "accepted_utc": "2025-05-08T20:18:33.000Z",
+ "ok": true,
+ "summary": "The 8‑K reports the results of the 2025 Annual Meeting of Stockholders, including the election of directors, ratification of Ernst & Young as auditor, and approval of executive compensation. No financial or operational data were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "At the 2025 Annual Meeting of Stockholders held May 6, 2025, Michele G. Buck was elected director with 647,325,156 votes for.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Michele G. Buck 647,325,156 254,067 18,392,015"
+  },
+  {
+   "id": "F2",
+   "statement": "At the 2025 Annual Meeting of Stockholders held May 6, 2025, Timothy W. Curoe was elected director with 653,987,740 votes for.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Timothy W. Curoe 653,987,740 156,609 18,392,015"
+  },
+  {
+   "id": "F3",
+   "statement": "At the 2025 Annual Meeting of Stockholders held May 6, 2025, Mary Kay Haben was elected director with 649,011,051 votes for.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Mary Kay Haben 649,011,051 158,219 18,392,015"
+  },
+  {
+   "id": "F4",
+   "statement": "At the 2025 Annual Meeting of Stockholders held May 6, 2025, shareholders ratified Ernst & Young LLP as the independent auditor for fiscal year ending December 31, 2025 with 671,955,607 votes for.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Votes For Votes Against Abstentions 671,955,607 1,028,265 200,796"
+  },
+  {
+   "id": "F5",
+   "statement": "At the 2025 Annual Meeting of Stockholders held May 6, 2025, shareholders approved the named executive officer compensation on a non‑binding advisory basis with 625,026,511 votes for.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Votes For Votes Against Abstentions Broker Non-Votes 625,026,511 29,266,381 499,761 18,392,015"
+  },
+  {
+   "id": "F6",
+   "statement": "At the 2025 Annual Meeting of Stockholders held May 6, 2025, Deirdre A. Mahlan was elected director of the Common Stock class with 107,877,181 votes for.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Deirdre A. Mahlan 107,877,181 155,286 18,389,385"
+  },
+  {
+   "id": "F7",
+   "statement": "At the 2025 Annual Meeting of Stockholders held May 6, 2025, Kevin M. Ozan was elected director of the Common Stock class with 106,947,527 votes for.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Kevin M. Ozan 106,947,527 162,955 18,389,385"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "198944038a3f63b26e636e4121882693da02965e818c033dd794e360fb85d191"
+ ]
+}

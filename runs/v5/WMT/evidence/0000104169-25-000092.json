@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000104169-25-000092",
+ "form": "8-K",
+ "accepted_utc": "2025-06-06T20:43:53.000Z",
+ "ok": true,
+ "summary": "Walmart held its annual shareholders’ meeting, electing directors, ratifying auditors and approving a new stock incentive plan. Several shareholder ESG proposals were rejected.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "As of April 11, 2025, there were 8,000,886,911 shares of Walmart’s common stock outstanding.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "there were 8,000,886,911 shares of the Company’s common stock outstanding, with each share entitled to one vote."
+  },
+  {
+   "id": "F2",
+   "statement": "Shareholders approved the ratification of Ernst & Young LLP as independent accountants for the fiscal year ending January 31, 2026.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "approved the ratification of the appointment of Ernst & Young LLP to serve as the Company’s independent registered accountants for the fiscal year ending January 31, 2026."
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholders approved the Walmart Inc. Stock Incentive Plan of 2025, which may dilute existing equity.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "voted upon, adopted, and approved the Walmart Inc. Stock Incentive Plan of 2025."
+  },
+  {
+   "id": "F4",
+   "statement": "Shareholders elected all twelve nominated directors for one‑year terms.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "elected for one-year terms all twelve persons nominated for election as directors as set forth in the Company’s proxy statement dated April 24, 2025."
+  },
+  {
+   "id": "F5",
+   "statement": "Shareholders rejected a proposal for a third‑party assessment of law‑enforcement information‑request policies.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "voted upon and rejected a shareholder proposal requesting a third-party assessment of company policies regarding law enforcement information requests related to medication use by customers and employees."
+  },
+  {
+   "id": "F6",
+   "statement": "Shareholders rejected a proposal requesting a report on reduction of plastic packaging and recyclability claims.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "voted upon and rejected a shareholder proposal requesting a report on reduction of plastic packaging and recyclability claims."
+  },
+  {
+   "id": "F7",
+   "statement": "Shareholders rejected a proposal requesting a racial equity audit.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "voted upon and rejected a shareholder proposal requesting a racial equity audit."
+  },
+  {
+   "id": "F8",
+   "statement": "Shareholders rejected a proposal requesting a report on delays in revising diversity, equity, and inclusion (DEI) initiatives.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "voted upon and rejected a shareholder proposal requesting a report on delays in revising diversity, equity, and inclusion (DEI) Initiatives."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "833411b14e85c29ae1f8dfaf0b411436fde668cb3da8eef7fdd9a2f6fec7d8c8"
+ ]
+}

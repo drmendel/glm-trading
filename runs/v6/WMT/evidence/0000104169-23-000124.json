@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000104169-23-000124",
+ "form": "8-K",
+ "accepted_utc": "2023-11-16T11:59:45.000Z",
+ "ok": true,
+ "summary": "The 8‑K filing only announces a press release and financial presentation that will disclose results for the three and nine months ended October 31, 2023, but no specific financial figures or other price‑relevant information are included. Consequently, there are no extractable facts that could affect the share price in the near term.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9259d06ba441091071d485781cb4657f942e7bdff1bdba4148826c6f858ab6da"
+ ]
+}

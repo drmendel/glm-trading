@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000047111-25-000124",
+ "form": "8-K",
+ "accepted_utc": "2025-08-27T20:09:19.000Z",
+ "ok": true,
+ "summary": "The filing reports the retirement of a board member, Juan R. Perez, effective October 3, 2025. The departure is stated to be unrelated to any disagreement with the Company.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Juan R. Perez will retire from the Board and its Executive, Governance and Finance and Risk Management Committees, effective October 3, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "retire from the Board and its Executive, Governance and Finance and Risk Management Committees, effective October 3, 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "His retirement was not due to any disagreement with the Company on any matter relating to the Company’s operations, policies or practices.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "not due to any disagreement with the Company on any matter relating to the Company’s operations, policies or practices."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "aa750b072c330217a0d678b8b739c13ef226e51a5f6e850387cc533dcd698372"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001104659-25-075211",
+ "form": "8-K",
+ "accepted_utc": "2025-08-07T20:22:43.000Z",
+ "ok": true,
+ "summary": "Monster Beverage reported strong second‑quarter 2025 financial results, with revenue and earnings growth across most segments. The company also disclosed its cash position, share‑repurchase capacity and mixed segment performance.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the 2025 second quarter increased 11.1 percent to $2.11 billion, from $1.90 billion in the same period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the 2025 second quarter increased 11.1 percent to $2.11 billion, from $1.90 billion in the same period last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating income for the 2025 second quarter increased 19.8 percent to $631.6 million, from $527.2 million in the 2024 second quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating income for the 2025 second quarter increased 19.8 percent to $631.6 million, from $527.2 million in the 2024 second quarter."
+  },
+  {
+   "id": "F4",
+   "statement": "Gross profit as a percentage of net sales for the 2025 second quarter increased to 55.7 percent from 53.6 percent in the 2024 second quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit as a percentage of net sales for the 2025 second quarter increased to 55.7 percent from 53.6 percent in the 2024 second quarter."
+  },
+  {
+   "id": "F5",
+   "statement": "During the 2025 second quarter, no shares of the Company’s common stock were repurchased; $500.0 million remained available for repurchase as of August 6, 2025.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "During the 2025 second quarter, no shares of the Company’s common stock were repurchased. As of August 6, 2025, approximately $500.0 million remained available for repurchase under the previously authorized repurchase program."
+  },
+  {
+   "id": "F6",
+   "statement": "Cash and cash equivalents increased to $1,926,927 thousand at June 30, 2025, from $1,533,287 thousand at December 31, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 1,926,927 $ 1,533,287"
+  },
+  {
+   "id": "F7",
+   "statement": "Net sales for the Strategic Brands segment increased 18.9 percent to $129.9 million for the 2025 second quarter, from $109.2 million in the 2024 second quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the Company’s Strategic Brands segment, which primarily includes the various energy drink brands acquired from The Coca-Cola Company, as well as the Company’s affordable energy brands Predator® and Fury®, increased 18.9 percent to $129.9 million for the 2025 second quarter, from $109.2 million in the 2024 second quarter."
+  },
+  {
+   "id": "F8",
+   "statement": "Net sales for the Alcohol Brands segment decreased 8.6 percent to $38.0 million for the 2025 second quarter, from $41.6 million in the 2024 second quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales for the Alcohol Brands segment, which is comprised of various craft beers, flavored malt beverages and hard seltzers, decreased 8.6 percent to $38.0 million for the 2025 second quarter, from $41.6 million in the 2024 second quarter."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Net income per diluted share for the 2025 second quarter increased 21.1 percent to $0.50, from $0.41 in the 2024 quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income per diluted share for the 2025 second quarter increased 21.1 percent to $0.50, from $0.41 in the 2024 quarter.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "297a791f7755816982f626c9e5695c70af4190ce3eccbe34b53f2ff148cc6417"
+ ]
+}

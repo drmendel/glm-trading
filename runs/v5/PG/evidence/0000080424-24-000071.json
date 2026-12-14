@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000080424-24-000071",
+ "form": "8-K",
+ "accepted_utc": "2024-07-30T11:01:57.000Z",
+ "ok": true,
+ "summary": "Procter & Gamble reported modest FY2024 sales and earnings growth, a dividend increase and share repurchases, while forecasting higher EPS and sales growth for FY2025. The company also disclosed expected restructuring charges.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Fiscal year 2024 net sales were $84.0 billion, a 2% increase versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Sales $84.0 $82.0 +2%"
+  },
+  {
+   "id": "F2",
+   "statement": "Fiscal year 2024 diluted earnings per share were $6.02, up 2% from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted EPS $6.02 $5.90 +2%"
+  },
+  {
+   "id": "F3",
+   "statement": "Fiscal year 2024 core earnings per share were $6.59, a 12% increase versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Core EPS $6.59 $5.90 +12%"
+  },
+  {
+   "id": "F4",
+   "statement": "Fourth‑quarter 2024 diluted earnings per share were $1.27, a 7% decline versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted EPS $1.27 $1.37 (7)%"
+  },
+  {
+   "id": "F6",
+   "statement": "The company returned over $14 billion to shareholders in FY2024 via $9.3 billion in dividends and $5 billion of share repurchases.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Company returned over $14 billion of value to shareholders in fiscal 2024 via $9.3 billion in dividend payments and $5 billion of share repurchases."
+  },
+  {
+   "id": "F7",
+   "statement": "P&G expects fiscal 2025 diluted EPS to grow 10%–12% versus FY2024 GAAP EPS of $6.02.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "P&G expects fiscal 2025 diluted net earnings per share growth in the range of 10% to 12% versus fiscal 2024 GAAP EPS of $6.02."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "Dividends per common share increased 7% to $1.0065.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Dividends per common share $1.0065 $0.9407 7%",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "The company expects to record incremental restructuring charges of $1.0 billion to $1.5 billion after tax.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "The Company expects to record incremental restructuring charges of $1.0 to 1.5 billion after tax",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "090a69d2e54c3088105f90f8d304bca4c9d459f2186e597bd6e2e8c0ca8af0dd"
+ ]
+}

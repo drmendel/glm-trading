@@ -15,7 +15,7 @@ from .prices import fetch_prices, fetch_rates, validate_prices
 def main(argv: list[str] | None = None) -> None:
     p = argparse.ArgumentParser(prog="glm-trading", description=__doc__)
     p.add_argument("--ticker", default="COKE", choices=COMPANIES, help="the workflow's stock (COKE) or a holdout stock")
-    p.add_argument("--workflow", default="v5", choices=WORKFLOWS, help="v5: market volatility sizing; v6: 5 %% volatility target (drawdown limit)")
+    p.add_argument("--workflow", default="v6", choices=WORKFLOWS, help="v6 (default): 5 %% volatility target, small drawdowns; v5: market volatility sizing")
     sub = p.add_subparsers(dest="cmd", required=True)
     f = sub.add_parser("fetch", help="download prices and SEC filings into data/")
     f.add_argument("--refresh", action="store_true", help="re-download even if cached")

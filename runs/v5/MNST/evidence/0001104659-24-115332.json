@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001104659-24-115332",
+ "form": "8-K",
+ "accepted_utc": "2024-11-07T21:22:07.000Z",
+ "ok": true,
+ "summary": "Monster Beverage reported modest sales growth but a notable decline in net and adjusted earnings for the third quarter of 2024. The company also increased its share repurchase activity and incurred legal expenses related to an IP claim.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the 2024 third quarter increased 1.3 percent to $1.88 billion, from $1.86 billion in the comparable period last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the 2024 third quarter increased 1.3 percent to $1.88 billion, from $1.86 billion in the comparable period last year."
+  },
+  {
+   "id": "F2",
+   "statement": "Net income for the 2024 third quarter decreased 18.1 percent to $370.9 million, from $452.7 million in the 2023 third quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income for the 2024 third quarter decreased 18.1 percent to $370.9 million, from $452.7 million in the 2023 third quarter."
+  },
+  {
+   "id": "F3",
+   "statement": "Adjusted net income for the 2024 third quarter decreased 8.8 percent to $392.4 million from adjusted net income of $430.0 million in the 2023 third quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Adjusted net income for the 2024 third quarter decreased 8.8 percent to $392.4 million from adjusted net income of $430.0 million in the 2023 third quarter."
+  },
+  {
+   "id": "F4",
+   "statement": "Operating expenses for the 2024 third quarter were $519.9 million, compared with $473.2 million in the 2023 third quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating expenses for the 2024 third quarter were $519.9 million, compared with $473.2 million in the 2023 third quarter."
+  },
+  {
+   "id": "F5",
+   "statement": "Gross profit as a percentage of net sales for the 2024 third quarter was 53.2 percent, compared with 53.0 percent in the 2023 third quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit as a percentage of net sales for the 2024 third quarter was 53.2 percent, compared with 53.0 percent in the 2023 third quarter."
+  },
+  {
+   "id": "F6",
+   "statement": "The effective tax rate for the 2024 third quarter was 21.8 percent, compared with 22.2 percent in the 2023 third quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The effective tax rate for the 2024 third quarter was 21.8 percent, compared with 22.2 percent in the 2023 third quarter."
+  },
+  {
+   "id": "F7",
+   "statement": "During the 2024 third quarter, the Company purchased approximately 11.3 million shares of its common stock at an average purchase price of $47.32 per share, for a total amount of $534.7 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "During the 2024 third quarter, the Company purchased approximately 11.3 million shares of its common stock at an average purchase price of $47.32 per share, for a total amount of $534.7 million."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "Operating expenses for the 2024 third quarter were adversely impacted by a $16.7 million provision and $1.2 million of Company incurred legal expenses (collectively, the “Hansen Expenses”) in connection with an intellectual property claim.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Operating expenses for the 2024 third quarter were adversely impacted by a $16.7 million provision and $1.2 million of Company incurred legal expenses (collectively, the “Hansen Expenses”) in connection with an intellectual property claim.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "9b6e1dba7a22ca360dca0f11817f2a0c29d5fc3c4177d6fe94c73be4de8dbcca"
+ ]
+}
