@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000317540-25-000053",
+ "form": "10-Q",
+ "accepted_utc": "2025-04-30T20:14:44.000Z",
+ "ok": true,
+ "summary": "The filing reports declines in volume, net sales and net income for Q1 2025, while cash from operations increased and the company announced a $300 million capex target and a 10‑for‑1 stock split. Dividend payments fell sharply and SD&A expenses rose, indicating cost pressures.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Volume was down 6.6% in the first quarter of 2025 compared to the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Volume was down 6.6% in the first quarter of 2025."
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales decreased 0.7% to $1.6 billion in the first quarter of 2025 versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales decreased 0.7% to $1.6 billion in the first quarter of 2025."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income fell to $103.6 million in Q1 2025, a decline of $62.1 million from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income in the first quarter of 2025 was $103.6 million, compared to $165.7 million in the first quarter of 2024, a decline of $62.1 million."
+  },
+  {
+   "id": "F4",
+   "statement": "Cash provided by operating activities increased to $198.2 million in Q1 2025, up $3.9 million from Q1 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "During the first quarter of 2025, cash provided by operating activities was $198.2 million, which was an increase of $3.9 million as compared to the first quarter of 2024."
+  },
+  {
+   "id": "F5",
+   "statement": "The company expects 2025 capital expenditures of approximately $300 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In 2025, we expect capital expenditures to be approximately $300 million."
+  },
+  {
+   "id": "F8",
+   "statement": "SD&A expenses rose $12.1 million, or 2.9%, to $437.3 million in Q1 2025 versus Q1 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Selling, delivery and administrative (“SD&A”) expenses in the first quarter of 2025 increased $12.1 million, or 2.9%."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "Dividend payments dropped to about $22 million in Q1 2025 from $155 million in Q1 2024.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "The Company made dividend payments of approximately $22 million (including a regular cash dividend of $2.50 per share) during the first quarter of 2025, as compared to dividend payments of approximately $155 million ... during the first quarter of 2024.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "The board approved a 10‑for‑1 forward stock split to be effective in late May 2025, pending shareholder approval.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "On March 4, 2025, the Company announced that its Board of Directors had approved a 10-for-1 forward stock split of Common Stock ... to be effected through an amendment to the Company’s Restated Certificate of Incorporation.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "c01e90f5b015e6a6254afbd3e109220965dee08f0de760e9e8cbcd1990027919"
+ ]
+}

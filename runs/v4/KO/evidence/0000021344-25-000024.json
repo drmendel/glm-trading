@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-25-000024",
+ "form": "8-K",
+ "accepted_utc": "2025-04-29T10:58:41.000Z",
+ "ok": true,
+ "summary": "The Form 8‑K reports that The Coca‑Cola Company filed a press release for its first‑quarter 2025 results, but the filing does not contain any financial numbers or other price‑relevant details. Consequently, no extractable facts affecting the share price are present in the document.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "67d987d6de38a8ece6604e03a53415f59278b54b7d09ef252879a0cfe491a44e"
+ ]
+}

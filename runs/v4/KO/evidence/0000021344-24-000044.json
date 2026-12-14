@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021344-24-000044",
+ "form": "10-Q",
+ "accepted_utc": "2024-07-29T19:54:36.000Z",
+ "ok": true,
+ "summary": "The filing reports several mixed performance indicators, including revenue growth, higher gross margins, increased expenses, and a significant impairment charge. Operating income showed a modest quarterly gain but a notable six‑month decline.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company recorded an impairment charge of $760 million on the BodyArmor trademark in the quarter ended June 28, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded an impairment charge of $760 million."
+  },
+  {
+   "id": "F2",
+   "statement": "Net operating revenues for the three months ended June 28, 2024 were $12,363 million, up $391 million (3%) from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $12,363 million, compared to $11,972 million during the three months ended June 30, 2023, an increase of $391 million, or 3%."
+  },
+  {
+   "id": "F3",
+   "statement": "Net operating revenues for the six months ended June 28, 2024 were $23,663 million, up $711 million (3%) from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $23,663 million, compared to $22,952 million during the six months ended June 30, 2023, an increase of $711 million, or 3%."
+  },
+  {
+   "id": "F4",
+   "statement": "Gross profit margin rose to 61.1% for the three months ended June 28, 2024, from 59.0% a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Our gross profit margin increased to 61.1% for the three months ended June 28, 2024, compared to 59.0% for the three months ended June 30, 2023."
+  },
+  {
+   "id": "F5",
+   "statement": "Gross profit margin rose to 61.8% for the six months ended June 28, 2024, from 59.8% a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Our gross profit margin increased to 61.8% for the six months ended June 28, 2024, compared to 59.8% for the six months ended June 30, 2023."
+  },
+  {
+   "id": "F6",
+   "statement": "Selling, general and administrative expenses increased $228 million (7%) for the three months ended June 28, 2024 versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "selling, general and administrative expenses increased $228 million, or 7%, and increased $394 million, or 6%, respectively, versus the prior year."
+  },
+  {
+   "id": "F7",
+   "statement": "Operating income for the three months ended June 28, 2024 rose to $2,632 million, up $231 million (10%) from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating income was $2,632 million, compared to $2,401 million during the three months ended June 30, 2023, an increase of $231 million, or 10%."
+  },
+  {
+   "id": "F8",
+   "statement": "Operating income for the six months ended June 28, 2024 fell to $4,773 million, down $995 million (17%) from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "operating income was $4,773 million, compared to $5,768 million during the six months ended June 30, 2023, a decrease of $995 million, or 17%."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "eb6cafbe5c53e564200216eb3d0c55511f3cccd7b99a3e641b3f60c60d8944f0"
+ ]
+}

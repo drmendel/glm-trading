@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000077476-25-000007",
+ "form": "10-K",
+ "accepted_utc": "2025-02-03T23:22:47.000Z",
+ "ok": true,
+ "summary": "The filing consists mainly of exhibit listings and references without substantive financial data or forward‑looking information. Consequently, no price‑relevant facts can be extracted from this document.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "f7efa1a5a2a8d2171883f0b0a33a8905b82af643a8ef86b4d1993950ed878214"
+ ]
+}

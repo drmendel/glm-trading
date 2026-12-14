@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000077476-24-000043",
+ "form": "8-K",
+ "accepted_utc": "2024-07-10T21:53:51.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported modest revenue growth and a 13% increase in GAAP EPS for Q2 2024, while updating its guidance and cash return plans. The filing also notes higher capital spending, a reduction in long‑term debt, and a product recall impact.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "GAAP diluted EPS for the 12‑week quarter was $2.23, up 13% from $1.99 a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 2.23 $ 1.99"
+  },
+  {
+   "id": "F2",
+   "statement": "Second‑quarter net revenue grew 0.8% and year‑to‑date net revenue grew 1.5% versus the prior year.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Second-Quarter Year-to-Date Net revenue growth 0.8% 1.5%"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo now expects to deliver approximately 4% organic revenue growth for 2024, previously stated as at least 4%.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "we now expect to deliver approximately 4 percent organic revenue growth (previously at least 4 percent)"
+  },
+  {
+   "id": "F4",
+   "statement": "The company reaffirmed its target of at least 8% core constant‑currency EPS growth for the full year 2024.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "have a high degree of confidence in delivering at least 8 percent core constant currency EPS growth for full-year 2024"
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo plans total cash returns to shareholders of about $8.2 billion in 2024, including $7.2 billion in dividends and $1.0 billion in share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total cash returns to shareholders of approximately $8.2 billion, comprised of dividends of $7.2 billion and share repurchases of $1.0 billion"
+  },
+  {
+   "id": "F6",
+   "statement": "Capital spending for the 24‑week period was $1,701 million, higher than $1,513 million in the comparable prior year period.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Capital spending (1,701) (1,513)"
+  },
+  {
+   "id": "F7",
+   "statement": "Long‑term debt obligations decreased to $36,638 million from $37,595 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Long-Term Debt Obligations 36,638 37,595"
+  },
+  {
+   "id": "F8",
+   "statement": "The Quaker Foods recall generated a $182 million product recall‑related impact on cash flow.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Product recall-related impact 182 —"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "3d4315096f68f954291e20646895d95a5ad792d8ed45c1e70989cac16bdcd18f"
+ ]
+}

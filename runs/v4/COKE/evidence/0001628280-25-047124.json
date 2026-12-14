@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-25-047124",
+ "form": "10-Q",
+ "accepted_utc": "2025-10-29T20:16:36.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported solid third‑quarter sales growth and improved margins, while expenses and debt remained stable. The company also completed a 10‑for‑1 stock split and returned capital to shareholders.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 6.9% to $1.89 billion in the third quarter of 2025 versus the same quarter in 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $122.7 million, or 6.9%, to $1.89 billion in the third quarter of 2025, as compared to $1.77 billion in the third quarter of 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit rose $50.5 million, or 7.2%, in the third quarter of 2025 compared with the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the third quarter of 2025 was $748.5 million, an increase of $50.5 million, or 7.2%."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating margin improved to 13.1% in Q3 2025 from 12.9% in Q3 2024, a gain of 20 basis points.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the third quarter of 2025 was 13.1% as compared to 12.9% for the third quarter of 2024, an increase of 20 basis points."
+  },
+  {
+   "id": "F4",
+   "statement": "Selling, delivery and administrative expenses rose $30.9 million (6.6%) to $501.9 million in Q3 2025 versus Q3 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses increased $30.9 million, or 6.6%, to $501.9 million in the third quarter of 2025, as compared to $471.0 million in the third quarter of 2024."
+  },
+  {
+   "id": "F5",
+   "statement": "The company returned over $133 million to shareholders in Q3 2025, including $111 million of share repurchases and $22 million of dividends.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "In the third quarter of 2025, we returned over $133 million to stockholders through approximately $111 million of share repurchases and approximately $22 million of dividends."
+  },
+  {
+   "id": "F6",
+   "statement": "Capital expenditures were approximately $210 million in the first nine months of 2025 as the company invests for future growth.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "In the first nine months of 2025, we invested approximately $210 million in capital expenditures as we continue to optimize our supply chain and invest for future growth."
+  },
+  {
+   "id": "F7",
+   "statement": "Total debt was $1.788 billion as of September 26 2025 and the company remained in compliance with its financial covenants.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Total debt 1,788,384 1,786,348 Less: Current portion of debt (1) 349,945 349,699 Total long-term debt $ 1,438,439 $ 1,436,649"
+  },
+  {
+   "id": "F8",
+   "statement": "A 10‑for‑1 forward stock split of common and Class B shares was approved and became effective on May 27 2025.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "On March 4, 2025, the Company announced that its Board of Directors had approved a 10-for-1 forward stock split (the “Stock Split”) of Common Stock and Class B Common Stock."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a0ea4dcd635f2af984c2be3ee96bc7d00329a0d122dbe2a9aca6ce3e004dc7d0"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000077476-25-000044",
+ "form": "10-Q",
+ "accepted_utc": "2025-07-16T22:05:55.000Z",
+ "ok": true,
+ "summary": "The filing reports ongoing ERP implementation with no adverse effect on internal controls, a recent stock buyback, and several legal matters. New credit agreements were also disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo confirmed its disclosure controls and procedures were effective for reporting under the Exchange Act during the period.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "our disclosure controls and procedures were effective to ensure that information required to be disclosed by us in reports we file"
+  },
+  {
+   "id": "F2",
+   "statement": "The ERP system implementations did not have, and are not expected to have, an adverse effect on internal control over financial reporting.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "These system implementations did not have an adverse effect, nor do we expect will have an adverse effect, on our internal control over financial reporting."
+  },
+  {
+   "id": "F3",
+   "statement": "Pepsi Bottling Ventures LLC was dismissed from the Los Angeles plastic‑pollution lawsuit on May 21, 2025.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "On May 21, 2025, Pepsi Bottling Ventures LLC was dismissed from the suit."
+  },
+  {
+   "id": "F4",
+   "statement": "The Government of the United States Virgin Islands filed a motion to remand the case back to the Superior Court on June 18, 2025, and the motion is pending.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "On June 18, 2025, the Government of the United States Virgin Islands filed a motion to remand the case back to the Superior Court."
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo repurchased a total of 2.2 million shares at an average price of $136.60 during the 12 weeks ended June 14, 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total 2.2 $ 136.60 2.2 $ 6,003"
+  },
+  {
+   "id": "F6",
+   "statement": "PepsiCo entered into a 364‑day credit agreement dated May 23, 2025, with Citibank as administrative agent.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Exhibit 99.1 364-Day Credit Agreement, dated as of May 23, 2025, among PepsiCo, as borrower, the lenders named therein, and Citibank, N.A., as administrative agent"
+  },
+  {
+   "id": "F7",
+   "statement": "PepsiCo entered into a five‑year credit agreement dated May 23, 2025, with Citibank as administrative agent.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Exhibit 99.2 Five-Year Credit Agreement, dated as of May 23, 2025, among PepsiCo, as borrower, the lenders named therein, and Citibank, N.A., as administrative agent"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0ad94f872b3253cc8f30324b5cea7fc7980da827ff59d4cd5a608b98a757cfef"
+ ]
+}

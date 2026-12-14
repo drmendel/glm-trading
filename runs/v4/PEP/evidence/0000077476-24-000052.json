@@ -1,0 +1,56 @@
+{
+ "filing_id": "0000077476-24-000052",
+ "form": "10-Q",
+ "accepted_utc": "2024-10-07T21:46:04.000Z",
+ "ok": true,
+ "summary": "The filing reports ongoing ERP system migrations with no adverse impact on internal controls and confirms continued share repurchases under the $10 billion program. It also notes no material changes to risk factors or 10b5‑1 trading arrangements.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo repurchased 1.7 million shares at an average price of $170.92 during the 12 weeks ended September 7 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total 1.7 $ 170.92 1.7 $ 6,738"
+  },
+  {
+   "id": "F2",
+   "statement": "Approximately $6.738 billion of share repurchase capacity remains under the $10 billion program.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total 1.7 $ 170.92 1.7 $ 6,738"
+  },
+  {
+   "id": "F3",
+   "statement": "During the 12 weeks ended September 7 2024, PepsiCo continued migrating financial processing systems to an ERP system.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "During the 12 weeks ended September 7, 2024, we continued migrating certain of our financial processing systems to an Enterprise Resource Planning (ERP) system."
+  },
+  {
+   "id": "F4",
+   "statement": "The ERP system implementations did not have, and are not expected to have, an adverse effect on internal control over financial reporting.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "These system implementations did not have an adverse effect, nor do we expect will have an adverse effect, on our internal control over financial reporting."
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo’s disclosure controls and procedures were effective as of the end of the reporting period.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "our disclosure controls and procedures were effective to ensure that information required to be disclosed by us in reports we file"
+  },
+  {
+   "id": "F6",
+   "statement": "There have been no material changes to the risk factors disclosed in PepsiCo’s 2023 Form 10‑K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There have been no material changes with respect to the risk factors disclosed in our 2023 Form 10-K."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "266a7607ff996a2e2ad2bb84376fa8ea6891f7cc2ec9423a600e4cf07d4d8b19"
+ ]
+}

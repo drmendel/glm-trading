@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000317540-25-000002",
+ "form": "8-K",
+ "accepted_utc": "2025-01-10T13:34:32.000Z",
+ "ok": true,
+ "summary": "The filing reports the resignation of the current CFO and the appointment of a new CFO. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Chief Financial Officer F. Scott Anthony resigned effective March 31, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "notified the Company of his resignation from all of his positions with the Company and its subsidiaries and affiliates, effective March 31, 2025"
+  },
+  {
+   "id": "F2",
+   "statement": "Matthew J. Blickley was appointed as Executive Vice President and Chief Financial Officer effective April 1, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointed Matthew J. Blickley, the Company’s Senior Vice President, Financial Planning and Chief Accounting Officer (principal accounting officer) as Executive Vice President and Chief Financial Officer (principal financial officer)"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ac2dd88f64ed21f967bebc5f3fd8cf32efa216a3d09e6812309c4f603cf5b84d"
+ ]
+}

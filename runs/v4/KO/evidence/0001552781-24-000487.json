@@ -1,0 +1,63 @@
+{
+ "filing_id": "0001552781-24-000487",
+ "form": "8-K",
+ "accepted_utc": "2024-08-14T20:14:08.000Z",
+ "ok": true,
+ "summary": "The filing reports the completion of a $3.0 billion dollar‑denominated notes offering and outlines the intended use of proceeds. Proceeds will support corporate purposes, debt repayment, the fairlife acquisition contingent payment, and tax litigation.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company completed a $750 million issuance of 4.650% notes due 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "$750,000,000 aggregate principal amount of its 4.650% Notes due 2034"
+  },
+  {
+   "id": "F2",
+   "statement": "The Company completed a $1.5 billion issuance of 5.200% notes due 2055.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "$1,500,000,000 aggregate principal amount of its 5.200% Notes due 2055"
+  },
+  {
+   "id": "F3",
+   "statement": "The Company completed a $750 million issuance of 5.400% notes due 2064.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "$750,000,000 aggregate principal amount of its 5.400% Notes due 2064"
+  },
+  {
+   "id": "F4",
+   "statement": "After the issuance, $1.65 billion of 5.400% notes due 2064 are outstanding.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "$1,650,000,000 aggregate principal amount of 5.400% Notes due 2064 was outstanding"
+  },
+  {
+   "id": "F5",
+   "statement": "Net proceeds will be used for general corporate purposes including working capital, capital expenditures, acquisitions and debt repayment.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The Company intends to use the net proceeds from the offering of the Dollar Notes for general corporate purposes"
+  },
+  {
+   "id": "F6",
+   "statement": "Proceeds may fund the final contingent consideration payment for the fairlife acquisition in 2025.",
+   "category": "acquisitions_divestitures",
+   "direction": "positive",
+   "quote": "the Company’s final contingent consideration payment in 2025 in connection with its acquisition of fairlife, LLC."
+  },
+  {
+   "id": "F7",
+   "statement": "Proceeds may be used to settle the Company’s ongoing IRS tax litigation.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "any potential payments in connection with the Company’s ongoing tax litigation with the United States Internal Revenue Service"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "38e6f04dea895290731c9163d257295fd8858af07884732435c457a4748e00e8"
+ ]
+}

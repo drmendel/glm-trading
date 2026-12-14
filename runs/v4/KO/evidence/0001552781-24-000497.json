@@ -1,0 +1,37 @@
+{
+ "filing_id": "0001552781-24-000497",
+ "form": "8-K",
+ "accepted_utc": "2024-08-15T20:10:47.000Z",
+ "ok": true,
+ "summary": "The filing reports the completion of a €1 billion Euro‑denominated notes offering and outlines how the proceeds will be used. The proceeds are earmarked for a range of corporate purposes, including working capital, capital expenditures, acquisitions and debt repayment.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "The net proceeds are intended for general corporate purposes, including working capital, capital expenditures, acquisitions, debt repayment, tax litigation payments, and the 2025 contingent consideration for the fairlife acquisition.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "The Company intends to use the net proceeds from the offering of the Euro Notes for general corporate purposes, which may include working capital, capital expenditures, acquisitions of or investments in businesses or assets and redemption and repayment of short-term or long-term borrowings, as well as for making any potential payments in connection with the Company’s ongoing tax litigation with the United States Internal Revenue Service and the Company’s final contingent consideration payment in 2025 in connection with its acquisition of fairlife, LLC."
+  },
+  {
+   "id": "F3",
+   "statement": "The proceeds may be used to satisfy the final contingent consideration payment for the 2025 fairlife, LLC acquisition.",
+   "category": "acquisitions_divestitures",
+   "direction": "neutral",
+   "quote": "final contingent consideration payment in 2025 in connection with its acquisition of fairlife, LLC."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "The Coca‑Cola Company completed a €1 billion Euro‑denominated notes offering, issuing €500 million of 3.375% notes due 2037 and €500 million of 3.750% notes due 2053.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Company completed its previously announced public offering of €500,000,000 aggregate principal amount of its 3.375% Notes due 2037 and €500,000,000 aggregate principal amount of its 3.750% Notes due 2053 (collectively, the “Euro Notes”).",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "a234b1176184e0f986de9d392deeee05309f145f4caa7b9e8e36d224e7d3b442"
+ ]
+}

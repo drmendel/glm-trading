@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001552781-24-000325",
+ "form": "8-K",
+ "accepted_utc": "2024-05-14T20:08:20.000Z",
+ "ok": true,
+ "summary": "The Coca-Cola Company completed a €1 billion Euro‑notes offering consisting of two tranches. The net proceeds are earmarked for general corporate purposes, including working capital, capital expenditures, acquisitions and debt repayment.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company completed a €1 billion Euro‑notes offering of €500 million 3.125% Notes due 2032 and €500 million 3.500% Notes due 2044.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "completed its previously announced public offering of €500,000,000 aggregate principal amount of its 3.125% Notes due 2032 and €500,000,000 aggregate principal amount of its 3.500% Notes due 2044"
+  },
+  {
+   "id": "F2",
+   "statement": "The net proceeds will be used for general corporate purposes, including working capital, capital expenditures, acquisitions or investments in businesses or assets.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "use the net proceeds from the offering of the Euro Notes for general corporate purposes, which may include working capital, capital expenditures, acquisitions of or investments in businesses or assets"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "897b9eba911fc2033af41c15e974be91c9f7b7d99d44086d5f38e07a46a0b97e"
+ ]
+}

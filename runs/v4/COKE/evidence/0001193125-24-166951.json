@@ -1,0 +1,42 @@
+{
+ "filing_id": "0001193125-24-166951",
+ "form": "8-K",
+ "accepted_utc": "2024-06-24T20:16:01.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated announced the permanent termination of its term loan commitments, eliminating $1.3 billion of potential debt. No amounts remain outstanding under the facilities.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On June 20, 2024 the company gave notice, effective June 27, 2024, to permanently reduce its term loan commitments to zero.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "On June 20, 2024, Coca-Cola Consolidated, Inc. (the “Company”) gave notice, effective as of June 27, 2024, of its permanent reduction to zero of the commitments under its term loan agreement (the “Term Loan Agreement”)"
+  },
+  {
+   "id": "F2",
+   "statement": "The term loan agreement originally provided senior unsecured facilities of up to $800 million for three years and up to $500 million for five years, totaling $1.3 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Term Loan Agreement provided for a senior unsecured term loan facility in the aggregate principal amount of up to $800 million, maturing on June 10, 2027 (the “Three-Year Term Loan Facility”), and a senior unsecured term loan facility in the aggregate principal amount of up to $500 million maturing on June 10, 2029 (the “Five-Year Term Loan Facility”"
+  },
+  {
+   "id": "F3",
+   "statement": "When the notice becomes effective, the aggregate commitments under the term loan facilities will be reduced from $1,300 million to zero.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Upon the effectiveness of the notice, the aggregate commitments under the Term Loan Facilities will be reduced in accordance with their terms from $1,300 million to zero."
+  },
+  {
+   "id": "F4",
+   "statement": "There are no amounts outstanding under the term loan facilities.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "There are no amounts outstanding under the Term Loan Facilities."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "c011deff093c78a37df4a627256ff35b9cf652a445247e578be021a765523837"
+ ]
+}

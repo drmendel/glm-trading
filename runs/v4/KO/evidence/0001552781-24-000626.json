@@ -1,0 +1,52 @@
+{
+ "filing_id": "0001552781-24-000626",
+ "form": "8-K",
+ "accepted_utc": "2024-12-11T21:20:13.000Z",
+ "ok": true,
+ "summary": "The filing announces the appointment of Henrique Braun as Executive Vice President and Chief Operating Officer effective January 1, 2025, along with details of his compensation. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "His base salary will be $1,050,000 effective as of January 1, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "his base salary will be $1,050,000 effective as of January 1, 2025."
+  },
+  {
+   "id": "F4",
+   "statement": "As COO, Braun will add oversight of the North America and Europe operating units.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "As COO, Braun will add oversight of the North America and Europe operating units."
+  },
+  {
+   "id": "F5",
+   "statement": "He will report to Chairman and CEO James Quincey.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "He will report to Chairman and CEO James Quincey."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Henrique Braun has been named Executive Vice President and Chief Operating Officer, effective Jan. 1, 2025.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Henrique Braun has been named Executive Vice President and Chief Operating Officer, effective Jan. 1, 2024.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "The Compensation Committee set Mr. Braun’s target annual incentive at 175% of his annual base salary.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "the Compensation Committee set Mr. Braun’s target annual incentive at 175% of his annual base salary.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "6b5a8331da68a42d111e8e527eedb6583ab8d9e0151ad9a8a0ba9cf0b43edb1f"
+ ]
+}

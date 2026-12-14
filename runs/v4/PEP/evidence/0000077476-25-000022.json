@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000077476-25-000022",
+ "form": "8-K",
+ "accepted_utc": "2025-04-23T22:13:29.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported a decline in Q1 2025 net revenue and earnings per share, while announcing a modest dividend increase and flat core EPS guidance. The company also noted lower capital spending and a product recall impact.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo's first‑quarter 2025 net revenue was $17.919 billion, down 1.8% from $18.250 billion a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net Revenue $ 17,919 $ 18,250"
+  },
+  {
+   "id": "F2",
+   "statement": "Diluted earnings per share for Q1 2025 were $1.33, a 10% decline from $1.48 in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 1.33 $ 1.48"
+  },
+  {
+   "id": "F3",
+   "statement": "Organic revenue performance for the first quarter of 2025 increased 1.2% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "First-Quarter Organic revenue performance 1.2%"
+  },
+  {
+   "id": "F5",
+   "statement": "The company announced a 5% increase in its annualized dividend beginning June 2025, marking the 53rd consecutive annual increase.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "we also previously announced a 5 percent increase in our annualized dividend per share beginning with the June 2025 payment, representing our 53rd consecutive annual increase."
+  },
+  {
+   "id": "F6",
+   "statement": "PepsiCo projects total cash returns to shareholders of about $8.6 billion in 2025, comprising $7.6 billion in dividends and $1.0 billion in share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total cash returns to shareholders of approximately $8.6 billion, comprised of dividends of $7.6 billion and share repurchases of $1.0 billion."
+  },
+  {
+   "id": "F7",
+   "statement": "Capital spending in the first quarter of 2025 was $603 million, slightly lower than $614 million in the comparable quarter of 2024.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Investing Activities Capital spending (603) (614)"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "PepsiCo now expects its 2025 core constant‑currency EPS to be approximately even with the prior year, down from a prior expectation of mid‑single‑digit growth.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "we now expect our core constant currency EPS to be approximately even with the prior year (previously expected mid-single-digit growth).",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "PepsiCo recorded cash payments of $108 million related to a product recall in the first quarter of 2025.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Cash payments for product recall-related impact — (108)",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "a0be66e6e2662f0fc709a4e393a011f0d7ac891bb725a6d78688f7c6919b8cb0"
+ ]
+}

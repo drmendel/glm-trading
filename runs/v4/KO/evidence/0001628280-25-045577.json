@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001628280-25-045577",
+ "form": "8-K",
+ "accepted_utc": "2025-10-21T10:59:07.000Z",
+ "ok": true,
+ "summary": "The filing announces that a press release reporting Coca‑Cola's third‑quarter 2025 results was issued on October 21, 2025. No specific financial numbers or other price‑relevant details were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Coca‑Cola Company issued a press release on October 21, 2025 reporting its third‑quarter 2025 financial results.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Attached as Exhibit 99.1 is a copy of a press release of The Coca-Cola Company (“company”), dated October 21, 2025, reporting the Company’s financial results for the third quarter 2025."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "839bd64aa5b3c8b6ac4fdb6888a460573b02e4f8af1733cfe0d0b04218bf12fc"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "filing_id": "0001552781-24-000261",
+ "form": "8-K",
+ "accepted_utc": "2024-05-02T18:35:41.000Z",
+ "ok": true,
+ "summary": "The filing reports several governance actions, including a new chief accounting officer appointment and shareholder approvals of various plans. It also details voting outcomes for executive compensation, stock purchase, auditor ratification, and a DEI proposal.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Erin “Ellie” May was appointed to the additional role of Chief Accounting Officer effective June 1, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "was appointed to the additional role of Chief Accounting Officer, the Company’s Principal Accounting Officer, effective June 1, 2024."
+  },
+  {
+   "id": "F2",
+   "statement": "Ms. May’s base salary will be $470,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Ms. May’s base salary will be $470,000."
+  },
+  {
+   "id": "F3",
+   "statement": "The 2024 Equity Plan reserves 240,000,000 shares of common stock for future awards.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "the aggregate number of shares of Common Stock reserved and available for issuance pursuant to awards granted under the 2024 Plan is 240,000,000"
+  },
+  {
+   "id": "F4",
+   "statement": "Shareholders approved the advisory vote on executive compensation with 89.11% voting for.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Votes Cast For: 2,651,576,766 89.11 %"
+  },
+  {
+   "id": "F5",
+   "statement": "The Global Employee Stock Purchase Plan was approved by shareholders with 99.32% voting for.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Votes Cast For: 2,961,048,409 99.32 %"
+  },
+  {
+   "id": "F6",
+   "statement": "Shareholders ratified Ernst & Young LLP as independent auditors with 95.06% voting for.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Votes Cast For: 3,290,550,913 95.06 %"
+  },
+  {
+   "id": "F7",
+   "statement": "A shareholder proposal requesting a DEI risk report received only 1.57% support, indicating rejection.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Votes Cast For: 46,488,037 1.57 %"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "30b07568026be0df0fb3963387b1b2f598b29e483dc6b71947c844e7021edc74"
+ ]
+}

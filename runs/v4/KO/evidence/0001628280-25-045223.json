@@ -1,0 +1,49 @@
+{
+ "filing_id": "0001628280-25-045223",
+ "form": "8-K",
+ "accepted_utc": "2025-10-16T20:35:16.000Z",
+ "ok": true,
+ "summary": "The filing reports the election of Max Levchin to The Coca-Cola Company's board and related compensation and conflict disclosures. No other price‑relevant information is provided.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On October 16, 2025, Max Levchin was elected as a Director of The Coca-Cola Company, effective immediately.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "elected Max Levchin as a Director of the Company, effective immediately"
+  },
+  {
+   "id": "F2",
+   "statement": "Max Levchin was appointed to the Board’s Talent and Compensation Committee.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointed Mr. Levchin to the Board’s Talent and Compensation Committee"
+  },
+  {
+   "id": "F3",
+   "statement": "Levchin’s compensation for 2025 includes $90,000 paid quarterly in cash and $200,000 in deferred share units.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "$90,000 to be paid in quarterly installments in cash and $200,000 to be paid in deferred share units"
+  },
+  {
+   "id": "F4",
+   "statement": "There are no transactions in which Mr. Levchin has an interest requiring disclosure under Item 404(a) of Regulation S‑K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There are no transactions in which Mr. Levchin has an interest requiring disclosure under Item 404(a) of Regulation S-K"
+  },
+  {
+   "id": "F5",
+   "statement": "No arrangement or understanding exists between Mr. Levchin and any other persons regarding his selection as a Director.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There is no arrangement or understanding between Mr. Levchin and any other persons pursuant to which he was selected as a Director of the Company"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "eb44142c7209809061cc14f59ce00d3d21243a4cddac53717b9c507f14a32c04"
+ ]
+}

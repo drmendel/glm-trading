@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-24-149170",
+ "form": "8-K",
+ "accepted_utc": "2024-05-29T20:16:01.000Z",
+ "ok": true,
+ "summary": "The company issued $1.2 billion of senior unsecured notes and disclosed the terms of the debt. No other material events were reported.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On May 29, 2024 the company completed the issuance and sale of $700 million of 5.250% notes due 2029.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "completed the issuance and sale of $700,000,000 aggregate principal amount of the Company’s 5.250% Notes due 2029"
+  },
+  {
+   "id": "F2",
+   "statement": "On May 29, 2024 the company completed the issuance and sale of $500 million of 5.450% notes due 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "and $500,000,000 aggregate principal amount of the Company’s 5.450% Notes due 2034"
+  },
+  {
+   "id": "F3",
+   "statement": "The notes are senior unsecured obligations that rank equally with the company’s existing and future senior unsecured debt.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Notes are the Company’s senior unsecured obligations and rank equally with the Company’s existing and future senior unsecured and unsubordinated indebtedness."
+  },
+  {
+   "id": "F4",
+   "statement": "The notes will be effectively subordinated to the company’s existing and future secured indebtedness.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Notes will be effectively subordinated to the Company’s existing and future secured indebtedness to the extent of the value of the assets securing such indebtedness"
+  },
+  {
+   "id": "F5",
+   "statement": "The 2029 notes bear interest at 5.250% per annum and the 2034 notes at 5.450% per annum.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The 2029 Notes will bear interest at a rate of 5.250% per annum and the 2034 Notes will bear interest at a rate of 5.450% per annum."
+  },
+  {
+   "id": "F6",
+   "statement": "Interest on the notes will be paid semi‑annually in arrears on June 1 and December 1 each year, starting December 1, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Company will pay interest on the Notes semi-annually in arrears on June 1 and December 1 of each year, commencing December 1, 2024."
+  },
+  {
+   "id": "F7",
+   "statement": "The company does not intend to list any series of the notes on a securities exchange.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Company does not intend to apply for the listing of any series of the Notes on any securities exchange"
+  },
+  {
+   "id": "F8",
+   "statement": "The filing reports the creation of a direct financial obligation under Item 2.03.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Item 2.03. Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "354e9e04c66e11ee59fffa613ef1176d53abd1cadd98a014992ea216976b2547"
+ ]
+}

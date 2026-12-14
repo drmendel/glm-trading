@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-25-000054",
+ "form": "8-K",
+ "accepted_utc": "2025-07-22T11:00:23.000Z",
+ "ok": true,
+ "summary": "The 8‑K filing references a press release reporting The Coca‑Cola Company's second‑quarter 2025 financial results, but no specific financial data are included in the text. Consequently, no price‑relevant facts can be extracted from this filing.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "85aaf5300b84276714ad468bd4481c03247e91b3f37d4a0f4d0fa3cb7536f5c0"
+ ]
+}

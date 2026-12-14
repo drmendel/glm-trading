@@ -1,0 +1,75 @@
+{
+ "filing_id": "0000077476-25-000008",
+ "form": "8-K",
+ "accepted_utc": "2025-02-03T23:23:44.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported modest revenue and earnings growth for 2024 and announced a dividend increase. The company also provided 2025 guidance including modest organic revenue growth, a foreign‑exchange headwind, and planned cash returns to shareholders.",
+ "facts": [
+  {
+   "id": "F5",
+   "statement": "The company expects to return about $8.6 billion to shareholders in 2025, comprising $7.6 billion in dividends and $1.0 billion in share repurchases.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total cash returns to shareholders of approximately $8.6 billion, comprised of dividends of $7.6 billion and share repurchases of $1.0 billion"
+  },
+  {
+   "id": "F6",
+   "statement": "Long‑term debt obligations decreased to $37.2 billion at year‑end 2024 from $37.6 billion at year‑end 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Long-Term Debt Obligations 37,224 37,595"
+  },
+  {
+   "id": "F7",
+   "statement": "PepsiCo expects a foreign‑exchange translation headwind of roughly 3 percentage points in 2025, which will negatively affect reported net revenue and core EPS growth.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "The Company also expects a foreign exchange translation headwind of approximately 3-percentage-points to negatively impact reported net revenue and core EPS growth"
+  },
+  {
+   "id": "F8",
+   "statement": "Reported operating margin improved to 206 basis points in 2024 from 93 basis points in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Reported operating margin performance, GAAP measure 206 bps 93 bps"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Full‑year 2024 net revenue increased to $91.9 billion from $91.5 billion a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Revenue $ 91,854 $ 91,471",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F2",
+   "statement": "Full‑year 2024 net income rose to $9.6 billion from $9.1 billion in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income attributable to PepsiCo $ 9,578 $ 9,074",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Diluted earnings per share for 2024 grew to $6.95 versus $6.56 a year ago.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 6.95 $ 6.56",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "PepsiCo announced a 5 percent increase in its annualized dividend to $5.69 per share, its 53rd consecutive increase.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "We also announced a 5 percent increase in its annualized dividend to $5.69 per share from $5.42 per share",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "36162a2e0d0c87eb9cbd8c65ab54e0e399e25ffa9b8446c2a6488dea914781ae"
+ ]
+}

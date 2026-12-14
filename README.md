@@ -2,9 +2,36 @@
 
 An LLM-assisted, weekly decision workflow for a single stock. It combines SEC filings, technical indicators, explicit risk rules and an LLM that reads verified filing facts. It was built for the final project of *Generative Language Models in Stock Trading* (Óbuda University, MSc Business Informatics, Pathway C).
 
-The current version is **workflow v3 on Coca-Cola Consolidated (Nasdaq: COKE)**. Versions v1 and v2 (Occidental Petroleum, OXY) are kept below and in `runs/` for the record. The PDF report, [`report/report.pdf`](report/report.pdf), still describes v2. Domain terms are in [`GLOSSARY.md`](GLOSSARY.md), and design decisions in [`docs/adr/`](docs/adr/).
+The current version is **workflow v4 on Coca-Cola Consolidated (Nasdaq: COKE)**, tested on two holdout stocks (KO, PEP). **The full specification, with every piece of information collected, every LLM rule and every decision rule, is [`docs/WORKFLOW.md`](docs/WORKFLOW.md).** Versions v1–v3 are kept below and in `runs/` for the record. The PDF report, [`report/report.pdf`](report/report.pdf), still describes v2. Domain terms are in [`GLOSSARY.md`](GLOSSARY.md), and design decisions in [`docs/adr/`](docs/adr/).
 
-## Workflow v3 (COKE): result
+## Workflow v4: result
+
+Rules and prompts were frozen and committed (`325d4e0`) before any Test Period run. The LLM (knowledge cutoff June 2024) is never run on earlier dates, and a probe shows it does not know COKE's prices or 2025 events. The look-ahead audit is clean in every run.
+
+| Run, Jul 2024 – Dec 2025 | v4 | v4 without LLM veto | Buy-and-hold | Sharpe v4 / B&H | Max drawdown v4 / B&H |
+|---|---|---|---|---|---|
+| **KO (holdout, never inspected)** | **+11.9 %** | +8.3 % | +9.4 % | 0.54 / 0.45 | −19.5 % / −16.7 % |
+| **PEP (holdout, never inspected)** | **−14.5 %** | −14.7 % | −12.7 % | −0.49 / −0.34 | −27.9 % / −28.6 % |
+| COKE (window seen with v3) | **+42.4 %** | +42.4 % | +36.4 % | 0.83 / 0.83 | −30.3 % / −27.5 % |
+| COKE design, Apr – Nov 2026 | +10.3 % | +10.3 % | +11.0 % | 0.60 / 0.60 | −21.1 % / −24.1 % |
+
+- **v4 beat buy-and-hold on COKE (+6 points) and on KO (+2.5 points), and lost on PEP (−1.8 points)**, a stock that fell steadily at low volatility. Three stocks over 18 months do not prove a reliable edge; the next honest test is forward, on weeks after November 2026.
+- **The volatility rule** holds about the stock's own risk: min(150 %, 3-year volatility / 60-day volatility), with T-bill interest on cash and T-bill + 1 % on borrowing. It was chosen on 2000 – June 2024 prices of 12 staples stocks, without the LLM.
+- **The LLM veto** answers YES / NO / UNCERTAIN / NOT_RELEVANT on filings from the last 7 days and vetoes only severe events. It added 3.6 points on KO (BodyArmor impairment) and 0.2 on PEP (guidance cut), and stayed silent on COKE.
+- **Known defect:** 9 weeks across the runs ended in NO_TRADE because the model left a required field empty; documented, not patched after the test (docs/WORKFLOW.md, section 10.3).
+
+```bash
+glm-trading --ticker KO fetch                         # prices, T-bill yield, filings (repeat for COKE, PEP)
+glm-trading --ticker KO run --period test --replay    # replays the frozen run from runs/llm_cache/
+glm-trading --ticker KO run --period test --replay --no-llm-veto
+glm-trading --ticker KO evaluate --period test        # -> runs/v4/KO/test/summary.json
+python research/leverage_research.py                  # the sizing evidence (needs research/cache/)
+python research/memorization_probe.py                 # live: does the model know the Test Period?
+```
+
+## Workflow v3 (COKE, superseded): result
+
+v3's code is commit `3bcf251`; run its commands below after `git checkout 3bcf251`.
 
 The rules and prompts were frozen and committed before the Test Period was run once. The look-ahead audit found no violations, and all LLM answers were valid.
 

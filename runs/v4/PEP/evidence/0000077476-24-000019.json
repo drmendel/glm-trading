@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000077476-24-000019",
+ "form": "8-K",
+ "accepted_utc": "2024-04-22T21:59:24.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported modest year‑over‑year improvements in revenue, earnings and operating profit while reaffirming its 2024 growth guidance. The company also raised its dividend and reduced share repurchases, though capital spending increased.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net revenue for the 12‑week period ended March 23, 2024 was $18,250 million, up from $17,846 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Revenue $ 18,250 $ 17,846"
+  },
+  {
+   "id": "F2",
+   "statement": "Diluted earnings per share increased to $1.48 for the quarter, compared with $1.40 in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 1.48 $ 1.40"
+  },
+  {
+   "id": "F4",
+   "statement": "Capital spending for the quarter was $614 million, higher than $581 million in the same quarter last year.",
+   "category": "capital_spending",
+   "direction": "negative",
+   "quote": "Investing Activities Capital spending (614) (581)"
+  },
+  {
+   "id": "F5",
+   "statement": "Cash dividends paid increased to $1,767 million from $1,608 million a year ago.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash dividends paid (1,767) (1,608)"
+  },
+  {
+   "id": "F6",
+   "statement": "PepsiCo reaffirmed its 2024 outlook of at least 4% organic revenue growth and at least 8% core constant‑currency EPS growth.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "As a result, we continue to expect to deliver at least 4 percent organic revenue growth and at least 8 percent core constant currency EPS growth in 2024."
+  },
+  {
+   "id": "F7",
+   "statement": "The company announced a 7% annualized dividend increase, the 52nd consecutive raise, to begin with the June 2024 payment.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "our previously announced 7 percent annualized dividend increase is expected to begin with our June 2024 payment and will represent our 52nd consecutive annual increase."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Operating profit rose to $2,717 million versus $2,629 million in the comparable period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating Profit $ 2,717 $ 2,629",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Share repurchases fell to $146 million from $160 million in the prior year quarter.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Financing Activities Share repurchases (146) (160)",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "cb3d27ebee4487ed1d489d8e6ae05b30eb07a389475784f68852eaf48702a997"
+ ]
+}

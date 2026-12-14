@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-24-000060",
+ "form": "10-Q",
+ "accepted_utc": "2024-10-24T15:55:23.000Z",
+ "ok": false,
+ "summary": "",
+ "facts": [],
+ "rejected": [],
+ "error": "identity mismatch: ticker=KO filing_id=0000021344-24-000",
+ "llm_keys": [
+  "fa0db5ad7d62c956cc431129ffb2673162c544c4d7cc43f697e95de6f2c163a0"
+ ]
+}

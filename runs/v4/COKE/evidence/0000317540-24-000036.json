@@ -1,0 +1,49 @@
+{
+ "filing_id": "0000317540-24-000036",
+ "form": "8-K",
+ "accepted_utc": "2024-05-17T20:07:36.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated held its 2024 Annual Meeting, re-electing its entire board and ratifying PwC as auditor. Shareholders rejected a proposal for an annual harassment-discrimination report.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "All 12 nominated directors were elected to serve until the 2025 Annual Meeting.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "elected all 12 of the Company’s nominees for director to serve until their terms expire at the Company’s 2025 Annual Meeting of Stockholders"
+  },
+  {
+   "id": "F2",
+   "statement": "Shareholders ratified PricewaterhouseCoopers LLP as the independent registered public accounting firm for fiscal 2024.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "ratified the appointment of PricewaterhouseCoopers LLP to serve as the Company’s independent registered public accounting firm for fiscal 2024"
+  },
+  {
+   "id": "F3",
+   "statement": "A stockholder proposal for an annual public report on harassment and discrimination was not approved.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "did not approve a stockholder proposal requesting an annual public report on the Company's efforts to prevent harassment and discrimination in the workplace"
+  },
+  {
+   "id": "F4",
+   "statement": "The auditor ratification received 26,927,226 votes for and only 86,686 votes against.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Votes For Votes Against Abstentions Broker Non-Votes 26,927,226 86,686 12,362 —"
+  },
+  {
+   "id": "F5",
+   "statement": "The harassment‑discrimination report proposal received 207,134 votes for and 26,093,189 votes against.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "Votes For Votes Against Abstentions Broker Non-Votes 207,134 26,093,189 31,546 694,405"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9c2a718b7e67a30554dc7565a1ddb9b047e9867e08491f9936713ffced7ce325"
+ ]
+}

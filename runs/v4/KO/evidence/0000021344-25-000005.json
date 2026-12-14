@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-25-000005",
+ "form": "8-K",
+ "accepted_utc": "2025-02-11T11:59:06.000Z",
+ "ok": true,
+ "summary": "The 8‑K filing only announces a press release containing the company's Q4 and full‑year 2024 results, but no specific financial figures or other price‑relevant details are disclosed in the text. Consequently, no extractable facts are available.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "2dd885f8681589679edb1a7ab2968bd367bcced5f7fb01a79ce7e25a5b6828f4"
+ ]
+}

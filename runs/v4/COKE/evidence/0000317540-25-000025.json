@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000317540-25-000025",
+ "form": "10-K",
+ "accepted_utc": "2025-02-20T21:16:08.000Z",
+ "ok": true,
+ "summary": "The 2024 filing reports growth in sales, profit and cash flow, alongside increased capital spending, a higher dividend and ongoing share repurchases. Debt levels also rose substantially year‑over‑year.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 3.7% to $6.90 billion in 2024 compared with $6.65 billion in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $245.9 million, or 3.7%, to $6.90 billion in 2024, as compared to $6.65 billion in 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit rose $154.5 million, a 5.9% increase, and gross margin improved by 80 basis points to 39.9% in 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in 2024 increased $154.5 million, or 5.9%, while gross margin increased 80 basis points to 39.9%."
+  },
+  {
+   "id": "F4",
+   "statement": "Cash flows from operations were $876.4 million in 2024, up $65.7 million from $810.7 million in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Cash flows from operations for 2024 were $876.4 million, compared to $810.7 million for 2023."
+  },
+  {
+   "id": "F5",
+   "statement": "The company invested $371.0 million in capital expenditures in 2024 to enhance its supply chain and support growth.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "In 2024, we invested $371.0 million in capital expenditures as we continue to enhance our supply chain and invest for future growth."
+  },
+  {
+   "id": "F6",
+   "statement": "The regular quarterly cash dividend was increased from $0.50 to $2.50 per share in August 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "On August 20, 2024, the Company announced that its Board of Directors had approved an increase in the regular quarterly cash dividend from $0.50 per share to $2.50 per share on the Common Stock and the Class B Common Stock."
+  },
+  {
+   "id": "F7",
+   "statement": "The company repurchased and retired 598,619 shares at $925 per share for a total of $553.7 million in July 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "On July 5, 2024, the Company repurchased and retired 598,619 shares of Common Stock in the Share Repurchase at a purchase price of $925 per share, for an aggregate purchase price of $553.7 million."
+  },
+  {
+   "id": "F8",
+   "statement": "Total debt rose to $1.786 billion at year‑end 2024 from $599.2 million at year‑end 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Total debt $ 1,786,348 $ 599,159"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Income from operations grew $85.9 million to $920.4 million in 2024 versus 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in 2024 increased $85.9 million to $920.4 million.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "05bb8f708038fbe86551d94e777ede653c838cb71d1d2edf2a9c0f6e75419d2b"
+ ]
+}

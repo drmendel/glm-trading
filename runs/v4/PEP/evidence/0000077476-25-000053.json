@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000077476-25-000053",
+ "form": "10-Q",
+ "accepted_utc": "2025-10-08T23:09:22.000Z",
+ "ok": true,
+ "summary": "PepsiCo disclosed a modest share repurchase program and a favorable development in a pending lawsuit. No other material events were reported.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo repurchased 1.9 million shares of common stock at an average price of $139.75 during the 12 weeks ended September 6, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total 1.9 $ 139.75 1.9 $ 5,740"
+  },
+  {
+   "id": "F2",
+   "statement": "On July 21, 2025, the Circuit Court for Baltimore City dismissed with prejudice all claims against PepsiCo except the public nuisance claim.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "On July 21, 2025, the Circuit Court for Baltimore City, Maryland dismissed with prejudice all claims except for public nuisance."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "990b98cc8f627f09faa99e63769462609f047e447bc508baad51e1667e617cef"
+ ]
+}

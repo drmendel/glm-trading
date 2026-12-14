@@ -1,0 +1,74 @@
+{
+ "filing_id": "0001552781-24-000299",
+ "form": "8-K",
+ "accepted_utc": "2024-05-08T21:07:24.000Z",
+ "ok": true,
+ "summary": "The filing announces multiple debt offerings totaling about $3 billion in U.S. dollars and €1 billion in euros. Proceeds are earmarked for general corporate purposes, including capital spending and debt repayment.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Coca‑Cola Company issued $1 billion of 5.000% notes due 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "of $1,000,000,000 aggregate principal amount of its 5.000% Notes due 2034"
+  },
+  {
+   "id": "F4",
+   "statement": "€500 million of 3.125% notes due 2032 were issued.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "of €500,000,000 aggregate principal amount of its 3.125% Notes due 2032"
+  },
+  {
+   "id": "F6",
+   "statement": "Net proceeds from the note offerings will be used for general corporate purposes, including working capital, capital expenditures, acquisitions, debt repayment and tax litigation.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "use the net proceeds from the offerings of the Notes for general corporate purposes, which may include working capital, capital expenditures"
+  },
+  {
+   "id": "F7",
+   "statement": "The Dollar Notes Offering is expected to close around May 13, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Dollar Notes Offering is expected to close on or about May 13, 2024"
+  },
+  {
+   "id": "F8",
+   "statement": "The Euro Notes Offering is expected to close around May 14, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Euro Notes Offering is expected to close on or about May 14, 2024"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "$1.1 billion of 5.300% notes due 2054 were issued.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "of $1,100,000,000 aggregate principal amount of its 5.300% Notes due 2054",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "$900 million of 5.400% notes due 2064 were issued.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "of $900,000,000 aggregate principal amount of its 5.400% Notes due 2064",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "€500 million of 3.500% notes due 2044 were issued.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "of €500,000,000 aggregate principal amount of its 3.500% Notes due 2044",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "90bdfb7263b8dea3fdb64adc79f6e0f7009085a3c044244126640438de10add2"
+ ]
+}

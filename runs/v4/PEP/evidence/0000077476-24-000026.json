@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000077476-24-000026",
+ "form": "8-K",
+ "accepted_utc": "2024-05-03T20:22:18.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported the outcomes of its 2024 Annual Meeting, including director elections, auditor ratification, and several shareholder votes. The company also approved an amended long‑term incentive plan and rejected multiple shareholder proposals.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo shareholders elected 15 directors at the 2024 Annual Meeting.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The following 15 persons were elected to serve as directors of PepsiCo:"
+  },
+  {
+   "id": "F2",
+   "statement": "Shareholders ratified KPMG LLP as the independent registered public accounting firm for fiscal year 2024.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The shareholders ratified the appointment of KPMG LLP as the independent registered public accounting firm for PepsiCo for fiscal year 2024:"
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholders approved, on an advisory basis, PepsiCo’s executive compensation.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "The shareholders approved, on an advisory basis, PepsiCo’s executive compensation:"
+  },
+  {
+   "id": "F4",
+   "statement": "Shareholders approved the amended and restated PepsiCo Long‑Term Incentive Plan.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "The shareholders approved the Amended and Restated PepsiCo, Inc. Long-Term Incentive Plan:"
+  },
+  {
+   "id": "F5",
+   "statement": "Shareholders voted against a proposal to ratify excessive golden parachutes.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "The shareholders voted against a shareholder proposal regarding shareholder ratification of excessive golden parachutes:"
+  },
+  {
+   "id": "F6",
+   "statement": "Shareholders voted against a proposal for a gender‑based compensation gaps report.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The shareholders voted against a shareholder proposal regarding a report on gender-based compensation gaps and associated risks:"
+  },
+  {
+   "id": "F8",
+   "statement": "Shareholders voted against a proposal for a biodiversity and nature loss risk report.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The shareholders voted against a shareholder proposal regarding a report on risks related to biodiversity and nature loss:"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "Shareholders voted against a proposal for a third‑party assessment on non‑sugar sweetener risks.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "The shareholders voted against a shareholder proposal regarding a third‑party assessment on non‑sugar sweetener risks:",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "6f4e3e1683417e095d5f2521b560b2299bebb3c1347c2bb6b66d52189b55908e"
+ ]
+}

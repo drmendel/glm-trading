@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001628280-25-046054",
+ "form": "10-Q",
+ "accepted_utc": "2025-10-23T18:39:30.000Z",
+ "ok": true,
+ "summary": "The filing reports several financial improvements, including higher revenue, margins, operating income and equity income, while also noting a significant impairment charge and lower interest income. Tax rates fell, and SG&A expenses decreased.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company recorded an impairment charge of $760 million on the BodyArmor trademark during the three months ended September 26, 2025.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "recorded an impairment charge of $760 million."
+  },
+  {
+   "id": "F2",
+   "statement": "Net operating revenues increased 5% to $12,455 million for the three months ended September 26, 2025, up $601 million from the prior year period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $12,455 million, compared to $11,854 million during the three months ended September 27, 2024, an increase of $601 million, or 5%"
+  },
+  {
+   "id": "F3",
+   "statement": "Gross profit margin rose to 61.5% for the three months ended September 26, 2025, from 60.7% a year earlier.",
+   "category": "prices_realized",
+   "direction": "positive",
+   "quote": "Our gross profit margin increased to 61.5% for the three months ended September 26, 2025, compared to 60.7% for the three months ended September 27, 2024."
+  },
+  {
+   "id": "F4",
+   "statement": "Selling, general and administrative expenses fell $18 million to $3,618 million for the three months ended September 26, 2025 versus the same period in 2024.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "selling, general and administrative expenses were $3,618 million, compared to $3,636 million during the three months ended September 27, 2024, a decrease of $18 million."
+  },
+  {
+   "id": "F6",
+   "statement": "Interest income declined 30% to $185 million for the three months ended September 26, 2025, down $78 million from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "interest income was $185 million, compared to $263 million during the three months ended September 27, 2024, a decrease of $78 million, or 30%."
+  },
+  {
+   "id": "F7",
+   "statement": "Equity income rose 19% to $644 million for the three months ended September 26, 2025, an increase of $103 million over the same period in 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "equity income was $644 million, compared to equity income of $541 million during the three months ended September 27, 2024, an increase of $103 million, or 19%."
+  },
+  {
+   "id": "F8",
+   "statement": "The effective tax rate fell to 11.9% for the three months ended September 26, 2025, down from 15.7% in the prior year period.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "recorded income taxes of $500 million (11.9% effective tax rate) and $530 million (15.7% effective tax rate) during the three months ended September 26, 2025 and September 27, 2024, respectively."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "Operating income increased 59% to $3,982 million for the three months ended September 26, 2025, up $1,472 million from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating income was $3,982 million, compared to $2,510 million during the three months ended September 26, 2025, an increase of $1,472 million, or 59%.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "0942ecad542f870628cb3daa2b9ddd8b2846e8962d5797f40f9f0029b9176d22"
+ ]
+}

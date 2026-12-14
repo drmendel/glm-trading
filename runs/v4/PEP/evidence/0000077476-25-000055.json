@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000077476-25-000055",
+ "form": "8-K",
+ "accepted_utc": "2025-10-08T23:16:09.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported mixed Q3 2025 results with higher revenue but lower earnings and profit, and provided guidance on modest organic growth and reduced FX headwinds. The company also announced a new CFO and increased debt levels.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Q3 2025 net revenue increased to $23,937 million from $23,319 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Revenue $ 23,937 $ 23,319"
+  },
+  {
+   "id": "F2",
+   "statement": "Diluted earnings per share fell to $1.90 in Q3 2025 from $2.13 a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 1.90 $ 2.13"
+  },
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents decreased to $8,126 million at the end of Q3 2025 from $8,505 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents $ 8,126 $ 8,505"
+  },
+  {
+   "id": "F6",
+   "statement": "Stephen “Steve” Schmitt was appointed Executive Vice President and Chief Financial Officer, effective November 10, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointed Stephen (“Steve”) Schmitt, 52, as PepsiCo’s Executive Vice President and Chief Financial Officer, effective November 10, 2025"
+  },
+  {
+   "id": "F7",
+   "statement": "PepsiCo expects low‑single‑digit organic revenue growth in fiscal 2025 with core constant‑currency EPS roughly flat versus the prior year.",
+   "category": "guidance",
+   "direction": "neutral",
+   "quote": "We continue to expect to deliver low-single-digit organic revenue growth with core constant currency EPS to be approximately even with the prior year."
+  },
+  {
+   "id": "F8",
+   "statement": "The company now projects a foreign‑exchange translation headwind of about 0.5 percentage points, an improvement from the previously expected 1.5 percentage points.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "The Company now expects foreign exchange translation headwind of approximately 0.5 percentage points to negatively impact reported net revenue and core EPS growth (previously an approximate 1.5-percentage-point headwind)"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Operating profit declined to $3,569 million in Q3 2025 from $3,872 million a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating Profit $ 3,569 $ 3,872",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Long‑term debt rose to $44,113 million at the end of Q3 2025 from $37,224 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-term Debt Obligations $ 44,113 $ 37,224",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "f05941bd68e818894ec42216d7881d3a5b6955ebc56ddbd237305d533c6e8316"
+ ]
+}

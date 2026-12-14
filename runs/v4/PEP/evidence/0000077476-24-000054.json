@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000077476-24-000054",
+ "form": "8-K",
+ "accepted_utc": "2024-10-07T21:49:45.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported Q3 2024 results with modest declines in revenue and earnings, and updated its 2024 guidance. The filing also disclosed management retirement, capital spending, debt activity and shareholder cash returns.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Q3 2024 net revenue was $23.319 billion, down from $23.453 billion a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net Revenue $ 23,319 $ 23,453 $ 64,070 $ 63,621"
+  },
+  {
+   "id": "F2",
+   "statement": "Q3 2024 diluted EPS was $2.13 per share, compared with $2.24 per share in the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 2.13 $ 2.24"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo now expects a low‑single‑digit increase in organic revenue for 2024, down from the previously forecast approximately 4% growth.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "we now expect to deliver a low-single-digit increase in organic revenue (previously approximately 4 percent organic revenue growth)"
+  },
+  {
+   "id": "F4",
+   "statement": "The company continues to target at least an 8% increase in core constant‑currency EPS for 2024.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "At least 8 percent increase in core constant currency EPS"
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo plans total cash returns to shareholders of about $8.2 billion, comprising $7.2 billion in dividends and $1.0 billion in share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total cash returns to shareholders of approximately $8.2 billion, comprised of dividends of $7.2 billion and share repurchases of $1.0 billion"
+  },
+  {
+   "id": "F7",
+   "statement": "Capital spending for the 36‑week period was $2,850 million, up from $2,537 million a year earlier.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "Investing Activities Capital spending (2,850) (2,537)"
+  },
+  {
+   "id": "F8",
+   "statement": "Proceeds from issuances of long‑term debt were $4,014 million versus $2,986 million in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Proceeds from issuances of long-term debt 4,014 2,986"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "Senior Vice President and Controller Marie T. Gallagher will retire effective May 3, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Marie T. Gallagher, Senior Vice President and Controller (Principal Accounting Officer), notified PepsiCo of her intent to retire ... effective May 3, 2025.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "a248adb95c8e86e36131d4a31c168d88fc5a7ac5603b35896cf27bcc9db8ba4f"
+ ]
+}

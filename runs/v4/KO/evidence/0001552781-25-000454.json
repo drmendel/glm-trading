@@ -1,0 +1,56 @@
+{
+ "filing_id": "0001552781-25-000454",
+ "form": "8-K",
+ "accepted_utc": "2025-12-10T22:19:43.000Z",
+ "ok": true,
+ "summary": "The filing announces a CEO succession, naming Henrique Braun as the next chief executive and detailing his background. It also highlights past growth achievements under James Quincey.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Henrique Braun was elected CEO of The Coca‑Cola Company, effective March 31 2026.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "elected Henrique Braun, Executive Vice President and Chief Operating Officer, as Chief Executive Officer of the Company, effective March 31, 2026"
+  },
+  {
+   "id": "F2",
+   "statement": "James Quincey will transition from CEO to Executive Chairman after nine years as chief executive.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "James Quincey, the Company’s current Chief Executive Officer, will transition to Executive Chairman"
+  },
+  {
+   "id": "F3",
+   "statement": "The Board intends to nominate Henrique Braun to stand for election as a director at the 2026 Annual Meeting.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "The Board also intends to nominate Mr. Braun to stand for election as a director at the 2026 Annual Meeting of Shareowners"
+  },
+  {
+   "id": "F4",
+   "statement": "Braun has served as EVP and COO since January 1 2025, overseeing all operating units worldwide.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Braun has served as EVP and COO since Jan. 1, 2025, overseeing all the company’s operating units worldwide"
+  },
+  {
+   "id": "F5",
+   "statement": "Under Quincey’s leadership, the company added more than ten additional billion‑dollar brands.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "the company has added more than 10 additional billion-dollar brands"
+  },
+  {
+   "id": "F6",
+   "statement": "Quincey led the transformation of the business into a total‑beverage company.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "He has led the transformation of the business as a total beverage company"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "f840d67fbcb526cb38af3c8eed6a1f939f7f79289b2a10e4898fb02084610341"
+ ]
+}

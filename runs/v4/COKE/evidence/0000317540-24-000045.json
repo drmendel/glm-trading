@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000317540-24-000045",
+ "form": "8-K",
+ "accepted_utc": "2024-07-31T20:12:17.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated reported solid growth in sales, profit and cash generation for Q2 and the first half of 2024. The company also increased its long‑term debt while outlining a $300‑$350 million capex plan for the full year.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 3.3% to $1.8 billion in the second quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 3.3% to $1.8 billion in the second quarter of 2024"
+  },
+  {
+   "id": "F3",
+   "statement": "Gross profit in the second quarter of 2024 was $716.7 million, up 7% from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the second quarter of 2024 was $716.7 million, an increase of $45.1 million, or 7%"
+  },
+  {
+   "id": "F4",
+   "statement": "Operating margin for the second quarter of 2024 rose to 14.4% from 13.4% a year earlier, a 100‑basis‑point increase.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the second quarter of 2024 was 14.4% as compared to 13.4% for the second quarter of 2023, an increase of 100 basis points"
+  },
+  {
+   "id": "F5",
+   "statement": "Net income in the second quarter of 2024 improved to $172.8 million from $122.3 million a year earlier, a $50.5 million increase.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the second quarter of 2024 was $172.8 million, compared to $122.3 million in the second quarter of 2023, an improvement of $50.5 million"
+  },
+  {
+   "id": "F6",
+   "statement": "Long‑term debt rose to $1.785 billion from $599.2 million at year‑end 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-term debt 1,785,102 599,159"
+  },
+  {
+   "id": "F7",
+   "statement": "The company invested $159 million in capital expenditures during the first half of 2024.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "In the first half of 2024, we invested $159 million in capital expenditures"
+  },
+  {
+   "id": "F8",
+   "statement": "For the full year 2024, capital expenditures are expected to be between $300 million and $350 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "For the full year of 2024, we expect our capital expenditures to be between $300 million and $350 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Net sales increased 2.3% to $3.4 billion in the first half of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 2.3% to $3.4 billion in the first half of 2024",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "27682b13ed13c5ebc2648a196ad57439b9b158866e34c778d27e3ea786014644"
+ ]
+}

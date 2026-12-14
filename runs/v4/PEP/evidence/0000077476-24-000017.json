@@ -1,0 +1,49 @@
+{
+ "filing_id": "0000077476-24-000017",
+ "form": "10-Q",
+ "accepted_utc": "2024-04-22T21:54:46.000Z",
+ "ok": true,
+ "summary": "The filing reports ongoing ERP system migration and share repurchase activity, with no adverse impact on internal controls or legal matters. No material changes to risk factors were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo continued migrating financial processing systems to an Enterprise Resource Planning (ERP) system during the 12 weeks ended March 23, 2024.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "During the 12 weeks ended March 23, 2024, we continued migrating certain of our financial processing systems to an Enterprise Resource Planning (ERP) system."
+  },
+  {
+   "id": "F2",
+   "statement": "The ERP system implementations did not have, and are not expected to have, an adverse effect on PepsiCo's internal control over financial reporting.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "These system implementations did not have an adverse effect, nor do we expect will have an adverse effect, on our internal control over financial reporting."
+  },
+  {
+   "id": "F3",
+   "statement": "There have been no material changes to the risk factors disclosed in PepsiCo's 2023 Form 10-K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There have been no material changes with respect to the risk factors disclosed in our 2023 Form 10-K."
+  },
+  {
+   "id": "F4",
+   "statement": "Management believes that ongoing litigation will not have a material adverse effect on PepsiCo's financial condition, results of operations, or cash flows.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "management believes that the final outcome of the foregoing will not have a material adverse effect on our financial condition, results of operations or cash flows."
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo repurchased a total of 1.0 million shares of common stock at an average price of $166.71, spending approximately $7.3 billion under its $10 billion share repurchase program during the 12 weeks ended March 23, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total 1.0 $ 166.71 1.0 $ 7,342 (a) All shares were repurchased in open market transactions pursuant to the $10 billion share repurchase program"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4c6689909a430c24a1e4914663d7b66b384cd5e378e27710f9487a8e19ea2810"
+ ]
+}

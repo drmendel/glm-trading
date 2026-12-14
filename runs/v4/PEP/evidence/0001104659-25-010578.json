@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001104659-25-010578",
+ "form": "8-K",
+ "accepted_utc": "2025-02-07T21:30:28.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced a multi‑billion‑dollar senior notes offering that generated net proceeds of about $3.5 billion. The proceeds will be used for general corporate purposes, including repayment of commercial paper.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo received net proceeds of approximately $3,483 million from the senior notes offering after underwriting discounts and expenses.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "PepsiCo received net proceeds of approximately $3,483 million, after deducting underwriting discounts and estimated offering expenses payable by PepsiCo."
+  },
+  {
+   "id": "F2",
+   "statement": "The net proceeds will be used for general corporate purposes, including the repayment of commercial paper.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The net proceeds will be used for general corporate purposes, including the repayment of commercial paper."
+  },
+  {
+   "id": "F3",
+   "statement": "The notes were priced to the public at 99.998%, 99.958%, 99.832% and 99.875% of par, indicating a slight discount to face value.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Price to Public: 99.998% 99.958% 99.832% 99.875%"
+  },
+  {
+   "id": "F4",
+   "statement": "The coupons on the four series of notes are 4.400%, 4.450%, 4.600% and 5.000% respectively.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Coupon: 4.400% 4.450% 4.600% 5.000%"
+  },
+  {
+   "id": "F5",
+   "statement": "The 4.400% Senior Notes mature on February 7, 2027, the 4.450% on February 7, 2028, the 4.600% on February 7, 2030, and the 5.000% on February 7, 2035.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Maturity Date: February 7, 2027"
+  },
+  {
+   "id": "F6",
+   "statement": "Prior to February 7, 2027, the 4.400% notes may be redeemed at a make‑whole call equal to Treasury Rate plus 5 basis points.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Prior to February 7, 2027, make-whole call at Treasury Rate plus 5 basis points"
+  },
+  {
+   "id": "F7",
+   "statement": "BNP Paribas, Deutsche Bank, Goldman Sachs and Morgan Stanley acted as joint book‑running managers for the notes offering.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "BNP Paribas Securities Corp., Deutsche Bank Securities Inc., Goldman Sachs & Co. LLC and Morgan Stanley & Co. LLC were joint book-running managers for the offering of the Notes."
+  },
+  {
+   "id": "F8",
+   "statement": "The notes are unsecured obligations of PepsiCo and rank equally with all of its other unsecured senior indebtedness.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Notes are unsecured obligations of PepsiCo and rank equally with all of PepsiCo’s other unsecured senior indebtedness."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e0db3baf5a699798c83ef6903cdc8f5580cbd728fb73b13f2909b68b59f9a2a4"
+ ]
+}

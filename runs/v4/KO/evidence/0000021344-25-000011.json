@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021344-25-000011",
+ "form": "10-K",
+ "accepted_utc": "2025-02-20T20:17:12.000Z",
+ "ok": true,
+ "summary": "The filing reports modest revenue growth and volume increases, but highlights several negative impacts such as currency headwinds, a large bottling volume decline, higher pension costs and a significant impairment charge. These mixed results could influence the share price in the near term.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net operating revenues increased 3% to $47.1 billion in 2024 versus $45.8 billion in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net operating revenues were $47,061 million in 2024, compared to $45,754 million in 2023, an increase of $1,307 million, or 3%."
+  },
+  {
+   "id": "F2",
+   "statement": "Price, product and geographic mix contributed an 11% favorable impact to consolidated net operating revenues.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Price, product and geographic mix had an 11% favorable impact on our consolidated net operating revenues."
+  },
+  {
+   "id": "F3",
+   "statement": "Foreign currency exchange fluctuations decreased consolidated net operating revenues by 5%.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Fluctuations in foreign currency exchange rates decreased our consolidated net operating revenues by 5%."
+  },
+  {
+   "id": "F4",
+   "statement": "The Coca‑Cola system sold 33.7 billion unit cases in 2024, up from 33.3 billion in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "The Coca-Cola system sold 33.7 billion and 33.3 billion unit cases of our products in 2024 and 2023, respectively."
+  },
+  {
+   "id": "F5",
+   "statement": "Unit case volume for Bottling Investments fell 23% due to refranchising in the Philippines, Bangladesh and certain Indian territories.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Unit case volume for Bottling Investments decreased 23%, which primarily reflects the impact of refranchising our bottling operations in the Philippines, Bangladesh and certain territories in India."
+  },
+  {
+   "id": "F6",
+   "statement": "Worldwide concentrate sales volume grew 1% in 2024 compared with 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "In 2024, worldwide concentrate sales volume and unit case volume both grew 1% compared to 2023."
+  },
+  {
+   "id": "F7",
+   "statement": "Net periodic pension cost is expected to rise from $45 million in 2024 to about $81 million in 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "In 2024, the Company’s total net periodic pension cost was $45 million. In 2025, we expect our net periodic pension cost to be approximately $81 million."
+  },
+  {
+   "id": "F8",
+   "statement": "The Company recorded a $760 million impairment charge on the BodyArmor trademark.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded an impairment charge of $760 million."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "2222206411f4ab0272aaf1a982f21fd1e4d83f3e6daa766c4084a003c900e1b7"
+ ]
+}

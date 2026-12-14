@@ -1,0 +1,49 @@
+{
+ "filing_id": "0001104659-25-071182",
+ "form": "8-K",
+ "accepted_utc": "2025-07-28T20:30:34.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced a €1 billion senior notes offering that generated approximately €989 million in net proceeds. The proceeds will be used for general corporate purposes, including repayment of commercial paper.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo offered a total of €1 billion in senior notes, split into two €500 million tranches.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Aggregate Principal Amount Offered: €500,000,000 €500,000,000"
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo received net proceeds of approximately €989 million after underwriting discounts and estimated offering expenses.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "PepsiCo received net proceeds of approximately €989 million, after deducting underwriting discounts and estimated offering expenses payable by PepsiCo."
+  },
+  {
+   "id": "F3",
+   "statement": "The net proceeds will be used for general corporate purposes, including repayment of commercial paper.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "The net proceeds will be used for general corporate purposes, including the repayment of commercial paper."
+  },
+  {
+   "id": "F4",
+   "statement": "The notes were priced to the public at 99.546% and 99.674% of par, respectively.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Price to Public: 99.546% 99.674%"
+  },
+  {
+   "id": "F5",
+   "statement": "The notes include optional make‑whole redemption before April 28 2027 (2037 notes) and January 28 2055 (2055 notes).",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Optional Redemption: Prior to April 28, 2037, make-whole call at comparable government bond rate plus 15 basis points; par call at any time on or after April 28, 2037"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "2949ca6a1c937385679a1101ef5e5cf3069dcc5b8cd0d8d1cb82dee540940a2a"
+ ]
+}

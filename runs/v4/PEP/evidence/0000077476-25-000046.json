@@ -1,0 +1,75 @@
+{
+ "filing_id": "0000077476-25-000046",
+ "form": "8-K",
+ "accepted_utc": "2025-07-16T22:11:14.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported modest revenue growth but a sharp decline in EPS for the second quarter. The company affirmed its 2025 guidance, reduced foreign‑exchange headwinds and outlined cash returns, while noting higher debt and impairment charges.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net revenue for the 12‑week period ended June 14, 2025 increased to $22,726 million from $22,501 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Revenue $ 22,726 $ 22,501"
+  },
+  {
+   "id": "F2",
+   "statement": "Diluted earnings per share fell to $0.92 from $2.23 a year earlier, a 59% decline.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 0.92 $ 2.23"
+  },
+  {
+   "id": "F5",
+   "statement": "Long‑term debt obligations increased to $39,328 million from $37,224 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-Term Debt Obligations 39,328 37,224"
+  },
+  {
+   "id": "F6",
+   "statement": "PepsiCo reaffirmed its target of $8.6 billion in total cash returns to shareholders in 2025, comprising $7.6 billion in dividends and $1.0 billion in share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total cash returns to shareholders of approximately $8.6 billion, comprised of dividends of $7.6 billion and share repurchases of $1.0 billion."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "The company now expects a foreign‑exchange translation headwind of about 1.5 percentage points, down from the previously assumed 3 percentage points.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "The Company now expects a foreign exchange translation headwind of approximately 1.5-percentage-points to negatively impact reported net revenue and core EPS growth (previously an approximate 3-percentage-point headwind).",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Capital spending for the 24‑week period was $1,507 million, lower than $1,701 million in the prior year.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "Operating Activities Capital spending (1,507) (1,701)",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Impairment and other charges totaled $1,860 million for the 24‑week period.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Impairment and other charges — $ 1,860",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents declined to $7,712 million from $8,553 million at the beginning of the year.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents $ 7,712 $ 8,553",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "35071490b238860a55ceb653159d69cf414a86dcc7ca0e6176c44afe3ab0412a"
+ ]
+}

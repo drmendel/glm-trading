@@ -1,0 +1,42 @@
+{
+ "filing_id": "0001193125-24-175619",
+ "form": "8-K",
+ "accepted_utc": "2024-07-05T20:20:29.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated completed a share repurchase of 598,619 shares at $925 per share for about $553.7 million. The transaction was with an indirect wholly‑owned subsidiary of The Coca‑Cola Company.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company completed the purchase of 598,619 shares of its common stock.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "completed its previously-announced purchase of 598,619 shares of the Company’s Common Stock"
+  },
+  {
+   "id": "F2",
+   "statement": "The purchase price was $925 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "at a purchase price of $925 per share"
+  },
+  {
+   "id": "F3",
+   "statement": "The aggregate purchase price was approximately $553.7 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "for an aggregate purchase price of approximately $553.7 million"
+  },
+  {
+   "id": "F4",
+   "statement": "The shares were bought from Carolina Coca‑Cola Bottling Investments, Inc., an indirect wholly‑owned subsidiary of The Coca‑Cola Company.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "from Carolina Coca-Cola Bottling Investments, Inc. (“CCCBI”), an indirect wholly-owned subsidiary of The Coca-Cola Company"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7abec4636014de8c345bb275d0640749ede554a0d6f89bb98a5fb50bbc2f45ee"
+ ]
+}

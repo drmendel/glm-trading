@@ -1,0 +1,66 @@
+{
+ "filing_id": "0001552781-24-000465",
+ "form": "8-K",
+ "accepted_utc": "2024-08-09T20:24:49.000Z",
+ "ok": true,
+ "summary": "The filing announces new dollar and euro debt offerings totaling $3.0 billion and €1.0 billion, respectively, with expected closing dates in mid‑August 2024. Proceeds will fund general corporate purposes, including capital spending and acquisitions.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "The Dollar Notes offering is expected to close around August 14, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Dollar Notes Offering is expected to close on or about August 14, 2024, subject to customary closing conditions."
+  },
+  {
+   "id": "F3",
+   "statement": "The Company announced a Euro Notes offering totaling €1.0 billion in aggregate principal.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "of €500,000,000 aggregate principal amount of its 3.375% Notes due 2037 and €500,000,000 aggregate principal amount of its 3.750% Notes due 2053"
+  },
+  {
+   "id": "F4",
+   "statement": "The Euro Notes offering is expected to close around August 15, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "The Euro Notes Offering is expected to close on or about August 15, 2024, subject to customary closing conditions."
+  },
+  {
+   "id": "F5",
+   "statement": "Net proceeds from the notes will be used for general corporate purposes, including working capital, capital expenditures, and acquisitions.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "use the net proceeds from the offerings of the Notes for general corporate purposes, which may include working capital, capital expenditures, acquisitions of or investments in businesses or assets"
+  },
+  {
+   "id": "F6",
+   "statement": "The 2064 notes are a further issuance of existing 5.400% notes and will trade interchangeably under the same CUSIP.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "have the same CUSIP number and will trade interchangeably with the existing 2064 notes."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "The Company announced a Dollar Notes offering totaling $3.0 billion in aggregate principal.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$750,000,000 of its 4.650% Notes due 2034, $1,500,000,000 of its 5.200% Notes due 2055 and $750,000,000 of its 5.400% Notes due 2064",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "The notes were issued under the Company’s shelf registration statement filed on October 28, 2022.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "pursuant to the Company’s shelf registration statement on Form S-3 (Registration No. 333-268053) filed on October 28, 2022.",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "607101ee25eba7b9730295803c4e74f043c35b0cf50c4884e1054642fe3e171e"
+ ]
+}

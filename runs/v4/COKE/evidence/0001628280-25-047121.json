@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001628280-25-047121",
+ "form": "8-K",
+ "accepted_utc": "2025-10-29T20:14:32.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated reported solid third‑quarter and nine‑month results, with growth in sales, profit and cash generation. The company also returned capital to shareholders and outlined its capital‑spending plans.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Third‑quarter net sales increased 6.9% to $1.9 billion compared with the same quarter last year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 6.9% to $1.9 billion in the third quarter of 2025"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit for the third quarter rose 7.2% to $748.5 million versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the third quarter of 2025 was $748.5 million, an increase of $50.5 million, or 7.2%."
+  },
+  {
+   "id": "F3",
+   "statement": "Operating margin improved by 20 basis points to 13.1% in the third quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the third quarter of 2025 increased 20 basis points to 13.1%."
+  },
+  {
+   "id": "F4",
+   "statement": "Basic earnings per share grew 24% to $1.64 in the third quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Earnings per share for the third quarter of 2025 increased $0.32 to $1.64, an increase of 24%."
+  },
+  {
+   "id": "F5",
+   "statement": "The company returned over $133 million to shareholders in the third quarter through share repurchases and dividends.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "In the third quarter of 2025, we returned over $133 million to stockholders through approximately $111 million of share repurchases and approximately $22 million of dividends."
+  },
+  {
+   "id": "F6",
+   "statement": "Capital expenditures totaled approximately $210 million in the first nine months of 2025, with FY2025 expected to be about $300 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In the first nine months of 2025, we invested approximately $210 million in capital expenditures as we continue to optimize our supply chain and invest for future growth."
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents increased to $1.532 billion at quarter‑end, up from $1.136 billion a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 1,532,473 $ 1,135,824"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "Current portion of debt stood at $349.945 million and long‑term debt at $1.438 billion as of September 26, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Current portion of debt $ 349,945 Long-term debt 1,438,439",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "e605f95ba49e525ea74248bbbdcb912a78ae801213f051b0d7dce4e827d7a492"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "filing_id": "0000077476-24-000042",
+ "form": "10-Q",
+ "accepted_utc": "2024-07-10T21:52:44.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported ongoing share repurchases and continued ERP implementation without adverse control effects. The company also disclosed a new Baltimore lawsuit and recent credit agreements, while noting no material risk‑factor changes or 10b5‑1 trading updates.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo repurchased 7,032,000 shares at an average price of $172.87, totaling $1.8 billion during the 12 weeks ended June 15, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total 1.8 $ 172.87 1.8 $ 7,032"
+  },
+  {
+   "id": "F2",
+   "statement": "During the 12 weeks ended June 15, 2024, ERP system implementations did not have an adverse effect on internal control over financial reporting.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "These system implementations did not have an adverse effect, nor do we expect will have an adverse effect, on our internal control over financial reporting."
+  },
+  {
+   "id": "F5",
+   "statement": "There have been no material changes to the risk factors disclosed in PepsiCo's 2023 Form 10‑K.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "There have been no material changes with respect to the risk factors disclosed in our 2023 Form 10-K."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "A lawsuit filed on June 20, 2024 by Baltimore officials alleges packaging littering, but PepsiCo believes it has strong defenses and no material adverse effect.",
+   "category": "legal_regulatory",
+   "direction": "negative",
+   "quote": "On June 20, 2024, the Mayor and City Council of Baltimore, Maryland filed a lawsuit against PepsiCo, Inc., ... we believe we have strong defenses to each of these claims.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "PepsiCo entered a 364‑Day Credit Agreement and a Five‑Year Credit Agreement dated May 24, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Exhibit 99.1 364-Day Credit Agreement, dated as of May 24, 2024, among PepsiCo, as borrower, the lenders named therein, and Citibank, N.A., as administrative agent.",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "During the 12 weeks ended June 15, 2024, no directors or executive officers adopted, modified, or terminated a Rule 10b5‑1 trading arrangement.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "During the 12 weeks ended June 15, 2024, none of our directors or executive officers adopted, modified or terminated a “Rule 10b5-1 trading arrangement”...",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "1d1589cc645b06c638852a1043bf4f3ef288da7e3060f188b8a9abe74dcfc160"
+ ]
+}

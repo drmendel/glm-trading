@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000021344-25-000033",
+ "form": "8-K",
+ "accepted_utc": "2025-05-02T17:09:51.000Z",
+ "ok": true,
+ "summary": "The 2025 annual meeting resulted in the re‑election of the board and approval of key shareholder votes. Several shareholder proposals were overwhelmingly rejected.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "James Quincey was re‑elected as a director with 94.36% of votes cast for him.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "James Quincey 2,848,369,604 94.36 170,359,116 5.64 6,219,766 468,948,446"
+  },
+  {
+   "id": "F2",
+   "statement": "All directors listed were elected with strong support, e.g., Herb Allen received 91.96% of votes.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Herb Allen 2,772,830,425 91.96 242,548,256 8.04 9,569,604 468,948,446"
+  },
+  {
+   "id": "F3",
+   "statement": "Shareholders approved the advisory vote on executive compensation with 91.83% voting for it.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Votes Cast For: 2,767,288,785 91.83 %"
+  },
+  {
+   "id": "F4",
+   "statement": "The non‑sugar sweeteners shareholder proposal was rejected, receiving only 11.34% of votes for.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Votes Cast For: 339,274,116 11.34 %"
+  },
+  {
+   "id": "F5",
+   "statement": "The food waste shareholder proposal was rejected, receiving 12.47% of votes for.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Votes Cast For: 374,840,479 12.47 %"
+  },
+  {
+   "id": "F6",
+   "statement": "The DEI goals in executive pay proposal was rejected, receiving 1.10% of votes for.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "Votes Cast For: 33,011,861 1.10 %"
+  },
+  {
+   "id": "F7",
+   "statement": "Ernst & Young LLP was ratified as independent auditors with 93.73% of votes for.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Votes Cast For: 3,268,034,924 93.73 %"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "cd8e642b44d46ac3fc367a632a5737aed406a9cdad8824758f120a0c101d6298"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-25-000024",
+ "form": "8-K",
+ "accepted_utc": "2025-02-20T21:13:04.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported higher sales, profit and cash generation in Q4 2024 and increased its dividend and share repurchases. The company also raised debt while lowering its capital spending outlook for 2025.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Fourth‑quarter net sales rose 7.1% to $1.7 billion versus the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 7.1% to $1.7 billion in the fourth quarter of 2024"
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit for the fourth quarter increased 8.8% to $697.9 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the fourth quarter of 2024 was $697.9 million, an increase of $56.4 million, or 8.8%"
+  },
+  {
+   "id": "F3",
+   "statement": "The annualized regular dividend was raised to $10 per share.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "increased our annualized regular dividend to $10 per share"
+  },
+  {
+   "id": "F4",
+   "statement": "The company repurchased approximately $626 million of its common stock during 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "repurchased approximately $626 million of our Common Stock"
+  },
+  {
+   "id": "F5",
+   "statement": "Capital expenditures in fiscal 2024 totaled $371 million.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "invested $371 million in capital expenditures"
+  },
+  {
+   "id": "F6",
+   "statement": "Capital expenditures are expected to be about $300 million in fiscal 2025.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "expect capital expenditures to be approximately $300 million"
+  },
+  {
+   "id": "F7",
+   "statement": "Long‑term debt increased to $1.44 billion from $599 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-term debt 1,436,649 599,159"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents grew to $1.136 billion from $635 million.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 1,135,824 $ 635,269"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ee3bfb2815b1956a53153fdf4e9ca312a43bce32c8dea90fade8a41930315015"
+ ]
+}

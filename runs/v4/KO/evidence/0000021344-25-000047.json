@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000021344-25-000047",
+ "form": "8-K",
+ "accepted_utc": "2025-06-26T15:33:16.000Z",
+ "ok": true,
+ "summary": "The Company eliminated its Global Ventures operating segment effective January 1, 2025, to streamline its structure. This restructuring is reflected in updated 2024 Form 10‑K disclosures.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Effective January 1, 2025, Coca‑Cola sunset its Global Ventures operating segment to streamline and simplify the Company’s operating structure.",
+   "category": "legal_regulatory",
+   "direction": "positive",
+   "quote": "Effective January 1, 2025, The Coca-Cola Company (“Company”) sunset its Global Ventures operating segment to streamline and simplify the Company’s operating structure."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "86b3cabd75bce02c1e7088d5e36b16252d2eb18a1bbeed220eb2514f0ec8ea24"
+ ]
+}

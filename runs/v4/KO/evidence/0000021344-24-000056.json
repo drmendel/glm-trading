@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-24-000056",
+ "form": "8-K",
+ "accepted_utc": "2024-10-23T11:00:47.000Z",
+ "ok": true,
+ "summary": "The filing is an 8‑K reporting a press release of third‑quarter 2024 results, but no specific financial data or other price‑relevant information is disclosed in the text. Consequently, no actionable facts can be extracted.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9e7a966e35fb049f6ea6f99f917b19128527394283e1b80e46dc3a5752ae7c4b"
+ ]
+}

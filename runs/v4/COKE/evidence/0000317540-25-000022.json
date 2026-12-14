@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000317540-25-000022",
+ "form": "8-K",
+ "accepted_utc": "2025-02-20T21:09:53.000Z",
+ "ok": true,
+ "summary": "The filing reports cash awards approved for senior officers on February 18, 2025. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On February 18, 2025, the Compensation Committee approved cash awards totaling $6,300,000 for five senior officers.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "in the amounts of $4,250,000, $350,000, $1,000,000, $350,000 and $350,000, respectively."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4f9d46b9ce48d0449394ee01afeea345b3df10de501f292ce3e5b0e36dc3eb09"
+ ]
+}

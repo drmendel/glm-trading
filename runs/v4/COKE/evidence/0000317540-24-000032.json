@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000317540-24-000032",
+ "form": "10-Q",
+ "accepted_utc": "2024-05-06T20:18:12.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported modest growth in sales, profit and cash flow for the first quarter of 2024, while continuing its capital investment and shareholder return programs. The company also announced a sizable share repurchase plan and maintained stable long‑term debt and credit ratings.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 1.3% to $1.59 billion in Q1 2024 versus $1.57 billion in Q1 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $20.0 million, or 1.3%, to $1.59 billion in the first quarter of 2024, as compared to $1.57 billion in the first quarter of 2023."
+  },
+  {
+   "id": "F2",
+   "statement": "Gross profit rose $16.5 million, or 3%, to $640.6 million in Q1 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the first quarter of 2024 was $640.6 million, an increase of $16.5 million, or 3%."
+  },
+  {
+   "id": "F3",
+   "statement": "Net income improved by $47.6 million to $165.7 million in Q1 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the first quarter of 2024 was $165.7 million, compared to $118.1 million in the first quarter of 2023, an improvement of $47.6 million."
+  },
+  {
+   "id": "F4",
+   "statement": "Operating margin increased 40 basis points to 13.5% in Q1 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the first quarter of 2024 was 13.5% as compared to 13.1% for the first quarter of 2023, an increase of 40 basis points."
+  },
+  {
+   "id": "F5",
+   "statement": "The company spent $77 million on capital expenditures in Q1 2024 to enhance its supply chain and support growth.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "In the first quarter of 2024, we invested $77 million in capital expenditures as we continue to enhance our supply chain and invest for future growth."
+  },
+  {
+   "id": "F6",
+   "statement": "Dividend payments totaled $155 million in Q1 2024, including a $150 million special dividend.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "During the first quarter of 2024, we made dividend payments of $155 million, which included a special dividend payment of $150 million."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "COKE announced a share repurchase program of up to $3.1 billion of common stock.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "On May 6, 2024, the Company announced that it intends to purchase up to $3.1 billion in value of its Common Stock through both a modified “Dutch auction” tender offer...",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Total long‑term debt was essentially unchanged at $599.3 million, and the company’s Moody’s rating remains Baa1 stable.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Total long‑term debt $ 599,293 $ 599,159",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "beffd6a7118c571d43eb718dbe948852214b7685b3e1652ac986847de4428113"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "filing_id": "0000077476-25-000042",
+ "form": "8-K",
+ "accepted_utc": "2025-07-16T21:57:33.000Z",
+ "ok": true,
+ "summary": "PepsiCo filed an 8‑K to disclose a realignment of its reportable segments effective in the first quarter of 2025. The filing states that the changes do not restate prior consolidated financial statements.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Effective Q1 2025, PepsiCo combined its North America food businesses, Frito‑Lay North America and Quaker Foods North America, into a single segment called PepsiCo Foods North America.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "In North America, the food businesses, Frito-Lay North America and Quaker Foods North America are now reported together as PepsiCo Foods North America."
+  },
+  {
+   "id": "F2",
+   "statement": "The segment realignment does not affect the PepsiCo Beverages North America segment.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "These changes do not impact our PepsiCo Beverages North America segment."
+  },
+  {
+   "id": "F3",
+   "statement": "The 8‑K filing does not revise or restate PepsiCo’s previously reported consolidated financial statements for any period.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "This Current Report on Form 8-K does not revise nor restate PepsiCo’s previously reported consolidated financial statements for any period,"
+  },
+  {
+   "id": "F4",
+   "statement": "Starting with the first quarter of 2025, PepsiCo’s financial statements will reflect the realigned reportable segments with prior periods adjusted accordingly.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Beginning with the first quarter of 2025, PepsiCo’s financial statements reflected the realignment of its reportable segments with prior periods adjusted accordingly."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "c3dad3089035a9bbcad20d7cdc508e3076d007729a47e6e9f445856f574d9844"
+ ]
+}

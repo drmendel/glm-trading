@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021344-24-000017",
+ "form": "10-Q",
+ "accepted_utc": "2024-05-02T17:52:06.000Z",
+ "ok": true,
+ "summary": "The filing reports a $760 million impairment on the BodyArmor trademark and a 3% rise in net operating revenues to $11.3 billion, while operating income fell 36%. Liquidity remains strong with $16.9 billion in cash, and the company continued share repurchases and declared a $0.485 dividend.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company recorded an impairment charge of $760 million on the BodyArmor trademark, reducing its carrying value.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded an impairment charge of $760 million."
+  },
+  {
+   "id": "F2",
+   "statement": "Net operating revenues increased to $11,300 million, up $320 million or 3% from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $11,300 million, compared to $10,980 million during the three months ended March 31, 2023, an increase of $320 million, or 3%"
+  },
+  {
+   "id": "F3",
+   "statement": "Gross profit margin rose to 62.5% from 60.7% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "gross profit margin increased to 62.5% for the three months ended March 29, 2024, compared to 60.7% for the three months ended March 31, 2023."
+  },
+  {
+   "id": "F4",
+   "statement": "Operating income fell to $2,141 million, a decrease of $1,226 million or 36% versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "operating income was $2,141 million, compared to $3,367 million during the three months ended March 31, 2023, a decrease of $1,226 million, or 36%."
+  },
+  {
+   "id": "F5",
+   "statement": "Other operating charges surged to $1,573 million from $111 million a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "the Company recorded other operating charges of $1,573 million."
+  },
+  {
+   "id": "F6",
+   "statement": "Cash, cash equivalents, short‑term investments and marketable securities totaled $16.9 billion as of March 29, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "cash, cash equivalents, short-term investments and marketable securities totaled $16.9 billion as of March 29, 2024."
+  },
+  {
+   "id": "F7",
+   "statement": "The Company repurchased 10.4 million shares at an average price of $60.04, costing $622 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "These shares were repurchased at an average cost of $60.04 per share, for a total cost of $622 million."
+  },
+  {
+   "id": "F8",
+   "statement": "The Board approved a quarterly dividend of $0.485 per share payable on July 1, 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Board of Directors approved the Company’s regular quarterly dividend of $0.485 per share at its May 2024 meeting."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d04f2d94c0d5f847c79b393605bc4cccb7cdb11f575bf9e3af902f3a31a3f35c"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001552781-24-000634",
+ "form": "8-K",
+ "accepted_utc": "2024-12-16T19:33:35.000Z",
+ "ok": true,
+ "summary": "The filing reports the retirement of director Helene D. Gayle effective December 13, 2024. No other price‑relevant information is disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Helene D. Gayle retired from the Board of Directors effective December 13, 2024, after serving since 2013.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Helene Gayle has retired from her duties as a director."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d1ddb285906a8f5db390232df624cb4b0a721976334e5a94011504678a4d3a9c"
+ ]
+}

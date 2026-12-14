@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-24-000037",
+ "form": "8-K",
+ "accepted_utc": "2024-07-23T10:58:02.000Z",
+ "ok": true,
+ "summary": "The filing only announces that a press release reporting Q2 2024 results is attached as Exhibit 99.1, but no financial details are disclosed in the text. Consequently, no price‑relevant facts can be extracted from this filing.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e7ae5f3f92b6d2c3a8d3efaea000b989778f6ba3e80603c4f12ec823258740d2"
+ ]
+}

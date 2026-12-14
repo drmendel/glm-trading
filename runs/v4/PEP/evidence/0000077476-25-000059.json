@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000077476-25-000059",
+ "form": "8-K",
+ "accepted_utc": "2025-12-08T21:34:02.000Z",
+ "ok": true,
+ "summary": "PepsiCo issued a press release outlining its preliminary 2026 outlook and 2025 results. The filing provides guidance on revenue growth, margins, capital spending, cash conversion and shareholder returns.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo expects full-year 2026 organic revenue growth to range between 2% and 4%.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "As a result, we expect full-year 2026 organic revenue growth to range between 2 and 4 percent"
+  },
+  {
+   "id": "F2",
+   "statement": "Core constant currency EPS is projected to increase between 4% and 6% in fiscal 2026.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "Core constant currency EPS to increase between 4 and 6 percent"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo aims to deliver at least 100 basis points of core operating margin expansion over the next three fiscal years.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "we expect PepsiCo to deliver at least 100 basis points of core operating margin expansion in aggregate over the next three fiscal years"
+  },
+  {
+   "id": "F4",
+   "statement": "Capital spending is expected to be below 5% of net revenue in 2026.",
+   "category": "capital_spending",
+   "direction": "positive",
+   "quote": "capital spending expected to be below 5 percent of net revenue in 2026"
+  },
+  {
+   "id": "F6",
+   "statement": "Total cash returns to shareholders for 2025 are expected to be about $8.6 billion, comprising $7.6 billion in dividends and $1.0 billion in share repurchases.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Total cash returns to shareholders of approximately $8.6 billion, comprised of dividends of $7.6 billion and share repurchases of $1.0 billion"
+  },
+  {
+   "id": "F7",
+   "statement": "Foreign exchange translation headwinds of roughly 0.5 percentage points are expected to negatively affect reported net revenue and core EPS in 2025.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "Foreign exchange translation headwinds of approximately 0.5 percentage points to negatively impact reported net revenue and core EPS growth"
+  },
+  {
+   "id": "F8",
+   "statement": "A foreign exchange translation tailwind of about 1 percentage point is expected to benefit reported net revenue and core EPS in 2026.",
+   "category": "guidance",
+   "direction": "positive",
+   "quote": "A foreign exchange translation tailwind of approximately 1 percentage point to benefit reported net revenue and core EPS growth"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "Free cash flow conversion is projected to be at least 80% in 2026 and at least 90% in 2027.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "we also expect a free cash flow conversion ratio of at least 80 percent in 2026 ... and at least 90 percent in fiscal 2027",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "69bee9fac2995e6151203ba11d663edc77a282e0857ad7319ec676ab2820b597"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000317540-24-000030",
+ "form": "8-K",
+ "accepted_utc": "2024-05-06T20:14:29.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported strong first‑quarter earnings growth and announced a $3.1 billion share repurchase program. Capital spending, dividends and cash levels were also disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net income in Q1 2024 was $165.7 million, up $47.6 million from Q1 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the first quarter of 2024 was $165.7 million, compared to $118.1 million in the first quarter of 2023, an improvement of $47.6 million."
+  },
+  {
+   "id": "F2",
+   "statement": "Operating margin rose to 13.5% in Q1 2024 from 13.1% in Q1 2023, a 40‑basis‑point increase.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the first quarter of 2024 was 13.5% as compared to 13.1% for the first quarter of 2023, an increase of 40 basis points."
+  },
+  {
+   "id": "F3",
+   "statement": "Cash and cash equivalents fell to $401.3 million at quarter‑end, down from $635.3 million at the end of 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents $ 401,260 $ 635,269"
+  },
+  {
+   "id": "F4",
+   "statement": "The company plans to repurchase up to $3.1 billion of its common stock.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "The Company intends to purchase up to $3.1 billion of its Common Stock"
+  },
+  {
+   "id": "F5",
+   "statement": "Capital expenditures were $77 million in Q1 2024, with full‑year guidance of $300‑$350 million.",
+   "category": "capital_spending",
+   "direction": "neutral",
+   "quote": "In the first quarter of 2024, we invested $77 million in capital expenditures"
+  },
+  {
+   "id": "F6",
+   "statement": "Dividend payments totaled $155 million in Q1 2024, including a special dividend of $150 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "During the first quarter of 2024, we made dividend payments of $155 million, which included a special dividend payment of $150 million."
+  },
+  {
+   "id": "F7",
+   "statement": "Selling, delivery and administrative expenses rose $7.1 million (2%) in Q1 2024 versus the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Selling, delivery and administrative (“SD&A”) expenses in the first quarter of 2024 increased $7.1 million, or 2%"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0233c4929400adb3038becdd69836a5c484b35b5a712e1b2c89f00fd9d998ee5"
+ ]
+}

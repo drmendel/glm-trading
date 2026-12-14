@@ -187,7 +187,52 @@ Parameter choice: caps of 1.25×, 1.5× and 2× all beat buy-and-hold on COKE; t
 
 ## 10. Results
 
-See the README and `runs/v4/<ticker>/<period>/summary.json` (filled in after the frozen runs).
+All runs: $10,000, weekly decisions, 10 bp costs, financing included; look-ahead audit clean in every run. Files: `runs/v4/<ticker>/<period>/` (`decisions.jsonl` with every input, LLM answer and reason; `summary.json`; `equity.csv`; `equity_<period>.png`).
+
+### 10.1 Holdout: KO and PEP, July 2024 – December 2025 (78 weeks, run once after the freeze)
+
+| Stock | Run | Return | Annualised | Max drawdown | Sharpe | Volatility | Avg. exposure | LLM vetoes |
+|---|---|---|---|---|---|---|---|---|
+| KO | **v4** | **+11.9 %** | +7.8 % | −19.5 % | **0.54** | 16 % | 97 % | 3 |
+| KO | v4 without LLM veto | +8.3 % | +5.5 % | −20.2 % | 0.40 | 17 % | 103 % | 0 |
+| KO | buy-and-hold | +9.4 % | +6.2 % | −16.7 % | 0.45 | 17 % | 100 % | |
+| PEP | **v4** | **−14.5 %** | −9.9 % | −27.9 % | −0.49 | 18 % | 89 % | 1 |
+| PEP | v4 without LLM veto | −14.7 % | −10.1 % | −28.0 % | −0.50 | 18 % | 90 % | 0 |
+| PEP | buy-and-hold | −12.7 % | −8.7 % | −28.6 % | −0.34 | 21 % | 100 % | |
+
+- **KO:** v4 beat buy-and-hold on return (+2.5 points) and Sharpe. The LLM added 3.6 points: it vetoed 3 weeks citing the $760 million BodyArmor trademark impairment (event type accounting), and all 3 following weeks fell.
+- **PEP:** v4 lost 1.8 points. PEP fell steadily at low volatility, so the volatility rule stayed near full exposure: the weakness the v4 ADR predicted. The one LLM veto was a genuine guidance cut (October 2024, lower organic revenue outlook) and added 0.2 points.
+- **Together:** v4 averaged −1.3 % against −1.7 % for buy-and-hold, and the LLM veto added 1.9 points on average. One win and one loss over 18 months is not proof of a reliable edge.
+
+### 10.2 COKE
+
+| Period | Run | Return | Annualised | Max drawdown | Sharpe | Volatility | Avg. exposure |
+|---|---|---|---|---|---|---|---|
+| Test, Jul 2024 – Dec 2025 (seen before, see section 9) | **v4** | **+42.4 %** | +26.7 % | −30.3 % | 0.83 | 37 % | 117 % |
+| | buy-and-hold | +36.4 % | +23.1 % | −27.5 % | 0.83 | 31 % | 100 % |
+| | v3 (for comparison) | +20.7 % | +13.4 % | −19.6 % | 0.73 | 20 % | 60 % |
+| Design, Apr – Nov 2026 | **v4** | +10.3 % | +16.3 % | −21.1 % | 0.60 | 36 % | 86 % |
+| | buy-and-hold | +11.0 % | +17.4 % | −24.1 % | 0.60 | 40 % | 100 % |
+
+On COKE v4 beat buy-and-hold by 6 points with the same Sharpe ratio, by holding somewhat more risk (117 % average exposure) and timing it with volatility; borrowing cost $178 net. The LLM made no veto on COKE in either period (test: 59 NOT_RELEVANT, 14 NO, 1 UNCERTAIN for a CFO resignation without adverse reason), so the ablation is identical. v3's prompt had raised 29 red flags in the same Design Period.
+
+### 10.3 What the LLM did, across all v4 runs
+
+| | COKE design | COKE test | KO | PEP |
+|---|---|---|---|---|
+| Weeks with an LLM call | 34 | 78 | 77 | 78 |
+| YES / NO / UNCERTAIN / NOT_RELEVANT | 0 / 3 / 0 / 30 | 0 / 14 / 1 / 59 | 3 / 13 / 0 / 61 | 1 / 13 / 1 / 59 |
+| Vetoes (R1) | 0 | 0 | 3 | 1 |
+| NO_TRADE from invalid LLM output (R3) | 1 | 4 | 0 | 4 |
+
+**Known defect:** all 9 invalid answers returned `null` or an empty string for `event_type`, which the schema requires even when nothing is relevant. R3 handled them as designed (no order), but the fix (allow `"other"` by default, or make the field optional when the assessment is NOT_RELEVANT) was not applied, because changing the frozen workflow after its test would break reproducibility and count as tuning on the test.
+
+### 10.4 Verdict
+
+- v4 is profitable on COKE and KO and beat buy-and-hold on both; it lost to buy-and-hold on PEP, a stock that fell steadily.
+- The improvement over v3 comes mostly from holding the stock's own level of risk instead of 60 % of it (section 8), and from an LLM that no longer vetoes buybacks and debt.
+- The LLM veto now helps slightly where it acts (KO, PEP) and stays silent otherwise.
+- Whether v4 beats buy-and-hold *reliably* is not proven by three stocks over 18 months. The next honest test is forward: run the frozen workflow on new weeks after November 2026, without changing it.
 
 ## 11. Limitations
 

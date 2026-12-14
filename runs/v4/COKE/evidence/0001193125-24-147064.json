@@ -1,0 +1,45 @@
+{
+ "filing_id": "0001193125-24-147064",
+ "form": "8-K",
+ "accepted_utc": "2024-05-24T20:16:07.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated entered into an underwriting agreement to issue $1.2 billion of senior notes and will receive approximately $1.188 billion in net proceeds. The company also executed a supplemental indenture appointing Truist Bank as the successor trustee for its debt securities.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "The company expects to receive approximately $1.188 billion in net proceeds from the note issuance after expenses and underwriting discounts on May 29, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "receive net proceeds, after expenses and the underwriting discount, of approximately $1,188 million"
+  },
+  {
+   "id": "F4",
+   "statement": "A supplemental indenture appointed Truist Bank as the successor trustee and paying agent for the company’s debt securities.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "appointed the Successor Trustee to succeed the Prior Trustee as trustee and paying agent with respect to the Company’s debt securities issued under the Indenture"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "The company entered into an underwriting agreement to sell $700 million of 5.250% notes due 2029 and $500 million of 5.450% notes due 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "sale of $700,000,000 aggregate principal amount of the Company’s 5.250% Notes due 2029 ... and $500,000,000 aggregate principal amount of the Company’s 5.450% Notes due 2034",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "The notes were registered on Form S‑3 with the SEC on December 14, 2023.",
+   "category": "legal_regulatory",
+   "direction": "neutral",
+   "quote": "registered under the Securities Act of 1933 ... pursuant to the Company’s registration statement on Form S-3 ... filed ... on December 14, 2023",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "9d3995bb5e55ef479fa0d6e29d98b57f7574b89ef6b2f04766343646da56dda5"
+ ]
+}

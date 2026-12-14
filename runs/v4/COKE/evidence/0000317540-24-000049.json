@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000317540-24-000049",
+ "form": "8-K",
+ "accepted_utc": "2024-08-20T20:12:22.000Z",
+ "ok": true,
+ "summary": "The company announced a $2.50 per share quarterly cash dividend and authorized a $1.0 billion share repurchase program. Both actions are intended to return capital to shareholders.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Coca-Cola Consolidated declared a regular quarterly cash dividend of $2.50 per share payable on November 8, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "declared a regular quarterly cash dividend of $2.50 per share"
+  },
+  {
+   "id": "F2",
+   "statement": "The Board authorized a share repurchase program with an aggregate purchase price of up to $1.0 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "authorized a share repurchase program for the purchase of shares of the Company’s Common Stock with an aggregate purchase price of no more than $1.0 billion."
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "6c221a6f1707d0d23f9eeec3db9237a61a979b7d3dfa41417611b9c5f74633ba"
+ ]
+}

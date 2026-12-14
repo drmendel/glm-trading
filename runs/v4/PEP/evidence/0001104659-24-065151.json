@@ -1,0 +1,59 @@
+{
+ "filing_id": "0001104659-24-065151",
+ "form": "8-K",
+ "accepted_utc": "2024-05-24T20:32:17.000Z",
+ "ok": true,
+ "summary": "PepsiCo terminated its prior $4.2 billion revolving credit facilities and entered into larger $5 billion facilities for both 364‑day and five‑year terms. The new agreements provide increased borrowing capacity and optional extensions up to $5.75 billion.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo terminated its $4.2 billion 364‑day unsecured revolving credit agreement with no borrowings outstanding.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "terminated the $4,200,000,000 364 day unsecured revolving credit agreement"
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo entered into a new $5 billion 364‑day unsecured revolving credit agreement, expanding its borrowing capacity.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "entered into a new $5,000,000,000 364 day unsecured revolving credit agreement"
+  },
+  {
+   "id": "F4",
+   "statement": "PepsiCo terminated its $4.2 billion five‑year unsecured revolving credit agreement with no borrowings outstanding.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "terminated the $4,200,000,000 five year unsecured revolving credit agreement"
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo entered into a new $5 billion five‑year unsecured revolving credit agreement, which includes a $750 million Euro swing line.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "entered into a new $5,000,000,000 five year unsecured revolving credit agreement"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "The 364‑day credit agreement can be increased to an aggregate commitment of $5.75 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "increase the commitments ... to up to an aggregate amount of $5,750,000,000",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "The five‑year credit agreement can be increased to an aggregate commitment of $5.75 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "increase the commitments ... to up to an aggregate amount of $5,750,000,000",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "ac493dbcd06ffc7dd3fd5354e7f56da27b32eefcbc334113611c24702f7bdc46"
+ ]
+}

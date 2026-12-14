@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-24-000013",
+ "form": "8-K",
+ "accepted_utc": "2024-04-30T10:58:54.000Z",
+ "ok": true,
+ "summary": "The 8‑K filing only references a press release of Q1 2024 results without providing any numerical or substantive information. No price‑relevant facts can be extracted from the text.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7cc9c5991046a39d51d273e9d7f8eee99686ad76300d586a5537a7072211b5f1"
+ ]
+}
