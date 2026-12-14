@@ -1,0 +1,49 @@
+# v5 protocol, fixed before any v5 result was computed
+
+Written 2026-12-14, after v4 lost to buy-and-hold on PEP. This file is committed before `research/v5_research.py` is run, so the selection rule and the holdout cannot be adjusted to the results.
+
+## What is already seen, and may be used for development
+
+- All prices from 2000 to June 2024 of COKE, KO, PEP, MNST, PG, CL, KMB, GIS, HSY, MO, WMT, COST (`research/cache/`).
+- July 2024 – December 2025 of COKE, KO and PEP (v3 and v4 test runs), and COKE April – November 2026.
+
+## Fresh holdout, not looked at before the frozen v5 run
+
+July 2024 – December 2025 of the nine other staples in the research set: **PG, CL, KMB, GIS, HSY, MO, MNST, WMT, COST**. Their prices after June 2024 have never been downloaded for this project. Their earlier history was used for rule research, which is allowed: the holdout is separated in time.
+
+Reserve holdout, only if v5 fails and a v6 is built: MDLZ, KDP, PM, CLX, CHD, SJM, KHC, CPB, HRL, MKC, CAG, TSN, KR, SYY.
+
+## Candidate rules (literature)
+
+All weekly, executed at the next open, 10 bp per side, cash at the T-bill rate, borrowing at T-bill + 1 %, exposure in [0, 1.5].
+
+| Name | Rule | Source |
+|---|---|---|
+| bh | 100 % always | benchmark |
+| vm (v4) | min(1.5, vol3y / vol60) | Moreira & Muir (2017) |
+| dvm | min(1.5, downside-vol3y / downside-vol60), downside vol = root mean square of negative daily returns | Wang & Yan (2021) |
+| vm_trend | vm, but at most 100 % when the close is below its 200-day average | Gayed & Bilello (2016), leverage only in uptrends |
+| dvm_trend | dvm with the same trend cap | combination |
+| vm_trend_half | vm, but at most 50 % below the 200-day average | Gayed & Bilello, cash below the average |
+| sma_lev | 150 % above the 200-day average, 0 % below | Gayed & Bilello as published |
+| sma_lev_soft | 150 % above the 200-day average, 100 % below | leverage only in uptrends, never out |
+| vm_mom | vm, but at most 100 % when the 12-1 month return is negative | Moskowitz, Ooi & Pedersen (2012) |
+| vm_rev | vm × (1 − 2 × last week's return), clipped to [0, 1.5] | short-term reversal (Lehmann 1990; signal_importance.py IC −0.06) |
+
+## Selection criterion (price-only, 2003 – June 2024, 12 stocks)
+
+1. Eligible: median CAGR across the 12 stocks above buy-and-hold's **and** median Sharpe above buy-and-hold's, **and** better return than buy-and-hold in at least 55 % of the 3-year blocks × stocks.
+2. Among eligible rules, take the one with the highest median Sharpe ratio. Ties within 0.01: the simpler rule.
+3. If no rule is eligible, keep v4's rule.
+
+The 2024–2025 windows of COKE, KO and PEP are reported as a check, not used to choose.
+
+## Success on the holdout (decided now)
+
+v5 is "better than buy-and-hold" if, over the nine holdout stocks, **all three** hold:
+
+- mean total return of v5 > mean total return of buy-and-hold;
+- mean Sharpe ratio of v5 ≥ mean Sharpe of buy-and-hold;
+- v5 beats buy-and-hold's return on at least 5 of the 9 stocks.
+
+The LLM veto (four-state, v4 prompt, unchanged) is kept on top of whichever rule is chosen, and its contribution is measured by ablation on every stock.
