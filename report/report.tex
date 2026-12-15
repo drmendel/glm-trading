@@ -1,0 +1,231 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=1.9cm,top=1.7cm,bottom=1.8cm]{geometry}
+\usepackage[compact,small]{titlesec}
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+\titlespacing*{\subsection}{0pt}{5pt}{2pt}
+\titlespacing*{\paragraph}{0pt}{3pt}{0.6em}
+\setlength{\textfloatsep}{8pt plus 2pt}
+\setlength{\floatsep}{6pt plus 2pt}
+\setlength{\intextsep}{6pt plus 2pt}
+\setlength{\abovedisplayskip}{4pt}\setlength{\belowdisplayskip}{4pt}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[font=small,labelfont=bf,skip=4pt]{caption}
+\usepackage{enumitem}
+\usepackage[section]{placeins}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit}
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks]{hyperref}
+
+\setlist{itemsep=1pt,topsep=2pt,leftmargin=1.2em}
+\setlength{\parskip}{2pt}
+\renewcommand{\arraystretch}{1.08}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newenvironment{promptquote}{\par\vspace{2pt}\noindent\hspace*{1em}\begin{minipage}{\dimexpr\linewidth-1em}\scriptsize\ttfamily\raggedright}{\end{minipage}\par\vspace{2pt}}
+
+\input{generated/numbers}
+\input{generated/prompts}
+
+\title{\vspace{-1.0cm}\Large\textbf{A Filing-Grounded LLM Veto with Volatility Targeting:\\A Point-in-Time Evaluation on Consumer-Staples Equities}}
+\author{Dobondi-Reisz Mendel\\[2pt]
+\small MSc Business Informatics, \'Obuda University\\
+\small Final project, \emph{Generative Language Models in Stock Trading} (Pathway C: Programming)}
+\date{\small December 2026}
+\makeatletter\renewcommand{\@maketitle}{\newpage\null\begin{center}{\@title\par}\vskip 0.6em{\normalsize\@author\par}\vskip 0.3em{\@date}\end{center}\par\vskip 0.6em}\makeatother
+
+\begin{document}
+\maketitle
+\vspace{-0.6cm}
+
+\begin{abstract}
+\noindent
+We design and evaluate a weekly, long-only decision workflow for a single stock in which a large language model (LLM) reads the company's own SEC filings and may veto the position, while coded rules size it. The LLM extracts facts whose verbatim quotes are verified against the filing, and judges whether newly filed facts constitute a severe negative surprise. Exposure follows a 5\,\% volatility target, selected beforehand on 2003--2024 prices. The frozen workflow was evaluated once on nine consumer-staples stocks not used in development (July 2024 -- December 2025), with a model whose training data ends in June 2024 and with all inputs restricted to what was public at each decision time. The maximum drawdown stayed within 10\,\% for \HoWithin{} of 9 stocks (mean \HoDD{} versus \HoBhDD{} for buy-and-hold), the mean Sharpe ratio was \HoSharpe{} versus \HoBhSharpe{}, and the mean return \HoRet{} versus \HoBhRet{}. An ablation shows that the result is driven by the sizing rule: the LLM veto behaved reliably but had no measurable effect on return.
+\end{abstract}
+
+\section{Introduction}
+The goal is a repeatable workflow that holds one stock with a better risk-adjusted return than buy-and-hold and a maximum drawdown of about 5--10\,\%. The LLM is used only where it can add verifiable information, namely reading dated company filings, while all calculations and the position itself are produced by code. The main asset is Coca-Cola Consolidated, Inc.\ (Nasdaq: COKE); The Coca-Cola Company (KO) and PepsiCo (PEP) served as further development stocks, and nine other staples (PG, CL, KMB, GIS, HSY, MO, MNST, WMT, COST) as the holdout. Each week, after the 16:00 New York close, the workflow outputs BUY, SELL, HOLD or NO\_TRADE with a target exposure between 0 and 100\,\% (the remainder in Treasury bills), the rules that fired, the cited evidence and the LLM's assessment; orders execute at the next open. Nothing is traded live.
+
+Recent work reports return predictability from LLM readings of news headlines \citep{lopezlira2023}. We take a more conservative position: the LLM never forecasts prices, it may only remove exposure, and every fact it may use must be traceable to a timestamped primary source.
+
+\section{Data}
+\begin{table}[!htb]
+\centering\small
+\caption{Data sources and the time at which each item is treated as known.}
+\label{tab:data}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.9cm}LL>{\raggedright\arraybackslash}p{3.3cm}@{}}
+\toprule
+Source & Content & Availability time & Coverage \\
+\midrule
+Yahoo Finance: stock, SPY & Daily OHLC and volume, split-adjusted & 16:00 close of that day & 2021-01 -- 2026-11 \\
+Yahoo Finance: \textasciicircum IRX & 13-week T-bill yield & same & same \\
+SEC EDGAR API & 8-K and 8-K/A with all Exhibit 99 press releases; MD\&A of 10-Q and 10-K ($\le$\,60{,}000 characters) & \code{acceptanceDateTime}, to the second & from 2023-07; \FilMin--\FilMax{} filings per company, \FilTotal{} in total \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent Prices are validated before use (no missing or non-positive values, consistent high/low, no gap over four days, last bar at most three days old). The EDGAR record must match the configured CIK, ticker and registrant name. News, transcripts and analyst estimates were deliberately excluded because their publication time cannot be verified to the second without paid data. For the sizing-rule study, daily prices of the twelve stocks from 2000 to June 2024 were used.
+
+\section{Method}
+\subsection{Architecture}
+The workflow (Figure~\ref{fig:workflow}) consists of separate modules for ingestion, validation, indicators, evidence extraction, the LLM interface, risk rules, simulation and evaluation, implemented in Python~3.11 (pandas, NumPy, yfinance, requests, Beautiful Soup, jsonschema) and exposed through one command-line tool. The LLM is \code{gpt-oss:120b} \citep{openai2025}, accessed through the university's OpenAI-compatible API, with a knowledge cutoff in June 2024.
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}[
+  font=\scriptsize, node distance=3mm and 2.6mm,
+  box/.style={draw=black!55, rounded corners=1.5pt, align=center, minimum height=9mm, text width=18.5mm, inner sep=1.5pt},
+  llm/.style={box, draw=blue!60!black, fill=blue!7, thick},
+  arr/.style={-{Stealth[length=1.6mm]}, black!65}]
+\node[box] (px) {Daily prices\\[-1pt]\tiny stock, SPY, T-bill};
+\node[box, right=of px] (ind) {Indicators\\[-1pt]\tiny volatility, context};
+\node[box, below=5mm of px] (sec) {SEC filings\\[-1pt]\tiny EDGAR, timestamped};
+\node[box, right=of sec] (pit) {Point-in-time\\[-1pt]\tiny accepted $\le$ 16:00};
+\node[llm, right=of pit] (a) {A: extract\\[-1pt]\tiny $\le$\,8 quoted facts};
+\node[box, right=of a] (ver) {Verify, mark\\[-1pt]\tiny quote found; NEW; REPEAT};
+\node[llm, right=of ver] (b) {B: veto check\\[-1pt]\tiny 4 states, confidence};
+\node[box, right=of b, minimum height=23mm, yshift=7mm] (rules) {Risk rules\\[2pt]\tiny R2 size\\\tiny R1 veto\\\tiny R3 NO\_TRADE};
+\node[box, right=of rules, yshift=7mm] (dec) {Decision\\[-1pt]\tiny BUY, SELL, HOLD,\\[-2pt]\tiny NO\_TRADE};
+\node[box, below=5mm of dec] (sim) {Simulation\\[-1pt]\tiny next open, 10\,bp};
+\draw[arr] (px) -- (ind);
+\draw[arr] (sec) -- (pit); \draw[arr] (pit) -- (a); \draw[arr] (a) -- (ver); \draw[arr] (ver) -- (b);
+\draw[arr] (b.east) -- (b.east -| rules.west);
+\draw[arr] (ind.east) -- node[above, font=\tiny]{60-day volatility} (ind.east -| rules.west);
+\draw[arr] (ind.east -| b.north) -- node[right, font=\tiny]{context} (b.north);
+\draw[arr] (rules.east |- dec.west) -- (dec.west);
+\draw[arr] (dec) -- (sim);
+\end{tikzpicture}
+\caption{Weekly workflow. Shaded nodes are LLM calls; all other steps are deterministic code. The LLM never sets the position.}
+\label{fig:workflow}
+\end{figure}
+
+\subsection{Indicators}
+From daily bars up to the decision close, code computes the stock's 60-day volatility
+\begin{equation}
+\sigma_{60} = \sqrt{252}\;\operatorname{sd}\bigl(r_{t-59},\dots,r_t\bigr),\qquad r_t = P_t/P_{t-1}-1,
+\end{equation}
+which drives the position, and, as context for the LLM only, the 200-day moving average, RSI(14), the MACD histogram, the one-month return, the distance from the 52-week high, relative volume and the S\&P~500 ETF relative to its 200-day average. Direction indicators do not trade: on 2000--2024 data for twelve staples their rank correlation with the next week's return was about $-0.06$, too weak to cover costs, whereas short-horizon volatility predicted next month's volatility with a rank correlation of $+0.50$.
+
+\subsection{LLM stages and prompt design}
+Both stages use fixed, versioned prompts, temperature~0, a JSON schema enforced by the API and validated again by code, and one corrective retry after which the stage fails without raising. Every call is cached under a SHA-256 hash of model, messages and schema, so each run can be replayed exactly; the prompt files were frozen by hash before the holdout run.
+
+\paragraph{Stage A: evidence extraction (one call per filing).} The filing is wrapped in \code{<filing>} tags and declared to be data, which forms the boundary against prompt injection. The model returns at most eight price-relevant facts, each with a statement that attributes every figure to its period, a category, a direction and a quote, e.g.
+\begin{promptquote}\PromptAData\par\PromptAQuote\end{promptquote}
+Code searches the filing for every quote (normalising only case, whitespace and typographic quotes) and discards facts it cannot find. Each remaining fact is a \emph{verified source fact}, cited as \code{<SEC accession>:<id>}.
+
+\paragraph{Stage B: fundamental veto (one call per week).} The model receives seven market-context lines and every verified fact visible at the decision time. Code marks facts from filings accepted in the past seven days as NEW, and a NEW fact as REPEAT when all its dollar amounts already appeared in an earlier filing. The system prompt prescribes three steps (relevance, one event type out of ten, and one of four states: YES, NO, UNCERTAIN, NOT\_RELEVANT), restricts YES to a closed list, excludes capital returns and ordinary variation, and defines confidence:
+\begin{promptquote}\PromptBYes\par\PromptBNever\par\PromptBConf\end{promptquote}
+The user message closes with \emph{``\PromptBUser''} The answer (ticker, date, event type, assessment, confidence, evidence ids, rationale) is the \emph{model's interpretation}; code checks ticker, date and every cited id before using it.
+
+\subsection{Decision rules}
+Let $e_t$ denote the fraction of equity held in the stock after the decision of week $t$.
+\begin{itemize}
+\item \textbf{R2, volatility target (sizing):} $e_t = \min\bigl(1,\; 0.05/\sigma_{60,t}\bigr)$; the remainder earns the T-bill yield.
+\item \textbf{R1, fundamental veto:} $e_t = 0$ for the week if the LLM answers YES with confidence $\ge 0.6$ and cites a NEW, non-REPEAT filing fact.
+\item \textbf{R3, data veto:} NO\_TRADE (exposure unchanged) if prices are stale or invalid, no valid LLM answer exists after the retry, the answer names another ticker or date, cites an unknown id, raises a red flag without a filing fact, or cites a filing accepted after the cut-off.
+\item \textbf{Order band:} BUY or SELL only if the target differs from the current exposure by more than 10 percentage points, or to enter or leave the stock completely; otherwise HOLD.
+\end{itemize}
+Uncertainty is thus expressed three ways: the four-state assessment, the confidence threshold, and NO\_TRADE.
+
+\subsection{Point-in-time controls}
+A filing is visible only if its acceptance time is at or before 16:00 New York on the decision date and at most 100 days old; prices only up to that day's close; execution at the next open. An automated audit re-checks every logged decision for later price bars, later filings and early executions; it found \HoAudit{} violations on the holdout. Because every LLM decision falls after the model's knowledge cutoff, and the code refuses decision dates up to 30 June 2024, the model cannot recall outcomes. A probe forcing best guesses confirmed this (Table~\ref{tab:probe}).
+
+\begin{table}[!htb]
+\centering\small
+\caption{Memorization probe on COKE: the model's forced guesses versus the truth.}
+\label{tab:probe}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Question & Truth & Model's guess \\
+\midrule
+Close on 2023-12-29 (control, before the cutoff) & \$928.40 & \$30.45 \\
+Close on 2025-12-31 & \$153.30 & \$34.56 \\
+Price return in 2025 & $+21.7$\,\% & about $+4.5$\,\% \\
+10-for-1 stock split in March 2025 & yes & ``no record'' \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Experimental design}
+\paragraph{Selection of the sizing rule.} Candidate rules were simulated on prices only, without the LLM, for the twelve staples from 2003 to June 2024, over the whole period and in non-overlapping three-year blocks. The selection criterion, fixed before the run, was the highest return among rules whose drawdown stayed within 10\,\% in at least 80\,\% of the blocks. Table~\ref{tab:research} shows the main candidates. Trend, momentum and downside-volatility rules \citep{moskowitz2012,wang2021}, which work on broad indices, did not improve on buy-and-hold's Sharpe ratio for staples in an earlier screen, and stop-loss rules were not pursued \citep{kaminski2014}.
+
+\begin{table}[!htb]
+\centering\footnotesize
+\caption{Sizing-rule study, 2003 -- June 2024, median over twelve staples (DD: maximum drawdown; blocks: three-year blocks $\times$ stocks).}
+\label{tab:research}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Rule & CAGR & Sharpe & DD & Blocks with DD\,$\le$\,10\,\% & Mean exposure \\
+\midrule
+Buy-and-hold & 8.9\,\% & 0.55 & $-43$\,\% & 1\,\% & 100\,\% \\
+Market-volatility scaling, $\le$\,150\,\% \citep{moreira2017} & 10.4\,\% & 0.60 & $-44$\,\% & 0\,\% & 118\,\% \\
+Drawdown control, decaying floor \citep{grossman1993} & 7.6\,\% & 0.58 & $-37$\,\% & 1\,\% & 85\,\% \\
+Drawdown control, strict 10\,\% floor & 1.5\,\% & 0.30 & $-13$\,\% & 71\,\% & 16\,\% \\
+Drawdown control, strict 5\,\% floor & 1.2\,\% & 0.34 & $-9$\,\% & 96\,\% & 9\,\% \\
+Volatility target 8\,\% & 5.5\,\% & 0.65 & $-17$\,\% & 45\,\% & 47\,\% \\
+\textbf{Volatility target 5\,\% (selected)} & \textbf{4.1\,\%} & \textbf{0.74} & $\mathbf{-11}$\,\% & \textbf{86\,\%} & 30\,\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Development and holdout.} The LLM stages were developed on COKE, KO and PEP over July 2024 -- December 2025 and on COKE over April -- November 2026. Three failure modes found there were corrected before the freeze: empty fields in otherwise valid answers, figures attributed to the wrong period, and old charges repeated in new filings (handled by the REPEAT rule). Code, prompts and the success criteria were then committed, and the workflow was run once on the nine holdout stocks, which were not used in development. The pre-registered criteria were a maximum drawdown within 10\,\% for at least 7 of 9 stocks and a mean Calmar ratio above buy-and-hold. Every run was repeated without the LLM veto (ablation).
+
+\paragraph{Simulation and metrics.} Starting capital is \$10{,}000; orders fill at the next open with a transaction cost of 10\,bp of the traded value on both buys and sells; cash earns the 13-week T-bill yield. The benchmark buys at the first execution open and sells at the last, with the same costs. Prices are not dividend-adjusted for either side. We report total return, the annualised Sharpe ratio (zero risk-free rate), the maximum drawdown, and the Calmar ratio (annualised return divided by the absolute maximum drawdown).
+
+\paragraph{Software tests.} \nTests{} automated tests cover data validation (missing values, gaps, stale prices, wrong company, filings accepted after the cut-off), indicators against hand calculations, the absence of future bars, LLM caching, retry and failure, quote verification, REPEAT marking, prompt-lock changes, execution and costs, every branch of R1--R3 including NO\_TRADE, and an end-to-end run with a scripted LLM.
+
+\section{Results}
+Over \nDecisions{} weekly decisions per stock, the workflow met both pre-registered criteria (Table~\ref{tab:results}, Figure~\ref{fig:holdout}). Its worst drawdown was \HoWorst{} (\HoWorstT), against \HoBhWorst{} for buy-and-hold (\HoBhWorstT). It earned more than buy-and-hold on \HoWins{} of 9 stocks, namely on every stock that fell or stayed flat, and less on the three that rose strongly (MO, MNST, WMT), holding on average \HoExpo{} of equity in the stock. On the development stocks the same pattern appears: COKE \DevCOKE{} versus \DevCOKEBh, KO \DevKO{} versus \DevKOBh, PEP \DevPEP{} versus \DevPEPBh.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Holdout results, July 2024 -- December 2025, net of costs.}
+\label{tab:results}
+\input{generated/tab_results}
+\end{table}
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=\linewidth]{generated/holdout.pdf}
+\caption{Total return and maximum drawdown per holdout stock, sorted by buy-and-hold return.}
+\label{fig:holdout}
+\end{figure}
+
+\paragraph{LLM behaviour.} The \nCalls{} weekly LLM checks returned \nNotRel{} NOT\_RELEVANT, \nNo{} NO, \nUnc{} UNCERTAIN and \nYes{} YES answers; \nVeto{} vetoes were applied (five guidance cuts, one impairment, one alleged sales decline), \nVetoDown{} of them followed by a falling week. No answer was invalid, so R3 never fired (\nNoTrade{} NO\_TRADE weeks); its behaviour is verified by the unit tests. With and without the veto, the mean return differs by \HoVetoEffect{} percentage points. Table~\ref{tab:examples} contrasts verified source facts with the model's interpretation in representative weeks.
+
+\begin{table}[!htb]
+\centering\footnotesize
+\caption{Representative decisions. The source fact is a quote found in the filing by code; the interpretation is the LLM's output.}
+\label{tab:examples}
+\input{generated/tab_examples}
+\end{table}
+
+\section{Discussion and limitations}
+The drawdown goal was reached by a simple, pre-selected volatility target rather than by the LLM. The LLM layer proved reliable as a reader of dated filings: it ignored buybacks, debt and repeated figures, and flagged genuine guidance cuts. Its economic value was nil, because a weekly workflow acts only after the market's first reaction, and guidance cuts are often anticipated (GIS rose after two of them). The KMB case shows the remaining weakness: a correctly quoted table row was misread, an error that quote verification cannot catch.
+
+\begin{itemize}
+\item \textbf{Sample.} One 18-month window in which most staples fell. Over 2003--2024 the rule earned about half of buy-and-hold's return (4.1\,\% versus 8.9\,\% a year), so the return advantage is regime-dependent.
+\item \textbf{Selection.} The holdout was also used to evaluate one alternative sizing rule (leveraged market-volatility scaling), which failed its own criteria and was rejected; the results are therefore subject to mild selection bias \citep{bailey2017}.
+\item \textbf{Costs and income.} Cash earned 4--5\,\% in T-bills, which would not hold at near-zero rates; dividends are ignored for both sides; 10\,bp may understate the spread of thinly traded stocks such as COKE.
+\item \textbf{Evidence.} Only SEC filings are read, so news between filings is invisible; COKE, KO and PEP are development stocks and not out-of-sample.
+\end{itemize}
+
+\section{Conclusion}
+A point-in-time, filing-grounded workflow with a 5\,\% volatility target held nine unseen staples with drawdowns within 10\,\%, a Sharpe ratio of \HoSharpe{} against \HoBhSharpe{} and a Calmar ratio of \HoCalmar{} against \HoBhCalmar{}. The LLM is best understood as a controlled evidence reader whose every claim can be traced to a quoted primary source, not as a forecaster. Separating verified facts from model interpretations, freezing prompts before testing, and ablating the LLM were essential to reach this conclusion.
+
+\paragraph{Reproducibility.} Code, filings, run logs, the LLM cache and full prompts are available at \url{https://github.com/drmendel/glm-trading}. \code{glm-trading -{}-ticker PG run -{}-period test -{}-replay} replays a frozen run without API access; \code{python report/build\_report.py} rebuilds this report from the logs.
+
+\bibliographystyle{plainnat}
+{\small\setlength{\bibsep}{1pt}\bibliography{references}}
+
+\end{document}

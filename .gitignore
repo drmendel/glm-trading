@@ -22,3 +22,6 @@ data/cache/
 
 # research price cache (Yahoo terms: personal use) - regenerate locally
 research/cache/
+
+# LaTeX build output (report/report.pdf is the committed result)
+report/build/
