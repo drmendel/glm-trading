@@ -1,0 +1,18 @@
+{
+  "PromptAData": [
+    "evidence_system.md",
+    "Use only this text: no memory, no guesses, no calculated figures."
+  ],
+  "PromptAQuote": [
+    "evidence_system.md",
+    "\"quote\": the proof, copied character for character."
+  ],
+  "PromptBRole": [
+    "fundamental_system.md",
+    "\"YES\" keeps the workflow out of the stock for a week"
+  ],
+  "PromptBSevere": [
+    "fundamental_system.md",
+    "Veto only clear, severe bad news about the business."
+  ]
+}
