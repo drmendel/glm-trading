@@ -1,0 +1,66 @@
+{
+ "filing_id": "0001418135-23-000021",
+ "form": "8-K",
+ "accepted_utc": "2023-11-02T12:04:26.000Z",
+ "ok": true,
+ "summary": "The filing reports the transition of Group President Mauricio Leyva to an advisory role and the promotion of Andrew Archambault to President, US Refreshment Beverages, with associated compensation.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Group President Mauricio Leyva will transition to an advisory role after December 31, 2023.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "will transition to an advisory role"
+  },
+  {
+   "id": "F3",
+   "statement": "Archambault’s annual base salary will be $750,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "annual base salary of $750,000"
+  },
+  {
+   "id": "F4",
+   "statement": "He will be eligible for an annual bonus at a target level of 80% of his base salary.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "target level of 80%"
+  },
+  {
+   "id": "F6",
+   "statement": "He will be granted RSUs with a grant‑date value of $2,000,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "grant date value of $2,000,000"
+  },
+  {
+   "id": "F7",
+   "statement": "The RSUs will vest in one‑fourth installments on each of the second, third, fourth and fifth anniversaries of the grant date.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "vest in one‑fourth installments"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Andrew Archambault will be promoted to President, US Refreshment Beverages effective November 6, 2023.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "promoted to President, US Refreshment Beverages",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Archambault will receive a long‑term equity incentive award target value of $1,500,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "annual award target value $1,500,000",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "5883fa59aeeebe51af9c61c00059d3af8c02a1615f7a1dc11eb2f8feddc85865"
+ ]
+}

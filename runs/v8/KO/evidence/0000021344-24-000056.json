@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-24-000056",
+ "form": "8-K",
+ "accepted_utc": "2024-10-23T11:00:47.000Z",
+ "ok": true,
+ "summary": "The Coca‑Cola Company filed a Form 8‑K announcing that it has issued a press release with its third‑quarter 2024 financial results.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "282de02940b911b7e60ea4c211d9b8612fecda55b6aeff3278d8b95d5501e285"
+ ]
+}

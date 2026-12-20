@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000317540-24-000036",
+ "form": "8-K",
+ "accepted_utc": "2024-05-17T20:07:36.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated held its 2024 Annual Meeting of Stockholders on May 14, 2024. Shareholders elected the board of directors and ratified PricewaterhouseCoopers as the independent auditor for fiscal 2024.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e0deb30039ae5d4638d64e56cc2e1a0c42001fd7cbfae171fc136765f444eabd"
+ ]
+}

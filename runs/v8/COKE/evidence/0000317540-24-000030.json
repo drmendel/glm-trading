@@ -1,0 +1,65 @@
+{
+ "filing_id": "0000317540-24-000030",
+ "form": "8-K",
+ "accepted_utc": "2024-05-06T20:14:29.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported first‑quarter 2024 results showing modest sales growth and higher earnings, and announced a share repurchase program of up to $3.1 billion. The company also disclosed a tender offer price range of $850‑$925 per share and a $155 million dividend payment.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company intends to repurchase up to $3.1 billion of its common stock, as announced on May 6 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "up to $3.1 billion in value of its Common Stock"
+  },
+  {
+   "id": "F2",
+   "statement": "The tender offer price range is expected to be $850 to $925 per share, as disclosed on May 6 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "price range for the tender offer to be $850 to $925"
+  },
+  {
+   "id": "F3",
+   "statement": "Net sales were $1,591,626 thousand in the first quarter of 2024, up from $1,571,642 thousand a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 1,591,626"
+  },
+  {
+   "id": "F5",
+   "statement": "Net income was $165,741 thousand in the first quarter of 2024, up from $118,127 thousand a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 165,741 $ 118,127"
+  },
+  {
+   "id": "F6",
+   "statement": "The company paid dividend payments of $155 million, including a $150 million special dividend, in the first quarter of 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "dividend payments of $155 million"
+  },
+  {
+   "id": "F7",
+   "statement": "Cash and cash equivalents decreased to $401,260 thousand at quarter end, down from $635,269 thousand at year‑end.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash at end of period $ 401,260"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Income from operations was $215,406 thousand in the first quarter of 2024, up from $206,054 thousand a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations $215,406",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "1f728e743b380eed310a3a6c644de4847f5886f7a76efbd2a59489fe642f6506"
+ ]
+}

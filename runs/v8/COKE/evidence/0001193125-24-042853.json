@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001193125-24-042853",
+ "form": "8-K",
+ "accepted_utc": "2024-02-22T21:19:08.000Z",
+ "ok": true,
+ "summary": "The Compensation Committee approved cash awards to five senior officers totaling several million dollars. The awards represent a cash outflow that could be viewed negatively by shareholders.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On February 20, 2024 the Compensation Committee approved cash awards of $4,250,000, $350,000, $1,000,000 and $350,000 to five senior officers.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "$4,250,000, $350,000, $1,000,000, $350,000"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "584d528d92fab499cb117f598de1c835b566ba347697992658ae278dde339bfc"
+ ]
+}

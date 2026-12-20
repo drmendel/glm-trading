@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000317540-25-000053",
+ "form": "10-Q",
+ "accepted_utc": "2025-04-30T20:14:44.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported a modest decline in net sales and a sharp drop in net income for the first quarter of 2025, accompanied by a $42.7 million increase in fair‑value charge on acquisition contingent consideration and a reduction in dividend payouts. The company also announced a 10‑for‑1 forward stock split and noted no share repurchases during the quarter.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales decreased $11.6 million to $1.58 billion in the first quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales decreased $11.6 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Mark‑to‑market on acquisition related contingent consideration increased $42.7 million in the first quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "increase of $42.7 million"
+  },
+  {
+   "id": "F5",
+   "statement": "Dividend payments were approximately $22 million in the first quarter of 2025, down from $155 million a year earlier.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "dividend payments of approximately $22 million"
+  },
+  {
+   "id": "F6",
+   "statement": "The board approved a 10‑for‑1 forward stock split pending shareholder approval.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "10-for-1 forward stock split"
+  },
+  {
+   "id": "F7",
+   "statement": "No shares of Common Stock were repurchased during the first quarter of 2025.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "no shares of Common Stock repurchased"
+  },
+  {
+   "id": "F8",
+   "statement": "Interest expense (income), net changed $9.6 million, moving to a $6.9 million expense in the first quarter of 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "interest expense (income), net changed $9.6 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Income from operations fell to $189.8 million from $215.4 million in the first quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Income from operations $189,820 $215,406",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income dropped to $103.6 million from $165.7 million in the first quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income $103,611 $165,741",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "d9f56c480aec99e467c35619349949589195f6dc93c94cdacf3845c0270d9c54"
+ ]
+}

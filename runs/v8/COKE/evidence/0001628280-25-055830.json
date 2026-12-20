@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-25-055830",
+ "form": "8-K",
+ "accepted_utc": "2025-12-08T21:17:39.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated entered into term loan agreements borrowing $1.35 billion, fully utilizing a $900 million three‑year and $450 million five‑year facility. The proceeds will refinance a $1.20 billion bridge loan and may fund stock repurchases and dividends.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company borrowed $1.35 billion under the Term Loan Facilities on December 8 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "borrowed $1.35 billion under the Term Loan Facilities"
+  },
+  {
+   "id": "F2",
+   "statement": "The Term Loan Facilities provide up to $900 million for a three‑year loan and up to $450 million for a five‑year loan, total $1.35 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "up to $900 million, maturing on December"
+  },
+  {
+   "id": "F3",
+   "statement": "The borrowing is intended to refinance the Company’s $1.20 billion senior unsecured bridge term loan facility.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "refinance the Company’s $1.20 billion"
+  },
+  {
+   "id": "F4",
+   "statement": "Interest rates on the three‑year facility vary from 0.750% to 1.250%.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "varies from 0.750% to 1.250%"
+  },
+  {
+   "id": "F5",
+   "statement": "Interest rates on the five‑year facility vary from 0.875% to 1.500%.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "varies from 0.875% to 1.500%"
+  },
+  {
+   "id": "F6",
+   "statement": "The loan agreement requires a cash‑flow‑to‑fixed‑charges ratio of at least 1.5 to 1.0.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "ratio of 1.5 to 1.0"
+  },
+  {
+   "id": "F7",
+   "statement": "The agreement also requires a funded‑indebtedness‑to‑cash‑flow ratio of no more than 6.0 to 1.0.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "ratio of 6.0 to 1.0"
+  },
+  {
+   "id": "F8",
+   "statement": "Proceeds may be used for repurchases of the Company’s common stock and payment of dividends.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "repurchases of the Company’s common stock"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0301cdd59ecd40cb44cf334334c256ee8f4d73fb22c516de97cc956df9f60cbc"
+ ]
+}

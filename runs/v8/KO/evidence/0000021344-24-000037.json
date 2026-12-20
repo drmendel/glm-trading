@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-24-000037",
+ "form": "8-K",
+ "accepted_utc": "2024-07-23T10:58:02.000Z",
+ "ok": true,
+ "summary": "The Form 8‑K announces a press release reporting The Coca‑Cola Company’s second‑quarter 2024 financial results. No specific financial figures, guidance, or other material events are disclosed in the filing text.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "fcdeb8da0decf9499161542e21a662b813fd04544027c3fd98db75504602e9f3"
+ ]
+}

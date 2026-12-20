@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021344-24-000044",
+ "form": "10-Q",
+ "accepted_utc": "2024-07-29T19:54:36.000Z",
+ "ok": true,
+ "summary": "The Coca-Cola Company recorded a $760 million impairment charge on its BodyArmor trademark and other operating charges of $2.943 billion for the six months ended June 28 2024. Operating income fell 17% to $4.773 billion while net operating revenues rose modestly 3% to $12.363 billion.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company recorded an impairment charge of $760 million on the BodyArmor trademark in the three months ended June 28, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded an impairment charge of $760 million"
+  },
+  {
+   "id": "F2",
+   "statement": "Other operating charges totaled $2,943 million for the six months ended June 28, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "other operating charges of $2,943 million"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income fell to $4,773 million in the six months ended June 28, 2024, down $995 million (17%) from $5,768 million a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "operating income was $4,773 million, compared to $5,768 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Net operating revenues rose to $12,363 million in the three months ended June 28, 2024, up $391 million (3%) from $11,972 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $12,363 million, compared to $11,972 million"
+  },
+  {
+   "id": "F5",
+   "statement": "Gross profit margin increased to 61.1% in the three months ended June 28, 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "gross profit margin increased to 61.1%"
+  },
+  {
+   "id": "F6",
+   "statement": "Interest expense rose to $418 million in the three months ended June 28, 2024, up $44 million (12%) from $374 million.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "interest expense was $418 million, compared to $374 million"
+  },
+  {
+   "id": "F7",
+   "statement": "Unit case volume for Bottling Investments fell 27% in the three months ended June 28, 2024 due to refranchising.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Unit case volume for Bottling Investments decreased 27%"
+  },
+  {
+   "id": "F8",
+   "statement": "The Company recorded other operating charges of $1,370 million in the three months ended June 28, 2024, primarily from a $1,337 million contingent consideration remeasurement.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "other operating charges of $1,370 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9b155751424cc3e3f1ed8086c6e6ebbaecf1e747a683da7a09b447ee6d1923c5"
+ ]
+}

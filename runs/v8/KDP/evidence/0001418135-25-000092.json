@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001418135-25-000092",
+ "form": "8-K",
+ "accepted_utc": "2025-06-24T00:36:01.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper reaffirmed its 2025 guidance for net sales and earnings growth. The company expects constant‑currency net sales to rise in a mid‑single‑digit range and adjusted diluted EPS to increase in a high‑single‑digit range.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company reaffirmed its 2025 guidance for constant‑currency net sales growth in a mid‑single‑digit range and adjusted diluted EPS growth in a high‑single‑digit range.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "mid‑single-digit range and Adjusted diluted EPS growth"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4fbb17ee9f153bb4cbeeb51069d6db12e8d4e4d99d7591b0f588846eeb063214"
+ ]
+}

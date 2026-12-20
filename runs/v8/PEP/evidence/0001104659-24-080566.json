@@ -1,0 +1,49 @@
+{
+ "filing_id": "0001104659-24-080566",
+ "form": "8-K",
+ "accepted_utc": "2024-07-17T20:31:01.000Z",
+ "ok": true,
+ "summary": "PepsiCo issued $2.232 billion of senior notes across three series, with proceeds to be used for general corporate purposes including repayment of commercial paper.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In July 2024, PepsiCo announced an offering of $850 million aggregate principal amount of 4.5% senior notes due 2029.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$850,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F2",
+   "statement": "In July 2024, PepsiCo announced an offering of $650 million aggregate principal amount of 4.8% senior notes due 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$650,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F3",
+   "statement": "In July 2024, PepsiCo announced an offering of $750 million aggregate principal amount of 5.25% senior notes due 2054.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$750,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F4",
+   "statement": "In July 2024, PepsiCo received net proceeds of approximately $2.232 billion from the notes offering.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "net proceeds of approximately $2,232 million"
+  },
+  {
+   "id": "F5",
+   "statement": "In July 2024, the net proceeds will be used for general corporate purposes, including repayment of commercial paper.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "including the repayment of commercial paper"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5616bcac19ccb5f87c40e21dfe57e99c882eed5d85f8dcab5670466c07bd6893"
+ ]
+}

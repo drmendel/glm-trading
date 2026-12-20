@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000021344-23-000041",
+ "form": "8-K",
+ "accepted_utc": "2023-07-19T21:09:43.000Z",
+ "ok": true,
+ "summary": "The Coca-Cola Company elected Thomas S. Gayner to its board, expanding the board to 14 members. He will receive $90,000 in cash and $200,000 in deferred share units under the directors’ compensation plan.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board elected Thomas S. Gayner as a Director, increasing the board size to 14 members, effective July 19, 2023.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "elected Thomas S. Gayner as a Director"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "3a2d6b8a60a3ba34b306f19ec53f0958fd73545f979ff6f1618c4df7f655fc75"
+ ]
+}

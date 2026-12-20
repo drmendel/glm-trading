@@ -1,0 +1,56 @@
+{
+ "filing_id": "0001418135-23-000016",
+ "form": "8-K",
+ "accepted_utc": "2023-09-22T21:01:54.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper announced the appointment of Timothy Cofer as Chief Operating Officer, with a planned transition to Chief Executive Officer in Q2 2024. The filing details Cofer's compensation package, including salary, bonuses, equity grants and a required share investment.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Timothy Cofer was appointed Chief Operating Officer, effective November 6, 2023.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "appointment of Timothy Cofer to the position of Chief Operating Officer"
+  },
+  {
+   "id": "F2",
+   "statement": "Cofer is slated to succeed Robert Gamgort as Chief Executive Officer in the second quarter of 2024.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "Cofer will succeed Robert Gamgort as Chief Executive Officer"
+  },
+  {
+   "id": "F3",
+   "statement": "Cofer will receive an annual base salary of $1,150,000 as COO.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "annual base salary of $1,150,000"
+  },
+  {
+   "id": "F4",
+   "statement": "He will receive a one-time cash sign‑on bonus of $8,000,000.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "one-time cash sign‑on bonus of $8,000,000"
+  },
+  {
+   "id": "F5",
+   "statement": "He is required to invest $12,500,000 in KDP shares, receiving a matching RSU for each share.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "required to invest $12,500,000"
+  },
+  {
+   "id": "F6",
+   "statement": "He will receive a one-time sign‑on RSU grant valued at $7,000,000.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "grant date value of $7,000,000"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4f5aff9fa6ffa33c555d24ec10186d5d70de0da92445ba8e2d1f931e9d71ccdf"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-25-047124",
+ "form": "10-Q",
+ "accepted_utc": "2025-10-29T20:16:36.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported strong third‑quarter sales and earnings growth, with net sales up 6.9% to $1.9 billion and net income up 23% to $142 million. The company also increased expenses, including a $49.4 million fair‑value charge and higher SD&A costs, while returning over $133 million to shareholders.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 6.9% to $1.89 billion in the third quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $122.7 million"
+  },
+  {
+   "id": "F2",
+   "statement": "Net income rose 23.1% to $142.3 million in the third quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the third quarter of 2025 was $142.3 million"
+  },
+  {
+   "id": "F3",
+   "statement": "Income from operations grew 8.6% to $246.6 million in the third quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in the third quarter of 2025 was $246.6 million"
+  },
+  {
+   "id": "F4",
+   "statement": "The fair‑value adjustment to acquisition‑related contingent consideration added $49.4 million to expenses in the third quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Mark-to-market on acquisition related contingent consideration was an increase of $49.4 million"
+  },
+  {
+   "id": "F5",
+   "statement": "SD&A expenses rose 6.6% to $501.9 million in the third quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses increased $30.9 million"
+  },
+  {
+   "id": "F6",
+   "statement": "The company returned over $133 million to shareholders in the third quarter of 2025, including $111 million of share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "returned over $133 million to stockholders"
+  },
+  {
+   "id": "F7",
+   "statement": "The company retains $800.1 million of share repurchase authorization as of September 26, 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "total remaining share repurchase authorization was $800.1 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Net income fell 4.6% to $433.3 million in the first nine months of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income in the first nine months of 2025 was $433.3 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9faa24a491af155061a3c122e7fc2a95466c807ab6ffd510370b31885b764849"
+ ]
+}

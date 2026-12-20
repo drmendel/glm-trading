@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001193125-24-247679",
+ "form": "8-K",
+ "accepted_utc": "2024-10-30T21:26:53.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper disclosed a secondary offering of 69 million shares that raised about $2.3 billion for the selling stockholder, with the company receiving no proceeds. The underwriter exercised its full option, increasing the total shares sold.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The secondary offering closed on October 30, 2024 with 69,000,000 shares sold, raising approximately $2.3 billion for the selling stockholder.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "69,000,000 shares occurred on October 30"
+  },
+  {
+   "id": "F2",
+   "statement": "The Company did not receive any proceeds from the sale of the shares.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "The Company did not receive any proceeds"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ff7f8f471d1782811b30a18414ce8492fee51936734a5e9d7780f351cb767e53"
+ ]
+}

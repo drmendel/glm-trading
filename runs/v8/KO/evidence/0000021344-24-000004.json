@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-24-000004",
+ "form": "8-K",
+ "accepted_utc": "2024-02-13T11:57:58.000Z",
+ "ok": true,
+ "summary": "The Form 8‑K reports that The Coca‑Cola Company issued a press release on February 13, 2024 with its fourth‑quarter and full‑year 2023 financial results. No specific financial figures or other material events are disclosed in the filing.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9f9f4ec2e296aa5dcd2fd563e203fda999c11b2c6f0406b7b7f9f6bc9e809525"
+ ]
+}

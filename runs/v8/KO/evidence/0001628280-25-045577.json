@@ -1,0 +1,13 @@
+{
+ "filing_id": "0001628280-25-045577",
+ "form": "8-K",
+ "accepted_utc": "2025-10-21T10:59:07.000Z",
+ "ok": true,
+ "summary": "The Form 8‑K announces a press release reporting The Coca‑Cola Company's third‑quarter 2025 financial results. No specific financial figures or material adverse events are disclosed in the filing itself.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "3fd272d9dbb872abc63bd3da147abbb4a880dba1b5850f6000e01f3e5b4e6757"
+ ]
+}

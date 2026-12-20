@@ -1,0 +1,74 @@
+{
+ "filing_id": "0001418135-23-000017",
+ "form": "8-K",
+ "accepted_utc": "2023-10-26T11:01:52.000Z",
+ "ok": true,
+ "summary": "KDP reported Q3 2023 net sales of $3.81 bn, operating income $896 m and net income $518 m, all up year‑over‑year. The company reaffirmed its full‑year guidance for 5‑6% net‑sales growth and 6‑7% adjusted EPS growth.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $3.81 bn in the third quarter, up 5.1% year‑over‑year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 3,805"
+  },
+  {
+   "id": "F2",
+   "statement": "GAAP operating income was $896 m in the third quarter, up 127.4% year‑over‑year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations $ 896"
+  },
+  {
+   "id": "F5",
+   "statement": "Impairment of intangible assets of $2 m was recorded in the third quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Impairment of intangible assets 2"
+  },
+  {
+   "id": "F6",
+   "statement": "The company reaffirmed its 2023 guidance for constant currency net sales growth of 5% to 6% in the third quarter.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "reaffirmed its 2023 guidance for constant currency net sales growth"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents fell to $260 m in the third quarter.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents $ 260"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "GAAP net income was $518 m in the third quarter, up 187.8% year‑over‑year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 518",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted EPS was $0.37 in the third quarter, up from $0.13 a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted EPS $0.37, compared",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "The company reaffirmed its 2023 guidance for Adjusted diluted EPS growth of 6% to 7% in the third quarter.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "reaffirmed its 2023 guidance for Adjusted diluted EPS growth",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "d6169a969265d00bf6adad37d2799b8052b7fa799460c9546beec52d2f3330e0"
+ ]
+}

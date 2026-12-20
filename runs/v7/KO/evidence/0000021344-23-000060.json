@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021344-23-000060",
+ "form": "10-Q",
+ "accepted_utc": "2023-10-24T18:46:01.000Z",
+ "ok": true,
+ "summary": "The filing reports sizable other operating charges of $1.8 billion for the nine‑month period, driven by a fairlife contingent‑consideration remeasurement, and higher interest expense. Net operating revenues and operating income grew modestly year‑over‑year.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Other operating charges of $1,808 million were recorded for the nine months ended September 29, 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "other operating charges of $1,808 million"
+  },
+  {
+   "id": "F2",
+   "statement": "Other operating charges of $359 million were recorded for the three months ended September 29, 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "other operating charges of $359 million"
+  },
+  {
+   "id": "F3",
+   "statement": "Net operating revenues were $11,953 million for the three months ended September 29, 2023, an 8% increase year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $11,953 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Net operating revenues were $34,905 million for the nine months ended September 29, 2023, a 6% increase year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $34,905 million"
+  },
+  {
+   "id": "F5",
+   "statement": "Operating income was $3,270 million for the three months ended September 29, 2023, a 6% increase year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating income was $3,270 million"
+  },
+  {
+   "id": "F6",
+   "statement": "Operating income was $9,038 million for the nine months ended September 29, 2023, a 2% increase year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating income was $9,038 million"
+  },
+  {
+   "id": "F7",
+   "statement": "Interest expense was $368 million for the three months ended September 29, 2023, an 87% increase year over year.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "interest expense was $368 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Interest expense was $1,114 million for the nine months ended September 29, 2023, a 93% increase year over year.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "interest expense was $1,114 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "753cc98b2c624a434703390c48db2cdbcc21f6079169db9bebc8b09ce3b1ac12"
+ ]
+}

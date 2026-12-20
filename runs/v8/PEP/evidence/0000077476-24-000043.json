@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000077476-24-000043",
+ "form": "8-K",
+ "accepted_utc": "2024-07-10T21:53:51.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported Q2 2024 results with higher revenue, operating profit and earnings per share, but noted a product recall impact on net revenue. The company also adjusted its organic revenue growth guidance and outlined cash returns and debt repayments.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Quaker Foods North America recall depressed net revenue in the quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net revenue decline was impacted by the Quaker Recall."
+  },
+  {
+   "id": "F2",
+   "statement": "Recall-related charges amounted to $182 million in the quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Product recall-related impact 182"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit rose to $4,048 million, up from $3,659 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating Profit 4,048 3,659"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income increased to $3,094 million versus $2,771 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income 3,094 2,771"
+  },
+  {
+   "id": "F5",
+   "statement": "Diluted earnings per share rose to $2.23 from $1.99 a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "per common share $ 2.23 $ 1.99"
+  },
+  {
+   "id": "F6",
+   "statement": "PepsiCo now expects organic revenue growth of approximately 4 percent, down from a prior minimum of at least 4 percent.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "approximately 4 percent organic revenue growth (previously at least 4%)"
+  },
+  {
+   "id": "F7",
+   "statement": "The company plans total cash returns of about $8.2 billion for 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total cash returns to shareholders of approximately $8.2 billion"
+  },
+  {
+   "id": "F8",
+   "statement": "Long‑term debt repayments rose to $2.882 billion, up from $2.252 billion a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Payments of long-term debt (2,882) (2,252)"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "66e308494bf154a02a936413d15726bd7f7736b6ea2f379d0aaa4b1404ad97bf"
+ ]
+}

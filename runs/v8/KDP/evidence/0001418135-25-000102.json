@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001418135-25-000102",
+ "form": "8-K",
+ "accepted_utc": "2025-07-24T11:01:52.000Z",
+ "ok": true,
+ "summary": "KDP reported Q2 2025 results with net sales of $4.2 bn, GAAP net income $547 m and reaffirmed its 2025 guidance. The filing also disclosed a $718 m goodwill impairment and $225 m termination fees related to GHOST.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company recorded an impairment of goodwill and other intangible assets of $718 million in Q2 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Impairment of goodwill and other intangible assets 718"
+  },
+  {
+   "id": "F2",
+   "statement": "Termination fees for distribution rights related to GHOST amounted to $225 million.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Termination fees for distribution rights related to GHOST 225"
+  },
+  {
+   "id": "F3",
+   "statement": "KDP reaffirmed its fiscal 2025 guidance for constant‑currency net sales growth in the mid‑single‑digit range and adjusted EPS growth in the high‑single‑digit range.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "reaffirmed its fiscal 2025 guidance for constant currency net sales growth"
+  },
+  {
+   "id": "F4",
+   "statement": "Net sales were $4,163 million in the second quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 4,163 $ 3,922"
+  },
+  {
+   "id": "F5",
+   "statement": "Operating income was $898 million in Q2 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations $ 898"
+  },
+  {
+   "id": "F6",
+   "statement": "Net income was $547 million in Q2 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 547"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "Diluted earnings per share were $0.40 in Q2 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted earnings per share $0.40",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Total principal amounts of notes outstanding were $16,041 million as of June 30 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Total principal amounts $ 16,041",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "5598e367ab01f1f892030dcec319fe4be405943f074fe30553ffadf69a580077"
+ ]
+}

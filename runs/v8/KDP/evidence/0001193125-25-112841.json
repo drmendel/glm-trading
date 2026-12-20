@@ -1,0 +1,30 @@
+{
+ "filing_id": "0001193125-25-112841",
+ "form": "8-K",
+ "accepted_utc": "2025-05-05T20:49:00.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper issued $2.0 billion of senior unsecured notes across four series. A secondary offering of 75 million shares was completed by its selling stockholder, raising about $2.5 billion for the stockholder.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company issued $2.0 billion of senior unsecured notes in May 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "issued $2.0 billion aggregate principal amount of senior unsecured notes"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "A secondary offering of 75 million shares was completed in May 2025.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "completed the previously announced registered public secondary offering of 75,000,000 shares",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "007a67059a0bd99803693c5032f8f67335c8fae6151d719f0005ebd3319b6df7"
+ ]
+}

@@ -1,0 +1,237 @@
+{
+  "period": "dev",
+  "decision_dates": [
+    "2023-07-07",
+    "2023-07-14",
+    "2023-07-21",
+    "2023-07-28",
+    "2023-08-04",
+    "2023-08-11",
+    "2023-08-18",
+    "2023-08-25",
+    "2023-09-01",
+    "2023-09-08",
+    "2023-09-15",
+    "2023-09-22",
+    "2023-09-29",
+    "2023-10-06",
+    "2023-10-13",
+    "2023-10-20",
+    "2023-10-27",
+    "2023-11-03",
+    "2023-11-10",
+    "2023-11-17",
+    "2023-11-24",
+    "2023-12-01",
+    "2023-12-08",
+    "2023-12-15",
+    "2023-12-22",
+    "2023-12-29",
+    "2024-01-05",
+    "2024-01-12",
+    "2024-01-19",
+    "2024-01-26",
+    "2024-02-02",
+    "2024-02-09",
+    "2024-02-16",
+    "2024-02-23",
+    "2024-03-01",
+    "2024-03-08",
+    "2024-03-15",
+    "2024-03-22",
+    "2024-03-28",
+    "2024-04-05",
+    "2024-04-12",
+    "2024-04-19",
+    "2024-04-26",
+    "2024-05-03",
+    "2024-05-10",
+    "2024-05-17",
+    "2024-05-24",
+    "2024-05-31",
+    "2024-06-07",
+    "2024-06-14",
+    "2024-06-21",
+    "2024-06-28"
+  ],
+  "evaluation_start": "2023-07-10",
+  "evaluation_end": "2024-07-08",
+  "mode": "live",
+  "use_llm": true,
+  "accounts": {
+    "strategy": {
+      "orders": 2,
+      "costs": 9.3,
+      "traded_value": 9302.39,
+      "interest": 508.91,
+      "dividends_received": 29.78
+    },
+    "buy_and_hold": {
+      "orders": 2,
+      "costs": 20.32,
+      "traded_value": 20322.97,
+      "interest": 5.8,
+      "dividends_received": 273.09
+    }
+  },
+  "model": "gpt-oss:120b",
+  "prompt_fingerprint": {
+    "evidence_system": "c6ca542734e847ddad34659aa4908942a147ac780ee807ef787f77f6db796d14",
+    "evidence_user": "44f80d61911dd5416352586971a047bce39a382d8c30bb20267af6c719f36259",
+    "fundamental_system": "a91dc3c5d22069359a01d974e8ea98b0671760673044873918a1cc3e6f7ddd82",
+    "fundamental_user": "611f3c5fdadbbad0d5c8eb35febf8694b3b937192148f07a177b01dbb58230cf"
+  },
+  "parameters": {
+    "ticker": "KDP",
+    "company": "Keurig Dr Pepper Inc.",
+    "exchange": "Nasdaq",
+    "company_name": "KEURIG DR PEPPER",
+    "cik": "1418135",
+    "market_symbol": "SPY",
+    "market_name": "S&P 500 (SPY)",
+    "market_tz": "America/New_York",
+    "decision_time": "16:00:00",
+    "history_start": "2023-07-01",
+    "price_history_start": "2021-01-01",
+    "data_end": "2026-11-30",
+    "ema_fast": "50",
+    "ema_slow": "200",
+    "rsi_window": "14",
+    "atr_window": "22",
+    "stop_window": "22",
+    "sma_trend": "200",
+    "macd_fast": "12",
+    "macd_slow": "26",
+    "macd_signal": "9",
+    "high_window": "252",
+    "volume_short": "20",
+    "volume_long": "100",
+    "filing_forms": "('8-K', '8-K/A', '10-Q', '10-K')",
+    "development_tickers": "('KO', 'PEP', 'KDP')",
+    "evidence_max_age_days": "100",
+    "filing_text_max_chars": "60000",
+    "rsi_overbought": "70.0",
+    "atr_multiple": "3.0",
+    "risk_per_trade": "0.02",
+    "max_exposure": "1.0",
+    "min_confidence": "0.6",
+    "max_price_staleness_days": "3",
+    "rebalance_band": "0.1",
+    "initial_capital": "10000.0",
+    "cost_per_side": "0.001",
+    "rate_symbol": "^IRX",
+    "llm_model": "gpt-oss:120b",
+    "llm_temperature": "0.0",
+    "llm_knowledge_cutoff": "2024-06-30"
+  },
+  "filings_extracted": {
+    "0001418135-23-000013": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1,
+      "calls": 1
+    },
+    "0001418135-23-000014": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 2,
+      "calls": 1
+    },
+    "0001418135-23-000015": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001418135-23-000016": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001418135-23-000017": {
+      "ok": true,
+      "facts": 5,
+      "rejected": 3,
+      "calls": 1
+    },
+    "0001418135-23-000018": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001418135-23-000021": {
+      "ok": true,
+      "facts": 5,
+      "rejected": 2,
+      "calls": 1
+    },
+    "0001418135-23-000028": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001418135-23-000037": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001418135-24-000005": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001418135-24-000006": {
+      "ok": true,
+      "facts": 5,
+      "rejected": 3,
+      "calls": 1
+    },
+    "0001418135-24-000007": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001193125-24-059422": {
+      "ok": true,
+      "facts": 3,
+      "rejected": 1,
+      "calls": 1
+    },
+    "0001193125-24-062259": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001418135-24-000052": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001418135-24-000054": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001418135-24-000060": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001418135-24-000068": {
+      "ok": true,
+      "facts": 0,
+      "rejected": 0,
+      "calls": 1
+    }
+  }
+}

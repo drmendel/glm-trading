@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000077476-23-000058",
+ "form": "10-Q",
+ "accepted_utc": "2023-10-10T10:03:12.000Z",
+ "ok": true,
+ "summary": "PepsiCo reports continued ERP implementation with no adverse effect on internal controls and provides details of share repurchases under its $10 billion buyback program. The filing includes the amount and average price of shares repurchased in the 12 weeks ended September 9 2023.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "During the 12 weeks ended September 9, 2023, PepsiCo repurchased 1.6 million shares at an average price of $183.44 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total 1.6 $ 183.44"
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo’s $10 billion share repurchase program, authorized in February 2022, remains in effect through February 2026.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "the $10 billion share repurchase program"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4b90867c8368c212741fbb021dc7865b3ce355872ac60cad7fa162743935f24b"
+ ]
+}

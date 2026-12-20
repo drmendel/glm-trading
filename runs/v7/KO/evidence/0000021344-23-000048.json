@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021344-23-000048",
+ "form": "10-Q",
+ "accepted_utc": "2023-07-27T15:49:13.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola reported higher net operating revenues and operating income in Q2 2023, but incurred large other operating charges and higher interest expense. The company also faces a tax court opinion that largely sided with the IRS on a transfer‑pricing dispute.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "During the three months ended June 30, 2023, the Company recorded other operating charges of $1,338 million, primarily from remeasurement of contingent consideration related to the fairlife acquisition.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "other operating charges of $1,338 million"
+  },
+  {
+   "id": "F2",
+   "statement": "During the six months ended June 30, 2023, the Company recorded other operating charges of $1,449 million, primarily from remeasurement of contingent consideration related to the fairlife acquisition.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "other operating charges of $1,449 million"
+  },
+  {
+   "id": "F3",
+   "statement": "Net operating revenues for the three months ended June 30, 2023 were $11,972 million, up $647 million (6%) from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $11,972 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Net operating revenues for the six months ended June 30, 2023 were $22,952 million, up $1,136 million (5%) from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $22,952 million"
+  },
+  {
+   "id": "F5",
+   "statement": "Operating income for the three months ended June 30, 2023 was $2,401 million, an increase of $60 million (3%) from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating income was $2,401 million"
+  },
+  {
+   "id": "F6",
+   "statement": "Operating income for the six months ended June 30, 2023 was $5,768 million, a modest increase of $22 million from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating income was $5,768 million"
+  },
+  {
+   "id": "F7",
+   "statement": "Interest expense for the three months ended June 30, 2023 was $374 million, an increase of $176 million (88%) from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "interest expense was $374 million"
+  },
+  {
+   "id": "F8",
+   "statement": "The U.S. Tax Court issued an opinion on the 2015 IRS transfer‑pricing litigation, predominantly siding with the IRS.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "Tax Court predominantly sided with the IRS"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "dd264ab626e8fb710188f94f54ef5104abd45e3d7bc2ddf287a16447b2a07a71"
+ ]
+}

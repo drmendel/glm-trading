@@ -1,0 +1,386 @@
+{
+  "period": "test_alt_exit",
+  "decision_dates": [
+    "2024-07-05",
+    "2024-07-12",
+    "2024-07-19",
+    "2024-07-26",
+    "2024-08-02",
+    "2024-08-09",
+    "2024-08-16",
+    "2024-08-23",
+    "2024-08-30",
+    "2024-09-06",
+    "2024-09-13",
+    "2024-09-20",
+    "2024-09-27",
+    "2024-10-04",
+    "2024-10-11",
+    "2024-10-18",
+    "2024-10-25",
+    "2024-11-01",
+    "2024-11-08",
+    "2024-11-15",
+    "2024-11-22",
+    "2024-11-29",
+    "2024-12-06",
+    "2024-12-13",
+    "2024-12-20",
+    "2024-12-27",
+    "2025-01-03",
+    "2025-01-10",
+    "2025-01-17",
+    "2025-01-24",
+    "2025-01-31",
+    "2025-02-07",
+    "2025-02-14",
+    "2025-02-21",
+    "2025-02-28",
+    "2025-03-07",
+    "2025-03-14",
+    "2025-03-21",
+    "2025-03-28",
+    "2025-04-04",
+    "2025-04-11",
+    "2025-04-17",
+    "2025-04-25",
+    "2025-05-02",
+    "2025-05-09",
+    "2025-05-16",
+    "2025-05-23",
+    "2025-05-30",
+    "2025-06-06",
+    "2025-06-13",
+    "2025-06-20",
+    "2025-06-27",
+    "2025-07-03",
+    "2025-07-11",
+    "2025-07-18",
+    "2025-07-25",
+    "2025-08-01",
+    "2025-08-08",
+    "2025-08-15",
+    "2025-08-22",
+    "2025-08-29",
+    "2025-09-05",
+    "2025-09-12",
+    "2025-09-19",
+    "2025-09-26",
+    "2025-10-03",
+    "2025-10-10",
+    "2025-10-17",
+    "2025-10-24",
+    "2025-10-31",
+    "2025-11-07",
+    "2025-11-14",
+    "2025-11-21",
+    "2025-11-28",
+    "2025-12-05",
+    "2025-12-12",
+    "2025-12-19",
+    "2025-12-26"
+  ],
+  "evaluation_start": "2024-07-08",
+  "evaluation_end": "2026-01-05",
+  "mode": "replay",
+  "use_llm": true,
+  "accounts": {
+    "strategy": {
+      "orders": 4,
+      "costs": 40.81,
+      "traded_value": 40806.56,
+      "interest": 514.99,
+      "dividends_received": 22.84
+    },
+    "buy_and_hold": {
+      "orders": 2,
+      "costs": 23.77,
+      "traded_value": 23768.44,
+      "interest": 3.58,
+      "dividends_received": 120.47
+    }
+  },
+  "model": "gpt-oss:120b",
+  "prompt_fingerprint": {
+    "evidence_system": "c6ca542734e847ddad34659aa4908942a147ac780ee807ef787f77f6db796d14",
+    "evidence_user": "44f80d61911dd5416352586971a047bce39a382d8c30bb20267af6c719f36259",
+    "fundamental_system": "a91dc3c5d22069359a01d974e8ea98b0671760673044873918a1cc3e6f7ddd82",
+    "fundamental_user": "611f3c5fdadbbad0d5c8eb35febf8694b3b937192148f07a177b01dbb58230cf"
+  },
+  "parameters": {
+    "ticker": "COKE",
+    "company": "Coca-Cola Consolidated, Inc.",
+    "exchange": "Nasdaq",
+    "company_name": "COCA-COLA CONSOLIDATED",
+    "cik": "317540",
+    "market_symbol": "SPY",
+    "market_name": "S&P 500 (SPY)",
+    "market_tz": "America/New_York",
+    "decision_time": "16:00:00",
+    "history_start": "2023-07-01",
+    "price_history_start": "2021-01-01",
+    "data_end": "2026-11-30",
+    "strategy": "news",
+    "good_weeks_to_sell": "2",
+    "sell_weeks_after_good": "2",
+    "ema_fast": "50",
+    "ema_slow": "200",
+    "rsi_window": "14",
+    "atr_window": "22",
+    "stop_window": "22",
+    "sma_trend": "200",
+    "macd_fast": "12",
+    "macd_slow": "26",
+    "macd_signal": "9",
+    "high_window": "252",
+    "volume_short": "20",
+    "volume_long": "100",
+    "filing_forms": "('8-K', '8-K/A', '10-Q', '10-K')",
+    "development_tickers": "('KO', 'PEP', 'KDP')",
+    "evidence_max_age_days": "100",
+    "filing_text_max_chars": "60000",
+    "rsi_overbought": "70.0",
+    "atr_multiple": "3.0",
+    "risk_per_trade": "0.02",
+    "max_exposure": "1.0",
+    "min_confidence": "0.6",
+    "max_price_staleness_days": "3",
+    "rebalance_band": "0.1",
+    "initial_capital": "10000.0",
+    "cost_per_side": "0.001",
+    "rate_symbol": "^IRX",
+    "llm_model": "gpt-oss:120b",
+    "llm_temperature": "0.0",
+    "llm_knowledge_cutoff": "2024-06-30"
+  },
+  "filings_extracted": {
+    "0000317540-23-000040": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1,
+      "calls": 1
+    },
+    "0000317540-23-000041": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0000317540-23-000048": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 1,
+      "calls": 1
+    },
+    "0000317540-23-000049": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0000317540-23-000052": {
+      "ok": true,
+      "facts": 2,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001193125-23-295560": {
+      "ok": true,
+      "facts": 0,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0000317540-24-000008": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 2,
+      "calls": 1
+    },
+    "0000317540-24-000009": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 2,
+      "calls": 1
+    },
+    "0001193125-24-042853": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0000317540-24-000030": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 1,
+      "calls": 1
+    },
+    "0000317540-24-000032": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0000317540-24-000036": {
+      "ok": true,
+      "facts": 0,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001193125-24-147064": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001193125-24-149170": {
+      "ok": true,
+      "facts": 4,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001193125-24-158384": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001193125-24-166951": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001193125-24-175619": {
+      "ok": true,
+      "facts": 2,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0000317540-24-000045": {
+      "ok": true,
+      "facts": 4,
+      "rejected": 3,
+      "calls": 1
+    },
+    "0000317540-24-000046": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0000317540-24-000049": {
+      "ok": true,
+      "facts": 2,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0000317540-24-000060": {
+      "ok": true,
+      "facts": 5,
+      "rejected": 3,
+      "calls": 1
+    },
+    "0000317540-24-000061": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0000317540-25-000002": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 1,
+      "calls": 1
+    },
+    "0000317540-25-000020": {
+      "ok": true,
+      "facts": 2,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0000317540-25-000022": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 9,
+      "calls": 2
+    },
+    "0000317540-25-000024": {
+      "ok": true,
+      "facts": 5,
+      "rejected": 3,
+      "calls": 1
+    },
+    "0000317540-25-000025": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 2,
+      "calls": 1
+    },
+    "0000317540-25-000030": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0000317540-25-000052": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 2,
+      "calls": 1
+    },
+    "0000317540-25-000053": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 2,
+      "calls": 1
+    },
+    "0000317540-25-000062": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0000317540-25-000069": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 2,
+      "calls": 1
+    },
+    "0000317540-25-000070": {
+      "ok": true,
+      "facts": 6,
+      "rejected": 1,
+      "calls": 1
+    },
+    "0000317540-25-000072": {
+      "ok": true,
+      "facts": 1,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001628280-25-047121": {
+      "ok": true,
+      "facts": 5,
+      "rejected": 3,
+      "calls": 1
+    },
+    "0001628280-25-047124": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001628280-25-050682": {
+      "ok": true,
+      "facts": 7,
+      "rejected": 0,
+      "calls": 1
+    },
+    "0001628280-25-055830": {
+      "ok": true,
+      "facts": 8,
+      "rejected": 0,
+      "calls": 1
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "period": "test",
+  "evaluation": [
+    "2024-07-08",
+    "2026-01-05"
+  ],
+  "strategy": {
+    "total_return": 0.07393838670600994,
+    "cagr": 0.04887524160030776,
+    "ann_volatility": 0.16085872295636536,
+    "sharpe": 0.11263591072551385,
+    "sharpe_zero_rf": 0.37736742429574327,
+    "max_drawdown": -0.11653645383493016,
+    "hit_rate": 0.5517241379310345,
+    "turnover": 2.85668647581698,
+    "costs": 45.0,
+    "orders": 4,
+    "avg_exposure": 0.3692601063829787
+  },
+  "buy_and_hold": {
+    "total_return": 0.38887077413353444,
+    "cagr": 0.24576033713530965,
+    "ann_volatility": 0.30912030685886654,
+    "sharpe": 0.7297593210230144,
+    "sharpe_zero_rf": 0.8679131035601292,
+    "max_drawdown": -0.2723097936447433,
+    "hit_rate": 0.5512820512820513,
+    "turnover": 1.3353189252039657,
+    "costs": 23.77,
+    "orders": 2
+  },
+  "dividends": {
+    "strategy": 45.67,
+    "buy_and_hold": 120.47
+  },
+  "interest": {
+    "strategy": 426.92,
+    "buy_and_hold": 3.58
+  },
+  "round_trips": 2,
+  "decisions": {
+    "n_decisions": 78,
+    "final_counts": {
+      "HOLD": 74,
+      "BUY": 2,
+      "NO_TRADE": 1,
+      "SELL": 1
+    },
+    "rules_fired_counts": {
+      "R1": 2,
+      "R4": 1,
+      "R2": 1
+    },
+    "assessments": {
+      "NO": 14
+    },
+    "event_types": {
+      "capital_return": 5,
+      "operating_results": 5,
+      "management": 2,
+      "accounting": 1,
+      "financing": 1
+    },
+    "weeks_in_stock": 29
+  },
+  "llm_layer": {
+    "filings": 38,
+    "facts_grounded": 172,
+    "facts_total": 210,
+    "answers_total": 52,
+    "answers_valid_first_try": 51,
+    "answers_valid": 52,
+    "weekly_checks": 14,
+    "abstained": 0,
+    "uncertain": 0,
+    "vetoes": [],
+    "calls": 53,
+    "median_latency_s": 60.15,
+    "total_latency_s": 3704.43,
+    "prompt_tokens": 301873,
+    "completion_tokens": 91877
+  },
+  "lookahead_audit_problems": []
+}

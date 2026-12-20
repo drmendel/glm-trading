@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000077476-24-000010",
+ "form": "8-K",
+ "accepted_utc": "2024-02-08T23:01:49.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported Q4 2023 results with a modest revenue decline but higher profit, while disclosing recall and impairment impacts. The company also raised 2024 guidance, increased its dividend by 7% and announced a $1 billion share‑repurchase program.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The quarter saw a 5‑percentage‑point net revenue decline due to product returns related to the Quaker Recall.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "product returns related to the Quaker Recall"
+  },
+  {
+   "id": "F3",
+   "statement": "The quarter incurred a $136 million product‑recall related charge.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Product recall-related impact (136)"
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo projects at least 4% organic revenue growth and at least 8% core constant‑currency EPS growth for 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "At least 4 percent increase in organic revenue"
+  },
+  {
+   "id": "F6",
+   "statement": "PepsiCo announced a 7% dividend increase to $5.42 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "7 percent increase in its annualized dividend to $5.42"
+  },
+  {
+   "id": "F7",
+   "statement": "The company plans to repurchase about $1 billion of stock in 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "repurchase approximately $1 billion worth of shares"
+  },
+  {
+   "id": "F8",
+   "statement": "Q4 net revenue was $27.85 billion, slightly below the prior‑year $27.996 billion.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net Revenue $ 27,850 $ 27,996"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Operating profit was hit by a $321 million current‑year impairment charge on the TBG investment.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "current-year impairment charges related to our investment in TBG",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "The quarter recorded $921 million of intangible‑asset impairment.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Impairment of intangible assets $ 921",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "8f4c744bd5e81e79fa2779ce1dc123fac5bfa9ef310bc046f9ba2acd7c9f4afa"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000950142-25-002257",
+ "form": "8-K",
+ "accepted_utc": "2025-08-25T10:05:43.000Z",
+ "ok": true,
+ "summary": "KDP announced a merger protocol to acquire JDE Peet’s for €15.7 billion, funded partly by a €16.2 billion bridge loan facility. The deal includes a €31.85 per‑share offer, a €0.36 dividend, expected $400 million synergies and a €156.7 million termination fee.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "KDP will acquire JDE Peet’s for total equity consideration of €15.7 billion in the announced transaction.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "total equity consideration of €15.7 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "KDP entered a bridge credit agreement for a senior unsecured loan facility of up to €16.2 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "aggregate amount not to exceed €16.2 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "KDP would owe a termination fee of approximately €156.7 million if the merger protocol is terminated because of a competing offer.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "termination fee of approximately €156.7 million"
+  },
+  {
+   "id": "F4",
+   "statement": "KDP expects approximately $400 million in cost synergies over three years from the acquisition.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "approximately $400 million in anticipated cost synergies"
+  },
+  {
+   "id": "F5",
+   "statement": "EPS accretion is expected to start in year one of the combined company.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "EPS accretion expected to start in year one"
+  },
+  {
+   "id": "F6",
+   "statement": "KDP’s tender offer price is €31.85 per share, a 33% premium to JDE Peet’s recent price.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "cash offer price of €31.85 per Share"
+  },
+  {
+   "id": "F7",
+   "statement": "JDE Peet’s shareholders will receive a previously declared dividend of €0.36 per share prior to closing.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "previously declared dividend of €0.36 per share"
+  },
+  {
+   "id": "F8",
+   "statement": "The bridge loan bears interest at EURIBOR plus a margin of 0.750% to 2.500%.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "margin of 0.750% to 2.500%"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "c6275c43ab10e95a2d411daab11ca8666f94a0d05dbaaa1785c6c9d9efbca242"
+ ]
+}

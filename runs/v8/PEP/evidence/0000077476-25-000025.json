@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000077476-25-000025",
+ "form": "8-K",
+ "accepted_utc": "2025-05-09T20:27:04.000Z",
+ "ok": true,
+ "summary": "PepsiCo held its 2025 Annual Meeting of Shareholders on May 7, 2025 and disclosed the voting results for director elections and several shareholder proposals. No financial results, guidance, or material business events were reported.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ec293c9d27b9b2968c52dd51a680f9f2eab5d3270cb8af114db72ec3a84efea9"
+ ]
+}

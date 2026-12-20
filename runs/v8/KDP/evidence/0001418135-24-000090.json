@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001418135-24-000090",
+ "form": "10-Q",
+ "accepted_utc": "2024-10-24T13:28:15.000Z",
+ "ok": true,
+ "summary": "KDP completed a $103 million Kalil bottling acquisition and entered a definitive agreement to buy a 60% stake in GHOST for $990 million. The quarter saw net sales of $3.9 billion, net income of $616 million, a 7% dividend increase and a $1.5 million SEC penalty.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "KDP entered a definitive agreement to purchase a 60% stake in GHOST for aggregate consideration of $990 million.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "60% stake in GHOST for aggregate consideration of $990 million"
+  },
+  {
+   "id": "F2",
+   "statement": "KDP completed the Kalil Acquisition for total consideration of $103 million.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Kalil Acquisition for total consideration of $103 million"
+  },
+  {
+   "id": "F3",
+   "statement": "KDP increased its annualized dividend rate to $0.92 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "increase in our annualized dividend rate to $0.92 per share"
+  },
+  {
+   "id": "F4",
+   "statement": "Net sales were $3,891 million in the quarter, up from $3,805 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 3,891 $ 3,805"
+  },
+  {
+   "id": "F5",
+   "statement": "Net income was $616 million, an increase of $98 million from $518 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 616 $ 518"
+  },
+  {
+   "id": "F7",
+   "statement": "The Company paid a civil penalty of $1.5 million to settle an SEC investigation.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "paid a civil penalty of $1.5 million"
+  },
+  {
+   "id": "F8",
+   "statement": "KDP repurchased and retired $1,105 million of common stock during the first nine months of 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "repurchased and retired $1,105 million of common stock"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "Interest expense decreased to $106 million from $237 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Interest expense $ 106 $ 237",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "c44648bd2b158aa57d266bd54f60429312c2f0ffbd16ca217188c891e313ef68"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000317540-23-000048",
+ "form": "8-K",
+ "accepted_utc": "2023-11-01T20:14:28.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported third‑quarter 2023 results with modest sales growth and higher operating margin, but net income fell due to pension and contingent‑consideration charges. The company is now net‑debt‑free with cash exceeding its long‑term debt.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales in the third quarter were $1.712 billion, up 5% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 1,712,428 $ 1,628,589"
+  },
+  {
+   "id": "F2",
+   "statement": "Income from operations in the third quarter was $216.3 million, up 14% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations 216,260 189,930"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income in the third quarter was $92.1 million, down $26.7 million year over year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income $ 92,093 $ 118,761"
+  },
+  {
+   "id": "F4",
+   "statement": "The company recorded a pension plan settlement expense of $77.3 million in the third quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Pension plan settlement expense 77,319 —"
+  },
+  {
+   "id": "F6",
+   "statement": "Cash and cash equivalents were $616.2 million, exceeding long‑term debt of $599.1 million, making the company net‑debt‑free.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 616,217 $ 197,648"
+  },
+  {
+   "id": "F7",
+   "statement": "Operating margin in the third quarter was 12.6%, up from 11.7% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin 12.6 % 11.7 %"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash dividends paid in the first nine months were $42.2 million.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "Cash dividends paid $ (42,182) $ (7,030)"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "A fair value adjustment of acquisition related contingent consideration of $86.0 million was recorded in the first nine months.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Fair value adjustment of acquisition related contingent consideration $ 86,038",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "cd648e2d149e5faf38d4bc313e09578400b3e5788b53fac1c1e374f09a270e9a"
+ ]
+}

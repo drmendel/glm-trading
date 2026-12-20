@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000077476-25-000046",
+ "form": "8-K",
+ "accepted_utc": "2025-07-16T22:11:14.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported Q2 2025 results showing declines in operating profit, net income and EPS, while noting a $1.86 billion impairment and $135 million recall charge. The company affirmed guidance, reduced foreign‑exchange headwind, announced $8.6 billion cash returns and increased long‑term debt.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo recognized an impairment of intangible assets of $1.86 billion in the quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Impairment of intangible assets (a) 1,860"
+  },
+  {
+   "id": "F2",
+   "statement": "The company recorded cash payments of $135 million for product recall-related impact.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Cash payments for product recall-related impact (2) (135)"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating profit fell to $1.789 billion from $4.048 billion a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating Profit 1,789 4,048"
+  },
+  {
+   "id": "F5",
+   "statement": "Diluted earnings per share dropped to $0.92 from $2.23 a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "per common share $ 0.92 $ 2.23"
+  },
+  {
+   "id": "F6",
+   "statement": "PepsiCo now expects a foreign exchange translation headwind of about 1.5 percentage points, improving from the prior 3‑point headwind.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "foreign exchange translation headwind of approximately 1.5-percentage-points"
+  },
+  {
+   "id": "F7",
+   "statement": "The firm announced total cash returns to shareholders of approximately $8.6 billion, including $7.6 billion in dividends and $1.0 billion in share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "total cash returns to shareholders of approximately $8.6"
+  },
+  {
+   "id": "F8",
+   "statement": "Long‑term debt rose to $39.328 billion from $37.224 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-term Debt Obligations 39,328 37,224"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Net income decreased to $1.263 billion versus $3.083 billion a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income 1,263 3,083",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "eecb65e64735adc097e389bad07bb50e6e653621559223571f252d4a8d4c960b"
+ ]
+}

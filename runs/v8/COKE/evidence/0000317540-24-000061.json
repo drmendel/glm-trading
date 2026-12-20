@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-24-000061",
+ "form": "10-Q",
+ "accepted_utc": "2024-10-30T20:14:29.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported a 3.1% rise in net sales to $1.77 billion in Q3 2024 and raised its quarterly dividend to $2.50 per share.  The quarter also saw a 9.7% drop in still‑beverage volume, higher tax expense, a $49.7 million increase in acquisition‑related contingent consideration, a $25.7 million rise in SG&A costs, new $700 million senior bond issuance and a $1.0 billion share‑repurchase authorization.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 3.1% to $1.77 billion in the third quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $53.2 million, or 3.1%"
+  },
+  {
+   "id": "F2",
+   "statement": "Still beverages physical case volume declined 9.7% in the third quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Still category physical case volume declined 9.7%"
+  },
+  {
+   "id": "F3",
+   "statement": "Mark-to-market on acquisition related contingent consideration rose by $49.7 million in the third quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Mark-to-market on acquisition related contingent consideration increased $49.7 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Income tax expense rose $11.0 million, a 38.2% increase, to $39.9 million in the third quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "income tax expense increased $11.0 million, or 38.2%"
+  },
+  {
+   "id": "F5",
+   "statement": "The board declared an increased quarterly cash dividend of $2.50 per share, up from $0.50, in the third quarter of 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "declared an increased quarterly cash dividend of $2.50 per share"
+  },
+  {
+   "id": "F6",
+   "statement": "The company authorized a new share repurchase program of up to $1.00 billion, not yet utilized as of the third quarter of 2024.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "authorized to repurchase up to $1.00 billion of the Company’s Common Stock"
+  },
+  {
+   "id": "F7",
+   "statement": "The company issued $700 million of 2029 Senior Bonds on May 29 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "completed the issuance and sale of $700 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Selling, delivery and administrative expenses increased $25.7 million, or 5.8%, to $471.0 million in the third quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses increased $25.7 million, or 5.8%"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "32a75fc816d2315032bfb41f455f06cf7a0371d166b56e08e1d20918a2457a54"
+ ]
+}

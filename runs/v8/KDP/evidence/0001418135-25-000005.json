@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001418135-25-000005",
+ "form": "8-K",
+ "accepted_utc": "2025-01-13T21:13:35.000Z",
+ "ok": true,
+ "summary": "President of U.S. Refreshment Beverages Andrew Archambault resigned effective January 13, 2025 and will depart by January 31, 2025. No successor was identified in the filing.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Andrew Archambault, President, U.S. Refreshment Beverages, resigned effective January 13, 2025 and will depart on January 31, 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "resigned from his position effective January 13, 2025"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "022da9eeab752b0cc21f6e31c805e94363802c27e6a9e5ecc8b07047aea756cb"
+ ]
+}

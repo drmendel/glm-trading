@@ -1,0 +1,51 @@
+{
+ "filing_id": "0001552781-24-000299",
+ "form": "8-K",
+ "accepted_utc": "2024-05-08T21:07:24.000Z",
+ "ok": true,
+ "summary": "The Coca‑Cola Company announced public offerings of dollar‑denominated notes totaling $3 billion and euro‑denominated notes totaling €1 billion. Net proceeds will be used for general corporate purposes, including potential payments for ongoing IRS tax litigation.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In May 2024, the Company entered into an underwriting agreement to issue $1.0 billion of 5.000% Notes due 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$1,000,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F2",
+   "statement": "The offering also includes $1.1 billion of 5.300% Notes due 2054.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$1,100,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F3",
+   "statement": "Additionally, $0.9 billion of 5.400% Notes due 2064 were offered.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$900,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F4",
+   "statement": "The Company also announced €500 million of 3.125% Notes due 2032 and €500 million of 3.500% Notes due 2044.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "€500,000,000 aggregate principal amount"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "Proceeds may be used for payments related to the Company’s ongoing tax litigation with the IRS.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "ongoing tax litigation with the IRS",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "21009fae47ae5e587a8cf80429fabec060ee58438e06b133750637901d13c50e"
+ ]
+}

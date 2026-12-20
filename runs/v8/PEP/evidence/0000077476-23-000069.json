@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000077476-23-000069",
+ "form": "8-K/A",
+ "accepted_utc": "2023-11-17T21:43:02.000Z",
+ "ok": true,
+ "summary": "PepsiCo appointed James “Jamie” Caulfield as Executive Vice President and Chief Financial Officer effective November 30, 2023. The compensation package includes a $700,000 base salary and an incentive target of 150% of base salary.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "James “Jamie” Caulfield was appointed Executive Vice President and Chief Financial Officer effective November 30, 2023, with an annual base salary of $700,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "base salary as Executive Vice President and Chief Financial Officer at $700,000"
+  },
+  {
+   "id": "F2",
+   "statement": "His annual incentive target was set at 150% of base salary, prorated for the fiscal year ending December 30, 2023.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "annual incentive target at 150% of base salary"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "123d362c41309409ef3a96d5b97efb15fc61f98aced323f9c219d7f09cf16933"
+ ]
+}

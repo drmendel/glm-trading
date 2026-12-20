@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000021344-24-000051",
+ "form": "8-K",
+ "accepted_utc": "2024-10-17T18:14:59.000Z",
+ "ok": true,
+ "summary": "The Coca-Cola Company elected Bela Bajaria to its board, expanding the board to 12 directors, and declared a regular quarterly dividend of 48.5 cents per share. Both events were disclosed in an 8‑K filing on October 17, 2024.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board increased its size to 12 members and elected Bela Bajaria as a director, effective immediately.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "increased the size of the Board to 12 members"
+  },
+  {
+   "id": "F2",
+   "statement": "The company declared a regular quarterly dividend of $0.485 per common share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "regular quarterly dividend of 48.5 cents"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "fe15e7ec913f929a3ce99f9ad37b5eaef5fedf42c2e941bd54e2e7dfca0ae2b6"
+ ]
+}

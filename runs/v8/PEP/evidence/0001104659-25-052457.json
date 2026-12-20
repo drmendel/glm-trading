@@ -1,0 +1,56 @@
+{
+ "filing_id": "0001104659-25-052457",
+ "form": "8-K",
+ "accepted_utc": "2025-05-23T20:30:34.000Z",
+ "ok": true,
+ "summary": "PepsiCo terminated its existing $5 billion 364‑day and five‑year unsecured revolving credit agreements and entered into new $5 billion facilities on May 23, 2025. Both new agreements allow optional commitment increases to $5.75 billion.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Effective May 23, 2025, PepsiCo terminated its $5 billion 364‑day unsecured revolving credit agreement.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "terminated the $5,000,000,000 364 day unsecured revolving credit agreement"
+  },
+  {
+   "id": "F2",
+   "statement": "Effective May 23, 2025, PepsiCo entered into a new $5 billion 364‑day unsecured revolving credit agreement.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "entered into a new $5,000,000,000 364 day unsecured revolving credit agreement"
+  },
+  {
+   "id": "F3",
+   "statement": "The 2025 364‑day Credit Agreement may be increased to an aggregate $5.75 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "to up to an aggregate amount of $5,750,000,000"
+  },
+  {
+   "id": "F4",
+   "statement": "Effective May 23, 2025, PepsiCo terminated its $5 billion five‑year unsecured revolving credit agreement.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "terminated the $5,000,000,000 five year unsecured revolving credit agreement"
+  },
+  {
+   "id": "F5",
+   "statement": "Effective May 23, 2025, PepsiCo entered into a new $5 billion five‑year unsecured revolving credit agreement.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "entered into a new $5,000,000,000 five year unsecured revolving credit agreement"
+  },
+  {
+   "id": "F6",
+   "statement": "The 2025 Five‑Year Credit Agreement may be increased to an aggregate $5.75 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "to up to an aggregate amount of $5,750,000,000"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "b936f2e3756a68daa1fe6d9796e01e122dfb55587a4fa2f1ad989e09780807d2"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "filing_id": "0001418135-25-000090",
+ "form": "8-K",
+ "accepted_utc": "2025-06-23T20:39:49.000Z",
+ "ok": true,
+ "summary": "The 8‑K reports the results of the June 18 2025 annual stockholder meeting, including election of directors and approval of advisory resolutions. No financial or operational information that could affect the share price was disclosed.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "73061a9bb2eb604b8ce140500306139b02be356879db6921030c61f455277a47"
+ ]
+}

@@ -13,40 +13,57 @@ A **Decision** that deliberately abstains because evidence is missing, stale, co
 _Avoid_: Skip, abstain, neutral
 
 **Position**:
-The share of the strategy's equity held in the **Asset**: its **Exposure**. Long only, never short. In v1 and v2 it was either all capital (long) or none (flat).
+The share of the strategy's equity held in the **Asset**: its **Exposure**. Long only, never short.
 _Avoid_: Holding
 
 **Exposure**:
-The value held in the **Asset** divided by the strategy's equity: 0 % to 100 % in v6, the rest cash earning the T-bill yield (0 % to 150 % in v4 and v5, where the part above 100 % was borrowed).
-_Avoid_: Weight, allocation, leverage (leverage is exposure above 100 %)
+The value held in the **Asset** divided by the strategy's equity: 0 % to 100 %, the rest cash earning the T-bill yield.
+_Avoid_: Weight, allocation, leverage
 
 **BUY / SELL / HOLD**:
 BUY raises the **Exposure** to the target, SELL cuts it (to zero at most), HOLD places no order because the target is within 10 points of the current **Exposure**; SELL never opens a short.
 _Avoid_: Long/short, enter/exit
 
 **Risk Rule**:
-An explicit, coded condition that shapes or overrides a **Decision**. In v4: R2 the **Volatility Rule** (sizing), R1 the **Red Flag** veto, R3 the validation veto that forces **NO_TRADE**.
+An explicit, coded condition that shapes or overrides a **Decision**, numbered R1 to R6: **Trend Gate**, **Overbought Gate**, **ATR Sizing**, **Chandelier Stop**, **Event Veto**, **NO_TRADE** gate.
 _Avoid_: Filter, guardrail, check
 
-**Volatility Rule** (R2):
-The coded rule that sizes the **Exposure** from volatility. v6: min(100 %, 5 % / the **Asset**'s 60-day volatility), a volatility target that keeps the maximum drawdown small. v5: min(150 %, SPY 3-year / 60-day volatility). v4: the same with the **Asset**'s own volatility.
-_Avoid_: Leverage rule, position limit
+**News Tone**:
+Whether a week's NEW, non-REPEAT facts are mostly negative (bad news), mostly positive (good news) or neither.
+
+**News Rule** (workflow v8):
+Buy in a bad-news week, sell after two good-news weeks in a row, stay out on a severe threat. Its rules are numbered R1 to R4 separately from v7's.
+
+**Trend Rule** (workflow v7):
+The price rules R1 to R6 below, kept as a comparison.
+
+**Trend Gate** (R1):
+Holds the **Asset** only while EMA(50) is above EMA(200).
+_Avoid_: Trend signal, golden cross
+
+**Overbought Gate** (R2):
+Blocks a new entry from zero **Exposure** while RSI(14) is above 70; an existing **Position** is kept.
+_Avoid_: Sell signal
+
+**ATR Sizing** (R3):
+The rule that sets the **Exposure**: 2 % of equity divided by the stop distance of 3 × ATR(22), at most 100 %.
+_Avoid_: Volatility target, leverage rule
+
+**Chandelier Stop** (R4):
+Takes the **Exposure** to zero when the close is more than 3 × ATR(22) below the 22-day high; evaluated only on **Decision Dates** and without memory.
+_Avoid_: Stop-loss order, trailing order
+
+**Event Veto** (R5):
+Takes the **Exposure** to zero for the week when a **Red Flag** stands.
+_Avoid_: Sell signal, sentiment rule
 
 **Red Flag**:
-The LLM's **Assessment** YES, with confidence of at least 0.6, citing a verified fact from a **NEW Filing**: a severe negative surprise about the business. It sets the **Exposure** to zero for the week (R1).
+The LLM's **Assessment** YES, with confidence of at least 0.6, citing a verified fact from a **NEW Filing** that is not a **REPEAT**: a severe negative surprise about the business.
 _Avoid_: Sentiment, negative news, signal
 
 **Assessment**:
 The LLM's four-state answer on the NEW facts: YES (severe negative surprise), NO, UNCERTAIN or NOT_RELEVANT. Only YES can become a **Red Flag**.
 _Avoid_: Sentiment label, score
-
-**Risk-off** (v2 only):
-The state in which the **Asset** closes below both its 20-day and 200-day averages and the move is confirmed by a weak **Oil Price** (below its 200-day average) or a **Red Flag**; the only state in which the **Position** is flat.
-_Avoid_: Bear market, downtrend, exit signal
-
-**Oversold Dip** (v2 only):
-A week with RSI(14) at or below 35 and no **Red Flag**: a fall without a fundamental cause, which overrides **Risk-off** and keeps or restores the long **Position**.
-_Avoid_: Buy the dip, rebound
 
 **Decision Date**:
 The last trading day of a week (normally Friday), at 16:00 New York time, when a **Decision** is made; only **Evidence** whose **Availability Time** is at or before that moment may be used, and the **Decision** is executed at the next trading day's open.
@@ -63,27 +80,27 @@ _Avoid_: Result, return, PnL
 ## Evidence
 
 **Asset**:
-The single real, publicly listed stock the project analyses: Occidental Petroleum (NYSE: OXY).
+The single real, publicly listed stock the project evaluates: Coca-Cola Consolidated (Nasdaq: COKE).
 _Avoid_: Ticker, security, instrument, AURX
 
 **Evidence**:
 A dated piece of market data or financial text, with a source identifier and an **Availability Time**, that a **Decision** may cite.
 _Avoid_: Data, context, source, news
 
-**Oil Price**:
-The front-month WTI crude oil futures price, used as market **Evidence** (relative to its own 200-day average) because it is the main external driver of the **Asset**'s value.
-_Avoid_: Crude, oil, commodity price
-
 **Filing**:
 An SEC EDGAR document filed by the **Asset**'s issuer (8-K with earnings release, 10-Q, 10-K); the project's only source of financial text **Evidence**.
 _Avoid_: Report, document, news
 
 **NEW Filing**:
-A **Filing** whose **Availability Time** falls in the 7 days before the **Decision Date**'s cut-off: news inside the current **Decision Horizon**. Only NEW filings can support a **Red Flag**; older ones are context the market has had time to price.
+A **Filing** whose **Availability Time** lies after the previous **Decision Date**'s cut-off, so each filing is NEW for exactly one **Decision**. Only NEW filings can support a **Red Flag**; older ones are context the market has had time to price.
 _Avoid_: Recent filing, fresh news
 
+**REPEAT**:
+Mark on a fact from a **NEW Filing** whose dollar amounts all appear in one fact of an older **Filing**; it cannot support a **Red Flag**.
+_Avoid_: Duplicate, stale fact
+
 **Knowledge Cutoff**:
-The end of the LLM's training data (June 2024 for gpt-oss). The LLM is never run on a **Decision Date** on or before it, so it cannot recall what happened next.
+The end of the LLM's training data (June 2024 for gpt-oss). Outside the **Development Period** the LLM is never run on a **Decision Date** on or before it, so it cannot recall what happened next.
 _Avoid_: Training date
 
 **Availability Time**:
@@ -92,13 +109,17 @@ _Avoid_: Timestamp, publish date
 
 ## Evaluation
 
-**Design Period**:
-The **Decision Dates** from April to November 2026, already inspected while building the workflow, used to build and tune prompts and rules; its results are never reported as evidence of performance.
-_Avoid_: Training set, in-sample
+**Development Set**:
+KO, PEP and KDP: the soda companies whose filings the prompts are developed on. Nothing measured on them is reported as performance.
+_Avoid_: Training set, holdout
+
+**Development Period**:
+The **Decision Dates** from July 2023 to June 2024, used only on the **Development Set**.
+_Avoid_: Design period, in-sample
 
 **Test Period**:
-The **Decision Dates** from July 2024 to December 2025: after the LLM's training cutoff and never inspected during design, evaluated once with prompts and rules frozen beforehand.
-_Avoid_: Backtest window, out-of-sample, validation set
+The **Decision Dates** from July 2024 to December 2025, after the **Knowledge Cutoff**, on which the **Asset** is run once with frozen prompts and rules.
+_Avoid_: Backtest window, validation set
 
 **Baseline**:
 Buy-and-hold of the **Asset** over the **Test Period**, against which the workflow's **Decisions** are compared.
@@ -108,14 +129,10 @@ _Avoid_: Benchmark, control
 Any way a **Decision** is influenced by information not available at its **Decision Date**, including the LLM's own memorised knowledge of later events.
 _Avoid_: Leakage, data snooping
 
-**Holdout**:
-Stocks run once with a frozen workflow over the **Test Period** window, chosen before any of their prices after the **Knowledge Cutoff** were looked at: the honest out-of-sample test. v5 and v6: PG, CL, KMB, GIS, HSY, MO, MNST, WMT, COST. v4: KO, PEP.
-_Avoid_: Validation set, second test
-
 **Ablation**:
-The same run with the **Red Flag** veto switched off, to measure what the LLM adds.
+The same run with the price rules only: no **Filing** is read and no LLM is called. It measures what the LLM adds.
 _Avoid_: Baseline (the **Baseline** is buy-and-hold)
 
 **Drawdown**:
-The fall of the strategy's equity from its previous peak; the maximum drawdown is the largest such fall in a run. v6 aims at a maximum drawdown of about 5–10 %.
+The fall of the strategy's equity from its previous peak; the maximum drawdown is the largest such fall in a run.
 _Avoid_: Loss, decline

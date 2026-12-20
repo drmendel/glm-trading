@@ -1,0 +1,60 @@
+{
+ "filing_id": "0000077476-25-000008",
+ "form": "8-K",
+ "accepted_utc": "2025-02-03T23:23:44.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced a 5% dividend increase to $5.69 per share and reaffirmed 2025 guidance for low‑single‑digit organic revenue growth and mid‑single‑digit core EPS growth. The quarter showed operating profit of $2.25 billion and EPS of $1.11, but included $714 million of impairment and other charges and a $4.0 billion long‑term debt issuance.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo announced in the fourth quarter 2024 a 5% increase in its annualized dividend to $5.69 per share, effective June 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "5 percent increase in its annualized dividend to $5.69"
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo reaffirmed in the fourth quarter 2024 its 2025 guidance for low‑single‑digit organic revenue growth and mid‑single‑digit core constant‑currency EPS growth.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "low-single-digit organic revenue growth"
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo’s diluted earnings per share were $1.11 in the fourth quarter 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "per common share $ 1.11"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "PepsiCo recorded impairment and other charges of $714 million in the fourth quarter 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Impairment and other charges $ 714",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "PepsiCo reported operating profit of $2,250 million in the fourth quarter 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating Profit $ 2,250",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "PepsiCo issued $4,042 million of long‑term debt in the fourth quarter 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Proceeds from issuances of long-term debt $ 4,042",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "3acab19f352089411307830c566da4661033eb7ca7b28e52ee24cdb01a523a6f"
+ ]
+}

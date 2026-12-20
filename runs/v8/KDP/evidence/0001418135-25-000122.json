@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001418135-25-000122",
+ "form": "8-K",
+ "accepted_utc": "2025-10-27T11:20:15.000Z",
+ "ok": true,
+ "summary": "KDP announced $7 billion of new strategic investments to fund its JDE Peet’s acquisition, including a $4 billion pod manufacturing JV and a $3 billion convertible preferred stock deal. The company also gave leverage and EPS guidance, outlined leadership changes, and set a target to complete the separation by end‑2026.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company entered into two strategic investment agreements totaling $7 billion, co‑led by Apollo and KKR, to finance the JDE Peet’s acquisition.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "two new strategic investment agreements totaling $7 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "KDP committed to a $4 billion investment in a new K‑Cup pod manufacturing joint venture.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "$4 billion investment in a newly formed K‑Cup® pod"
+  },
+  {
+   "id": "F3",
+   "statement": "The company signed a definitive agreement for a $3 billion convertible preferred stock investment with an initial conversion price of $37.25 per share, representing a 41% premium to the 20‑day VWAP.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "$3 billion convertible preferred stock investment"
+  },
+  {
+   "id": "F4",
+   "statement": "KDP projects net leverage to be about 1.0 x lower, reaching approximately 4.6 x at acquisition close in the first half of 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "net leverage 1 will be ~1.0x lower at 4.6x"
+  },
+  {
+   "id": "F5",
+   "statement": "The company expects adjusted earnings per share to accrete roughly 10% in the first full year after the acquisition.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "estimated adjusted EPS accretion of ~10%"
+  },
+  {
+   "id": "F6",
+   "statement": "Sudhanshu Priyadarshi will no longer assume the future CEO role of Global Coffee Co., remaining CFO and President, International.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "Sudhanshu Priyadarshi will no longer assume this future role"
+  },
+  {
+   "id": "F7",
+   "statement": "KDP plans to nominate Brian Driscoll to its Board of Directors at the next annual meeting.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "plans to nominate Brian Driscoll for election to its Board"
+  },
+  {
+   "id": "F8",
+   "statement": "The company aims to be operationally ready to separate into two independent entities by the end of 2026.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "separate into two independent entities by the end of 2026"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "123c57ab69b8ce2398245fb66c86bdf2b7aedc93690329ac06482c8526ac4414"
+ ]
+}

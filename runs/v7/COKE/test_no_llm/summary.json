@@ -1,0 +1,60 @@
+{
+  "period": "test_no_llm",
+  "evaluation": [
+    "2024-07-08",
+    "2026-01-05"
+  ],
+  "strategy": {
+    "total_return": 0.062072360031656615,
+    "cagr": 0.04110839330235505,
+    "ann_volatility": 0.06886321379799439,
+    "sharpe": 0.002255978941985007,
+    "sharpe_zero_rf": 0.6205164492539869,
+    "max_drawdown": -0.09203270195294133,
+    "hit_rate": 0.4772727272727273,
+    "turnover": 2.8815409602435347,
+    "costs": 43.79,
+    "orders": 17,
+    "avg_exposure": 0.16213882978723404
+  },
+  "buy_and_hold": {
+    "total_return": 0.38887077413353444,
+    "cagr": 0.24576033713530965,
+    "ann_volatility": 0.30912030685886654,
+    "sharpe": 0.7297593210230144,
+    "sharpe_zero_rf": 0.8679131035601292,
+    "max_drawdown": -0.2723097936447433,
+    "hit_rate": 0.5512820512820513,
+    "turnover": 1.3353189252039657,
+    "costs": 23.77,
+    "orders": 2
+  },
+  "dividends": {
+    "strategy": 16.85,
+    "buy_and_hold": 120.47
+  },
+  "interest": {
+    "strategy": 537.12,
+    "buy_and_hold": 3.58
+  },
+  "round_trips": 8,
+  "decisions": {
+    "n_decisions": 78,
+    "final_counts": {
+      "HOLD": 62,
+      "BUY": 8,
+      "SELL": 8
+    },
+    "rules_fired_counts": {
+      "R3": 44,
+      "R4": 20,
+      "R1": 19,
+      "R2": 1
+    },
+    "assessments": {},
+    "event_types": {},
+    "weeks_in_stock": 44
+  },
+  "llm_layer": null,
+  "lookahead_audit_problems": []
+}

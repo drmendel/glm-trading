@@ -1,0 +1,74 @@
+{
+ "filing_id": "0001418135-25-000059",
+ "form": "8-K",
+ "accepted_utc": "2025-04-24T10:31:18.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper reported Q1 2025 results with sales of $3.6 bn, net income $517 m and reaffirmed full‑year guidance. The filing also disclosed a $718 m goodwill impairment and $225 m termination fees.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $3.635 bn in the first quarter of 2025, up 4.8% from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 3,635 $ 3,468"
+  },
+  {
+   "id": "F2",
+   "statement": "GAAP operating income was $801 m in the first quarter of 2025, up 4.7% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations 801 765"
+  },
+  {
+   "id": "F3",
+   "statement": "GAAP net income was $517 m in the first quarter of 2025, up 13.9% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 517 $ 454"
+  },
+  {
+   "id": "F5",
+   "statement": "The company reaffirmed its fiscal 2025 guidance for constant‑currency net sales growth in a mid‑single‑digit range in the first quarter of 2025.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "reaffirmed its fiscal 2025 guidance"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents totaled $653 m at the end of the first quarter of 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 653"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share were $0.38 in the first quarter of 2025, up from $0.33 a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted earnings per share: Basic $ 0.38 $ 0.33",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "The company recorded a goodwill and intangible impairment of $718 m in the first quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Impairment of goodwill and other intangible assets $718",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Termination fees for GHOST distribution rights of $225 m were incurred in the first quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Termination fees for distribution rights related to GHOST $225",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "bb1a310b15bfef8ae0f7033b8af258d5254467f7648e2f82ec904c92112eac48"
+ ]
+}

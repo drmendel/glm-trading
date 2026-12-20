@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001418135-25-000073",
+ "form": "8-K",
+ "accepted_utc": "2025-05-21T20:51:21.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper announced a regular quarterly cash dividend of $0.23 per share, payable on July 11, 2025. No other material events were disclosed in the filing.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board declared a regular quarterly cash dividend of $0.23 per share, payable on July 11, 2025, announced on May 21, 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "regular quarterly dividend of $0.23 per share"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "926b3c33f3089e68a72dccfe3fb9697a4f8d550babfa07614b284ac26c13f50e"
+ ]
+}

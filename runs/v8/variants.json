@@ -1,0 +1,230 @@
+{
+ "COKE": {
+  "main rule": {
+   "return": 0.07393838670600994,
+   "sharpe": 0.11263591072551385,
+   "drawdown": -0.11653645383493016,
+   "orders": 4,
+   "bad_weeks": 2,
+   "bh_return": 0.38887077413353444,
+   "bh_sharpe": 0.7297593210230144,
+   "bh_drawdown": -0.2723097936447433,
+   "exposure": 0.3692601063829787
+  },
+  "sell after 1 good week": {
+   "return": -0.018829107034545767,
+   "sharpe": -0.389790045531255,
+   "drawdown": -0.11428355018269554,
+   "orders": 4,
+   "bad_weeks": 2,
+   "bh_return": 0.38887077413353444,
+   "bh_sharpe": 0.7297593210230144,
+   "bh_drawdown": -0.2723097936447433,
+   "exposure": 0.18616462765957448
+  },
+  "sell after 3 good weeks": {
+   "return": 0.31148249705122333,
+   "sharpe": 0.876140124399095,
+   "drawdown": -0.11428355018269554,
+   "orders": 4,
+   "bad_weeks": 2,
+   "bh_return": 0.38887077413353444,
+   "bh_sharpe": 0.7297593210230144,
+   "bh_drawdown": -0.2723097936447433,
+   "exposure": 0.3957635638297872
+  },
+  "sell 2 weeks after good news": {
+   "return": -0.05369214617524798,
+   "sharpe": -0.5653442990742754,
+   "drawdown": -0.13210470121552487,
+   "orders": 4,
+   "bad_weeks": 2,
+   "bh_return": 0.38887077413353444,
+   "bh_sharpe": 0.7297593210230144,
+   "bh_drawdown": -0.2723097936447433,
+   "exposure": 0.21270212765957447
+  },
+  "repeated facts count as news": {
+   "return": 0.1813253493952569,
+   "sharpe": 0.3985072977877989,
+   "drawdown": -0.27290745992914145,
+   "orders": 2,
+   "bad_weeks": 2,
+   "bh_return": 0.38887077413353444,
+   "bh_sharpe": 0.7297593210230144,
+   "bh_drawdown": -0.2723097936447433,
+   "exposure": 0.6599864361702128
+  }
+ },
+ "KO": {
+  "main rule": {
+   "return": 0.0893038958351553,
+   "sharpe": 0.18016138930606831,
+   "drawdown": -0.08514612927656418,
+   "orders": 4,
+   "bad_weeks": 3,
+   "bh_return": 0.13027755878111424,
+   "bh_sharpe": 0.3252012943521538,
+   "bh_drawdown": -0.15369221510942888,
+   "exposure": 0.47540957446808507
+  },
+  "sell after 1 good week": {
+   "return": 0.12787146598660604,
+   "sharpe": 0.44060786266224194,
+   "drawdown": -0.08514612927656418,
+   "orders": 4,
+   "bad_weeks": 3,
+   "bh_return": 0.13027755878111424,
+   "bh_sharpe": 0.3252012943521538,
+   "bh_drawdown": -0.15369221510942888,
+   "exposure": 0.2992066489361702
+  },
+  "sell after 3 good weeks": {
+   "return": 0.09070702619661164,
+   "sharpe": 0.1836061554448519,
+   "drawdown": -0.08514612927656418,
+   "orders": 4,
+   "bad_weeks": 3,
+   "bh_return": 0.13027755878111424,
+   "bh_sharpe": 0.3252012943521538,
+   "bh_drawdown": -0.15369221510942888,
+   "exposure": 0.5617545212765958
+  },
+  "sell 2 weeks after good news": {
+   "return": 0.13528913440648394,
+   "sharpe": 0.4625283006208161,
+   "drawdown": -0.08514612927656418,
+   "orders": 4,
+   "bad_weeks": 3,
+   "bh_return": 0.13027755878111424,
+   "bh_sharpe": 0.3252012943521538,
+   "bh_drawdown": -0.15369221510942888,
+   "exposure": 0.3493837765957447
+  },
+  "repeated facts count as news": {
+   "return": 0.0817470611122284,
+   "sharpe": 0.14176935938401586,
+   "drawdown": -0.09592367927192436,
+   "orders": 2,
+   "bad_weeks": 3,
+   "bh_return": 0.13027755878111424,
+   "bh_sharpe": 0.3252012943521538,
+   "bh_drawdown": -0.15369221510942888,
+   "exposure": 0.7735577127659575
+  }
+ },
+ "PEP": {
+  "main rule": {
+   "return": 0.0655780732162059,
+   "sharpe": -0.5706631877446763,
+   "drawdown": 0.0,
+   "orders": 0,
+   "bad_weeks": 3,
+   "bh_return": -0.08045293217741567,
+   "bh_sharpe": -0.39461325856213075,
+   "bh_drawdown": -0.2615170947467217,
+   "exposure": 0.0
+  },
+  "sell after 1 good week": {
+   "return": 0.0655780732162059,
+   "sharpe": -0.5706631877446763,
+   "drawdown": 0.0,
+   "orders": 0,
+   "bad_weeks": 3,
+   "bh_return": -0.08045293217741567,
+   "bh_sharpe": -0.39461325856213075,
+   "bh_drawdown": -0.2615170947467217,
+   "exposure": 0.0
+  },
+  "sell after 3 good weeks": {
+   "return": 0.0655780732162059,
+   "sharpe": -0.5706631877446763,
+   "drawdown": 0.0,
+   "orders": 0,
+   "bad_weeks": 3,
+   "bh_return": -0.08045293217741567,
+   "bh_sharpe": -0.39461325856213075,
+   "bh_drawdown": -0.2615170947467217,
+   "exposure": 0.0
+  },
+  "sell 2 weeks after good news": {
+   "return": 0.0655780732162059,
+   "sharpe": -0.5706631877446763,
+   "drawdown": 0.0,
+   "orders": 0,
+   "bad_weeks": 3,
+   "bh_return": -0.08045293217741567,
+   "bh_sharpe": -0.39461325856213075,
+   "bh_drawdown": -0.2615170947467217,
+   "exposure": 0.0
+  },
+  "repeated facts count as news": {
+   "return": 0.0655780732162059,
+   "sharpe": -0.5706631877446763,
+   "drawdown": 0.0,
+   "orders": 0,
+   "bad_weeks": 3,
+   "bh_return": -0.08045293217741567,
+   "bh_sharpe": -0.39461325856213075,
+   "bh_drawdown": -0.2615170947467217,
+   "exposure": 0.0
+  }
+ },
+ "KDP": {
+  "main rule": {
+   "return": 0.0491965047340428,
+   "sharpe": -0.004685540855065608,
+   "drawdown": -0.09464113824271791,
+   "orders": 4,
+   "bad_weeks": 4,
+   "bh_return": -0.1087971085364956,
+   "bh_sharpe": -0.39939775584849696,
+   "bh_drawdown": -0.3034613151190253,
+   "exposure": 0.4628550531914894
+  },
+  "sell after 1 good week": {
+   "return": 0.15420661644285927,
+   "sharpe": 0.5169547331063438,
+   "drawdown": -0.0775554173712224,
+   "orders": 6,
+   "bad_weeks": 4,
+   "bh_return": -0.1087971085364956,
+   "bh_sharpe": -0.39939775584849696,
+   "bh_drawdown": -0.3034613151190253,
+   "exposure": 0.24167074468085106
+  },
+  "sell after 3 good weeks": {
+   "return": -0.0959897664322873,
+   "sharpe": -0.500507550344545,
+   "drawdown": -0.19233896921636595,
+   "orders": 4,
+   "bad_weeks": 4,
+   "bh_return": -0.1087971085364956,
+   "bh_sharpe": -0.39939775584849696,
+   "bh_drawdown": -0.3034613151190253,
+   "exposure": 0.5388952127659575
+  },
+  "sell 2 weeks after good news": {
+   "return": 0.08143917526706934,
+   "sharpe": 0.142687377888673,
+   "drawdown": -0.07755541737122262,
+   "orders": 6,
+   "bad_weeks": 4,
+   "bh_return": -0.1087971085364956,
+   "bh_sharpe": -0.39939775584849696,
+   "bh_drawdown": -0.3034613151190253,
+   "exposure": 0.2920244680851064
+  },
+  "repeated facts count as news": {
+   "return": 0.04974407577754625,
+   "sharpe": -0.011937565337630048,
+   "drawdown": -0.09464113824271791,
+   "orders": 4,
+   "bad_weeks": 4,
+   "bh_return": -0.1087971085364956,
+   "bh_sharpe": -0.39939775584849696,
+   "bh_drawdown": -0.3034613151190253,
+   "exposure": 0.35228643617021277
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "filing_id": "0001193125-24-059422",
+ "form": "8-K",
+ "accepted_utc": "2024-03-05T22:23:04.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper completed a secondary offering of 86.9 million shares raising about $2.5 billion and will repurchase 35 million shares. The company also issued senior notes, including $350 million of floating‑rate notes, with net proceeds of roughly $2.979 billion.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company completed a secondary offering of 86,956,522 shares, raising approximately $2.5 billion, but received no proceeds.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "86,956,522 shares of common stock"
+  },
+  {
+   "id": "F2",
+   "statement": "The company will repurchase an aggregate of 35,000,000 shares of common stock in the secondary offering.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "repurchase an aggregate of 35,000,000 shares"
+  },
+  {
+   "id": "F3",
+   "statement": "The company issued $350 million of floating‑rate senior notes due 2027.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "$350 million aggregate principal amount"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Net proceeds from the notes offering are estimated at $2,979 million.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "net proceeds from the Notes Offering will be approximately $2,979 million",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "d7f2aaafd0a283e28a07ea667f55e4abf5363be038b2946351edd140bcfb9925"
+ ]
+}

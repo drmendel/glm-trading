@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000317540-23-000040",
+ "form": "8-K",
+ "accepted_utc": "2023-08-02T20:13:42.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported strong second‑quarter results with double‑digit sales growth and a record operating margin. The company disclosed a $39.8 million pension settlement charge and expects an additional $79 million non‑cash pension charge in the third quarter.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 9% to $1.74 billion in the second quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 9% to $1.74 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating margin for the second quarter of 2023 was 13.4%, up from 9.2% a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin for the second quarter of 2023 was 13.4%"
+  },
+  {
+   "id": "F3",
+   "statement": "Income from operations in the second quarter of 2023 was $233.7 million, a 59% increase year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in the second quarter of 2023 was $233.7 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income in the second quarter of 2023 was $122.3 million, up from $99.6 million in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the second quarter of 2023 was $122.3 million"
+  },
+  {
+   "id": "F5",
+   "statement": "The company recorded a non‑cash pension plan settlement expense of $39.8 million in the second quarter of 2023.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "non‑cash charge of $39.8 million"
+  },
+  {
+   "id": "F6",
+   "statement": "The company expects an additional non‑cash pension settlement charge of approximately $79 million in the third quarter of 2023.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "additional non‑cash charge of approximately $79 million"
+  },
+  {
+   "id": "F7",
+   "statement": "Capital expenditures for fiscal year 2023 are expected to be between $250 million and $300 million.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "capital expenditures to be between $250 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "Fair value adjustment of acquisition‑related contingent consideration was $67.2 million in the second quarter of 2023.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Fair value adjustment of acquisition related contingent consideration $67,174",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "abfc6b8333190b4df3e4acc0934a862db0ab7b068a5a0a0864b47245b1a6c002"
+ ]
+}

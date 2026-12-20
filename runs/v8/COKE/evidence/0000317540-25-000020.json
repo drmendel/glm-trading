@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000317540-25-000020",
+ "form": "8-K/A",
+ "accepted_utc": "2025-02-20T21:07:48.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated announced the retirement of CFO F. Scott Anthony and his transition to a consulting role, and the appointment of Matthew J. Blickley as the new CFO effective April 1, 2025.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Former CFO F. Scott Anthony will be paid $20,833.33 per month under a consulting agreement effective April 1, 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "pay Mr. Anthony $20,833.33 per month"
+  },
+  {
+   "id": "F2",
+   "statement": "New CFO Matthew J. Blickley will receive a base salary of $500,000 starting April 1, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "his base salary will be $500,000"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "29a3ee34275a95875e2f5301735feeb98ae37935cd1023bcb2a42d6715d4a374"
+ ]
+}

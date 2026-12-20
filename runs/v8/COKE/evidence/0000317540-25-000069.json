@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000317540-25-000069",
+ "form": "8-K",
+ "accepted_utc": "2025-07-24T20:11:35.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported higher second‑quarter sales and income, but first‑half operating income and net income fell year over year. The company also issued $1.2 billion of new debt and completed a 10‑for‑1 forward stock split in Q2 2025.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $1.86 billion in the second quarter of 2025, up 3.3% from the prior year quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 1,855,519"
+  },
+  {
+   "id": "F2",
+   "statement": "Income from operations was $272.1 million in the second quarter of 2025, a 5.0% increase from the prior year quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations 272,084"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income was $187.4 million in the second quarter of 2025, up 8.4% from the prior year quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 187,387"
+  },
+  {
+   "id": "F6",
+   "statement": "Net income decreased to $291.0 million in the first half of 2025, a 14.0% decline from the prior year period.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income $ 290,998"
+  },
+  {
+   "id": "F7",
+   "statement": "The company issued $1.2 billion of bonds in the first half of 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Proceeds from bond issuance — 1,200,000"
+  },
+  {
+   "id": "F8",
+   "statement": "The company completed a 10‑for‑1 forward stock split in the second quarter of 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "10-for-1 forward stock split executed"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Net sales were $3.44 billion in the first half of 2025, a 1.4% increase from the prior year period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 3,435,496",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Income from operations fell to $461.9 million in the first half of 2025, a 2.7% decline from the prior year period.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Income from operations 461,904",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "49139432d59e04a91d72848c5aaeb1597b2bf8cc036914b3e76dfcd50d19dd32"
+ ]
+}

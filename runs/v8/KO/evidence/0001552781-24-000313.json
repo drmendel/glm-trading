@@ -1,0 +1,42 @@
+{
+ "filing_id": "0001552781-24-000313",
+ "form": "8-K",
+ "accepted_utc": "2024-05-13T20:13:48.000Z",
+ "ok": true,
+ "summary": "The Coca‑Cola Company completed a $3 billion Dollar‑Notes offering, issuing $1 billion of 5.000% notes due 2034, $1.1 billion of 5.300% notes due 2054 and $900 million of 5.400% notes due 2064. Proceeds may be used for general corporate purposes, including payments related to its ongoing IRS tax litigation.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company issued $1,000,000,000 of 5.000% notes due 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "$1,000,000,000 aggregate principal amount of its 5.000% Notes due 2034"
+  },
+  {
+   "id": "F2",
+   "statement": "The Company issued $1,100,000,000 of 5.300% notes due 2054.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "$1,100,000,000 aggregate principal amount of its 5.300% Notes due 2054"
+  },
+  {
+   "id": "F3",
+   "statement": "The Company issued $900,000,000 of 5.400% notes due 2064.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "$900,000,000 aggregate principal amount of its 5.400% Notes due 2064"
+  },
+  {
+   "id": "F4",
+   "statement": "The net proceeds may be used for potential payments in connection with the Company’s ongoing tax litigation.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "potential payments in connection with the Company’s"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5e4de0e5f54cb213f2cf3a6f86216245c1bdf486ee5794fb4d66f3717ef81b52"
+ ]
+}

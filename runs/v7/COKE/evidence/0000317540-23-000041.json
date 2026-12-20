@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-23-000041",
+ "form": "10-Q",
+ "accepted_utc": "2023-08-02T20:16:30.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported Q2 2023 results with net income of $122.3 million, a $39.8 million non‑cash pension settlement charge and a $21.6 million increase in other expense. The company also announced a $3.00 per share special dividend and expects an additional $79 million pension charge in Q3.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company recorded a non‑cash pension settlement expense of $39.8 million in the second quarter of 2023.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "non-cash charge of $39.8 million"
+  },
+  {
+   "id": "F2",
+   "statement": "It expects an additional non‑cash pension settlement charge of approximately $79 million in the third quarter of 2023.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "non-cash charge of approximately $79 million"
+  },
+  {
+   "id": "F3",
+   "statement": "Other expense, net increased by $21.6 million to $27.8 million in the second quarter of 2023.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Other expense, net increased $21.6 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income rose to $122.3 million in the second quarter of 2023, up $22.8 million year‑over‑year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the second quarter of 2023 was $122.3 million"
+  },
+  {
+   "id": "F5",
+   "statement": "The board declared a special cash dividend of $3.00 per share, paid in the first half of 2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "special cash dividend of $3.00 per share"
+  },
+  {
+   "id": "F6",
+   "statement": "Interest expense, net decreased by $5.8 million to $1.4 million in the second quarter of 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Interest expense, net decreased $5.8 million"
+  },
+  {
+   "id": "F7",
+   "statement": "The company invested $92.9 million in capital expenditures during the first half of 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "invested $92.9 million in capital expenditures"
+  },
+  {
+   "id": "F8",
+   "statement": "Total long‑term debt was $598.992 million as of June 30 2023, essentially unchanged from the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Total long-term debt $ 598,992"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ccaa7a577ba6d1cbd6aabe271b9d816512b36161c062aa4b6f075df1f0d410a1"
+ ]
+}

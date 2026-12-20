@@ -1,0 +1,65 @@
+{
+ "filing_id": "0000317540-25-000070",
+ "form": "10-Q",
+ "accepted_utc": "2025-07-24T20:13:26.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported mixed results for 2025, with net sales and operating income up in the second quarter but a 14% drop in first‑half net income and sharply lower dividend payouts. The company also increased share repurchases and saw a modest decline in volume.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net income in the first half of 2025 fell to $291.0 million, a 14.0% decline from $338.6 million a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income in the first half of 2025 was $291.0 million"
+  },
+  {
+   "id": "F2",
+   "statement": "Dividend payments in the first half of 2025 dropped to $43.6 million, down from $159.4 million in the prior year.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "Dividend payments decreased from $159.4 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Income from operations increased to $272.1 million in the second quarter of 2025, up 5.0% from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in the second quarter of 2025 was $272.1 million"
+  },
+  {
+   "id": "F5",
+   "statement": "Volume was down 0.8% in the second quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Volume was down 0.8% in the second quarter"
+  },
+  {
+   "id": "F6",
+   "statement": "SD&A expenses increased $12.8 million, or 2.8%, to $470.4 million in the second quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses increased $12.8 million"
+  },
+  {
+   "id": "F7",
+   "statement": "The Company repurchased 291,930 split-adjusted shares for $34.4 million in the second quarter of 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "repurchased 291,930 split-adjusted shares"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Net sales rose 3.3% to $1.86 billion in the second quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 3.3% to $1.86 billion",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "d07374c2c8b01e4f2dd6e9dfdb3d94ca353fb62d36476718b2ea370bb59532b9"
+ ]
+}

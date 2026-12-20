@@ -1,0 +1,49 @@
+{
+ "filing_id": "0000950142-25-003251",
+ "form": "8-K",
+ "accepted_utc": "2025-12-19T21:11:10.000Z",
+ "ok": true,
+ "summary": "KDP entered a €10.35 billion term loan facility and amended its bridge loan, cutting the commitment by €10.35 billion. The loan carries EURIBOR plus a 0.75‑1.75% margin, includes interest‑coverage and leverage covenants, and may fund the JDE Peet’s acquisition.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "KDP entered into a term loan agreement for a facility of up to €10.35 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "aggregate amount not to exceed €10.35 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "The bridge loan commitment was cut by €10.35 billion, lowering the facility from €16.2 billion to €5.85 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "reduced by €10.35 billion, from €16.2 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "The term loan will bear interest at EURIBOR plus a margin of 0.750% to 1.750%.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "margin of 0.750% to 1.750%"
+  },
+  {
+   "id": "F4",
+   "statement": "The loan includes a minimum interest coverage ratio covenant of 3.25 to 1.00 and a maximum net leverage ratio of 6.25 to 1.00.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "minimum interest coverage ratio of 3.25 to 1.00"
+  },
+  {
+   "id": "F5",
+   "statement": "Proceeds from the term loan may be used to finance the acquisition of JDE Peet’s.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "fund the contemplated acquisition of JDE Peet’s"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d55a9a6102aa7983b47312144ff0fc1e69e15f2c77a1d37d5708f636834d424b"
+ ]
+}

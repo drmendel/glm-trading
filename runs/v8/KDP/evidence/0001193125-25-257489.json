@@ -1,0 +1,63 @@
+{
+ "filing_id": "0001193125-25-257489",
+ "form": "8-K",
+ "accepted_utc": "2025-10-30T12:00:44.000Z",
+ "ok": true,
+ "summary": "KDP entered a $3.0 billion Preferred Investment and a $4 billion joint‑venture investment, both intended to fund its JDE Peet’s acquisition. The new Series A Convertible Preferred Stock carries a 4.75% dividend, a $1,000 per‑share liquidation preference and converts initially at $37.25 per share.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "KDP entered a Preferred Investment Agreement to issue and sell 3,000,000 Series A Convertible Perpetual Preferred Stock at $1,000 per share, raising $3.0 billion to fund its JDE Peet’s acquisition.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "aggregate purchase price of $3.0 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "KDP committed $4 billion in cash for a 49% stake in the Pod Manufacturing joint venture, with proceeds to fund the acquisition.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "$4 billion in cash in exchange for a 49% interest"
+  },
+  {
+   "id": "F3",
+   "statement": "The Convertible Preferred Stock carries a dividend rate of 4.75% per annum.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "rate of 4.75% per annum"
+  },
+  {
+   "id": "F4",
+   "statement": "The Convertible Preferred Stock has a $1,000 per share liquidation preference.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "liquidation preference of $1,000 per share"
+  },
+  {
+   "id": "F5",
+   "statement": "The Convertible Preferred Stock is initially convertible at $37.25 per share of common stock.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "initial conversion price equal to $37.25 per share"
+  },
+  {
+   "id": "F6",
+   "statement": "KDP will use net proceeds from the Preferred Investment to fund part of the JDE Peet’s acquisition.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "use the net proceeds from the Preferred Investment to fund"
+  },
+  {
+   "id": "F7",
+   "statement": "KDP will use net proceeds from the JV Investment to fund part of the acquisition.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "use the net proceeds from the JV Investment to fund"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "278557b30dbef3dc82b9d29df65498a3981542918754a4f72a1b3a9c717bd123"
+ ]
+}

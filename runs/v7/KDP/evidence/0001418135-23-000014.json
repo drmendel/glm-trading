@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001418135-23-000014",
+ "form": "10-Q",
+ "accepted_utc": "2023-07-27T13:27:30.000Z",
+ "ok": true,
+ "summary": "KDP reported Q2 2023 net sales of $3.79 bn, up 6.6%, and net income of $503 mn, up 130.7%. The company announced a $300 mn investment for a 33.3% stake in La Colombe and saw cash fall $257 mn.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "KDP invested $300 million in exchange for a 33.3% ownership stake in La Colombe.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "invest $300 million in exchange"
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales increased $235 million, or 6.6%, to $3,789 million in the second quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $235 million"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income increased $285 million, or 130.7%, to $503 million in the second quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income increased $285 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted EPS increased 140.0% to $0.36 per diluted share in the second quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted EPS increased 140.0%"
+  },
+  {
+   "id": "F6",
+   "statement": "Cash, cash equivalents, restricted cash and restricted cash equivalents decreased $257 million from December 31, 2022 to June 30, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash, cash equivalents, restricted cash and restricted cash equivalents decreased $257 million"
+  },
+  {
+   "id": "F7",
+   "statement": "The cash conversion cycle increased 36 days as of June 30, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "cash conversion cycle increased 36 days"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F5",
+   "statement": "Net sales decreased $59 million, or 5.7%, to $970 million for the U.S. Coffee segment in the second quarter of 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales decreased $59 million",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Net income increased $167 million, or 20.8%, to $970 million for the first six months of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income increased $167 million",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "74484d2bbfd4c69651fbc80c4655b94856729c0ff47ac03f53a8323b82fe67aa"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "filing_id": "0001104659-25-070029",
+ "form": "8-K",
+ "accepted_utc": "2025-07-23T20:30:57.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced a senior notes offering raising about $3.5 billion, netting $3.484 billion in proceeds to be used for general corporate purposes, including repayment of commercial paper.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo received net proceeds of approximately $3,484 million in July 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "PepsiCo received net proceeds of approximately $3,484 million"
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo offered $750,000,000 of 4.100% Senior Notes due 2029 in July 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "offering of $750,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F6",
+   "statement": "Proceeds will be used for general corporate purposes, including repayment of commercial paper in July 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "used for general corporate purposes, including the repayment of commercial paper"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "PepsiCo offered $650,000,000 of 4.300% Senior Notes due 2030 in July 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "offering of $650,000,000 aggregate principal amount",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "PepsiCo offered $850,000,000 of 4.650% Senior Notes due 2032 in July 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "offering of $850,000,000 aggregate principal amount",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo offered $1,250,000,000 of 5.000% Senior Notes due 2035 in July 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "offering of $1,250,000,000 aggregate principal amount",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "52eefec6d13aaf55ceba51597baa19fa8c10267018e2d7c40af8f655ea644f53"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001552781-25-000454",
+ "form": "8-K",
+ "accepted_utc": "2025-12-10T22:19:43.000Z",
+ "ok": true,
+ "summary": "The Coca‑Cola Company announced a CEO succession plan, naming Executive Vice President Henrique Braun as the new chief executive officer effective March 31 2026, with current CEO James Quincey moving to the role of Executive Chairman. The board also intends to nominate Braun for election as a director at the 2026 annual meeting.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Henrique Braun will become CEO effective March 31, 2026, succeeding James Quincey who will become Executive Chairman.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "effective March 31, 2026"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "de03bf7132a19fa2e8bd4dfd2bbbb8d0ca95c5f14ccc6f541cf623c145d6137e"
+ ]
+}

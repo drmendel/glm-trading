@@ -1,0 +1,75 @@
+{
+ "filing_id": "0001418135-25-000013",
+ "form": "10-K",
+ "accepted_utc": "2025-02-25T14:19:39.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper reported a 33.9% drop in net income for 2024, driven by large goodwill and intangible impairments and a $225 million ABI termination fee. The company also announced a $0.89 per‑share dividend, repurchased $1.11 billion of stock and acquired a 60% stake in GHOST for about $1 billion.",
+ "facts": [
+  {
+   "id": "F3",
+   "statement": "Accrued termination fee of $225 million related to ABI.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "$225 million termination fee associated"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income fell to $1,441 million in 2024 from $2,181 million in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income $ 1,441"
+  },
+  {
+   "id": "F6",
+   "statement": "Declared dividend of $0.89 per share for 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "total dividends of $0.89 per share"
+  },
+  {
+   "id": "F8",
+   "statement": "Acquired a 60% stake in GHOST for approximately $1 billion.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "aggregate consideration of approximately $1 billion"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Impairment of goodwill of $306 million recorded for 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Impairment of goodwill $306",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F2",
+   "statement": "Impairment of other intangible assets of $412 million recorded for 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Impairment of other intangible assets $412",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Interest expense net rose to $735 million in 2024 from $496 million in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Interest expense, net $735",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Repurchased $1,110 million of common stock in 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Repurchases of common stock $1,110",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "5fec8c1a1528cd965b4e233ea77e906ee9850486699f120b14fdd3ca648e07af"
+ ]
+}

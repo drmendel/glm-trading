@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001418135-25-000115",
+ "form": "8-K",
+ "accepted_utc": "2025-09-17T20:38:10.000Z",
+ "ok": true,
+ "summary": "KDP announced the appointment of Olivier Lemire as President of its U.S. Coffee division, with former President Patrick Minogue remaining through September 30, 2025 to aid the transition. No other material events were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Olivier Lemire was appointed President of U.S. Coffee, succeeding Patrick Minogue who will stay until September 30, 2025 to support the transition.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Olivier Lemire has been appointed as President"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "3349636a214f7fc58179b3f9e65688153f89bf44c3f4d433892f9319de31f95e"
+ ]
+}

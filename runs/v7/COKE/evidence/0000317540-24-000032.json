@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-24-000032",
+ "form": "10-Q",
+ "accepted_utc": "2024-05-06T20:18:12.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported higher net income and operating results in Q1 2024, while returning cash to shareholders through a $155 million dividend and a $3.1 billion share‑repurchase program. The company’s cash balance fell by $234 million and its Level 3 contingent‑consideration liability rose to $649.6 million.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Dividend payments of approximately $155 million were made in the first quarter of 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "dividend payments of approximately $155 million"
+  },
+  {
+   "id": "F2",
+   "statement": "The company announced a tender offer to purchase up to $3.1 billion of its common stock.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "purchase up to $3.1 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income in the first quarter of 2024 was $165.7 million, up from $118.1 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the first quarter of 2024 was $165.7 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Income from operations in the first quarter of 2024 was $215.4 million, an increase of $9.3 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in the first quarter of 2024 was $215.4 million"
+  },
+  {
+   "id": "F5",
+   "statement": "Cash and cash equivalents decreased $234.0 million during the quarter.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "decrease in cash and cash equivalents of $234.0 million"
+  },
+  {
+   "id": "F6",
+   "statement": "Level 3 liability ended the quarter at $649,596 thousand, higher than the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Level 3 liability $ 649,596"
+  },
+  {
+   "id": "F7",
+   "statement": "Mark‑to‑market on acquisition related contingent consideration decreased $5.5 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "decrease of $5.5 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Gross profit in the first quarter of 2024 was $640.6 million, up $16.5 million year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in the first quarter of 2024 was $640.6 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "03b95c4f4f015e7e3e37b68e7fc206f3dece53dfc71db53b0a6331a3dd3e1818"
+ ]
+}

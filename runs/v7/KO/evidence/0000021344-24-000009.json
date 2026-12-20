@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000021344-24-000009",
+ "form": "10-K",
+ "accepted_utc": "2024-02-20T18:21:24.000Z",
+ "ok": true,
+ "summary": "The Coca-Cola Company reported net operating revenues of $45.8 billion in 2023, a 6% increase year‑over‑year, while unit case volume fell in several regions. Foreign‑exchange headwinds and higher pension costs also weighed on results.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net operating revenues were $45,754 million in 2023, up 6% from 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net operating revenues were $45,754 million in 2023"
+  },
+  {
+   "id": "F2",
+   "statement": "Unit case volume in Europe, Middle East and Africa decreased 2% in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "unit case volume in Europe, Middle East and Africa decreased 2%"
+  },
+  {
+   "id": "F3",
+   "statement": "Unit case volume in North America decreased 1% in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Unit case volume in North America decreased 1%"
+  },
+  {
+   "id": "F4",
+   "statement": "Unit case volume for Bottling Investments decreased 1% in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Unit case volume for Bottling Investments decreased 1%"
+  },
+  {
+   "id": "F5",
+   "statement": "Foreign currency exchange fluctuations decreased consolidated net operating revenues by 4% in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "decreased our consolidated net operating revenues by 4%"
+  },
+  {
+   "id": "F6",
+   "statement": "Total cost related to pension plans was $120 million in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "total cost related to pension plans was $120 million"
+  },
+  {
+   "id": "F7",
+   "statement": "Net periodic pension cost is expected to be approximately $51 million in 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "net periodic pension cost to be approximately $51 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F8",
+   "statement": "The Coca-Cola system sold 33.3 billion unit cases in 2023, up from 32.7 billion in 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "sold 33.3 billion unit cases in 2023",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "1a45dea1874422a69767f3433b7286dc1c4dcf738289f91eaf3ec3ae3d1a8699"
+ ]
+}

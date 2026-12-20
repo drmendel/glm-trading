@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000077476-25-000042",
+ "form": "8-K",
+ "accepted_utc": "2025-07-16T21:57:33.000Z",
+ "ok": true,
+ "summary": "PepsiCo disclosed that, effective Q1 2025, it has realigned its reportable segments and recast historical segment data to reflect the new structure. The filing states that the consolidated financial statements are unchanged.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d1e3faff631b22ede0523ef3cc6631ca4ebe342b409ba26748e4b09042772926"
+ ]
+}

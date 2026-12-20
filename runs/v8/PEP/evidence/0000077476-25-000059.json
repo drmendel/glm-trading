@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000077476-25-000059",
+ "form": "8-K",
+ "accepted_utc": "2025-12-08T21:34:02.000Z",
+ "ok": true,
+ "summary": "PepsiCo issued a press release outlining its 2025 outlook and preliminary 2026 guidance, including modest organic revenue growth, cash‑return targets and tax expectations. The filing also notes anticipated impairments and other charges but provides no specific dollar amounts.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "For 2025, PepsiCo expects a low‑single‑digit increase in organic revenue.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "low-single-digit increase in organic revenue"
+  },
+  {
+   "id": "F2",
+   "statement": "For 2025, total cash returns to shareholders are projected at approximately $8.6 billion, comprising $7.6 billion in dividends and $1.0 billion in share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "total cash returns to shareholders of approximately $8.6 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "For 2025, foreign‑exchange translation is expected to create a headwind of about 0.5 percentage points to net revenue and core EPS.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "foreign exchange translation headwinds of approximately 0.5"
+  },
+  {
+   "id": "F4",
+   "statement": "For 2025, core EPS is projected to decline 0.5 percent versus 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "0.5 percent decline in core EPS"
+  },
+  {
+   "id": "F5",
+   "statement": "For fiscal 2026, PepsiCo forecasts organic revenue growth of 2 to 4 percent.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "organic revenue to increase between 2 and 4"
+  },
+  {
+   "id": "F6",
+   "statement": "For fiscal 2026, core constant‑currency EPS is expected to rise 4 to 6 percent.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "core constant currency EPS to increase between 4 and 6"
+  },
+  {
+   "id": "F7",
+   "statement": "For fiscal 2026, the company projects a core effective tax rate of about 22 percent.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "core annual effective tax rate of approximately 22"
+  },
+  {
+   "id": "F8",
+   "statement": "For fiscal 2026, free cash flow conversion is targeted at a minimum of 80 percent.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "free cash flow conversion ratio of at least 80"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ca5856bac05eee1cb1cba6a148226d7e898ce560e3ae82da0c31f421eaafc282"
+ ]
+}

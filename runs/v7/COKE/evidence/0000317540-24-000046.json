@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-24-000046",
+ "form": "10-Q",
+ "accepted_utc": "2024-07-31T20:13:47.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported higher sales and net income in Q2 2024, completed a $553.7 million share repurchase and raised cash through $1.20 billion of bond proceeds. The company also increased capital spending, issued new senior bonds and saw a rise in interest income while SD&A expenses grew.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 3.3% to $1.80 billion in the second quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $57.1 million, or 3.3%, to $1.80 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "Net income rose to $172.8 million in the second quarter of 2024, up $50.5 million year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income in the second quarter of 2024 was $172.8 million"
+  },
+  {
+   "id": "F3",
+   "statement": "The company completed a share repurchase of 598,619 shares for an aggregate purchase price of $553.7 million in July 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "aggregate purchase price of $553.7 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Cash and cash equivalents rose $1.06 billion, primarily due to bond proceeds received of $1.20 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "bond proceeds received of $1.20 billion"
+  },
+  {
+   "id": "F5",
+   "statement": "Capital expenditures were $159.4 million in the first half of 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "capital expenditures of $159.4 million"
+  },
+  {
+   "id": "F6",
+   "statement": "The company issued $700 million of 2029 Senior Bonds and $500 million of 2034 Senior Bonds in May 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "sale of $700 million aggregate principal amount of the 2029 Senior Bonds"
+  },
+  {
+   "id": "F7",
+   "statement": "Interest income net was $1.6 million in the second quarter of 2024, reversing a $1.4 million expense in the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "interest income, net in the second quarter of 2024"
+  },
+  {
+   "id": "F8",
+   "statement": "Selling, delivery and administrative expenses increased $19.7 million to $457.6 million in the second quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses increased $19.7 million, or 4.5%, to $457.6 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "2f0861e75379d019f60a150e62b0169b4e649c84b9da6ce112f2c917fc67f4bf"
+ ]
+}

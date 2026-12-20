@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001104659-24-065151",
+ "form": "8-K",
+ "accepted_utc": "2024-05-24T20:32:17.000Z",
+ "ok": true,
+ "summary": "PepsiCo terminated its $4.2 billion 364‑day and five‑year revolving credit agreements and entered into new $5 billion facilities for both terms on May 24, 2024. The new agreements allow borrowing up to $5 billion, an optional increase to $5.75 billion and include a $750 million swing‑line sub‑facility.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Effective May 24, 2024, PepsiCo terminated the $4,200,000,000 364 day unsecured revolving credit agreement.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "terminated the $4,200,000,000 364 day"
+  },
+  {
+   "id": "F2",
+   "statement": "Effective May 24, 2024, PepsiCo entered into a new $5,000,000,000 364 day unsecured revolving credit agreement.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "entered into a new $5,000,000,000 364 day"
+  },
+  {
+   "id": "F3",
+   "statement": "The 2024 364 Day Credit Agreement enables PepsiCo to borrow up to $5,000,000,000.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "borrow up to $5,000,000,000"
+  },
+  {
+   "id": "F5",
+   "statement": "Effective May 24, 2024, PepsiCo terminated the $4,200,000,000 five year unsecured revolving credit agreement.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "terminated the $4,200,000,000 five year"
+  },
+  {
+   "id": "F6",
+   "statement": "Effective May 24, 2024, PepsiCo entered into a new $5,000,000,000 five year unsecured revolving credit agreement.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "entered into a new $5,000,000,000 five year"
+  },
+  {
+   "id": "F8",
+   "statement": "There were no outstanding borrowings under the terminated credit agreements at the time of their termination.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "There were no outstanding borrowings"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "PepsiCo may increase the commitments under the 2024 364 Day Credit Agreement to up to an aggregate amount of $5,750,000,000.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "increase the commitments to up to an aggregate amount of $5,750,000,000",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "The 2024 Five Year Credit Agreement includes a $750,000,000 swing line subfacility.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "includes a $750,000,000 swing line",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "47abb5e8030026d8f1f043e5bccd000d86194da6f0d606baacf5077a61c14d77"
+ ]
+}

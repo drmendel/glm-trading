@@ -1,0 +1,30 @@
+{
+ "filing_id": "0001418135-24-000094",
+ "form": "8-K",
+ "accepted_utc": "2024-10-28T21:25:55.000Z",
+ "ok": true,
+ "summary": "On October 28, 2024 Lubomira Rochet resigned from the Board of Keurig Dr Pepper. The Board simultaneously appointed Frank Engelen as a new director.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Lubomira Rochet resigned from the Board effective immediately on October 28, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "of her immediate resignation"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Frank Engelen was appointed to the Board as a director effective immediately on October 28, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointed as a member of the Board",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "1d2523cb450a2a98138c1a42731dbf69a7b828e6edf2f524b62791569ca0b962"
+ ]
+}

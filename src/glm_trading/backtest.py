@@ -5,15 +5,16 @@ Conventions (all stated in the report):
 - BUY and SELL rebalance the holding to the Decision's target exposure (share of equity in the stock);
   HOLD and NO_TRADE place no order.
 - Each order pays `cost_per_side` of the traded value.
-- Cash earns the 13-week T-bill yield overnight; a negative cash balance (exposure above 100 %) pays the
-  T-bill yield plus `borrow_spread`. Buy-and-hold is fully invested and holds no cash.
-- Equity is marked at every close. Prices are not dividend-adjusted, for both the strategy and buy-and-hold.
+- Cash earns the 13-week T-bill yield overnight.
+- Cash dividends are credited on the ex-dividend date to the shares held over the previous night, for both the
+  strategy and buy-and-hold. They stay in cash until the next order; buy-and-hold never reinvests them.
+- Equity is marked at every close.
 """
 
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from datetime import date
+from datetime import date, timedelta
 
 import pandas as pd
 
@@ -36,7 +37,11 @@ class Simulator:
     prices: pd.DataFrame
     cfg: Config
     rates: pd.Series | None = None  # annual T-bill yield as a decimal, by date
-    interest: float = 0.0  # net interest earned (negative when borrowing dominated)
+    dividends: pd.Series | None = None  # cash dividend per share, by ex-dividend date
+    interest: float = 0.0
+    dividends_received: float = 0.0
+    costs: float = 0.0
+    traded_value: float = 0.0
     cash: float = 0.0
     shares: float = 0.0
     trade: Trade | None = None
@@ -84,7 +89,10 @@ class Simulator:
         if abs(gap) < 1e-9:
             return
         delta = -self.shares if target == 0 else gap / (price * (1 + target * c if gap > 0 else 1 - target * c))
-        self.cash -= delta * price + abs(delta) * price * c
+        value = abs(delta) * price
+        self.traded_value += value
+        self.costs += value * c
+        self.cash -= delta * price + value * c
         was_long = self.is_long
         self.shares = 0.0 if target == 0 else self.shares + delta
         self.orders += 1
@@ -112,6 +120,7 @@ class Simulator:
         for ts, bar in self.prices.loc[start : pd.Timestamp(day)].iterrows():
             d = ts.date()
             self._accrue(ts)
+            self._credit_dividend(ts)
             self._execute(d, float(bar["Open"]))
             close = float(bar["Close"])
             self.equity[d] = self.cash + self.shares * close
@@ -120,23 +129,21 @@ class Simulator:
 
     def _accrue(self, ts: pd.Timestamp) -> None:
         """Interest on the cash balance since the previous trading day, at the previous day's yield."""
-        if self.rates is None or self.last_day is None or self.cash == 0:
-            return
-        prev = pd.Timestamp(self.last_day)
-        r = self.rates.asof(prev)
-        if pd.isna(r):
-            return
-        if self.cash < 0:
-            r += self.cfg.borrow_spread
-        days = (ts - prev).days
-        amount = self.cash * r * days / 365
+        if self.last_day is not None:
+            amount = overnight_interest(self.cash, self.rates, pd.Timestamp(self.last_day), ts)
+            self.cash += amount
+            self.interest += amount
+
+    def _credit_dividend(self, ts: pd.Timestamp) -> None:
+        amount = self.shares * dividend_on(self.dividends, ts)
         self.cash += amount
-        self.interest += amount
+        self.dividends_received += amount
 
     def close_out(self, day: date) -> None:
         """End of evaluation: liquidate at `day`'s open (a pending order is superseded)."""
         o = float(self.prices.loc[pd.Timestamp(day), "Open"])
         self._accrue(pd.Timestamp(day))
+        self._credit_dividend(pd.Timestamp(day))
         self.pending = None
         if self.is_long:
             self._rebalance(day, o, 0.0, "end of evaluation")
@@ -145,11 +152,23 @@ class Simulator:
         self.last_day = day
 
 
-def buy_and_hold(prices: pd.DataFrame, start: date, end: date, cfg: Config) -> pd.Series:
-    """Equity of buying at `start`'s open and selling at `end`'s open, marked at each close in between."""
-    window = prices.loc[pd.Timestamp(start) : pd.Timestamp(end)]
-    shares = cfg.initial_capital * (1 - cfg.cost_per_side) / float(window["Open"].iloc[0])
-    eq = shares * window["Close"]
-    eq.iloc[-1] = shares * float(window["Open"].iloc[-1]) * (1 - cfg.cost_per_side)
-    eq.index = [d.date() for d in eq.index]
-    return eq
+def overnight_interest(cash: float, rates: pd.Series | None, prev: pd.Timestamp, ts: pd.Timestamp) -> float:
+    if rates is None or cash == 0:
+        return 0.0
+    r = rates.asof(prev)
+    return 0.0 if pd.isna(r) else cash * float(r) * (ts - prev).days / 365
+
+
+def dividend_on(dividends: pd.Series | None, ts: pd.Timestamp) -> float:
+    return 0.0 if dividends is None else float(dividends.get(ts, 0.0))
+
+
+def buy_and_hold(
+    prices: pd.DataFrame, start: date, end: date, cfg: Config, rates: pd.Series | None = None, dividends: pd.Series | None = None
+) -> Simulator:
+    """The Baseline under the same conventions: all capital in at `start`'s open, out at `end`'s open."""
+    sim = Simulator(prices.loc[pd.Timestamp(start) : pd.Timestamp(end)], cfg, rates, dividends)
+    sim.submit("BUY", 1.0)
+    sim.advance_to(end - timedelta(days=1))
+    sim.close_out(end)
+    return sim

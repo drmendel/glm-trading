@@ -1,0 +1,63 @@
+{
+ "filing_id": "0000021344-25-000029",
+ "form": "10-Q",
+ "accepted_utc": "2025-05-01T19:38:52.000Z",
+ "ok": true,
+ "summary": "The filing reports a $760 million impairment charge on the BodyArmor trademark and a potential additional tax liability of about $12 billion, while operating income rose to $3.66 billion and the company declared a $0.51 per‑share dividend. Net operating revenues fell to $11.13 billion and the company issued $5.44 billion of debt and repurchased 4.3 million shares.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company recorded an impairment charge of $760 million for the BodyArmor trademark in the three months ended March 28, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded an impairment charge of $760 million"
+  },
+  {
+   "id": "F2",
+   "statement": "The Company faces a potential additional tax and interest liability of approximately $12 billion for tax years 2010‑2024, disclosed in the three months ended March 28, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "could be approximately $12 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income increased to $3,659 million, up $1,518 million, in the three months ended March 28, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating income was $3,659 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Net operating revenues declined to $11,129 million in the three months ended March 28, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "net operating revenues were $11,129 million"
+  },
+  {
+   "id": "F5",
+   "statement": "The Board approved a regular quarterly dividend of $0.51 per share, payable July 1, 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "regular quarterly dividend of $0.51 per share"
+  },
+  {
+   "id": "F6",
+   "statement": "The Company issued $5,436 million of debt in the three months ended March 28, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "issuances of debt of $5,436 million"
+  },
+  {
+   "id": "F7",
+   "statement": "The Company repurchased 4.3 million shares for $279 million in the three months ended March 28, 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "repurchased 4.3 million shares"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "208f2803c316a88f0ce265416e7be3c1541332dc95602898b3d8c11b6fbe0a03"
+ ]
+}

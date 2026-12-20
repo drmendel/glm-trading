@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-23-000057",
+ "form": "8-K",
+ "accepted_utc": "2023-10-24T10:57:49.000Z",
+ "ok": true,
+ "summary": "The Form 8‑K announces that a press release with The Coca‑Cola Company’s third‑quarter 2023 financial results is attached as Exhibit 99.1. No specific financial figures or other material events are disclosed in the filing text.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "6bab43be861fc09a74f2b8cc6771cd2823a6fd081c2be8e021f1a5b48c1b4012"
+ ]
+}

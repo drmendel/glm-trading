@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001418135-25-000002",
+ "form": "8-K",
+ "accepted_utc": "2025-01-03T22:01:29.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper’s subsidiary, The American Bottling Company, closed its acquisition of a 60% equity interest in Ghost Lifestyle LLC and its subsidiaries. The transaction was completed on December 31, 2024.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The American Bottling Company acquired 60% of Ghost Lifestyle LLC on December 31, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "acquire 60% of the issued"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e80179b96e7d33efe7c81c9d701329d062202f1e1189e9f848c335a14d5cf744"
+ ]
+}

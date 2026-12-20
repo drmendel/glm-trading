@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000021344-24-000040",
+ "form": "8-K",
+ "accepted_utc": "2024-07-23T20:15:42.000Z",
+ "ok": true,
+ "summary": "The company announced the retirement of three long‑time directors effective August 1 2024. No other material changes or financial information were disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Three longtime board members – Barry Diller, Alexis Herman and Marc Bolland – are retiring effective August 1, 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Barry Diller, Alexis Herman and Marc Bolland – are retiring"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "8c2c6dddd42a282b3b9763c914b81fc86ef47ef020915c6b23cb592b5f7ece53"
+ ]
+}

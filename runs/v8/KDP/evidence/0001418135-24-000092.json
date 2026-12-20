@@ -1,0 +1,49 @@
+{
+ "filing_id": "0001418135-24-000092",
+ "form": "8-K",
+ "accepted_utc": "2024-10-25T20:07:56.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper entered into a $1.25 billion term loan facility with Bank of America, consisting of a $1 billion first tranche and a $250 million second tranche. The loan bears rates tied to SOFR and must be repaid in 2026 and 2027.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company entered a term loan facility with an aggregate principal amount of $1.25 billion as of October 25 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "aggregate principal amount of $1.25 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "The first tranche of the loan provides up to $1 billion available for general corporate purposes as of October 25 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "first tranche of $1 billion"
+  },
+  {
+   "id": "F3",
+   "statement": "The second tranche of the loan provides up to $250 million available for general corporate purposes as of October 25 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "second tranche of $250 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Borrowings under the first tranche must be repaid on April 25 2026, and the second tranche on February 23 2027.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "must be repaid on April 25, 2026"
+  },
+  {
+   "id": "F5",
+   "statement": "The interest rate on the loan is set at a rate equal to SOFR plus a spread adjustment.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "rate equal to SOFR plus a spread"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "3d572dcf6eb63c948c3f61f13cc2158f28205dd61e13751feae9ef1026eec054"
+ ]
+}

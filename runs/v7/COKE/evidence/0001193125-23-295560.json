@@ -1,0 +1,13 @@
+{
+ "filing_id": "0001193125-23-295560",
+ "form": "8-K",
+ "accepted_utc": "2023-12-14T22:02:59.000Z",
+ "ok": true,
+ "summary": "Coca-Cola Consolidated filed a prospectus supplement registering 666,147 shares of common stock for resale by certain selling stockholders. The company will not receive any proceeds from the sale of those shares.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "6dae39b962b92bb8ad179601e9cfafeac33b9a3e24c7b964d38a078ce698e16c"
+ ]
+}

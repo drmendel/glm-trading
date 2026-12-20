@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001193125-24-175619",
+ "form": "8-K",
+ "accepted_utc": "2024-07-05T20:20:29.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated completed a share repurchase of 598,619 shares at $925 per share, costing about $553.7 million. The transaction was purchased from Carolina Coca‑Cola Bottling Investments, an indirect subsidiary of The Coca‑Cola Company.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On July 5, 2024, the Company completed purchase of 598,619 shares of its common stock.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "purchase of 598,619 shares of the Company’s Common Stock"
+  },
+  {
+   "id": "F2",
+   "statement": "The repurchase cost the Company approximately $553.7 million in total.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "aggregate purchase price of approximately $553.7 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "20e85be7a01664a9fb00f5328088ffd5b82688d299b09e9b61264a15b721e26c"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "filing_id": "0001628280-25-047121",
+ "form": "8-K",
+ "accepted_utc": "2025-10-29T20:14:32.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported a strong third quarter with net sales of $1.9 billion and net income of $142 million, both up sharply year‑over‑year. The company also returned over $133 million to shareholders, invested $210 million in capital expenditures, and recorded non‑cash fair‑value adjustments and higher SG&A expenses.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $1,888.3 million in the third quarter of 2025, up 6.9% from the prior year quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 1,888,317"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income was $142.3 million in the third quarter of 2025, up 23.1% from the prior year quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 142,334"
+  },
+  {
+   "id": "F4",
+   "statement": "Adjusted net income was $179.2 million in the third quarter of 2025, higher than $166.7 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net income in the third quarter of 2025 was $179.2"
+  },
+  {
+   "id": "F5",
+   "statement": "The company returned over $133 million to stockholders through share repurchases and dividends in the third quarter of 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "returned over $133 million to stockholders"
+  },
+  {
+   "id": "F6",
+   "statement": "The company invested approximately $210 million in capital expenditures during the third quarter of 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "invested approximately $210 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Income from operations were $246.6 million in the third quarter of 2025, up 8.6% from the prior year quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations $ 246,634",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "A fair‑value adjustment of acquisition‑related contingent consideration of $104.5 million was recorded in the third quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Fair value adjustment of acquisition related contingent consideration $104,468",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "SD&A expenses in the third quarter of 2025 increased $30.9 million, a 6.6% rise year‑over‑year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses in the third quarter of 2025 increased $30.9 million",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "97fd64a2f710582d893452a2bd635a158aee88b47f07455e765992d5b7651f9c"
+ ]
+}

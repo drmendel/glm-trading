@@ -1,0 +1,63 @@
+{
+ "filing_id": "0001552781-24-000465",
+ "form": "8-K",
+ "accepted_utc": "2024-08-09T20:24:49.000Z",
+ "ok": true,
+ "summary": "The Coca‑Cola Company announced Dollar and Euro note offerings totaling $3.0 billion and €1.0 billion in August 2024. Proceeds are intended for general corporate purposes, including tax litigation and the 2025 contingent consideration payment for the fairlife acquisition.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company entered into an underwriting agreement to issue $750 million of 4.650% notes due 2034 in August 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$750,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F2",
+   "statement": "$1.5 billion of 5.200% notes due 2055 were offered in August 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$1,500,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F3",
+   "statement": "$750 million of 5.400% notes due 2064 were offered in August 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$750,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F4",
+   "statement": "$900 million of existing 5.400% notes due 2064 were previously issued on May 13, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$900,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F5",
+   "statement": "The Company also offered €500 million of 3.375% notes due 2037 in August 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "€500,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F6",
+   "statement": "An additional €500 million of 3.750% notes due 2053 were offered in August 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "€500,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F7",
+   "statement": "Proceeds from the note offerings will be used for general corporate purposes, including working capital, acquisitions, repayment of borrowings, tax litigation and the 2025 contingent consideration payment for the fairlife acquisition.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "use the net proceeds from the offerings"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "8fcaa18df25fe7a17c913b721ad36832cf912b2e927173304f72e470594c2983"
+ ]
+}

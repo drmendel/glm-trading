@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001418135-24-000054",
+ "form": "10-Q",
+ "accepted_utc": "2024-04-25T13:21:18.000Z",
+ "ok": true,
+ "summary": "KDP issued $3 billion of senior unsecured notes and repurchased $1.012 billion of shares, while Q1 2024 net sales rose 3.4% but net income fell 2.8%. Interest expense and the effective tax rate increased, and a $1.5 million SEC penalty was disclosed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In March 2024, the company issued $3 billion of senior unsecured notes.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "issuance of an aggregate principal amount of $3 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "Interest expense rose to $178 million in the first quarter of 2024, up $155 million from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Interest expense increased $155 million to $178 million"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income fell $13 million to $454 million in the first quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income decreased $13 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Effective tax rate increased to 23.6% in the first quarter of 2024, up 400 bps year‑over‑year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "effective tax rate increased 400 bps"
+  },
+  {
+   "id": "F5",
+   "statement": "In March 2024, the company repurchased 35 million shares for a total of $1.012 billion.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "for a total of $1,012 million"
+  },
+  {
+   "id": "F6",
+   "statement": "The company declared a quarterly dividend of $0.215 per share for the first quarter of 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "dividends of $0.215 per share"
+  },
+  {
+   "id": "F7",
+   "statement": "The SEC settlement includes a $1.5 million penalty.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "includes a $1.5 million penalty"
+  },
+  {
+   "id": "F8",
+   "statement": "Net sales rose $115 million to $3.468 billion in the first quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $115 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "cf28889819e2c6c0c96fe067dc9a6dbfe1e3d65baea2bada2608d0333259ba32"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001628280-25-045223",
+ "form": "8-K",
+ "accepted_utc": "2025-10-16T20:35:16.000Z",
+ "ok": true,
+ "summary": "The Coca‑Cola Company reported the election of Max Levchin to its board of directors. The filing disclosed his compensation under the directors’ plan, consisting of $90,000 cash and $200,000 deferred share units.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Max Levchin was elected as a director and will receive $90,000 in cash and $200,000 in deferred share units under the directors’ compensation plan, effective October 16, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "$90,000 to be paid in quarterly installments"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ddba842f8605be2e6ebe7a3533c31da689f182c7a9e96c15594ec49ce7dec9b7"
+ ]
+}

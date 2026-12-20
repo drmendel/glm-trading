@@ -1,0 +1,35 @@
+{
+ "filing_id": "0001104659-24-024927",
+ "form": "8-K",
+ "accepted_utc": "2024-02-16T21:30:21.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced a senior notes offering totaling $1.75 billion, generating net proceeds of about $1.739 billion. The proceeds will be used for general corporate purposes, including repayment of commercial paper.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo offered $1.75 billion aggregate principal amount of senior notes on February 12, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Aggregate Principal Amount Offered: $300,000,000"
+  },
+  {
+   "id": "F2",
+   "statement": "The net proceeds from the notes offering were approximately $1.739 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "net proceeds of approximately $1,739 million"
+  },
+  {
+   "id": "F3",
+   "statement": "Proceeds will be used for general corporate purposes, including repayment of commercial paper.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "including the repayment of commercial paper"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "8dae23987e43c232a9d8fd07d269658ebea7e246178f8cd6d67e877b53cbe64a"
+ ]
+}

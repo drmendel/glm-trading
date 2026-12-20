@@ -1,0 +1,69 @@
+{
+ "filing_id": "0000077476-23-000060",
+ "form": "8-K",
+ "accepted_utc": "2023-10-10T10:05:29.000Z",
+ "ok": true,
+ "summary": "PepsiCo raised its FY2023 core constant‑currency EPS growth outlook to 13% and reported strong quarterly earnings. The company also announced $6.7 billion in dividends, $1.0 billion in share repurchases and issued $2.986 billion of new long‑term debt.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "PepsiCo expects total cash returns to shareholders of about $7.7 billion, including $6.7 billion in dividends and $1.0 billion in share repurchases for FY2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "dividends of $6.7 billion and share repurchases of $1.0 billion"
+  },
+  {
+   "id": "F6",
+   "statement": "PepsiCo reported diluted earnings of $2.24 per share in the quarter, versus $1.95 a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted Net income attributable to PepsiCo per common share $ 2.24"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo raised its full-year 2023 core constant currency EPS growth outlook to 13 percent, up from 12 percent.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "full-year 2023 core constant currency EPS growth (previously 12 percent)",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo recorded a $6 million impairment of intangible assets in the third quarter.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Impairment of intangible assets $6",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "PepsiCo raised $2.986 billion of long‑term debt in the quarter.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Proceeds from issuances of long-term debt $ 2,986",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo's GAAP operating profit for the quarter was $4.015 billion, up from $3.353 billion a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating Profit $ 4,015",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "PepsiCo repurchased $751 million of common stock in the quarter.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Share repurchases - common $ 751",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "71f007d58fcb61e251e9841515a95fbabd6ffc83bf98920f83268862a49d0a69"
+ ]
+}

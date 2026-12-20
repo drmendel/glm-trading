@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000077476-25-000062",
+ "form": "8-K",
+ "accepted_utc": "2025-12-15T13:00:55.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced that Steven Williams, Chief Executive Officer of North America, will transition to a new role as Executive Vice President and Vice Chairman, Global Chief Commercial Officer & Corporate Affairs, effective December 28, 2025.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Steven Williams, CEO of North America, will become Executive Vice President & Vice Chairman, Global Chief Commercial Officer & Corporate Affairs on December 28, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Steven Williams, Chief Executive Officer, North America, will transition"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "b2b0771b573fa961bbd5c85faaa25a38e286d90e386e71b08a2d7c52179800f3"
+ ]
+}

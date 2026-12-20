@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001418135-23-000028",
+ "form": "8-K",
+ "accepted_utc": "2023-11-13T21:39:01.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper increased the size of its commercial paper program, raising the aggregate limit to $4.0 billion from $2.4 billion. The additional capacity can be used for working capital and general corporate purposes.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company increased the size of its commercial paper program to an aggregate $4.0 billion, up from $2.4 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "aggregate face or principal amount of up to $4.0 billion"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "b20914693679af9abffa32ad64699f407cfd0dc3f5bf998c08a91c86614b2d01"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001104659-23-117278",
+ "form": "8-K",
+ "accepted_utc": "2023-11-13T21:36:55.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced a $2.5 billion senior notes offering, receiving about $2.495 billion in net proceeds for corporate purposes. The notes include a $1 billion floating‑rate issue and two fixed‑rate senior notes due 2025 and 2026.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo announced an offering of $1 billion of Floating Rate Notes due 2024, $800 million of 5.250% Senior Notes due 2025 and $700 million of 5.125% Senior Notes due 2026.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "offering of $1,000,000,000 of its Floating Rate Notes"
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo received net proceeds of approximately $2.495 billion, which will be used for general corporate purposes, including repayment of commercial paper.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "PepsiCo received net proceeds of approximately $2,495 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5de9038b234af925ad61d363634bfc968d26e8f24bcc1059fc645761a231b159"
+ ]
+}

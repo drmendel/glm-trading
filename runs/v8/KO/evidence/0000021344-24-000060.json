@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000021344-24-000060",
+ "form": "10-Q",
+ "accepted_utc": "2024-10-24T15:55:23.000Z",
+ "ok": true,
+ "summary": "The filing reports a $760 million impairment charge on the BodyArmor trademark and $1.0 billion of other operating charges, driving operating income down 23% to $2.5 billion for the quarter. Net revenues fell 1% to $11.9 billion and operating margin slipped to 21.2%.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company recorded an impairment charge of $760 million on the BodyArmor trademark in the three months ended September 27, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded an impairment charge of $760 million"
+  },
+  {
+   "id": "F2",
+   "statement": "The Company recorded other operating charges of $1,044 million for the three months ended September 27, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded other operating charges of $1,044 million"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income was $2,510 million for the three months ended September 27, 2024, a decrease of $760 million (23%) from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "operating income was $2,510 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Net operating revenues were $11,854 million for the three months ended September 27, 2024, down $99 million (1%) from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "net operating revenues were $11,854 million"
+  },
+  {
+   "id": "F5",
+   "statement": "Gross profit margin decreased to 60.7% for the three months ended September 27, 2024, from 61.0% a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "gross profit margin decreased to 60.7%"
+  },
+  {
+   "id": "F6",
+   "statement": "The Company recorded other operating charges of $3,987 million for the nine months ended September 27, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded other operating charges of $3,987 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Interest expense was $425 million for the three months ended September 27, 2024, an increase of $57 million (15%) from the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "interest expense was $425 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F7",
+   "statement": "Bottling Investments’ operating income was $43 million for the three months ended September 27, 2024, down from $132 million a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Bottling Investments’ operating income ... was $43 million",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "f01e0036f9ba6b594a5390aea13f62c3c3787cb5f12110511c1117ff0ea42e49"
+ ]
+}

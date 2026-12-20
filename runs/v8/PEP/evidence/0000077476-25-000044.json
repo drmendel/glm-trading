@@ -1,0 +1,35 @@
+{
+ "filing_id": "0000077476-25-000044",
+ "form": "10-Q",
+ "accepted_utc": "2025-07-16T22:05:55.000Z",
+ "ok": true,
+ "summary": "PepsiCo disclosed pending lawsuits in Los Angeles and the U.S. Virgin Islands alleging public nuisance and deceptive practices related to plastic pollution. The company also repurchased 2.2 million shares and entered into a new 364‑Day Credit Agreement in May 2025.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo faces pending lawsuits in Los Angeles and the U.S. Virgin Islands alleging public nuisance and deceptive practices related to plastic pollution, with motions to remand still pending in the 12 weeks ended June 14, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "filed a lawsuit against PepsiCo"
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo repurchased 2.2 million shares at an average price of $136.60 per share during the 12 weeks ended June 14, 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total 2.2 $ 136.60"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo entered into a 364‑Day Credit Agreement on May 23, 2025, providing additional borrowing capacity.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "364-Day Credit Agreement, dated as of May 23, 2025"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "cf444a88c283533e788ff38753cd7ea42e90729253b6d46ef27c92014b2b2e52"
+ ]
+}

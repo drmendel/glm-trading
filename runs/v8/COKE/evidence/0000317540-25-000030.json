@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000317540-25-000030",
+ "form": "8-K",
+ "accepted_utc": "2025-03-04T21:14:09.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated announced that its board approved a 10‑for‑1 split of the Company’s Common Stock and Class B Common Stock, subject to shareholder approval at the 2025 Annual Meeting. The split is expected to trade on a split‑adjusted basis in late May 2025.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board approved a 10-for-1 split of the Company’s Common Stock and Class B Common Stock, pending shareholder approval, to be effective in 2025.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "approved a 10-for-1 split"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a706f3eb5aad26b86f4a86a9a3dc31c2d9556841759a2c255ea8f9f37b5e923e"
+ ]
+}

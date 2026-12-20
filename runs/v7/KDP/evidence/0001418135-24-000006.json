@@ -1,0 +1,74 @@
+{
+ "filing_id": "0001418135-24-000006",
+ "form": "8-K",
+ "accepted_utc": "2024-02-22T12:03:42.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper reported strong Q4 and full‑year 2023 results, with net sales up 1.7% YoY to $3.9 bn and full‑year sales to $14.8 bn, and GAAP earnings rising over 50%. The company also raised its 2024 guidance, increased its quarterly dividend by 7.5% and expects mid‑single‑digit sales growth.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the fourth quarter were $3.867 billion, up 1.7% YoY.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 3,867"
+  },
+  {
+   "id": "F2",
+   "statement": "GAAP operating income for the fourth quarter was $943 million, up 40.1% YoY.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations $ 943"
+  },
+  {
+   "id": "F3",
+   "statement": "GAAP net income for the fourth quarter was $693 million, up 53% YoY.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income attributable to KDP $ 693"
+  },
+  {
+   "id": "F6",
+   "statement": "GAAP net income for 2023 was $2.181 billion, up 51.9% YoY.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income attributable to KDP $ 2,181"
+  },
+  {
+   "id": "F7",
+   "statement": "The company increased its quarterly dividend by 7.5% in 2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "7.5% increase in KDP’s quarterly dividend"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Net sales for the full year 2023 were $14.814 billion, up 5.4% YoY.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 14,814",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "GAAP operating income for 2023 was $3.192 billion, up 22.5% YoY.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations $ 3,192",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "KDP expects mid‑single‑digit net sales growth in 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "expects mid-single-digit net sales growth",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "1c1ffc27a6abb89fa3c5ee136229256a4e3aabd231fdc2d2e2f3d44e21e3fccf"
+ ]
+}

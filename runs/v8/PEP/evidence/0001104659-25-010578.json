@@ -1,0 +1,56 @@
+{
+ "filing_id": "0001104659-25-010578",
+ "form": "8-K",
+ "accepted_utc": "2025-02-07T21:30:28.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced a senior notes offering totaling $3.5 billion of principal, generating net proceeds of about $3.483 billion to be used for general corporate purposes, including repayment of commercial paper.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo offered $500 million of 4.400% senior notes due 2027 in the offering announced on February 5, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "offering of $500,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo offered $750 million of 4.450% senior notes due 2028 in the offering announced on February 5, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$750,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo offered $1.0 billion of 4.600% senior notes due 2030 in the offering announced on February 5, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$1,000,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F4",
+   "statement": "PepsiCo offered $1.25 billion of 5.000% senior notes due 2035 in the offering announced on February 5, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$1,250,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo received net proceeds of approximately $3,483 million from the senior notes offering in February 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "net proceeds of approximately $3,483 million"
+  },
+  {
+   "id": "F6",
+   "statement": "The net proceeds will be used for general corporate purposes, including the repayment of commercial paper.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "including the repayment of commercial paper"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "46f15da911e81b282b05d0db686df6f74448fb1af13b64a677c003991ce7f9a9"
+ ]
+}

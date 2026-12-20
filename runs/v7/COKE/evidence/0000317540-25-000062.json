@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000317540-25-000062",
+ "form": "8-K",
+ "accepted_utc": "2025-05-16T20:12:59.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported that its shareholders approved a 10‑for‑1 forward stock split, which became effective on May 16 2025. The annual meeting also re‑elected directors and ratified its accounting firm.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company completed a 10‑for‑1 forward stock split of its common stock in May 2025.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "effect a 10-for-1 stock split"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "adc8480dd43241d6d08e327a889aed5199d8eb317f5f32270d1f1ae68fa1c5c7"
+ ]
+}

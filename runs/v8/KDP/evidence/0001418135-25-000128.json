@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001418135-25-000128",
+ "form": "8-K",
+ "accepted_utc": "2025-11-21T21:08:06.000Z",
+ "ok": true,
+ "summary": "The court denied the direct purchaser plaintiffs’ motion for class certification in the antitrust litigation, limiting the scope of the case. Plaintiffs still claim more than $3 billion in damages and have appealed the decision.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The court denied the direct purchaser plaintiffs’ motion for class certification.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "denied the direct purchaser plaintiffs’ motion for class certification"
+  },
+  {
+   "id": "F2",
+   "statement": "The direct purchaser plaintiffs claimed more than $3 billion of classwide monetary damages.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "claimed more than $3 billion"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4650b9c9f281360b8f291610e7f4f2a322ee30aa06b392d43829d5935d9808c2"
+ ]
+}

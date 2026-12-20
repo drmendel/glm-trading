@@ -94,6 +94,28 @@ def test_unverifiable_facts_are_rejected(cfg, july_filing):
     assert ev.rejected[0]["reason"] == "quote not found in filing"
 
 
+def test_quote_matching_ignores_dollar_spacing_and_hyphen_variants():
+    assert quote_in_text("a non-cash charge of $760 million", "A non\u2011cash charge of $ 760 million was recorded.")
+
+
+def _reply(filing, quote):
+    fact = {"id": "F1", "statement": "Guidance cut", "category": "guidance", "direction": "negative", "quote": quote}
+    return {"ticker": "OXY", "filing_id": filing.accession, "summary": "s", "facts": [fact]}
+
+
+def test_a_filing_whose_quotes_all_fail_gets_one_corrective_retry(cfg, july_filing):
+    text = "Occidental reduced its full-year production guidance because of an outage."
+    good, bad = "reduced its full-year production guidance", "reduced production guidance due to an outage"
+    t = FakeTransport([_reply(july_filing, bad), _reply(july_filing, good)])
+    ev = extract(july_filing, text, LLMClient(cfg, transport=t), cfg)
+    assert [f["quote"] for f in ev.facts] == [good] and t.calls == 2
+    assert [r["quote"] for r in ev.rejected] == [bad]  # the first attempt stays on record
+    other = text + " "
+    t = FakeTransport([_reply(july_filing, bad)] * 2)
+    ev = extract(july_filing, other, LLMClient(cfg, transport=t), cfg)
+    assert ev.facts == [] and len(ev.rejected) == 2 and t.calls == 2
+
+
 def test_wrong_filing_identity_drops_all_facts(cfg, july_filing):
     reply = {"ticker": "XOM", "filing_id": july_filing.accession, "summary": "s", "facts": []}
     ev = extract(july_filing, "text", LLMClient(cfg, transport=FakeTransport([reply])), cfg)
@@ -133,16 +155,45 @@ def test_money_amounts_are_normalised():
 def test_new_fact_repeating_an_earlier_amount_is_marked_and_cannot_back_a_red_flag(cfg):
     from datetime import date
     from glm_trading.evidence import evidence_catalog
-    from glm_trading.risk import cites_fresh_filing
+    from glm_trading.risk import cites_new_fact
     old = _filing("OLD-24", "2024-07-25T20:00:00.000Z")
     new = _filing("NEW-25", "2025-10-23T20:00:00.000Z")
     later = _filing("LATER-25", "2025-11-30T20:00:00.000Z")  # accepted after the decision: not history
     hist = [(old, _ev(old, "The Company recorded a $760 million impairment of the BodyArmor trademark.")),
             (new, _ev(new, "Impairment charge of $760 million on the BodyArmor trademark.", "A new $45 million recall charge.")),
             (later, _ev(later, "A new $45 million recall charge."))]
-    day = date(2025, 10, 24)
-    cat = evidence_catalog([hist[1]], day, cfg, hist)
+    day, previous = date(2025, 10, 24), date(2025, 10, 17)
+    cat = evidence_catalog([hist[1]], day, previous, cfg, hist)
     assert cat["NEW-25:F1"]["repeat_of"] == "OLD-24" and "REPEAT" in cat["NEW-25:F1"]["text"]
     assert cat["NEW-25:F2"]["repeat_of"] is None
-    assert not cites_fresh_filing({"evidence_ids": ["NEW-25:F1"]}, cat, day, cfg)
-    assert cites_fresh_filing({"evidence_ids": ["NEW-25:F2"]}, cat, day, cfg)
+    assert not cites_new_fact({"evidence_ids": ["NEW-25:F1"]}, cat)
+    assert cites_new_fact({"evidence_ids": ["NEW-25:F2"]}, cat)
+
+
+def test_the_same_news_in_two_filings_of_one_week_is_not_a_repeat(cfg):
+    from datetime import date
+    from glm_trading.evidence import evidence_catalog
+    release, report = _filing("EARN-25", "2025-10-21T12:00:00.000Z", "8-K"), _filing("TENQ-25", "2025-10-23T20:00:00.000Z")
+    pairs = [(f, _ev(f, "The Company recorded a $300 million impairment.")) for f in (release, report)]
+    cat = evidence_catalog(pairs, date(2025, 10, 24), date(2025, 10, 17), cfg, pairs)
+    assert all(item["new"] and item["repeat_of"] is None for item in cat.values())
+
+
+def test_new_means_since_the_previous_decision_even_across_a_holiday(cfg):
+    from datetime import date
+    from glm_trading.evidence import evidence_catalog
+    # Thursday 2025-07-03 (the 4th is a holiday), 16:15 New York: after that decision, 8 days before the next.
+    f = _filing("JULY-25", "2025-07-03T20:15:00.000Z", "8-K")
+    item = lambda day, prev: evidence_catalog([(f, _ev(f, "Guidance withdrawn."))], day, prev, cfg)["JULY-25:F1"]
+    assert item(date(2025, 7, 11), date(2025, 7, 3))["new"]
+    assert not item(date(2025, 7, 18), date(2025, 7, 11))["new"]
+
+
+def test_market_context_shows_no_price_levels(cfg):
+    """Split-adjusted price levels would reveal a later stock split."""
+    from glm_trading.evidence import market_catalog
+    snap = {"close": 100.0, "price_date": "2025-01-03", "ema50": 98.0, "ema200": 80.0, "return_1m": 0.01, "rsi14": 55.0, "macd_hist": 0.5,
+            "from_52w_high": -0.02, "volume_ratio": 1.1, "market_close": 500.0, "market_sma200": 400.0}
+    split = {**snap, **{k: snap[k] / 10 for k in ("close", "ema50", "ema200", "macd_hist")}}
+    assert market_catalog(snap, cfg) == market_catalog(split, cfg)
+    assert "+25.0%" in market_catalog(snap, cfg)["M:TREND"]["text"]

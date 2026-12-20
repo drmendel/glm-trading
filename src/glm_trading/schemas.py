@@ -41,8 +41,6 @@ EVIDENCE_SCHEMA = {
     "additionalProperties": False,
 }
 
-DECISIONS = ["BUY", "SELL", "HOLD", "NO_TRADE"]
-
 FUNDAMENTAL_SCHEMA = {
     "type": "object",
     "properties": {
@@ -63,7 +61,7 @@ FUNDAMENTAL_SCHEMA = {
 
 
 def repair_fundamental(data: dict) -> dict:
-    """Mend the two informational slips the model makes on weeks without NEW facts (v4 runs: 35 null
+    """Mend the two informational slips the model makes on weeks without NEW facts (earlier runs: 35 null
     event types, 99 evidence lists sent as an empty string). Neither field changes a decision when the
     assessment is NOT_RELEVANT, so they are filled in instead of costing a NO_TRADE. Anything else is
     left for schema validation to reject."""

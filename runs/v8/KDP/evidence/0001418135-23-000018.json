@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001418135-23-000018",
+ "form": "10-Q",
+ "accepted_utc": "2023-10-26T13:14:23.000Z",
+ "ok": true,
+ "summary": "KDP reported Q3 2023 results with net sales up 5.1% to $3.8 billion and net income up 188%, but cash fell $275 million and operating cash flow declined sharply. The board raised the dividend and announced a new CEO for 2024.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "KDP invested $300 million for a 33.3% stake in La Colombe, reducing liquidity.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "to invest $300 million in exchange"
+  },
+  {
+   "id": "F2",
+   "statement": "Cash and cash equivalents decreased $275 million from December 31, 2022 to September 30, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "decreased $275 million from December"
+  },
+  {
+   "id": "F3",
+   "statement": "Net cash provided by operating activities decreased $1,066 million for the first nine months of 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "decreased $1,066 million for the first nine months"
+  },
+  {
+   "id": "F4",
+   "statement": "Interest expense increased $30 million, or 14.5%, to $237 million in the third quarter.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Interest expense increased $30 million"
+  },
+  {
+   "id": "F5",
+   "statement": "The effective tax rate was 22.0% for the third quarter, up from 2.2% a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "effective tax rate was 22.0%"
+  },
+  {
+   "id": "F6",
+   "statement": "The board increased the annualized dividend to $0.86 per share, a 7.5% rise.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "increase in our annualized dividend rate to $0.86"
+  },
+  {
+   "id": "F7",
+   "statement": "Net sales increased $183 million, or 5.1%, to $3,805 million in the third quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased $183 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Tim Cofer was appointed COO and will become CEO in the second quarter of 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointment of Tim Cofer as Chief Operating Officer"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "8a3287b454092df6c54ecbb2ef431d6e65b7c04db8e04efe7eb2632d9bc013ff"
+ ]
+}

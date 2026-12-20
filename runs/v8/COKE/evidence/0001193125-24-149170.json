@@ -1,0 +1,42 @@
+{
+ "filing_id": "0001193125-24-149170",
+ "form": "8-K",
+ "accepted_utc": "2024-05-29T20:16:01.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated issued $700 million of 5.250% notes due 2029 and $500 million of 5.450% notes due 2034. The notes bear interest at 5.250% and 5.450% per annum respectively.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company issued $700 million aggregate principal amount of 5.250% notes due 2029 in May 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$700,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F2",
+   "statement": "The company issued $500 million aggregate principal amount of 5.450% notes due 2034 in May 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$500,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F3",
+   "statement": "The 2029 notes bear interest at a rate of 5.250% per annum.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "interest at a rate of 5.250% per annum"
+  },
+  {
+   "id": "F4",
+   "statement": "The 2034 notes bear interest at a rate of 5.450% per annum.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "interest at a rate of 5.450% per annum"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "9343320891fc602d2473f2f51aca11920f8b29b169e0794df9875d617c25d6b8"
+ ]
+}

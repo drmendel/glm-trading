@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000077476-25-000022",
+ "form": "8-K",
+ "accepted_utc": "2025-04-23T22:13:29.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported a decline in revenue, operating profit, net income and EPS for the first quarter of 2025 versus the prior year. The company also raised its dividend but cut its core constant‑currency EPS guidance.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net revenue for the quarter was $17,919 million, down from $18,250 million a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net Revenue $ 17,919 $ 18,250"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating profit fell to $2,583 million from $2,717 million in the comparable quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating Profit 2,583 2,717"
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted EPS dropped to $1.33 from $1.48 a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "per common share $ 1.33 $ 1.48"
+  },
+  {
+   "id": "F5",
+   "statement": "Restructuring and impairment charges rose to $213 million from $96 million a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Restructuring and impairment charges 213 96"
+  },
+  {
+   "id": "F7",
+   "statement": "The company now expects core constant‑currency EPS to be approximately even with the prior year, down from a prior mid‑single‑digit growth outlook.",
+   "category": "guidance",
+   "direction": "negative",
+   "quote": "core constant currency EPS to be approximately even"
+  },
+  {
+   "id": "F8",
+   "statement": "PepsiCo announced a 5 percent increase in its annualized dividend per share beginning June 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "5 percent increase in our annualized dividend per share"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Net income decreased to $1,834 million versus $2,053 million a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income $ 1,834 $ 2,053",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "Cash payments for product recall‑related impact were $108 million.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "product recall-related impact (108)",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "8fa7d5e77939a139bd1b7eeae5b068394dfc653f8cb09e42c406d32701717965"
+ ]
+}

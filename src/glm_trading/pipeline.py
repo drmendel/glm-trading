@@ -1,4 +1,4 @@
-"""Runs one period end to end and writes the decision log, trades and equity curves to runs/v5/<ticker>/<period>/."""
+"""Runs one period end to end and writes the decision log, trades and equity curves to runs/<workflow>/<ticker>/<period>/."""
 
 from __future__ import annotations
 
@@ -11,11 +11,11 @@ import pandas as pd
 from . import edgar, promptlib
 from .backtest import Simulator, buy_and_hold
 from .config import Config, Period
-from .evidence import evidence_catalog, load_or_extract, market_catalog, render_catalog
+from .evidence import evidence_catalog, extraction_problems, load_or_extract, market_catalog, render_catalog
 from .indicators import technical_snapshot
 from .llm import LLMClient, LLMResult
-from .prices import data_as_of, decision_dates, fetch_prices, fetch_rates, next_trading_day, staleness_days, validate_prices
-from .risk import cites_fresh_filing, decide, validation_problems
+from .prices import data_as_of, decision_dates, fetch_dividends, fetch_prices, fetch_rates, next_trading_day, staleness_days, validate_prices
+from .risk import cites_new_fact, decide, decide_on_news, is_new_fact, news_tone, validation_problems
 from .schemas import FUNDAMENTAL_SCHEMA, repair_fundamental
 
 
@@ -34,18 +34,30 @@ def canonical_id(evidence_id: str) -> str:
     return evidence_id.strip().strip("[]").strip()
 
 
-def market_problems(stock: pd.DataFrame, market: pd.DataFrame, day: date, cfg: Config) -> list[str]:
-    """R3 checks on the price data visible at the decision time."""
+def price_problems(name: str, df: pd.DataFrame, day: date, cfg: Config) -> list[str]:
+    """R6 checks on one price series visible at the decision time."""
     problems = []
-    for name, df in ((cfg.ticker, stock), (cfg.market_symbol, market)):
-        lag = staleness_days(df, day)
-        if lag is None or lag > cfg.max_price_staleness_days:
-            problems.append(f"{name} prices stale (latest bar {lag} days old)")
-        recent = data_as_of(df, day).iloc[-60:]
-        issues = [i for i in validate_prices(recent) if i.kind in ("missing", "non_positive", "ohlc", "index")]
-        if issues:
-            problems.append(f"{name} price data invalid: {issues[0].kind} on {issues[0].day}")
+    lag = staleness_days(df, day)
+    if lag is None or lag > cfg.max_price_staleness_days:
+        problems.append(f"{name} prices stale (latest bar {lag} days old)")
+    recent = data_as_of(df, day).iloc[-60:]
+    issues = [i for i in validate_prices(recent) if i.kind in ("missing", "non_positive", "ohlc", "index")]
+    if issues:
+        problems.append(f"{name} price data invalid: {issues[0].kind} on {issues[0].day}")
     return problems
+
+
+def check_period(period: Period, dates: list[date], cfg: Config) -> None:
+    """The LLM could recall what followed a date inside its training data. Only prompt development may use such
+    dates, and only on the development tickers; nothing measured there is reported as performance."""
+    if period.development:
+        if cfg.ticker not in cfg.development_tickers:
+            raise ValueError(f"{cfg.ticker} is not a development ticker {cfg.development_tickers}")
+    elif dates and dates[0] <= cfg.llm_knowledge_cutoff:
+        raise ValueError(
+            f"{period.name} starts {dates[0]}, on or before the model's knowledge cutoff {cfg.llm_knowledge_cutoff}: "
+            "the LLM could recall what happened next"
+        )
 
 
 def fundamental_check(day: date, market: dict, facts: dict, client: LLMClient, cfg: Config) -> LLMResult:
@@ -59,8 +71,14 @@ def fundamental_check(day: date, market: dict, facts: dict, client: LLMClient, c
     return client.complete_json("fundamental", messages, FUNDAMENTAL_SCHEMA, meta={"decision_date": day.isoformat()}, repair=repair_fundamental)
 
 
-def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
-    out_dir = cfg.runs_dir / period.name
+def run_period(period: Period, cfg: Config, mode: str = "live", use_llm: bool = True) -> dict:
+    """`use_llm=False`: the rules-only ablation. No filing is read and no model is called."""
+    if cfg.strategy == "news" and not use_llm:
+        raise ValueError("the news rules need the LLM: the rules-only ablation exists for --strategy trend")
+    run_name = period.name if use_llm else f"{period.name}_no_llm"
+    if cfg.sell_weeks_after_good is not None:
+        run_name += "_alt_exit"
+    out_dir = cfg.runs_dir / run_name
     out_dir.mkdir(parents=True, exist_ok=True)
     log_path = out_dir / "llm_calls.jsonl"
     log_path.unlink(missing_ok=True)
@@ -68,18 +86,18 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
 
     stock = fetch_prices(cfg.ticker, cfg)
     market = fetch_prices(cfg.market_symbol, cfg)
-    filings = edgar.list_filings(cfg, cfg.history_start, cfg.data_end)
+    rates, dividends = fetch_rates(cfg), fetch_dividends(cfg.ticker, cfg)
+    filings = edgar.list_filings(cfg, cfg.history_start, cfg.data_end) if use_llm else []
     dates = decision_dates(stock.index, period)
-    if dates and dates[0] <= cfg.llm_knowledge_cutoff:
-        raise ValueError(
-            f"{period.name} starts {dates[0]}, on or before the model's knowledge cutoff {cfg.llm_knowledge_cutoff}: "
-            "the LLM could recall what happened next"
-        )
+    check_period(period, dates, cfg)
     start, end = evaluation_window(stock.index, dates)
+    earlier = decision_dates(stock.index, Period("earlier", dates[0] - timedelta(days=21), dates[0] - timedelta(days=1)))
+    previous = earlier[-1:] + dates  # previous[i] is the decision before dates[i]
 
-    sim = Simulator(stock.loc[pd.Timestamp(start) : pd.Timestamp(end)], cfg, fetch_rates(cfg))
+    sim = Simulator(stock.loc[pd.Timestamp(start) : pd.Timestamp(end)], cfg, rates, dividends)
     extracted: dict[str, object] = {}
     records = []
+    tones: list[str | None] = []
     for i, day in enumerate(dates):
         sim.advance_to(day)
         snap = technical_snapshot(stock, market, day, cfg)
@@ -91,24 +109,30 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
                 extracted[f.accession] = load_or_extract(f, edgar.filing_text(f, cfg), client, cfg)
         pairs = [(f, extracted[f.accession]) for f in visible]
         history = [(f, extracted[f.accession]) for f in known]
-        facts = evidence_catalog(pairs, day, cfg, history)
+        facts = evidence_catalog(pairs, day, previous[i], cfg, history)
         market_items = market_catalog(snap, cfg)
         catalog = {**market_items, **facts}
 
-        llm_needed = bool(facts)  # without filing facts no red flag is possible
+        # Without a filing fact no red flag is possible; v8 asks only when there is something new to judge.
+        llm_needed = any(is_new_fact(x) for x in facts.values()) if cfg.strategy == "news" else bool(facts)
+        tones.append(news_tone(facts))
         res = fundamental_check(day, market_items, facts, client, cfg) if llm_needed else None
         llm = res.data if (res and res.ok) else None
         raw_ids = list(llm["evidence_ids"]) if llm else []
         if llm:
-            llm["material_negative"] = llm["assessment"] == "YES"  # the four-state answer; only YES is a red flag
-            # Formatting only (surrounding brackets/whitespace); an invented id still fails R3.
+            # Formatting only (surrounding brackets/whitespace); an invented id still fails R6.
             llm["evidence_ids"] = [canonical_id(e) for e in raw_ids]
-        problems = validation_problems(llm, llm_needed, day, catalog, cfg, market_problems(stock, market, day, cfg))
+        llm_problems = validation_problems(llm, llm_needed, day, catalog, cfg)
+        unreadable = extraction_problems(pairs, previous[i], cfg)
+        llm_problems += unreadable
+        if llm_needed:  # the market series is context for the LLM only
+            llm_problems += price_problems(cfg.market_symbol, market, day, cfg)
         if res and not res.ok:
-            problems.append(f"LLM output invalid after retry: {res.error}")
+            llm_problems.append(f"LLM output invalid after retry: {res.error}")
         position = sim.position_text()
         exposure = round(sim.exposure, 4)
-        d = decide(exposure, snap, llm, problems, cfg, fresh=cites_fresh_filing(llm, catalog, day, cfg))
+        rule_input, rules = (tones, decide_on_news) if cfg.strategy == "news" else (snap, decide)
+        d = rules(exposure, rule_input, llm, cfg, price_problems(cfg.ticker, stock, day, cfg), llm_problems, fresh=cites_new_fact(llm, catalog))
         sim.submit(d.final, d.target)
 
         exec_day = next_trading_day(stock.index, day)
@@ -121,13 +145,14 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
                 "exposure_before": exposure,
                 "snapshot": snap,
                 "filings_visible": [f.accession for f in visible],
+                "filings_unreadable": unreadable,
                 "facts_visible": len(facts),
+                "news_tone": tones[-1],
                 "llm_called": llm_needed,
                 "llm_ok": bool(llm) or not llm_needed,
                 "llm": llm,
                 "llm_keys": [a["key"] for a in res.attempts] if res else [],
                 "evidence_ids_raw": raw_ids,
-                "proposed": d.proposed,
                 "final": d.final,
                 "target_exposure": round(d.target, 4),
                 "rules_fired": d.fired,
@@ -140,7 +165,7 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
 
     sim.advance_to(end - timedelta(days=1))
     sim.close_out(end)
-    bh = buy_and_hold(stock, start, end, cfg)
+    bh = buy_and_hold(stock, start, end, cfg, rates, dividends)
 
     with (out_dir / "decisions.jsonl").open("w") as fh:
         for r in records:
@@ -148,20 +173,24 @@ def run_period(period: Period, cfg: Config, mode: str = "live") -> dict:
     pd.DataFrame([asdict(t) for t in sim.trades], columns=["entry_day", "entry_price", "exit_day", "exit_price", "exit_reason"]).to_csv(
         out_dir / "trades.csv", index=False
     )
-    eq = pd.DataFrame({"strategy": pd.Series(sim.equity), "buy_and_hold": bh, "exposure": pd.Series(sim.exposure_days)})
+    eq = pd.DataFrame({"strategy": pd.Series(sim.equity), "buy_and_hold": pd.Series(bh.equity), "exposure": pd.Series(sim.exposure_days)})
     eq.index.name = "date"
     eq.to_csv(out_dir / "equity.csv")
     meta = {
-        "period": period.name,
+        "period": run_name,
         "decision_dates": [d.isoformat() for d in dates],
         "evaluation_start": start.isoformat(),
         "evaluation_end": end.isoformat(),
         "mode": mode,
-        "orders": sim.orders,
-        "net_interest": round(sim.interest, 2),
+        "use_llm": use_llm,
+        "accounts": {
+            name: {k: round(getattr(a, k), 2) for k in ("orders", "costs", "traded_value", "interest", "dividends_received")}
+            for name, a in (("strategy", sim), ("buy_and_hold", bh))
+        },
         "model": cfg.llm_model,
         "prompt_fingerprint": promptlib.fingerprint(),
-        "filings_extracted": {k: {"ok": v.ok, "facts": len(v.facts), "rejected": len(v.rejected)} for k, v in extracted.items()},
+        "parameters": {k: str(v) for k, v in asdict(cfg).items() if k not in ("sec_user_agent", "llm_base_url") and not k.endswith("_dir")},
+        "filings_extracted": {k: {"ok": v.ok, "facts": len(v.facts), "rejected": len(v.rejected), "calls": len(v.llm_keys)} for k, v in extracted.items()},
     }
     (out_dir / "run.json").write_text(json.dumps(meta, indent=2) + "\n")
     return meta

@@ -1,0 +1,74 @@
+{
+ "filing_id": "0001418135-24-000086",
+ "form": "8-K",
+ "accepted_utc": "2024-10-24T11:03:11.000Z",
+ "ok": true,
+ "summary": "KDP reported Q3 2024 net sales of $3.9 billion, a modest 2.3% increase, with GAAP net income rising 18.9% to $616 million. The company reaffirmed its 2024 guidance and announced the acquisition of GHOST while noting a decline in U.S. Coffee sales.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales for the third quarter increased 2.3% to $3.9 billion in the third quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the third quarter increased 2.3% to $3.9 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "GAAP operating income increased 0.7% to $902 million in the third quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "GAAP operating income increased 0.7% to $902 million"
+  },
+  {
+   "id": "F3",
+   "statement": "GAAP net income increased 18.9% to $616 million in the third quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "GAAP net income increased 18.9% to $616 million"
+  },
+  {
+   "id": "F5",
+   "statement": "GAAP operating income decreased 13.3% to $254 million in the third quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "GAAP operating income decreased 13.3% to $254 million"
+  },
+  {
+   "id": "F6",
+   "statement": "KDP reaffirmed its fiscal 2024 guidance.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "reaffirmed its fiscal 2024 guidance"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "U.S. Coffee net sales decreased 3.6% to $1 billion in the third quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "U.S. Coffee net sales decreased 3.6% to $1 billion",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "The Company announced it will acquire GHOST.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "The Company announced it will acquire GHOST",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Senior unsecured notes $13,093 in total principal amounts.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Senior unsecured notes $13,093",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "f30e9a745a899c550576fa012033780748db4b94810b736ab036285186018e4f"
+ ]
+}

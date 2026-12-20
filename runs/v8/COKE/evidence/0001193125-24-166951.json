@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001193125-24-166951",
+ "form": "8-K",
+ "accepted_utc": "2024-06-24T20:16:01.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated gave notice to permanently terminate its term loan facilities, reducing commitments from $1.3 billion to zero with no amounts outstanding. The termination is effective June 27, 2024.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Effective June 27, 2024, the company reduced its term loan commitments from $1,300 million to zero, eliminating all outstanding term loan facilities.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "from $1,300 million to zero"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7d16f54716a2dd4e80c779a55b992a68e1023fe0c877f913cc6fb7a1fa1b3285"
+ ]
+}

@@ -10,6 +10,8 @@ from pathlib import Path
 from dotenv import find_dotenv, load_dotenv
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
+WORKFLOW = "v8"  # contrarian news rules; v7 = the trend rules, still runnable with `--strategy trend`
+STRATEGIES = {"news": "v8", "trend": "v7"}  # strategy: the runs/ folder it writes to
 
 
 @dataclass(frozen=True)
@@ -17,15 +19,16 @@ class Period:
     name: str
     first_decision: date
     last_decision: date
+    development: bool = False  # prompt development: may predate the model's knowledge cutoff, never a result
 
 
-# Workflow v5 (Coca-Cola Consolidated, COKE; v4 holdout KO and PEP, v5 holdout: nine staples). The Design Period is 2026 up to the last Decision Date whose full horizon is
-# observable on 2026-11-30. The Test Period is a window after the model's June 2024 knowledge cutoff
-# on which no rule was evaluated before prompts and rules were frozen (one disclosed look at COKE's
-# buy-and-hold figures: see docs/adr/20261213-2300-v3-coke-volatility-sizing-llm-veto.md).
-DESIGN = Period("design", date(2026, 4, 1), date(2026, 11, 20))
+# Workflow v7. Prompts are developed on the DEVELOPMENT peers over a window before the Test Period, frozen by
+# hash, and the Test Ticker is then run once. See docs/adr/20261219-1300-v7-coke-trend-atr-rules-peer-prompts.md.
+DEV = Period("dev", date(2023, 7, 1), date(2024, 6, 30), development=True)
 TEST = Period("test", date(2024, 7, 1), date(2025, 12, 31))
-PERIODS = {p.name: p for p in (DESIGN, TEST)}
+PERIODS = {p.name: p for p in (DEV, TEST)}
+TEST_TICKER = "COKE"
+DEVELOPMENT = ("KO", "PEP", "KDP")
 
 
 @dataclass(frozen=True)
@@ -35,20 +38,30 @@ class Config:
     exchange: str = "Nasdaq"
     company_name: str = "COCA-COLA CONSOLIDATED"  # must appear in the SEC registrant name
     cik: int = 317540
-    market_symbol: str = "SPY"  # S&P 500 ETF: the regime confirmation for a broad-market stock
+    market_symbol: str = "SPY"  # S&P 500 ETF: market-trend context for the LLM
     market_name: str = "S&P 500 (SPY)"
     market_tz: str = "America/New_York"
     decision_time: time = time(16, 0)
 
-    # Filings from here on; prices from price_history_start, early enough to warm up the 3-year
-    # volatility (756 trading days) before the first Test Period decision.
+    # Filings from here on; prices from price_history_start, early enough to warm up EMA(200)
+    # before the first development decision.
     history_start: date = date(2023, 7, 1)
     price_history_start: date = date(2021, 1, 1)
     data_end: date = date(2026, 11, 30)
 
-    # Indicators (the SMA(200) pair drives the rules; the rest is context for the LLM)
-    rsi_window: int = 14
-    sma_trend: int = 200
+    # Decision rules: "news" (v8, risk.decide_on_news) or "trend" (v7, risk.decide)
+    strategy: str = "news"
+    good_weeks_to_sell: int = 2  # v8 R2: sell after this many good-news weeks in a row
+    sell_weeks_after_good: int | None = None  # v8 alternative to R2: sell this many weeks after good news arrived
+
+    # Indicators behind the v7 rules
+    ema_fast: int = 50  # R1
+    ema_slow: int = 200  # R1
+    rsi_window: int = 14  # R2
+    atr_window: int = 22  # R3 and R4
+    stop_window: int = 22  # R4: highest High of this many days
+    # Context for the LLM only
+    sma_trend: int = 200  # market trend
     macd_fast: int = 12
     macd_slow: int = 26
     macd_signal: int = 9
@@ -58,34 +71,30 @@ class Config:
 
     # Evidence
     filing_forms: tuple[str, ...] = ("8-K", "8-K/A", "10-Q", "10-K")
+    development_tickers: tuple[str, ...] = DEVELOPMENT  # the only stocks a development Period may run on
     evidence_max_age_days: int = 100
     filing_text_max_chars: int = 60_000
 
-    # Decision and risk rules (chosen on 2000 - Jun 2024 price history of COKE and 11 staples peers by the
-    # criterion in research/v5_protocol.md, see research/v5_research.py; never on a holdout)
-    vol_window: int = 60  # trading days of SPY daily returns behind the market's current realised volatility
-    vol_long_window: int = 756  # three years: the market's normal risk level
-    max_exposure: float = 1.5  # R2: exposure = min(max_exposure, SPY long-run volatility / SPY current volatility)
-    sizing: str = "market_vol"  # R2 rule: "market_vol" (v5) or "vol_target" (v6, drawdown limit)
-    vol_target: float = 0.05  # v6 R2: exposure = min(max_exposure, vol_target / the stock's 60-day volatility)
-    rebalance_band: float = 0.10  # orders only when the target moves this far from the current exposure
-    red_flag_exposure: float = 0.0  # R1: exposure while a confident fundamental red flag stands (a veto)
-    min_confidence: float = 0.6  # R1: an LLM red flag counts only at this confidence
-    red_flag_fresh_days: int = 7  # R1: and only if it cites a filing accepted within the decision horizon
-    max_price_staleness_days: int = 3  # R3 (stale market data)
+    # Decision and risk rules: default parameter values we chose, not tuned on any result
+    rsi_overbought: float = 70.0  # R2: no new entry above this RSI
+    atr_multiple: float = 3.0  # R3 and R4: the stop distance in ATRs
+    risk_per_trade: float = 0.02  # R3: share of equity lost if the price falls by the stop distance
+    max_exposure: float = 1.0  # R3: never borrowed
+    min_confidence: float = 0.6  # R5: an LLM red flag counts only at this confidence
+    max_price_staleness_days: int = 3  # R6: stale market data
+    rebalance_band: float = 0.10  # orders only when the target is further than this from the current exposure
 
     # Backtest
     initial_capital: float = 10_000.0
     cost_per_side: float = 0.001  # 10 basis points per buy or sell
-    rate_symbol: str = "^IRX"  # 13-week US T-bill yield: cash earns it, borrowing pays it plus the spread
-    borrow_spread: float = 0.01
+    rate_symbol: str = "^IRX"  # 13-week US T-bill yield, earned on cash
 
     # LLM
     llm_base_url: str = field(default_factory=lambda: os.getenv("OE_GENAI_BASE_URL", ""))
     llm_model: str = field(default_factory=lambda: os.getenv("OE_GENAI_MODEL", "gpt-oss:120b"))
     llm_temperature: float = 0.0
-    # The model's training data ends here (gpt-oss: June 2024). The LLM is never run on a decision date
-    # on or before it, so it cannot recall prices, filings or outcomes it is asked to judge.
+    # The model's training data ends here (gpt-oss: June 2024). Outside prompt development the LLM
+    # is never run on a decision date on or before it, so it cannot recall the outcomes it is asked to judge.
     llm_knowledge_cutoff: date = date(2024, 6, 30)
 
     sec_user_agent: str = field(
@@ -93,7 +102,7 @@ class Config:
     )
 
     data_dir: Path = REPO_ROOT / "data"
-    runs_dir: Path = REPO_ROOT / "runs" / "v5" / "COKE"
+    runs_dir: Path = REPO_ROOT / "runs" / WORKFLOW / "COKE"
     llm_cache_dir: Path = REPO_ROOT / "runs" / "llm_cache"  # shared by all workflow versions
 
     @property
@@ -105,33 +114,15 @@ class Config:
         return self.data_dir / "edgar" / self.ticker
 
 
-# The workflow's stock and the holdout stocks. KO and PEP were the v4 holdout and are now seen. The nine
-# v5 holdout stocks were fixed in research/v5_protocol.md before any of their prices after June 2024 were
-# downloaded; they test the frozen v5 workflow once. Names and exchanges as the SEC lists them (Dec 2026).
+# The Test Ticker and its development peers. Names and exchanges as the SEC lists them (Dec 2026).
 COMPANIES = {
     "COKE": {"company": "Coca-Cola Consolidated, Inc.", "exchange": "Nasdaq", "company_name": "COCA-COLA CONSOLIDATED", "cik": 317540},
     "KO": {"company": "The Coca-Cola Company", "exchange": "NYSE", "company_name": "COCA COLA CO", "cik": 21344},
     "PEP": {"company": "PepsiCo, Inc.", "exchange": "Nasdaq", "company_name": "PEPSICO", "cik": 77476},
-    "PG": {"company": "The Procter & Gamble Company", "exchange": "NYSE", "company_name": "PROCTER & GAMBLE", "cik": 80424},
-    "CL": {"company": "Colgate-Palmolive Company", "exchange": "NYSE", "company_name": "COLGATE PALMOLIVE", "cik": 21665},
-    "KMB": {"company": "Kimberly-Clark Corporation", "exchange": "Nasdaq", "company_name": "KIMBERLY CLARK", "cik": 55785},
-    "GIS": {"company": "General Mills, Inc.", "exchange": "NYSE", "company_name": "GENERAL MILLS", "cik": 40704},
-    "HSY": {"company": "The Hershey Company", "exchange": "NYSE", "company_name": "HERSHEY", "cik": 47111},
-    "MO": {"company": "Altria Group, Inc.", "exchange": "NYSE", "company_name": "ALTRIA GROUP", "cik": 764180},
-    "MNST": {"company": "Monster Beverage Corporation", "exchange": "Nasdaq", "company_name": "MONSTER BEVERAGE", "cik": 865752},
-    "WMT": {"company": "Walmart Inc.", "exchange": "Nasdaq", "company_name": "WALMART", "cik": 104169},
-    "COST": {"company": "Costco Wholesale Corporation", "exchange": "Nasdaq", "company_name": "COSTCO WHOLESALE", "cik": 909832},
-}
-HOLDOUT_V5 = ("PG", "CL", "KMB", "GIS", "HSY", "MO", "MNST", "WMT", "COST")
-
-
-# v6 (research/v5_protocol.md round 3): the user's 5 - 10 % drawdown limit; 5 % volatility target, never levered.
-WORKFLOWS = {
-    "v5": {},
-    "v6": {"sizing": "vol_target", "vol_target": 0.05, "max_exposure": 1.0},
+    "KDP": {"company": "Keurig Dr Pepper Inc.", "exchange": "Nasdaq", "company_name": "KEURIG DR PEPPER", "cik": 1418135},
 }
 
 
-def load_config(ticker: str = "COKE", workflow: str = "v6") -> Config:
+def load_config(ticker: str = TEST_TICKER, strategy: str = "news") -> Config:
     load_dotenv(find_dotenv(usecwd=True))
-    return Config(ticker=ticker, runs_dir=REPO_ROOT / "runs" / workflow / ticker, **COMPANIES[ticker], **WORKFLOWS[workflow])
+    return Config(ticker=ticker, strategy=strategy, runs_dir=REPO_ROOT / "runs" / STRATEGIES[strategy] / ticker, **COMPANIES[ticker])

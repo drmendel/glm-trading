@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-25-000054",
+ "form": "8-K",
+ "accepted_utc": "2025-07-22T11:00:23.000Z",
+ "ok": true,
+ "summary": "The 8‑K announces a press release for the second‑quarter 2025 results but provides no quantitative figures or other price‑moving information.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "491d9ef511a0833d3fdda4b1638b57ff095607ba3e2bdf96f0f78180c96aa908"
+ ]
+}

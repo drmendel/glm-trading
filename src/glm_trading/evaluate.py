@@ -1,16 +1,17 @@
-"""Metrics, the look-ahead audit, figures and tables for a finished period run."""
+"""Metrics and the look-ahead audit for a finished period run."""
 
 from __future__ import annotations
 
 import json
 import math
 from datetime import datetime
-from pathlib import Path
 
 import pandas as pd
 
+from .backtest import overnight_interest
 from .config import Config
 from .edgar import decision_cutoff, list_filings
+from .prices import fetch_rates
 
 
 def load_run(cfg: Config, period: str) -> tuple[list[dict], pd.DataFrame, pd.DataFrame, dict]:
@@ -22,42 +23,73 @@ def load_run(cfg: Config, period: str) -> tuple[list[dict], pd.DataFrame, pd.Dat
     return records, eq, trades, meta
 
 
-def equity_metrics(eq: pd.Series, exposure: pd.Series | None = None) -> dict:
-    rets = eq.pct_change().dropna()
-    total = eq.iloc[-1] / eq.iloc[0] - 1
-    vol = rets.std() * math.sqrt(252)
-    sharpe = (rets.mean() / rets.std() * math.sqrt(252)) if rets.std() > 0 else float("nan")
-    dd = (eq / eq.cummax() - 1).min()
-    years = (pd.Timestamp(eq.index[-1]) - pd.Timestamp(eq.index[0])).days / 365.25
-    ann = (1 + total) ** (1 / years) - 1 if years > 0 else float("nan")
-    out = {"total_return": total, "ann_return": ann, "ann_volatility": vol, "sharpe": sharpe, "max_drawdown": dd}
-    if exposure is not None:
-        out["time_in_market"] = float((exposure > 0).mean())
-        out["avg_exposure"] = float(exposure.mean())
-    return out
+def equity_metrics(eq: pd.Series, initial: float, rates: pd.Series | None = None) -> dict:
+    """Performance from `initial` capital at the first open. The Sharpe ratio uses returns above the T-bill
+    yield, because a partly invested portfolio would otherwise be credited for its interest."""
+    days = [pd.Timestamp(d) for d in eq.index]
+    values = pd.Series([initial, *eq.tolist()])
+    rets = values.pct_change().dropna().reset_index(drop=True)
+    riskless = pd.Series([0.0] + [overnight_interest(1.0, rates, a, b) for a, b in zip(days, days[1:])])
+    ratio = lambda r: r.mean() / r.std() * math.sqrt(252) if r.std() > 0 else float("nan")
+    total = values.iloc[-1] / initial - 1
+    years = (days[-1] - days[0]).days / 365.25
+    return {
+        "total_return": total,
+        "cagr": (1 + total) ** (1 / years) - 1,
+        "ann_volatility": rets.std() * math.sqrt(252),
+        "sharpe": ratio(rets - riskless),
+        "sharpe_zero_rf": ratio(rets),
+        "max_drawdown": (values / values.cummax() - 1).min(),
+    }
+
+
+def hit_rate(records: list[dict], always_invested: bool = False) -> float | None:
+    """Share of weeks in which the stock rose, among the weeks the portfolio held it."""
+    held = [r["outcome_open_to_open"] > 0 for r in records if always_invested or r["target_exposure"] > 0]
+    return sum(held) / len(held) if held else None
 
 
 def decision_stats(records: list[dict]) -> dict:
-    final = pd.Series([r["final"] for r in records])
-    proposed = pd.Series([r["proposed"] or "INVALID" for r in records])
-    fired = pd.Series([",".join(r["rules_fired"]) or "-" for r in records])
-    acted = [r for r in records if r["final"] in ("BUY", "SELL")]
-    correct = [r for r in acted if (r["outcome_open_to_open"] > 0) == (r["final"] == "BUY")]
+    count = lambda xs: pd.Series(list(xs), dtype=object).value_counts().to_dict()
+    answers = [r["llm"] for r in records if r["llm"]]
     return {
         "n_decisions": len(records),
-        "final_counts": final.value_counts().to_dict(),
-        "proposed_counts": proposed.value_counts().to_dict(),
-        "rules_fired_counts": fired.value_counts().to_dict(),
-        "llm_calls": sum(r["llm_called"] for r in records),
-        "llm_valid_rate": sum(r["llm_ok"] for r in records if r["llm_called"]) / max(1, sum(r["llm_called"] for r in records)),
-        "red_flags_raised": sum(bool(r["llm"] and r["llm"]["material_negative"]) for r in records),
-        "red_flag_veto_weeks": sum("R1" in r["rules_fired"] for r in records),
-        "volatility_rule_weeks": sum("R2" in r["rules_fired"] for r in records),
-        "assessments": pd.Series([r["llm"].get("assessment", "-") for r in records if r["llm"]], dtype=object).value_counts().to_dict(),
-        "event_types": pd.Series([r["llm"].get("event_type", "-") for r in records if r["llm"]], dtype=object).value_counts().to_dict(),
-        "mean_target_exposure": float(pd.Series([r.get("target_exposure", 1.0 if r["final"] != "SELL" else 0.0) for r in records]).mean()),
-        "buy_sell_directional_hits": f"{len(correct)}/{len(acted)}",
-        "mean_confidence": float(pd.Series([r["llm"]["confidence"] for r in records if r["llm"]]).mean()),
+        "final_counts": count(r["final"] for r in records),
+        "rules_fired_counts": count(rule for r in records for rule in r["rules_fired"]),
+        "assessments": count(a["assessment"] for a in answers),
+        "event_types": count(a["event_type"] for a in answers),
+        "weeks_in_stock": sum(r["target_exposure"] > 0 for r in records),
+    }
+
+
+def llm_layer(cfg: Config, period: str, records: list[dict], meta: dict) -> dict | None:
+    """The LLM evaluated on its own: groundedness, schema validity, abstention, vetoes, latency and cost."""
+    if not meta["use_llm"]:
+        return None
+    filings = meta["filings_extracted"].values()
+    asked = [r for r in records if r["llm_called"]]
+    calls = [json.loads(line) for line in (cfg.runs_dir / period / "llm_calls.jsonl").read_text().splitlines()]
+    latency = pd.Series([c["latency_s"] for c in calls], dtype=float)
+    usage = lambda k: sum((c["usage"] or {}).get(k) or 0 for c in calls)
+    veto = "R5" if meta["parameters"].get("strategy", "trend") == "trend" else "R3"
+    states = [r["llm"]["assessment"] for r in asked if r["llm"]]
+    return {
+        "filings": len(filings),
+        "facts_grounded": sum(f["facts"] for f in filings),
+        "facts_total": sum(f["facts"] + f["rejected"] for f in filings),
+        "answers_total": len(filings) + len(asked),
+        "answers_valid_first_try": sum(f["ok"] and f["calls"] == 1 for f in filings) + sum(r["llm_ok"] and len(r["llm_keys"]) == 1 for r in asked),
+        "answers_valid": sum(f["ok"] for f in filings) + sum(r["llm_ok"] for r in asked),
+        "weekly_checks": len(asked),
+        "abstained": sum(x in ("UNCERTAIN", "NOT_RELEVANT") for x in states),
+        "uncertain": states.count("UNCERTAIN"),
+        "vetoes": [{"decision_date": r["decision_date"], "next_week": r["outcome_open_to_open"],
+                    "changed_position": r["exposure_before"] > 0 and r["rules_fired"] == [veto]} for r in records if veto in r["rules_fired"]],
+        "calls": len(calls),
+        "median_latency_s": float(latency.median()),
+        "total_latency_s": float(latency.sum()),
+        "prompt_tokens": usage("prompt_tokens"),
+        "completion_tokens": usage("completion_tokens"),
     }
 
 
@@ -87,64 +119,22 @@ def lookahead_audit(records: list[dict], cfg: Config) -> list[str]:
 
 def summarize(cfg: Config, period: str) -> dict:
     records, eq, trades, meta = load_run(cfg, period)
-    exposure = eq["exposure"] if "exposure" in eq else eq["long"].astype(float)  # v1/v2 runs stored a long flag
-    strat = equity_metrics(eq["strategy"], exposure)
-    bh = equity_metrics(eq["buy_and_hold"].dropna())
-    trade_stats = {}
-    if not trades.empty:
-        net = (trades["exit_price"] / trades["entry_price"]) * (1 - cfg.cost_per_side) ** 2 - 1
-        trade_stats = {
-            "n_trades": int(len(trades)),  # round trips from all cash to invested and back
-            "orders": meta.get("orders"),
-            "win_rate": float((net > 0).mean()),
-            "avg_trade_net": float(net.mean()),
-            "exit_reasons": trades["exit_reason"].value_counts().to_dict(),
-        }
-    else:
-        trade_stats = {"n_trades": 0, "orders": meta.get("orders")}
-    audit = lookahead_audit(records, cfg)
-    summary = {
-        "period": period,
-        "evaluation": [meta["evaluation_start"], meta["evaluation_end"]],
-        "strategy": strat,
-        "buy_and_hold": bh,
-        "trades": trade_stats,
-        "decisions": decision_stats(records),
-        "lookahead_audit_problems": audit,
-        "net_interest": meta.get("net_interest"),
-        "filings_extracted": meta["filings_extracted"],
-    }
-    out = cfg.runs_dir / period / "summary.json"
-    out.write_text(json.dumps(summary, indent=2, default=float) + "\n")
+    rates = fetch_rates(cfg)
+    summary = {"period": period, "evaluation": [meta["evaluation_start"], meta["evaluation_end"]]}
+    for side in ("strategy", "buy_and_hold"):
+        curve, account = eq[side].dropna(), meta["accounts"][side]
+        m = equity_metrics(curve, cfg.initial_capital, rates)
+        years = (curve.index[-1] - curve.index[0]).days / 365.25
+        m["hit_rate"] = hit_rate(records, always_invested=side == "buy_and_hold")
+        m["turnover"] = account["traded_value"] / float(curve.mean()) / years  # value traded a year / mean equity
+        m["costs"], m["orders"] = account["costs"], account["orders"]
+        summary[side] = m
+    summary["strategy"]["avg_exposure"] = float(eq["exposure"].mean())
+    summary["dividends"] = {k: v["dividends_received"] for k, v in meta["accounts"].items()}
+    summary["interest"] = {k: v["interest"] for k, v in meta["accounts"].items()}
+    summary["round_trips"] = len(trades)
+    summary["decisions"] = decision_stats(records)
+    summary["llm_layer"] = llm_layer(cfg, period, records, meta)
+    summary["lookahead_audit_problems"] = lookahead_audit(records, cfg)
+    (cfg.runs_dir / period / "summary.json").write_text(json.dumps(summary, indent=2, default=float) + "\n")
     return summary
-
-
-def figures(cfg: Config, period: str, out_dir: Path) -> list[Path]:
-    import matplotlib
-
-    matplotlib.use("Agg")
-    import matplotlib.pyplot as plt
-
-    records, eq, trades, _ = load_run(cfg, period)
-    out_dir.mkdir(parents=True, exist_ok=True)
-    fig, ax = plt.subplots(figsize=(7.2, 2.8), dpi=200)
-    ax.plot(eq.index, eq["strategy"], label="LLM workflow", color="#1f5fa8", lw=1.6)
-    ax.plot(eq.index, eq["buy_and_hold"], label="Buy-and-hold", color="#8a8a8a", lw=1.2, ls="--")
-    marks = {"BUY": ("^", "#1a8f3c"), "SELL": ("v", "#c0392b"), "NO_TRADE": ("x", "#7f7f7f"), "HOLD": (".", "#1f5fa8")}
-    for r in records:
-        d = pd.Timestamp(r["decision_date"])
-        y = eq["strategy"].asof(d) if d >= eq.index[0] else eq["strategy"].iloc[0]
-        m, c = marks[r["final"]]
-        ax.scatter([d], [y], marker=m, color=c, s=18, zorder=3)
-    for name, (m, c) in marks.items():
-        ax.scatter([], [], marker=m, color=c, s=18, label=name)
-    ax.set_ylabel("Equity (USD)")
-    ax.grid(alpha=0.25)
-    ax.legend(fontsize=6.5, ncol=3, loc="upper left", frameon=False)
-    ax.tick_params(labelsize=7)
-    fig.autofmt_xdate()
-    fig.tight_layout()
-    p = out_dir / f"equity_{period}.png"
-    fig.savefig(p)
-    plt.close(fig)
-    return [p]

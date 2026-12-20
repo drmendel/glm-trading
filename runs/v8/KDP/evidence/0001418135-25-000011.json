@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001418135-25-000011",
+ "form": "8-K",
+ "accepted_utc": "2025-02-25T12:02:07.000Z",
+ "ok": true,
+ "summary": "KDP reported a $718 million goodwill and intangible impairment and a $225 million GHOST termination accrual in Q4 2024, driving GAAP operating income down to $63 million and GAAP net loss to $144 million. The company issued 2025 guidance for mid‑single‑digit net‑sales growth and high‑single‑digit adjusted EPS growth while carrying $15.2 billion of net debt and repurchasing $1.1 billion of stock.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In the fourth quarter of 2024, the company recorded a $718 million goodwill and other intangible impairment.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "$718 million in goodwill and other intangible impairments"
+  },
+  {
+   "id": "F2",
+   "statement": "In the fourth quarter of 2024, KDP accrued $225 million for upcoming distribution termination payments related to the GHOST acquisition.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "$225 million in upcoming distribution termination payments"
+  },
+  {
+   "id": "F3",
+   "statement": "GAAP operating income fell 93.3% to $63 million in the fourth quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "GAAP operating income decreased 93.3% to $63 million"
+  },
+  {
+   "id": "F4",
+   "statement": "GAAP net income plunged 120.8% to a loss of $144 million in the fourth quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "GAAP net income decreased 120.8% to $(144) million"
+  },
+  {
+   "id": "F5",
+   "statement": "The company expects net sales growth in a mid‑single‑digit range and adjusted diluted EPS growth in a high‑single‑digit range for 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "expects net sales growth in a mid-single-digit range"
+  },
+  {
+   "id": "F7",
+   "statement": "KDP repurchased $1,110 million of common stock in 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Repurchases of common stock (1,110)"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash and cash equivalents increased to $510 million at the end of 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 510"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F6",
+   "statement": "Total principal amounts of debt were $15,699 million at year‑end 2024, leaving net debt of $15,189 million after cash.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Total principal amounts $ 15,699",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "30c05fe00ee2053d5b63797910ac8aedb7ff773264527a5e2a12796661566536"
+ ]
+}

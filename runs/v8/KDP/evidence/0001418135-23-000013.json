@@ -1,0 +1,72 @@
+{
+ "filing_id": "0001418135-23-000013",
+ "form": "8-K",
+ "accepted_utc": "2023-07-27T11:02:42.000Z",
+ "ok": true,
+ "summary": "KDP raised its full‑year net‑sales outlook to 5‑6% and reported strong Q2 results with net sales of $3.79 bn, operating income $769 m and net income $503 m. The company also disclosed a $299 m litigation loss, a $226 m share repurchase and a decline in cash to $278 m.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In the second quarter, KDP raised its full‑year constant‑currency net‑sales growth outlook to 5%‑6%.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "full year constant currency net sales growth outlook to 5% to 6%"
+  },
+  {
+   "id": "F2",
+   "statement": "GAAP net income for the quarter increased 130.7% to $503 million.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "GAAP net income for the quarter increased 130.7%"
+  },
+  {
+   "id": "F3",
+   "statement": "GAAP operating income increased 34.4% to $769 million in the quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "GAAP operating income increased 34.4%"
+  },
+  {
+   "id": "F5",
+   "statement": "The company repurchased approximately 7 million KDP shares at $32.34 per share, totaling about $226 million.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "repurchased approximately 7 million KDP shares"
+  },
+  {
+   "id": "F6",
+   "statement": "Cash and cash equivalents fell to $278 million.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Cash and cash equivalents $ 278"
+  },
+  {
+   "id": "F7",
+   "statement": "Gain on litigation settlement — — — (299) reflects a $299 million loss.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gain on litigation settlement — — — (299)"
+  },
+  {
+   "id": "F8",
+   "statement": "Gain on sale of equity method investment — — — (50) reflects a $50 million loss.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gain on sale of equity method investment — — — (50)"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Net sales for the second quarter increased 6.6% to $3.79 billion.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales for the second quarter increased 6.6%",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "40a780858d75b2ed9a1ea39bd433e281892a861198897e3a4a9e30fd4a3ed8a2"
+ ]
+}

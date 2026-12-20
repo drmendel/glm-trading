@@ -77,9 +77,9 @@ def test_costs_are_charged_on_both_sides():
 def test_buy_and_hold_includes_costs():
     cfg = Config(llm_base_url="x", llm_model="m", cost_per_side=0.001)
     df = bars([(50, 51, 49, 50), (50, 52, 49, 51), (55, 56, 54, 55)])
-    eq = buy_and_hold(df, df.index[0].date(), df.index[-1].date(), cfg)
-    assert eq.iloc[-1] == pytest.approx(10_000 * 0.999 / 50 * 55 * 0.999)
-    assert list(eq.index)[0] == date(2026, 7, 6)
+    s = buy_and_hold(df, df.index[0].date(), df.index[-1].date(), cfg)
+    assert s.equity[df.index[-1].date()] == pytest.approx(10_000 / 1.001 / 50 * 55 * 0.999)
+    assert min(s.equity) == date(2026, 7, 6) and s.orders == 2
 
 
 def test_rebalance_hits_target_exposure_after_costs():
@@ -107,18 +107,47 @@ def test_order_in_the_wrong_direction_is_ignored():
     assert s.exposure == pytest.approx(0.5) and s.orders == 1
 
 
-def test_cash_earns_tbill_and_borrowing_pays_the_spread():
-    cfg = Config(llm_base_url="x", llm_model="m", cost_per_side=0.0, borrow_spread=0.01)
-    df = bars([(50, 50, 50, 50)] * 3)  # flat price: equity changes only through interest
-    rates = pd.Series(0.0365, index=df.index)  # 3.65 % a year = 0.01 % a day
-    s = Simulator(df, cfg, rates)
+def test_cash_earns_the_tbill_yield():
+    df = bars([(50, 50, 50, 50)] * 3)
+    s = Simulator(df, CFG, pd.Series(0.0365, index=df.index))  # 3.65 % a year = 0.01 % a day
     s.advance_to(df.index[1].date())  # all cash over one night (Mon -> Tue)
-    assert s.cash == pytest.approx(10_000 * 1.0001)
-    s.submit("BUY", 1.5)
-    s.advance_to(df.index[2].date())  # a second night of interest, then Wednesday's open: borrow half of equity
-    equity = 10_000 * 1.0001**2
-    assert s.exposure == pytest.approx(1.5) and -s.cash == pytest.approx(equity / 2)
-    s.advance_to(df.index[2].date())
-    s.rates, s.last_day = rates, df.index[1].date()  # one more night, now while borrowing
-    s._accrue(pd.Timestamp(df.index[2]))
-    assert -s.cash == pytest.approx(equity / 2 * (1 + 0.0465 / 365))  # T-bill 3.65 % + 1 % spread
+    assert s.cash == pytest.approx(10_000 * 1.0001) and s.interest == pytest.approx(1.0)
+
+
+def test_dividend_goes_to_shares_held_before_the_ex_date():
+    df = bars([(50, 50, 50, 50)] * 3)
+    dividends = pd.Series([1.0, 2.0], index=df.index[:2])
+    s = Simulator(df, CFG, dividends=dividends)
+    s.submit("BUY", 1.0)
+    s.advance_to(df.index[0].date())  # bought at the open of an ex-date: 200 shares, not entitled to the $1
+    assert s.cash == pytest.approx(0.0) and s.dividends_received == 0.0
+    s.submit("SELL", 0.0)
+    s.advance_to(df.index[1].date())  # held overnight into the second ex-date, then sold at its open
+    assert s.dividends_received == pytest.approx(400.0) and s.cash == pytest.approx(10_400.0)
+
+
+def test_dividend_is_credited_when_the_run_closes_out_on_an_ex_date():
+    df = bars([(50, 50, 50, 50)] * 2)
+    s = Simulator(df, CFG, dividends=pd.Series([2.0], index=df.index[1:]))
+    s.submit("BUY", 1.0)
+    s.advance_to(df.index[0].date())
+    s.close_out(df.index[1].date())
+    assert s.equity[df.index[1].date()] == pytest.approx(10_400.0)
+
+
+def test_buy_and_hold_receives_the_same_dividends_and_interest():
+    df = bars([(50, 50, 50, 50)] * 3)
+    rates = pd.Series(0.0365, index=df.index)
+    div = pd.Series([1.0, 2.0], index=df.index[:2])  # the first ex-date is the entry day: not entitled
+    eq = buy_and_hold(df, df.index[0].date(), df.index[-1].date(), CFG, rates, div).equity
+    assert eq[df.index[1].date()] == pytest.approx(10_400.0)  # 200 shares x $2
+    assert eq[df.index[2].date()] == pytest.approx(10_000 + 400 * 1.0001)  # dividend cash earns one night of interest
+
+
+def test_costs_and_traded_value_are_recorded():
+    cfg = Config(llm_base_url="x", llm_model="m", cost_per_side=0.001)
+    df = bars([(50, 50, 50, 50)] * 2)
+    s = Simulator(df, cfg)
+    s.submit("BUY", 0.5)
+    s.advance_to(df.index[0].date())
+    assert s.traded_value == pytest.approx(5_000, rel=1e-3) and s.costs == pytest.approx(s.traded_value * 0.001)

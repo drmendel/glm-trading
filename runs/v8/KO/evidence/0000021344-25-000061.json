@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021344-25-000061",
+ "form": "10-Q",
+ "accepted_utc": "2025-07-24T18:07:20.000Z",
+ "ok": true,
+ "summary": "The filing reports a $760 million impairment of the BodyArmor trademark and a $31 million trademark impairment in Latin America, while operating income rose to $4.28 billion and net revenues to $12.535 billion. However, unit case volume fell for Bottling Investments and interest expense increased.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company recorded an impairment charge of $760 million for the BodyArmor trademark in the quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded an impairment charge of $760 million"
+  },
+  {
+   "id": "F2",
+   "statement": "The Company incurred $31 million related to the impairment of a trademark in Latin America during the quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "$31 million related to the impairment of a trademark"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income was $4,280 million for the three months ended June 27, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating income was $4,280 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Net operating revenues were $12,535 million for the three months ended June 27, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $12,535 million"
+  },
+  {
+   "id": "F5",
+   "statement": "Gross profit margin increased to 62.4% for the three months ended June 27, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "gross profit margin increased to 62.4%"
+  },
+  {
+   "id": "F6",
+   "statement": "Interest expense was $445 million for the three months ended June 27, 2025, up from the prior period.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "interest expense was $445 million"
+  },
+  {
+   "id": "F7",
+   "statement": "Unit case volume for Bottling Investments decreased 5% in the three months ended June 27, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "unit case volume for Bottling Investments decreased 5%"
+  },
+  {
+   "id": "F8",
+   "statement": "Selling, general and administrative expenses were $3,470 million for the three months ended June 27, 2025, lower than the prior period.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "selling, general and administrative expenses were $3,470 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d7cfa219ced3f0e4d96bd2428505705a166b3ba2c52317143b50ba4079455387"
+ ]
+}

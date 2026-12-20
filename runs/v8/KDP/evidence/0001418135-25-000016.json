@@ -1,0 +1,56 @@
+{
+ "filing_id": "0001418135-25-000016",
+ "form": "8-K",
+ "accepted_utc": "2025-02-28T22:08:49.000Z",
+ "ok": true,
+ "summary": "Three directors resigned, shrinking the board to eight members, and the selling shareholder completed a secondary offering of 73 million shares plus an exercised option for an additional 10.95 million shares. The offering generated about $2.7 billion in gross proceeds, none of which were received by the company.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Three directors resigned, effective February 28, 2025, reducing the board from eleven to eight members.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "each intends to resign"
+  },
+  {
+   "id": "F2",
+   "statement": "The board size was reduced from eleven to eight directors on February 28, 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "Board reduced its size from eleven to eight"
+  },
+  {
+   "id": "F3",
+   "statement": "The selling shareholder completed a secondary offering of 73,000,000 shares on February 28, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "secondary offering (the “Offering”) of 73,000,000 shares"
+  },
+  {
+   "id": "F4",
+   "statement": "The underwriter exercised its option to purchase an additional 10,950,000 shares on February 27, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "exercised the Option in full"
+  },
+  {
+   "id": "F5",
+   "statement": "The offering generated gross proceeds of approximately $2.7 billion to the selling shareholder on February 28, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "gross proceeds to the Selling Stockholder of approximately $2.7 billion"
+  },
+  {
+   "id": "F6",
+   "statement": "The company did not receive any proceeds from the sale on February 28, 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Company did not receive any proceeds"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "0e9ace6df1c07db24ac37ba28bb44ff951f636456b8f2036453e8b2b2a2bb0dc"
+ ]
+}

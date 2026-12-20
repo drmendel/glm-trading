@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000317540-24-000009",
+ "form": "10-K",
+ "accepted_utc": "2024-02-21T21:19:51.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported a $112.8 million non‑cash pension settlement charge and a $127.1 million increase in acquisition‑related contingent consideration, both weighing on earnings. The company also announced a $0.50 regular dividend and a $16.00 special dividend for shareholders.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company recorded a non‑cash pension plan settlement expense of $112.8 million in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "non-cash charge of $112.8 million"
+  },
+  {
+   "id": "F2",
+   "statement": "Mark‑to‑market on acquisition related contingent consideration increased $127.1 million to $159.4 million in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "increased $127.1 million to $159.4 million"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income fell $21.8 million to $408.4 million in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income decreased $21.8 million"
+  },
+  {
+   "id": "F5",
+   "statement": "The board declared a regular quarterly cash dividend of $0.50 per share and a special cash dividend of $16.00 per share payable February 9, 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "regular quarterly cash dividend of $0.50 per share"
+  },
+  {
+   "id": "F7",
+   "statement": "Cash and cash equivalents rose by $437.6 million in 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "increase in cash and cash equivalents of $437.6 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Selling, delivery and administrative expenses rose $127.4 million to $1.76 billion in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses increased $127.4 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Income from operations rose $193.4 million to $834.5 million in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations increased $193.4 million",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "The acquisition related contingent consideration liability increased to $669.3 million as of December 31, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "contingent consideration liability totaled $669.3 million",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "66694763d3cdae3cc10be28f6c6ef815ae4dbef7f16f9547e331126497bef0d6"
+ ]
+}

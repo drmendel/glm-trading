@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001193125-24-147064",
+ "form": "8-K",
+ "accepted_utc": "2024-05-24T20:16:07.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated entered into an underwriting agreement to issue $1.2 billion of senior notes, $700 million due 2029 and $500 million due 2034. The company also executed a supplemental indenture appointing Truist Bank as successor trustee.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company will issue and sell $700 million of 5.250% notes due 2029 and $500 million of 5.450% notes due 2034, receiving net proceeds of approximately $1.188 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "sale of $700,000,000 aggregate principal amount"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "46b1e71ad93708b03adcd775ea5f009911d77d20bccb556e61515ee89b24580a"
+ ]
+}

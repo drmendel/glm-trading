@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000021344-24-000017",
+ "form": "10-Q",
+ "accepted_utc": "2024-05-02T17:52:06.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola recorded a $760 million trademark impairment and $1.6 billion of other operating charges, while operating income fell 36% to $2.1 billion. Net sales rose 3% to $11.3 billion and the company announced a $0.485 dividend and a $622 million share repurchase.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company recorded an impairment charge of $760 million on the BodyArmor trademark in the quarter ended March 29, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded an impairment charge of $760 million"
+  },
+  {
+   "id": "F2",
+   "statement": "The company recorded other operating charges of $1,573 million for the quarter ended March 29, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded other operating charges of $1,573 million"
+  },
+  {
+   "id": "F3",
+   "statement": "The company estimates the tax litigation could increase its incremental tax and interest liability by approximately $500 million for the quarter ended March 29, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "by approximately $500 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Operating income fell to $2,141 million in the quarter ended March 29, 2024, down $1,226 million from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "operating income was $2,141 million"
+  },
+  {
+   "id": "F5",
+   "statement": "Net operating revenues rose to $11,300 million for the quarter ended March 29, 2024, up $320 million year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $11,300 million"
+  },
+  {
+   "id": "F6",
+   "statement": "Gross profit margin increased to 62.5% in the quarter ended March 29, 2024, from 60.7% a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "gross profit margin increased to 62.5%"
+  },
+  {
+   "id": "F7",
+   "statement": "The company repurchased 10.4 million shares for $622 million during the quarter ended March 29, 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "repurchased 10.4 million shares"
+  },
+  {
+   "id": "F8",
+   "statement": "The board approved a regular quarterly dividend of $0.485 per share payable July 1, 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "regular quarterly dividend of $0.485 per share"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "1b3108cd2b8dc4810180d94eaa04c916b723ef192d3a7c099467af810db5acdf"
+ ]
+}

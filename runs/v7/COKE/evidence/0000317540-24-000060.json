@@ -1,0 +1,74 @@
+{
+ "filing_id": "0000317540-24-000060",
+ "form": "8-K",
+ "accepted_utc": "2024-10-30T20:12:36.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported third‑quarter 2024 results, showing modest revenue growth and higher profit. The filing also highlighted increased debt and several non‑cash charges.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "Pension plan settlement expense of $77.3 million was recorded in the third quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Pension plan settlement expense — 77,319"
+  },
+  {
+   "id": "F4",
+   "statement": "The company purchased its leased Nashville, Tennessee production facility for approximately $56.0 million in the third quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "purchased our leased Nashville, Tennessee production facility for approximately $56.0 million"
+  },
+  {
+   "id": "F5",
+   "statement": "Net income rose to $115.6 million in the third quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 115,624"
+  },
+  {
+   "id": "F6",
+   "statement": "Net sales were $1.766 billion in the third quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 1,765,652"
+  },
+  {
+   "id": "F8",
+   "statement": "Operating margin was 12.9% in the third quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating margin 12.9 %"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Long-term debt increased to $1.785 billion in the third quarter of 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-term debt $ 1,785,782",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "A fair value adjustment of acquisition‑related contingent consideration added $90.9 million in the third quarter of 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "fair value adjustment of acquisition related contingent consideration $ 90,877",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Gross profit reached $698.0 million in the third quarter of 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit $ 698,036",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "6f407abe8d43b9b79241bcd17c531c128085c361de8e99489699f1d57c05bb95"
+ ]
+}

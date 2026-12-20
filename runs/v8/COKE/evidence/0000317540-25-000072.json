@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000317540-25-000072",
+ "form": "8-K",
+ "accepted_utc": "2025-09-04T20:06:33.000Z",
+ "ok": true,
+ "summary": "The company announced that Executive Vice President Robert G. Chambless will retire in 2027 and will serve as Senior Advisor to the Chairman and CEO starting January 1, 2026. No successor was named.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Executive Vice President Robert G. Chambless will retire in 2027 and become Senior Advisor on January 1, 2026.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "notified the Company of his intention to retire"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "dc5985fd23bf7a8ae54b2378d652982802f8165328f7709a905a9086252a5a37"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "filing_id": "0001552781-24-000497",
+ "form": "8-K",
+ "accepted_utc": "2024-08-15T20:10:47.000Z",
+ "ok": true,
+ "summary": "The Coca‑Cola Company completed a €1 billion Euro‑denominated notes offering, issuing €500 million of 3.375% notes due 2037 and €500 million of 3.750% notes due 2053. Proceeds may be used for general corporate purposes, including IRS tax litigation and a 2025 contingent consideration payment for the fairlife acquisition.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On August 15, 2024, the Company issued €500 million of 3.375% notes due 2037.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "€500,000,000 aggregate principal amount of its 3.375% Notes"
+  },
+  {
+   "id": "F2",
+   "statement": "On August 15, 2024, the Company issued €500 million of 3.750% notes due 2053.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "€500,000,000 aggregate principal amount of its 3.750% Notes"
+  },
+  {
+   "id": "F3",
+   "statement": "The net proceeds may be used to fund payments in the Company’s ongoing tax litigation with the United States Internal Revenue Service.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "ongoing tax litigation with the United States Internal Revenue Service"
+  },
+  {
+   "id": "F4",
+   "statement": "The Company expects a final contingent consideration payment in 2025 related to its acquisition of fairlife, LLC.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "final contingent consideration payment in 2025"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "03b37ec443577308bd2317074b8740836a134471f3cac08299a91a5fac6e0649"
+ ]
+}

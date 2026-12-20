@@ -6,4 +6,3 @@ Accepted by the SEC: $accepted (New York time)
 $text
 </filing>
 
-Extract the facts as specified.

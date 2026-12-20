@@ -1,0 +1,63 @@
+{
+ "filing_id": "0001628280-25-050682",
+ "form": "8-K",
+ "accepted_utc": "2025-11-07T21:32:52.000Z",
+ "ok": true,
+ "summary": "The company completed a $2.4 billion repurchase of its common stock, funded by cash and a $1.2 billion bridge loan. It also amended several credit and shelf agreements, terminated the SRRA, and saw a director resign.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On November 7, 2025, the Company repurchased all of the Seller’s shares for a cash payment of approximately $2.4 billion.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "cash payment in the aggregate amount of approximately $2.4 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "On November 7, 2025, the Company borrowed $1.2 billion under the Bridge Facility to fund the repurchase.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "borrowed $1.2 billion under the Bridge Facility"
+  },
+  {
+   "id": "F3",
+   "statement": "The cash flow/fixed charges covenant requires a ratio of 1.5 to 1.0.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "ratio of 1.5 to 1.0"
+  },
+  {
+   "id": "F4",
+   "statement": "The funded indebtedness/cash flow covenant requires a ratio of 6.0 to 1.0.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "ratio of 6.0 to 1.0"
+  },
+  {
+   "id": "F5",
+   "statement": "The SRRA was terminated, effective as of the Repurchase Closing Date.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "SRRA was terminated, effective as of the Repurchase Closing Date"
+  },
+  {
+   "id": "F6",
+   "statement": "Elaine Bowers Coventry provided notice of her decision to resign from the Board.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Elaine Bowers Coventry provided notice of her decision to resign"
+  },
+  {
+   "id": "F7",
+   "statement": "The amendment changed the definition of “Change in Control” to avoid an event of default.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "change the definition of “Change in Control”"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "845d96444edddc31c36e8c03fd7b1ae661c50f6f72d738f0b867d173357d820a"
+ ]
+}

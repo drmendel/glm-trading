@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001628280-25-046054",
+ "form": "10-Q",
+ "accepted_utc": "2025-10-23T18:39:30.000Z",
+ "ok": true,
+ "summary": "The Company recorded a $760 million impairment on its BodyArmor trademark and other operating charges of $202 million, while net operating revenues rose to $12.5 billion and operating income to $3.98 billion. Gross profit margin improved to 61.5%, but other income turned to a $237 million loss and interest income fell to $185 million.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company recorded an impairment charge of $760 million during the three months ended September 26, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded an impairment charge of $760 million"
+  },
+  {
+   "id": "F2",
+   "statement": "Net operating revenues were $12,455 million for the three months ended September 26, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net operating revenues were $12,455 million"
+  },
+  {
+   "id": "F3",
+   "statement": "Operating income was $3,982 million for the three months ended September 26, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating income was $3,982 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Gross profit margin increased to 61.5% for the three months ended September 26, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "gross profit margin increased to 61.5%"
+  },
+  {
+   "id": "F5",
+   "statement": "Other income (loss) — net was a loss of $237 million for the three months ended September 26, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "was a loss of $237 million"
+  },
+  {
+   "id": "F6",
+   "statement": "The Company recorded other operating charges of $202 million for the nine months ended September 26, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded other operating charges of $202 million"
+  },
+  {
+   "id": "F7",
+   "statement": "Interest income was $185 million for the three months ended September 26, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "interest income was $185 million"
+  },
+  {
+   "id": "F8",
+   "statement": "The Company recorded other operating charges of $58 million for the three months ended September 26, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "recorded other operating charges of $58 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "387a6326bc60792375e29ff5849ffbecc4a9c24849f82a6c8c332108a3e0b35f"
+ ]
+}

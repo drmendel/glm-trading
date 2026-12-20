@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001193125-25-107358",
+ "form": "8-K",
+ "accepted_utc": "2025-04-30T20:21:49.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper entered into an underwriting agreement to issue $2 billion of senior notes, expecting net proceeds of about $1.986 billion. The proceeds will be used for general corporate purposes, including repayment of existing debt.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company agreed to issue and sell a total of $2.0 billion aggregate principal amount of notes across four series, with net proceeds of approximately $1.986 billion in the offering.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "total of $500 million aggregate principal amount"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "7325d547789e03612f3000df19322c49bb70b1e2bfc3e0b753f8009bb4a03b4c"
+ ]
+}

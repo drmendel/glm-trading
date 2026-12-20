@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001552781-24-000261",
+ "form": "8-K",
+ "accepted_utc": "2024-05-02T18:35:41.000Z",
+ "ok": true,
+ "summary": "The Coca‑Cola Company appointed Erin “Ellie” May as Chief Accounting Officer effective June 1 2024. Shareowners also approved the 2024 Equity Plan, authorizing new shares for employee awards.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Erin “Ellie” May was appointed Chief Accounting Officer, effective June 1, 2024, succeeding Mark Randazza.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "was appointed to the additional role"
+  },
+  {
+   "id": "F2",
+   "statement": "Shareowners approved the 2024 Equity Plan, authorizing 240,000,000 new shares for awards.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "approved The Coca-Cola Company 2024 Equity Plan"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "72e18199edef38a1d07ca5696a8d23867ff6e893369e08d8004799aa34181bd6"
+ ]
+}

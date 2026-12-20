@@ -15,6 +15,7 @@ def cfg(tmp_path) -> Config:
     # Tests use a real OXY filing as fixture, so the test company is OXY; the market series is SPY.
     return Config(
         ticker="OXY",
+        strategy="trend",
         company="Occidental Petroleum Corporation",
         company_name="OCCIDENTAL PETROLEUM",
         cik=797468,

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000317540-23-000049",
+ "form": "10-Q",
+ "accepted_utc": "2023-11-01T20:16:36.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported a $77.3 million non‑cash pension settlement charge and a drop in net income to $92.1 million in Q3 2023. The company also announced a special $3.00 per share cash dividend and expects FY2023 capital expenditures of $250‑$300 million.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company recorded a non-cash pension settlement charge of $77.3 million in the third quarter of 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "non-cash charge of $77.3 million"
+  },
+  {
+   "id": "F2",
+   "statement": "Net income fell to $92.1 million in the third quarter of 2023, down $26.7 million from the prior year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income in the third quarter of 2023 was $92.1 million"
+  },
+  {
+   "id": "F3",
+   "statement": "The company expects capital expenditures in fiscal 2023 to be between $250 million and $300 million.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "capital expenditures to be between $250 million"
+  },
+  {
+   "id": "F4",
+   "statement": "A special cash dividend of $3.00 per share was paid in the first nine months of 2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "special cash dividend of $3.00 per share"
+  },
+  {
+   "id": "F5",
+   "statement": "Interest income, net in the third quarter of 2023 was $1.5 million, reversing a prior expense.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "interest income, net in the third quarter of 2023"
+  },
+  {
+   "id": "F6",
+   "statement": "The effective income tax rate decreased to 23.9% in the third quarter of 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "effective income tax rate was 23.9%"
+  },
+  {
+   "id": "F7",
+   "statement": "Total long-term debt was $599.1 million as of September 29, 2023, essentially unchanged from the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Total long-term debt $ 599,123"
+  },
+  {
+   "id": "F8",
+   "statement": "Selling, delivery and administrative expenses rose $14.1 million to $445.3 million in the third quarter of 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses increased $14.1 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "064a20c7df578a7f4d7baed14592356e023b6cfd4f8c35dfc7a2562c7c7d5508"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "filing_id": "0001552781-24-000626",
+ "form": "8-K",
+ "accepted_utc": "2024-12-11T21:20:13.000Z",
+ "ok": true,
+ "summary": "The Coca‑Cola Company announced that Henrique Braun will become Executive Vice President and Chief Operating Officer on January 1 2025. His base salary will be $1,050,000 with a target annual incentive of 175% of salary.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Henrique Braun was appointed Executive Vice President and Chief Operating Officer, effective January 1, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Henrique Braun has been named Executive Vice President and Chief Operating Officer"
+  },
+  {
+   "id": "F2",
+   "statement": "His base salary will be $1,050,000, effective January 1, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "base salary will be $1,050,000"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "332d27c4ef27c804ed0e67fc8eabc3920dca8ebe82485d422d8b1b933aeb3f48"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000077476-23-000064",
+ "form": "8-K",
+ "accepted_utc": "2023-11-06T14:06:00.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced the resignation of Hugh F. Johnston and the appointment of James Caulfield as its new Executive Vice President and Chief Financial Officer, both effective November 30, 2023.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Hugh F. Johnston resigned as a director, effective November 30, 2023.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "of his intent to resign"
+  },
+  {
+   "id": "F2",
+   "statement": "James Caulfield was appointed Executive Vice President and Chief Financial Officer, effective November 30, 2023.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "to assume the role of Executive Vice President and Chief Financial Officer"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5be6f6957376e0803c10d30dad34d90a0932f005156403dbfe3ed134766cb078"
+ ]
+}

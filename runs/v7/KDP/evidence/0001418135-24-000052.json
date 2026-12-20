@@ -1,0 +1,63 @@
+{
+ "filing_id": "0001418135-24-000052",
+ "form": "8-K",
+ "accepted_utc": "2024-04-25T11:01:02.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper reported Q1 2024 results with modest sales growth, higher operating income but slightly lower net income, and reaffirmed its FY2024 guidance. The company also announced a CEO transition, appointing Timothy Cofer as the new chief executive officer.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Timothy Cofer was appointed CEO effective April 26, 2024, succeeding Robert Gamgort.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Timothy Cofer has been appointed as Chief Executive Officer"
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales were $3.468 billion in the first quarter of 2024, up 3.4% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 3,468"
+  },
+  {
+   "id": "F3",
+   "statement": "GAAP operating income was $765 million in the first quarter of 2024, up 31.0% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations 765"
+  },
+  {
+   "id": "F4",
+   "statement": "GAAP net income was $454 million in the first quarter of 2024, down 2.8% year over year.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income $ 454"
+  },
+  {
+   "id": "F5",
+   "statement": "Adjusted diluted EPS was $0.38 in the first quarter of 2024, up 11.8% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Adjusted diluted EPS increased 11.8% to $0.38"
+  },
+  {
+   "id": "F6",
+   "statement": "The company reaffirmed its fiscal 2024 guidance for mid‑single‑digit net‑sales growth and high‑single‑digit adjusted EPS growth.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "reaffirmed its fiscal 2024 guidance"
+  },
+  {
+   "id": "F7",
+   "statement": "The company issued $3.0 billion of senior unsecured notes in the first quarter of 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Proceeds from issuance of Notes 3,000"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "4b207a36d3cb202e11db10dc873f78c8007b79407037274de851313432d3efa2"
+ ]
+}

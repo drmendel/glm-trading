@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-25-000033",
+ "form": "8-K",
+ "accepted_utc": "2025-05-02T17:09:51.000Z",
+ "ok": true,
+ "summary": "The filing reports the results of the 2025 annual meeting votes, including director elections and shareholder proposals. No financial results, guidance, or material transactions were disclosed.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a2357bdb945714ba2a9ebcbc54132a1a0a7539a3dd159e8256c6cb85da8fe371"
+ ]
+}

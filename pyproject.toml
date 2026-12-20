@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "glm-trading"
 version = "1.0.0"
-description = "LLM-assisted weekly long/flat decisions for OXY from SEC filings, indicators and the oil price"
+description = "LLM-assisted weekly decisions for one stock from SEC filings, indicators and explicit risk rules"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [

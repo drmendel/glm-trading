@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-25-000024",
+ "form": "8-K",
+ "accepted_utc": "2025-04-29T10:58:41.000Z",
+ "ok": true,
+ "summary": "The 8‑K announces that a press release with The Coca‑Cola Company's first‑quarter 2025 financial results is attached, but the filing itself contains no specific financial numbers or other material events.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "25ed379a9003690b32ef781de74e34ee423b3e5af5e3e49b5f48be96b1a95fe9"
+ ]
+}

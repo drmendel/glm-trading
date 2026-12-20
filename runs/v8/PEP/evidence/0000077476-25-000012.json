@@ -1,0 +1,42 @@
+{
+ "filing_id": "0000077476-25-000012",
+ "form": "8-K/A",
+ "accepted_utc": "2025-02-07T22:16:40.000Z",
+ "ok": true,
+ "summary": "PepsiCo appointed Christine Tammara as Senior Vice President and Controller, effective May 3, 2025. The Compensation Committee set her base salary at $450,000, an incentive target of 95% of base salary, and a promotion award valued at $225,000.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Christine Tammara was appointed Senior Vice President and Controller of PepsiCo, effective May 3, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointed Christine Tammara to the role of Senior Vice President and Controller"
+  },
+  {
+   "id": "F2",
+   "statement": "Her annual base salary for the new role is $450,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "annual base salary for her new role at $450,000"
+  },
+  {
+   "id": "F3",
+   "statement": "The annual incentive target is set at 95% of base salary.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "annual incentive target at 95% of base salary"
+  },
+  {
+   "id": "F4",
+   "statement": "She is expected to receive a promotion award with a target grant date value of $225,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "target grant date value of $225,000"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d839ee069f3e349ec7c94c053c258493a027cd1322a71bc5eba19d5eab07e99e"
+ ]
+}

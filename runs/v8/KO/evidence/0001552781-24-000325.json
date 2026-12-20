@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001552781-24-000325",
+ "form": "8-K",
+ "accepted_utc": "2024-05-14T20:08:20.000Z",
+ "ok": true,
+ "summary": "In May 2024 The Coca‑Cola Company completed a €1 billion Euro‑denominated notes offering, issuing €500 million of 3.125% notes due 2032 and €500 million of 3.500% notes due 2044. Proceeds will be used for general corporate purposes, including possible tax‑litigation payments.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In May 2024 the Company completed a €1 billion Euro‑denominated notes offering, issuing €500 million of 3.125% notes due 2032 and €500 million of 3.500% notes due 2044.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "€500,000,000 aggregate principal amount"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "3d5ad5585be0f4d9fb7094d83ac776a386bcc1c394f3f8423f263d1bdc2cc3bd"
+ ]
+}

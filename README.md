@@ -2,9 +2,92 @@
 
 An LLM-assisted, weekly decision workflow for a single stock. It combines SEC filings, technical indicators, explicit risk rules and an LLM that reads verified filing facts. It was built for the final project of *Generative Language Models in Stock Trading* (Óbuda University, MSc Business Informatics, Pathway C).
 
-The current version is **workflow v6**, built on Coca-Cola Consolidated (Nasdaq: COKE) and judged once on nine consumer-staples stocks it had never seen (PG, CL, KMB, GIS, HSY, MO, MNST, WMT, COST). **The full specification, with every piece of information collected, every LLM rule and every decision rule, is [`docs/WORKFLOW.md`](docs/WORKFLOW.md).** Versions v1–v5 are kept below and in `runs/` for the record. The 5-page project report, [`report/report.pdf`](report/report.pdf), describes v6; its LaTeX source is [`report/report.tex`](report/report.tex), and `python report/build_report.py` regenerates every number, table and figure from the committed runs and compiles it (needs a TeX installation with `latexmk`). Domain terms are in [`GLOSSARY.md`](GLOSSARY.md), and design decisions in [`docs/adr/`](docs/adr/).
+The current version is **workflow v8**: buy Coca-Cola Consolidated (Nasdaq: **COKE**) when the news in its filings is bad, sell after two good-news weeks in a row. The specification is [`docs/WORKFLOW.md`](docs/WORKFLOW.md), the terms are in [`GLOSSARY.md`](GLOSSARY.md) and the design decisions in [`docs/adr/`](docs/adr/). The project report is [`report/report.pdf`](report/report.pdf).
 
-## Workflow v6: result
+## Result
+
+| COKE, Jul 2024 – Dec 2025 (78 weeks) | News rule (v8) | Trend rule (v7) | Buy-and-hold |
+|---|---|---|---|
+| Total return | **+7.4 %** | +6.2 % | +38.9 % |
+| Annualised volatility | 16.1 % | 6.9 % | 30.9 % |
+| Sharpe ratio (above the T-bill yield) | 0.11 | 0.00 | 0.73 |
+| Maximum drawdown | −11.7 % | −9.2 % | −27.2 % |
+| Orders / costs | 4 / $45 | 17 / $44 | 2 / $24 |
+
+| Same rule, same period | COKE | KO | PEP | KDP | Mean |
+|---|---|---|---|---|---|
+| News rule | +7.4 % | +8.9 % | +6.6 % | +4.9 % | +7.0 % |
+| Buy-and-hold | +38.9 % | +13.0 % | −8.0 % | −10.9 % | +8.2 % |
+
+- **About the same as T-bills**, which returned +6.6 % over these weeks.
+- **Few signals:** 6 positions on four stocks; the price rose during 3 of them.
+- **Not robust:** other readings of the rule give −5 % to +31 % on COKE (`research/news_rule_variants.py`).
+- **Not a blind test:** the rule was written after v7 had been run on COKE over the same period.
+
+## Setup
+
+Requires Python 3.11 or newer.
+
+```bash
+python -m venv .venv && . .venv/bin/activate
+pip install -e ".[dev]"
+cp .env.example .env    # only needed for live LLM calls or fresh SEC downloads
+```
+
+## Reproduce without an API key
+
+```bash
+glm-trading fetch                                  # Yahoo prices and dividends, SEC filings
+glm-trading run --period test --replay             # news rule (v8), answered from runs/llm_cache/; --ticker KO, PEP, KDP too
+glm-trading evaluate --period test                 # metrics and look-ahead audit -> runs/v8/COKE/test/summary.json
+glm-trading --strategy trend run --period test --replay    # trend rule (v7); add --no-llm for price rules only
+glm-trading --strategy trend evaluate --period test
+python research/news_rule_variants.py              # other readings of the news rule (about 1.5 minutes)
+pytest                                             # no network needed
+python report/build_report.py                      # rebuilds report/report.pdf (needs TeX with latexmk)
+```
+
+Every LLM request and response is stored under `runs/llm_cache/`, keyed by a SHA-256 of model, messages and schema. Replay stops with a cache-miss error instead of calling the model, for example if Yahoo later revises a price bar the model was shown.
+
+## Prompt development
+
+```bash
+glm-trading --ticker KO fetch                      # also PEP and KDP
+glm-trading --strategy trend --ticker KO run --period dev           # also PEP and KDP; July 2023 - June 2024
+glm-trading freeze                                 # hashes the prompts into runs/v7/prompts.lock.json
+glm-trading run --period test                      # refuses to run if a prompt changed after the freeze
+```
+
+The `dev` period lies inside the model's training data, so it runs only on KO, PEP and KDP and its returns are not reported.
+
+## Layout
+
+| Path | Contents |
+|---|---|
+| `src/glm_trading/config.py` | Every fixed parameter: periods, thresholds, costs, model |
+| `src/glm_trading/prices.py`, `edgar.py` | Ingestion, validation, availability time, decision dates |
+| `src/glm_trading/indicators.py` | EMA, RSI, ATR, 22-day high and the LLM's market context |
+| `src/glm_trading/prompts/*.md` | The exact prompts |
+| `src/glm_trading/evidence.py`, `pipeline.py` | Fact extraction, quote verification, weekly LLM check, the weekly loop |
+| `src/glm_trading/risk.py`, `backtest.py` | Both rule sets; simulator with costs, interest and dividends |
+| `src/glm_trading/evaluate.py` | Metrics, LLM-layer measures, look-ahead audit |
+| `data/edgar/` | Filing index and extracted filing text (SEC, public domain) |
+| `runs/v8/` (news), `runs/v7/` (trend): `<ticker>/<period>/` | Decision log, trades, equity curve, LLM call log, summary |
+| `<ticker>/evidence/` in the same folders | Extracted facts per filing, rejected ones included |
+| `report/` | LaTeX source, figures and the builder that computes every number |
+| `tests/` | Unit tests and an end-to-end test with a scripted LLM |
+
+## Data provenance and licensing
+
+- **SEC EDGAR** filings are public domain and committed. Requests send the `SEC_USER_AGENT` from `.env`; SEC policy asks for a real contact address there.
+- **Yahoo Finance** prices and dividends (via `yfinance`) are for personal use and **not** committed; `glm-trading fetch` downloads them into `data/cache/`.
+- **Secrets:** no API key is stored in the repository. `.env` is git-ignored.
+
+# Earlier versions
+
+The sections below are kept for the record. v1–v6 code is no longer in the tree: run v6 and v5 commands after `git checkout b74f080`, the others at the commit their section names. Their outputs stay in `runs/v1/` – `runs/v6/`, and the v6 report is at `git show b74f080:report/report.pdf`.
+
+## Workflow v6 (superseded): result
 
 Goal: a better risk-adjusted return than buy-and-hold with a maximum drawdown of about 5–10 %. **Rule:** hold min(100 %, 5 % / the stock's 60-day volatility) of capital in the stock and the rest in T-bills; an LLM reads the company's new SEC filings every week and can veto the stock for a week after a severe negative surprise; bad inputs give NO_TRADE. Rules, candidates and success tests were written down and committed before the holdout was run ([`research/v5_protocol.md`](research/v5_protocol.md)).
 
@@ -21,7 +104,7 @@ Goal: a better risk-adjusted return than buy-and-hold with a maximum drawdown of
 - **v5 failed its test.** Sizing by the market's calm, up to 150 %, was the best of 14 candidate rules on 2003 – June 2024 but borrowed into falling staples in 2024–25.
 - **The LLM veto is neutral on returns:** 702 weekly checks on the holdout, 7 vetoes (mostly guidance cuts), 4 of them before a falling week; no invalid answers.
 
-Every number, rule and prompt is in [`docs/WORKFLOW.md`](docs/WORKFLOW.md); the decisions behind them are in [`docs/adr/`](docs/adr/).
+Every number, rule and prompt is in `docs/WORKFLOW.md` at commit `b74f080`; the decisions behind them are in [`docs/adr/`](docs/adr/).
 
 ```bash
 glm-trading --ticker PG fetch                         # prices, T-bill yield, SEC filings
@@ -100,7 +183,7 @@ python research/rules_research.py                   # needs research/cache/ (see
 
 ## Workflows v1 and v2 (OXY)
 
-This section and the ones below describe v2, the version in the earlier PDF report (`git show 2fd4eb3:report/report.pdf`). The current code is v3, so v2's replay commands need v2's code: run them after `git checkout 49a16c0`.
+This section and the ones below describe v2, the version in the earlier PDF report (`git show 2fd4eb3:report/report.pdf`). Run v2's commands after `git checkout 49a16c0`.
 
 Neither version beat buy-and-hold on its frozen test. The look-ahead audit found no violations in either.
 
@@ -150,61 +233,3 @@ SEC EDGAR filings ────────┘                                   
 - **Model:** `gpt-oss:120b` on the OE GenAI platform. Its knowledge cutoff is June 2024, before every decision date used.
 - **v1 (first iteration):** the LLM chose the trades itself and a stop-loss limited each trade. It is kept for the record in `runs/v1/`: outputs, plus a patch of its final code relative to commit `0d679bf`. The earlier v2 report explains why it was replaced.
 
-## Setup
-
-Requires Python 3.11 or newer.
-
-```bash
-python -m venv .venv && . .venv/bin/activate
-pip install -e ".[dev]"
-cp .env.example .env    # only needed for live LLM calls or fresh downloads
-```
-
-## Reproduce the results without an API key
-
-Every LLM request and response is committed under `runs/llm_cache/`, keyed by a SHA-256 of the model, the messages and the schema. Replay mode answers every request from that cache and never calls the model:
-
-```bash
-glm-trading fetch                     # downloads Yahoo prices into data/cache/ (not committed, see below)
-glm-trading run --period design --replay
-glm-trading run --period test --replay
-glm-trading evaluate --period test    # metrics, look-ahead audit, figure → runs/v2/test/
-pytest                                # unit and end-to-end tests, no network needed
-```
-
-Replay needs the same price bars as the original run. If Yahoo later revises a historical bar, the affected prompt changes and replay stops with a cache-miss error instead of silently calling the model. The values the model actually saw are logged per decision in `runs/v2/<period>/decisions.jsonl` (`snapshot`).
-
-## Run it live
-
-```bash
-glm-trading run --period design       # tune prompts and rules here
-glm-trading freeze                    # hash the prompts into runs/v2/prompts.lock.json
-glm-trading run --period test         # refuses to run if the prompts changed after freezing
-glm-trading evaluate --period test
-```
-
-## Layout
-
-| Path | Contents |
-|---|---|
-| `src/glm_trading/config.py` | Every fixed parameter: periods, thresholds, costs, model |
-| `src/glm_trading/prices.py`, `edgar.py` | Ingestion, validation, Availability Time, Decision Dates |
-| `src/glm_trading/indicators.py` | RSI, SMA, ATR and oil features, computed as of the Decision Date |
-| `src/glm_trading/prompts/*.md` | The exact prompts (versioned, frozen before the Test Period) |
-| `src/glm_trading/evidence.py`, `pipeline.py` | Evidence extraction, quote verification, fundamental check; the weekly loop |
-| `src/glm_trading/risk.py`, `backtest.py` | Decision rules (default long, R1, R2, dip, R3); simulator with costs, buy-and-hold |
-| `src/glm_trading/evaluate.py` | Metrics, look-ahead audit, figures |
-| `data/edgar/` | Filing index and extracted filing text (SEC, public domain) |
-| `runs/v2/<period>/` | Decision log, trades, equity curves, LLM call log, summary (v1 runs in `runs/v1/`) |
-| `runs/llm_cache/`, `runs/v2/evidence/` | Every model request and response; per-filing extracted facts |
-| `tests/` | Unit tests and an end-to-end test with a fake LLM |
-
-## Data provenance and licensing
-
-- **SEC EDGAR** filings are public domain and are committed.
-  - Requests send the `SEC_USER_AGENT` from `.env`.
-  - SEC policy asks for a real contact address there.
-- **Yahoo Finance** prices (via `yfinance`) are for personal use, so they are **not** committed.
-  - `glm-trading fetch` re-downloads them into `data/cache/`.
-  - The data window is fixed in `config.py`: 2025-10-01 to 2026-11-30.
-- **Secrets:** no API key is stored in the repository. `.env` is git-ignored.

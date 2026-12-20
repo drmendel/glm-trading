@@ -1,0 +1,49 @@
+{
+ "filing_id": "0001418135-25-000131",
+ "form": "8-K",
+ "accepted_utc": "2025-11-25T13:59:43.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper announced the appointment of Anthony DiSilvestro as CFO and the departure of Sudhanshu Priyadarshi. The filing details the new CFO's compensation package and the outgoing executive's transition arrangements.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Anthony DiSilvestro was appointed Chief Financial Officer effective November 25, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointment of Anthony DiSilvestro as Chief Financial Officer"
+  },
+  {
+   "id": "F2",
+   "statement": "Sudhanshu Priyadarshi ceased serving as CFO and President, International on November 25, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "is no longer serving in these roles"
+  },
+  {
+   "id": "F3",
+   "statement": "The new CFO will receive an annual base salary of $1,000,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "annual base salary of $1,000,000"
+  },
+  {
+   "id": "F4",
+   "statement": "He will also receive a one-time restricted stock unit grant valued at $8,000,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "grant date value of $8,000,000"
+  },
+  {
+   "id": "F5",
+   "statement": "Priyadarshi will be paid an advisory services fee of up to $500,000.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "advisory services fee of up to $500,000"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "19ae898c139890e7c80e0f62815d4e3d9d26bcbe136ce785570b9d9712120bc7"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "filing_id": "0001552781-24-000487",
+ "form": "8-K",
+ "accepted_utc": "2024-08-14T20:14:08.000Z",
+ "ok": true,
+ "summary": "The Coca‑Cola Company completed a $3.0 billion dollar‑denominated notes offering, adding $1.65 billion of 5.400% notes outstanding. Proceeds may be used for tax litigation and a contingent payment related to the fairlife acquisition.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On August 14, 2024, the Company completed a public offering of $750 million of 4.650% notes due 2034.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "completed its previously announced public offering of $750,000,000"
+  },
+  {
+   "id": "F2",
+   "statement": "The Company issued $1.5 billion of 5.200% notes due 2055.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$1,500,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F3",
+   "statement": "The Company issued $750 million of 5.400% notes due 2064.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$750,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F4",
+   "statement": "After the issuance, $1.65 billion of 5.400% notes due 2064 were outstanding.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "$1,650,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F5",
+   "statement": "Proceeds may be used to fund the Company’s ongoing tax litigation with the United States IRS.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "ongoing tax litigation with the United States"
+  },
+  {
+   "id": "F6",
+   "statement": "Proceeds may also cover the final contingent consideration payment in 2025 for the fairlife acquisition.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "final contingent consideration payment in 2025"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "35ec014dc3ac59f5f4963b513eb1f95dcfddf5a861267b48726eb794e7eee298"
+ ]
+}

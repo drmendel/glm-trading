@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-24-000013",
+ "form": "8-K",
+ "accepted_utc": "2024-04-30T10:58:54.000Z",
+ "ok": true,
+ "summary": "The Form 8‑K reports that a press release (Exhibit 99.1) contains The Coca‑Cola Company's first‑quarter 2024 financial results, but the filing text does not provide any specific figures or other material events. No actionable financial or operational details are disclosed in the filing itself.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e521d5dbc801be279c8466077374ada1caf313898dc70f2d3918f9f6b52872d3"
+ ]
+}

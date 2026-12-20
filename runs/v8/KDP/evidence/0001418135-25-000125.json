@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001418135-25-000125",
+ "form": "10-Q",
+ "accepted_utc": "2025-10-27T21:39:53.000Z",
+ "ok": true,
+ "summary": "KDP announced a large €16.2 billion bridge loan for the pending JDE Peet’s acquisition and saw its credit rating outlook moved to review and CreditWatch Negative. The quarter delivered double‑digit sales growth but higher interest expense and new financing arrangements could pressure the stock.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In the third quarter of 2025, the company has a bridge loan facility of up to €16.2 billion that remains undrawn.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "aggregate amount not to exceed €16.2 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "Moody's placed KDP ratings under review for downgrade, indicating a potential credit downgrade.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Moody's placed KDP ratings under review"
+  },
+  {
+   "id": "F3",
+   "statement": "S&P has placed KDP on CreditWatch Negative, signaling possible rating pressure.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "S&P has placed KDP on CreditWatch Negative"
+  },
+  {
+   "id": "F4",
+   "statement": "The company agreed to issue and sell 3 million convertible preferred shares for $3 billion, which could dilute existing shareholders.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "issuance and sale of 3 million shares"
+  },
+  {
+   "id": "F5",
+   "statement": "Under the JV Commitment Letter, KDP will receive $4 billion in cash for a 49% stake in the Pod Manufacturing JV, reducing cash available for other uses.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "$4 billion in cash"
+  },
+  {
+   "id": "F6",
+   "statement": "Interest expense, net increased 77.4% to $188 million in the third quarter of 2025, reflecting higher debt costs.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "interest expense, net increased 77.4%"
+  },
+  {
+   "id": "F7",
+   "statement": "Net sales were $4,306 million in the third quarter of 2025, up 10.7% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 4,306"
+  },
+  {
+   "id": "F8",
+   "statement": "Net income was $662 million in the third quarter of 2025, up 7.5% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 662"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5755440d8e9b68c2ff69d83af821678631a0ef1437e23039056bd9d8e12106d4"
+ ]
+}

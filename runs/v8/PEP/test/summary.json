@@ -1,0 +1,102 @@
+{
+  "period": "test",
+  "evaluation": [
+    "2024-07-08",
+    "2026-01-05"
+  ],
+  "strategy": {
+    "total_return": 0.0655780732162059,
+    "cagr": 0.04340601649531428,
+    "ann_volatility": 0.0016111225077290962,
+    "sharpe": -0.5706631877446763,
+    "sharpe_zero_rf": 26.425731953671942,
+    "max_drawdown": 0.0,
+    "hit_rate": null,
+    "turnover": 0.0,
+    "costs": 0.0,
+    "orders": 0,
+    "avg_exposure": 0.0
+  },
+  "buy_and_hold": {
+    "total_return": -0.08045293217741567,
+    "cagr": -0.054563025204155235,
+    "ann_volatility": 0.1999211831335872,
+    "sharpe": -0.39461325856213075,
+    "sharpe_zero_rf": -0.1816898480779906,
+    "max_drawdown": -0.2615170947467217,
+    "hit_rate": 0.4358974358974359,
+    "turnover": 1.3119563887924874,
+    "costs": 18.67,
+    "orders": 2
+  },
+  "dividends": {
+    "strategy": 0.0,
+    "buy_and_hold": 510.59
+  },
+  "interest": {
+    "strategy": 655.78,
+    "buy_and_hold": 14.64
+  },
+  "round_trips": 0,
+  "decisions": {
+    "n_decisions": 78,
+    "final_counts": {
+      "HOLD": 78
+    },
+    "rules_fired_counts": {
+      "R3": 4
+    },
+    "assessments": {
+      "NO": 10,
+      "YES": 4
+    },
+    "event_types": {
+      "financing": 5,
+      "guidance": 4,
+      "management": 2,
+      "capital_return": 1,
+      "accounting": 1,
+      "operating_results": 1
+    },
+    "weeks_in_stock": 0
+  },
+  "llm_layer": {
+    "filings": 39,
+    "facts_grounded": 127,
+    "facts_total": 152,
+    "answers_total": 53,
+    "answers_valid_first_try": 53,
+    "answers_valid": 53,
+    "weekly_checks": 14,
+    "abstained": 0,
+    "uncertain": 0,
+    "vetoes": [
+      {
+        "decision_date": "2024-07-12",
+        "next_week": 0.01958,
+        "changed_position": false
+      },
+      {
+        "decision_date": "2024-10-11",
+        "next_week": -0.00286,
+        "changed_position": false
+      },
+      {
+        "decision_date": "2025-04-25",
+        "next_week": 0.00105,
+        "changed_position": false
+      },
+      {
+        "decision_date": "2025-07-18",
+        "next_week": -0.0028,
+        "changed_position": false
+      }
+    ],
+    "calls": 53,
+    "median_latency_s": 47.1,
+    "total_latency_s": 3315.4400000000005,
+    "prompt_tokens": 302610,
+    "completion_tokens": 70505
+  },
+  "lookahead_audit_problems": []
+}

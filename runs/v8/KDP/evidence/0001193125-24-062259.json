@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001193125-24-062259",
+ "form": "8-K",
+ "accepted_utc": "2024-03-07T21:38:54.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper issued $3.0 billion of senior unsecured notes in an underwritten offering on March 7 2024. The issuance creates a direct financial obligation and includes both fixed‑rate and floating‑rate series guaranteed by its subsidiaries.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company issued $3.0 billion of senior unsecured notes on March 7 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "issued $3.0 billion aggregate principal amount"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "556a60ce426a9292cda151a5b47c23422743733e386893c9cb38149c3eaae548"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001418135-25-000103",
+ "form": "10-Q",
+ "accepted_utc": "2025-07-24T13:06:23.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper issued $2 billion of senior unsecured notes and reported higher sales, income and EPS in Q2 2025. The company also declared a $0.46 per‑share dividend, maintains a $4 billion share‑repurchase program and completed the Dyla acquisition.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In the second quarter of 2025, the company issued $2 billion of senior unsecured notes.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "issuance of an aggregate principal amount of $2 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "Net sales rose to $4,163 million in the second quarter of 2025, up from $3,922 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 4,163"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income increased to $547 million in the second quarter of 2025, compared with $515 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 547"
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share grew to $0.40 in the second quarter of 2025, up from $0.38 a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted EPS increased 5.3% to $0.40"
+  },
+  {
+   "id": "F5",
+   "statement": "Interest expense, net fell to $180 million in the second quarter of 2025, down 11.8% from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Interest expense, net decreased 11.8% to $180"
+  },
+  {
+   "id": "F6",
+   "statement": "The board declared a dividend of $0.46 per share for the first six months of 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "declared total dividends of $0.46"
+  },
+  {
+   "id": "F7",
+   "statement": "The company maintains a share repurchase program of up to $4 billion through December 31 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "share repurchase program, ending December 31, 2025, of up to $4 billion"
+  },
+  {
+   "id": "F8",
+   "statement": "In the second quarter of 2025, KDP completed the acquisition of Dyla.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "completed the Dyla acquisition"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "217e0936cf9be89612f0ca7c18f77198a762e45177d8a33cf72c78c4d6758bfb"
+ ]
+}

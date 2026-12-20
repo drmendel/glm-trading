@@ -1,0 +1,13 @@
+{
+ "filing_id": "0001418135-24-000068",
+ "form": "8-K",
+ "accepted_utc": "2024-06-14T20:06:19.000Z",
+ "ok": true,
+ "summary": "The 8‑K reports the results of the June 10, 2024 annual meeting, including election of directors, approval of an executive‑compensation advisory, auditor ratification and a rejected plastic‑packaging proposal. No financial figures, guidance, or material transactions were disclosed.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d243a9820d655a73c29dc05fe3269b5062105327740d9c9acbb1eaf90935d7bc"
+ ]
+}

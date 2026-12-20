@@ -1,0 +1,42 @@
+{
+ "filing_id": "0000077476-23-000046",
+ "form": "10-Q",
+ "accepted_utc": "2023-07-12T22:08:59.000Z",
+ "ok": true,
+ "summary": "The 10‑Q reports that PepsiCo continued its ERP implementation with no adverse effect on internal controls and provides details on recent share repurchases and new credit agreements. The filing also notes the ongoing $10 billion share repurchase program through 2026.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "During the 12 weeks ended June 17, 2023, PepsiCo repurchased 1.6 million shares at an average price of $185.70 per share, totaling about $8.0 billion.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total 1.6 $ 185.70 1.6 $ 8,034"
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo entered into a 364‑day credit agreement on May 26, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "364 Day Credit Agreement, dated as of May 26, 2023"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo entered into a five‑year credit agreement on May 26, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Five Year Credit Agreement, dated as of May 26, 2023"
+  },
+  {
+   "id": "F4",
+   "statement": "The $10 billion share repurchase program authorized in February 2022 remains in effect through February 2026.",
+   "category": "shareholder_returns",
+   "direction": "neutral",
+   "quote": "$10 billion share repurchase program authorized"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "3f2c16f1e98bc8c1437aeff5a35cd152a8e9ff9e614570e1e98c26ff739e4325"
+ ]
+}

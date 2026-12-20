@@ -1,0 +1,95 @@
+{
+ "filing_id": "0000317540-25-000022",
+ "form": "8-K",
+ "accepted_utc": "2025-02-20T21:09:53.000Z",
+ "ok": true,
+ "summary": "The Compensation Committee approved cash awards totaling $5.3 million to five senior officers on February 18, 2025. The awards range from $350,000 to $4.25 million.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Compensation Committee approved a $4,250,000 cash award to J. Frank Harrison, III on February 18, 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "in the amounts of $4,250,000"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "The Compensation Committee approved an achievement recognition award cash payment of $4.25 million to J. Frank Harrison, III on February 18 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "J. Frank Harrison, III, $4,250,000",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F2",
+   "statement": "The Compensation Committee approved an achievement recognition award cash payment of $350 thousand to F. Scott Anthony on February 18 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "F. Scott Anthony, $350,000",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "The Compensation Committee approved an achievement recognition award cash payment of $1.00 million to David M. Katz on February 18 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "David M. Katz, $1,000,000",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "The Compensation Committee approved an achievement recognition award cash payment of $350 thousand to Robert G. Chambless on February 18 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "Robert G. Chambless, $350,000",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "The Compensation Committee approved an achievement recognition award cash payment of $350 thousand to E. Beauregarde Fisher III on February 18 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "E. Beauregarde Fisher III, $350,000",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F2",
+   "statement": "The Compensation Committee approved a $350,000 cash award to F. Scott Anthony on February 18, 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "in the amounts of $350,000",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "The Compensation Committee approved a $1,000,000 cash award to David M. Katz on February 18, 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "in the amounts of $1,000,000",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "The Compensation Committee approved a $350,000 cash award to Robert G. Chambless on February 18, 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "in the amounts of $350,000",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "The Compensation Committee approved a $350,000 cash award to E. Beauregarde Fisher III on February 18, 2025.",
+   "category": "management_governance",
+   "direction": "negative",
+   "quote": "in the amounts of $350,000",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "ab28c1b599307ff5782c43580e7d629661fbb55e2c18918e7af65057ed9ed213",
+  "140d461f4697e9aa5a6a474bc2c1954d1f39de673c5bdffc7daaef75c8669f3b"
+ ]
+}

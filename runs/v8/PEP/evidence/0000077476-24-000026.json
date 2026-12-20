@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000077476-24-000026",
+ "form": "8-K",
+ "accepted_utc": "2024-05-03T20:22:18.000Z",
+ "ok": true,
+ "summary": "PepsiCo filed an 8‑K reporting the results of its 2024 Annual Meeting of Shareholders, including the amendment and restatement of its Long‑Term Incentive Plan and the election of directors. No financial results, charges, lawsuits, executive departures, or other price‑moving events were disclosed.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "d1d13963eeb4c5f1ec2493aada81118aa04f3d63983eaa6c73d331e10f33baac"
+ ]
+}

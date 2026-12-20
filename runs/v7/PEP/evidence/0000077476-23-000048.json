@@ -1,0 +1,75 @@
+{
+ "filing_id": "0000077476-23-000048",
+ "form": "8-K",
+ "accepted_utc": "2023-07-12T22:12:15.000Z",
+ "ok": true,
+ "summary": "PepsiCo raised its full‑year organic revenue growth outlook to 10% and core constant‑currency EPS growth to 12%, and reported strong Q2 2023 results with higher revenue, operating profit and net income. The company also noted lower impairment charges, issued new long‑term debt and reduced share repurchases.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Full‑year organic revenue guidance increased to 10% from 8% for FY2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "full-year organic revenue to increase 10 percent"
+  },
+  {
+   "id": "F2",
+   "statement": "Core constant‑currency EPS guidance increased to 12% from 9% for FY2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "core constant currency EPS to increase 12 percent"
+  },
+  {
+   "id": "F3",
+   "statement": "Q2 2023 net revenue was $22,322 million, up from $20,225 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Revenue $ 22,322 $ 20,225"
+  },
+  {
+   "id": "F7",
+   "statement": "PepsiCo issued $2,986 million of long‑term debt during the quarter.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Proceeds from issuances of long-term debt 2,986"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Q2 2023 operating profit was $3,659 million, up from $2,077 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating Profit $ 3,659 $ 2,077",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "Q2 2023 net income was $2,748 million, up from $1,429 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 2,748 $ 1,429",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "Impairment of intangible assets in Q2 2023 was $1,359 million, down from $1,601 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Impairment of intangible assets — 1,359",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Share repurchases of common stock were $453 million, lower than $699 million in the prior period.",
+   "category": "shareholder_returns",
+   "direction": "negative",
+   "quote": "Share repurchases - common 453",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "f9c8515486e3a98d942219c1b29d6174cd39813ef421efc67f0fe89d3ddbfcce"
+ ]
+}

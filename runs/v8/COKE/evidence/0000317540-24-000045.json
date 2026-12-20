@@ -1,0 +1,67 @@
+{
+ "filing_id": "0000317540-24-000045",
+ "form": "8-K",
+ "accepted_utc": "2024-07-31T20:12:17.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported second‑quarter 2024 results showing higher sales, profit and earnings per share. The company also issued $1.2 billion of bonds and paid $159 million in dividends.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $1,795.9 million in the second quarter of 2024, up 3.3% from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 1,795,943"
+  },
+  {
+   "id": "F4",
+   "statement": "Net income was $172.8 million in the second quarter of 2024, up $50.5 million from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 172,812"
+  },
+  {
+   "id": "F5",
+   "statement": "Basic net income per share was $18.57 in the second quarter of 2024, up from $13.05 a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Basic net income per share: Common Stock $ 18.57"
+  },
+  {
+   "id": "F7",
+   "statement": "Proceeds from bond issuance were $1.2 billion in the first half of 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Proceeds from bond issuance $ 1,200,000"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Gross profit was $716.7 million in the second quarter of 2024, up 7% from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit $ 716,710",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F3",
+   "statement": "Income from operations was $259.1 million in the second quarter of 2024, up 11% from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations $ 259,140",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "The company paid cash dividends of $159.4 million in the first half of 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Cash dividends paid $ 159,353",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "a25ebc7594ca39ee305dd36fa74d073b6ab873e1130812e8210c8a4e85b83527"
+ ]
+}

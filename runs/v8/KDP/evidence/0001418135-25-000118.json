@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001418135-25-000118",
+ "form": "8-K",
+ "accepted_utc": "2025-10-27T10:20:22.000Z",
+ "ok": true,
+ "summary": "KDP reported Q3 2025 results with net sales of $4.3 billion, up 10.7% YoY, and raised its full‑year net‑sales outlook to high‑single‑digit growth. The filing also disclosed a $718 million goodwill impairment, $225 million GHOST termination fees and $2.0 billion of new debt.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "KDP now expects fiscal 2025 constant currency net sales growth in a high‑single‑digit range, revised from a mid‑single‑digit outlook.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "expects fiscal 2025 constant currency net sales growth"
+  },
+  {
+   "id": "F2",
+   "statement": "The company's outlook for Adjusted diluted EPS growth in a high‑single‑digit range is unchanged.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "outlook for Adjusted diluted EPS growth"
+  },
+  {
+   "id": "F3",
+   "statement": "Q3 2025 net sales were $4.31 billion, up 10.7% year over year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 4,306"
+  },
+  {
+   "id": "F4",
+   "statement": "GAAP operating income increased 10.3% to $995 million in the third quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "operating income increased 10.3% to $995 million"
+  },
+  {
+   "id": "F5",
+   "statement": "GAAP net income was $662 million, up 7.5% from the prior year quarter.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 662"
+  },
+  {
+   "id": "F6",
+   "statement": "Impairment of goodwill and other intangible assets of $718 million was recorded.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Impairment of goodwill and other intangible assets 718"
+  },
+  {
+   "id": "F7",
+   "statement": "Termination fees for distribution rights related to GHOST amounted to $225 million.",
+   "category": "prices_realized",
+   "direction": "negative",
+   "quote": "Termination fees for distribution rights related to GHOST 225"
+  },
+  {
+   "id": "F8",
+   "statement": "Proceeds from issuance of Notes totaled $2.0 billion.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Proceeds from issuance of Notes $ 2,000"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "28201ba1479e8971c2c03cee59e6521cd0f3baef0b4d76ef6c9aaddd44f8b9fc"
+ ]
+}

@@ -39,9 +39,9 @@ class PromptsChangedError(RuntimeError):
 
 
 def check_lock(path: Path) -> None:
-    """The Test Period may only run with the prompts frozen after the Design Period."""
+    """The Test Period may only run with the prompts frozen after development."""
     if not path.exists():
-        raise PromptsChangedError(f"{path} missing: run `glm-trading freeze` after the Design Period")
+        raise PromptsChangedError(f"{path} missing: run `glm-trading freeze` after prompt development")
     locked = json.loads(path.read_text())
     changed = [n for n, h in fingerprint().items() if locked.get(n) != h]
     if changed:

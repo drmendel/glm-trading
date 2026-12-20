@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000021344-23-000051",
+ "form": "8-K",
+ "accepted_utc": "2023-10-20T20:05:33.000Z",
+ "ok": true,
+ "summary": "The Company filed a Form 8‑K announcing the adoption of amended and restated bylaws effective October 19, 2023. No financial results, guidance, charges, executive changes, or other price‑moving events were disclosed.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ccfb67f503de30d785a0491b52e44fe4050598f619f39baa46e7bf60e2504ad2"
+ ]
+}

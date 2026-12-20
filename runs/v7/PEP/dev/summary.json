@@ -1,0 +1,85 @@
+{
+  "period": "dev",
+  "evaluation": [
+    "2023-07-10",
+    "2024-07-08"
+  ],
+  "strategy": {
+    "total_return": 0.007780787550582424,
+    "cagr": 0.007807611326762887,
+    "ann_volatility": 0.03437155201466277,
+    "sharpe": -1.2784782558401613,
+    "sharpe_zero_rf": 0.24352483821943535,
+    "max_drawdown": -0.03181903384624085,
+    "hit_rate": 0.3333333333333333,
+    "turnover": 2.9486127003931726,
+    "costs": 29.56,
+    "orders": 6,
+    "avg_exposure": 0.08701155378486056
+  },
+  "buy_and_hold": {
+    "total_return": -0.0872634935422244,
+    "cagr": -0.08754964436159862,
+    "ann_volatility": 0.16444676889468854,
+    "sharpe": -0.7953578104239418,
+    "sharpe_zero_rf": -0.4751991204241515,
+    "max_drawdown": -0.16830509389668613,
+    "hit_rate": 0.4807692307692308,
+    "turnover": 1.9998942942372873,
+    "costs": 18.84,
+    "orders": 2
+  },
+  "dividends": {
+    "strategy": 0.0,
+    "buy_and_hold": 279.51
+  },
+  "interest": {
+    "strategy": 481.22,
+    "buy_and_hold": 6.97
+  },
+  "round_trips": 3,
+  "decisions": {
+    "n_decisions": 52,
+    "final_counts": {
+      "HOLD": 46,
+      "BUY": 3,
+      "SELL": 3
+    },
+    "rules_fired_counts": {
+      "R1": 35,
+      "R4": 23,
+      "R3": 9
+    },
+    "assessments": {
+      "NOT_RELEVANT": 41,
+      "NO": 10
+    },
+    "event_types": {
+      "none": 41,
+      "management": 3,
+      "financing": 3,
+      "operating_results": 2,
+      "capital_return": 1,
+      "legal_regulatory": 1
+    },
+    "weeks_in_stock": 9
+  },
+  "llm_layer": {
+    "filings": 15,
+    "facts_grounded": 42,
+    "facts_total": 56,
+    "answers_total": 66,
+    "answers_valid_first_try": 66,
+    "answers_valid": 66,
+    "weekly_checks": 51,
+    "abstained": 41,
+    "uncertain": 0,
+    "vetoes": [],
+    "calls": 66,
+    "median_latency_s": 15.67,
+    "total_latency_s": 1718.47,
+    "prompt_tokens": 198221,
+    "completion_tokens": 40645
+  },
+  "lookahead_audit_problems": []
+}

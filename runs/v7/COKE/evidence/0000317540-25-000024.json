@@ -1,0 +1,74 @@
+{
+ "filing_id": "0000317540-25-000024",
+ "form": "8-K",
+ "accepted_utc": "2025-02-20T21:13:04.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported strong fourth‑quarter results, with net sales, operating income and net income all rising year over year. The company also raised its dividend, repurchased $626 million of stock, but took on more debt, increasing long‑term borrowings to $1.44 billion.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales in the fourth quarter of 2024 were $1,746.5 million, up from $1,631.0 million in the same quarter a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 1,746,495 $ 1,630,956"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income in the fourth quarter of 2024 was $178.9 million, up from $75.8 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 178,948 $ 75,836"
+  },
+  {
+   "id": "F4",
+   "statement": "The company increased its annualized regular dividend to $10 per share in 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "increased our annualized regular dividend to $10"
+  },
+  {
+   "id": "F5",
+   "statement": "It repurchased approximately $626 million of its common stock during 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "repurchased approximately $626 million of"
+  },
+  {
+   "id": "F6",
+   "statement": "Capital expenditures for fiscal year 2024 were $371 million.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "invested $371 million in capital expenditures"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Income from operations in the fourth quarter of 2024 was $218.7 million, an increase from $178.5 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations $ 218,749 $ 178,467",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Long-term debt rose to $1.44 billion at year‑end 2024 from $599 million a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Long-term debt $ 1,436,649 $ 599,159",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Interest expense (income), net increased to $3.997 million in 2024 from $3.684 million in 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Interest expense (income), net $ 3,997 $ 3,684",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "4416c4e8173a7b587841980bdbf7e487149bc03825ad849965f23a643b19dce3"
+ ]
+}

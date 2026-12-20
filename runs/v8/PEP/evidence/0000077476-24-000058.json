@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000077476-24-000058",
+ "form": "8-K",
+ "accepted_utc": "2024-12-11T21:34:10.000Z",
+ "ok": true,
+ "summary": "PepsiCo announced the appointment of Christine E. Tammara as Senior Vice President and Controller, succeeding Marie T. Gallagher who will retire on May 3, 2025. No compensation arrangements have been entered into for Ms. Tammara.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Christine E. Tammara was appointed Senior Vice President and Controller, succeeding Marie T. Gallagher who will retire on May 3, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointment on November 20, 2024, of Christine E. Tammara"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "58fb3818fa38b010f3663026e1d48c9c270f6def491837d1a3676c3ac8bb6ee0"
+ ]
+}

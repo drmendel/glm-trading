@@ -1,0 +1,93 @@
+{
+  "period": "test",
+  "evaluation": [
+    "2024-07-08",
+    "2026-01-05"
+  ],
+  "strategy": {
+    "total_return": 0.0893038958351553,
+    "cagr": 0.05889058322777663,
+    "ann_volatility": 0.1253834109322619,
+    "sharpe": 0.18016138930606831,
+    "sharpe_zero_rf": 0.5197562458041964,
+    "max_drawdown": -0.08514612927656418,
+    "hit_rate": 0.42105263157894735,
+    "turnover": 2.7135991830689434,
+    "costs": 42.54,
+    "orders": 4,
+    "avg_exposure": 0.47540957446808507
+  },
+  "buy_and_hold": {
+    "total_return": 0.13027755878111424,
+    "cagr": 0.08537170951728656,
+    "ann_volatility": 0.16115432843515254,
+    "sharpe": 0.3252012943521538,
+    "sharpe_zero_rf": 0.5895885260908627,
+    "max_drawdown": -0.15369221510942888,
+    "hit_rate": 0.46153846153846156,
+    "turnover": 1.2689738609357601,
+    "costs": 20.82,
+    "orders": 2
+  },
+  "dividends": {
+    "strategy": 230.77,
+    "buy_and_hold": 472.87
+  },
+  "interest": {
+    "strategy": 356.8,
+    "buy_and_hold": 13.38
+  },
+  "round_trips": 2,
+  "decisions": {
+    "n_decisions": 78,
+    "final_counts": {
+      "HOLD": 74,
+      "BUY": 2,
+      "NO_TRADE": 1,
+      "SELL": 1
+    },
+    "rules_fired_counts": {
+      "R1": 2,
+      "R3": 1,
+      "R4": 1,
+      "R2": 1
+    },
+    "assessments": {
+      "NO": 12,
+      "YES": 1,
+      "UNCERTAIN": 1
+    },
+    "event_types": {
+      "management": 7,
+      "operating_results": 3,
+      "accounting": 2,
+      "financing": 1,
+      "legal_regulatory": 1
+    },
+    "weeks_in_stock": 38
+  },
+  "llm_layer": {
+    "filings": 39,
+    "facts_grounded": 113,
+    "facts_total": 118,
+    "answers_total": 53,
+    "answers_valid_first_try": 53,
+    "answers_valid": 53,
+    "weekly_checks": 14,
+    "abstained": 1,
+    "uncertain": 1,
+    "vetoes": [
+      {
+        "decision_date": "2024-08-02",
+        "next_week": -0.00783,
+        "changed_position": false
+      }
+    ],
+    "calls": 53,
+    "median_latency_s": 48.64,
+    "total_latency_s": 2761.15,
+    "prompt_tokens": 242592,
+    "completion_tokens": 58519
+  },
+  "lookahead_audit_problems": []
+}

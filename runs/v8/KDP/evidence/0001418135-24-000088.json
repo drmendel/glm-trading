@@ -1,0 +1,56 @@
+{
+ "filing_id": "0001418135-24-000088",
+ "form": "8-K",
+ "accepted_utc": "2024-10-24T13:22:08.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper announced a $990 million cash acquisition of GHOST Lifestyle, to be financed partly with a new term loan and exposing the company to up to $250 million in distributor termination fees and a $39.6 million reverse termination fee. The transaction is expected to be neutral to modestly accretive to adjusted EPS starting in 2025.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Buyer will pay approximately $990 million in cash at the closing of the transaction.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "pay aggregate consideration at the Closing of approximately $990 million"
+  },
+  {
+   "id": "F2",
+   "statement": "Buyer may incur up to $250 million in distributor termination fees.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "bear the cost of up to $250 million"
+  },
+  {
+   "id": "F3",
+   "statement": "If the deal is terminated due to antitrust, Buyer must pay a $39.6 million reverse termination fee.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "reverse termination fee of $39.6 million"
+  },
+  {
+   "id": "F4",
+   "statement": "Closing consideration will be financed in whole or in part by a new term loan, increasing debt.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "financed in whole or in part by a new term loan"
+  },
+  {
+   "id": "F5",
+   "statement": "The transaction is expected to be neutral to modestly accretive to adjusted EPS starting in 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "neutral to modestly accretive to adjusted EPS"
+  },
+  {
+   "id": "F6",
+   "statement": "Buyer will initially purchase a 60% stake in GHOST, with the remaining 40% to be acquired in 2028.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "initially purchase a 60% stake"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "5b731175d4f7d899411a1214a0c8b66ad71c1fdb48a624f9e2ed201ec6545ef8"
+ ]
+}

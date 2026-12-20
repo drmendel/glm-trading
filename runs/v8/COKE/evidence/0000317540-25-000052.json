@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000317540-25-000052",
+ "form": "8-K",
+ "accepted_utc": "2025-04-30T20:12:11.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported Q1 2025 results showing declines in sales, operating income and net income, while cash increased. The filing also disclosed a $42.7 million fair‑value charge and higher SG&A expenses.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $1,579,977 thousand in the first quarter of 2025, down from $1,591,626 thousand a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net sales $ 1,579,977"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income was $103,611 thousand in the first quarter of 2025, down from $165,741 thousand a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income $ 103,611"
+  },
+  {
+   "id": "F4",
+   "statement": "Fair value adjustment of acquisition related contingent consideration was $42,728 thousand in the first quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Fair value adjustment of acquisition related contingent consideration 42,728"
+  },
+  {
+   "id": "F5",
+   "statement": "Selling, delivery and administrative expenses increased $12.1 million, or 2.9%, in the first quarter of 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "increased $12.1 million, or 2.9%"
+  },
+  {
+   "id": "F6",
+   "statement": "Cash and cash equivalents were $1,151,805 thousand at the end of the first quarter of 2025, up from $1,135,824 thousand a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Cash and cash equivalents $ 1,151,805"
+  },
+  {
+   "id": "F7",
+   "statement": "Current portion of debt was $349,781 thousand in the first quarter of 2025, essentially unchanged from $349,699 thousand a year earlier.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Current portion of debt $ 349,781"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Income from operations was $189,820 thousand in the first quarter of 2025, a decline from $215,406 thousand a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Income from operations $ 189,820",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F8",
+   "statement": "Gross profit was $627,104 thousand in the first quarter of 2025, down from $640,559 thousand a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Gross profit $ 627,104",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "8e873df780f82b5698c28a1ea52ed6147fcf987753a8d8ff4f89b0889c75264b"
+ ]
+}

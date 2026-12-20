@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000317540-24-000008",
+ "form": "8-K",
+ "accepted_utc": "2024-02-21T21:14:37.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported higher sales and operating income in both the fourth quarter and full year 2023, but net income fell due to pension and fair‑value charges. The company also recorded a $112.8 million pension settlement expense and a $159.4 million fair‑value adjustment.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $1.631 billion in the fourth quarter of 2023, up 3.7% from the fourth quarter of 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 1,630,956 $ 1,572,795"
+  },
+  {
+   "id": "F3",
+   "statement": "Income from operations was $178.5 million in the fourth quarter of 2023, up 3.3% from the same quarter a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations 178,467 172,839"
+  },
+  {
+   "id": "F5",
+   "statement": "Net income was $75.8 million in the fourth quarter of 2023, down $42.6 million from the fourth quarter of 2022.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income $ 75,836 $ 118,445"
+  },
+  {
+   "id": "F6",
+   "statement": "Net income was $408.4 million for fiscal year 2023, down $21.8 million from fiscal year 2022.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net income $ 408,375 $ 430,158"
+  },
+  {
+   "id": "F7",
+   "statement": "The company recorded a non-cash pension plan settlement expense of $112.8 million in fiscal year 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Pension plan settlement (benefit) expense (4,300) — 112,796 —"
+  },
+  {
+   "id": "F8",
+   "statement": "A fair value adjustment of acquisition-related contingent consideration added $159.4 million in fiscal year 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Fair value adjustment of acquisition related contingent consideration 159,354 32,301"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F2",
+   "statement": "Net sales were $6.654 billion for fiscal year 2023, up 7.3% from fiscal year 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 6,653,858 $ 6,200,957",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F4",
+   "statement": "Income from operations was $834.5 million for fiscal year 2023, up 30.2% from fiscal year 2022.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations $ 834,451 $ 641,047",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "32353d91b4ffd817a24b7d9d62ff29d82ffad20e2710b9cf501ceb380fa45025"
+ ]
+}

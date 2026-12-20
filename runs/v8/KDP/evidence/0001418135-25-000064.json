@@ -1,0 +1,35 @@
+{
+ "filing_id": "0001418135-25-000064",
+ "form": "8-K",
+ "accepted_utc": "2025-04-25T20:33:39.000Z",
+ "ok": true,
+ "summary": "The board approved the transition of Robert Gamgort to non‑employee chairman and expanded the board to ten directors, appointing Michael Van de Ven and Lawson Whiting as independent members. These governance changes are effective April 24, 2025.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Robert Gamgort will transition from Executive Chairman to non‑employee Chairman of the Board effective April 24, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Robert Gamgort's transition from the role of Executive Chairman"
+  },
+  {
+   "id": "F2",
+   "statement": "The Board increased its size to ten directors effective April 24, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "Board increased the size of the Board to ten directors"
+  },
+  {
+   "id": "F3",
+   "statement": "Michael Van de Ven and Lawson Whiting were appointed as independent directors, expanding the board to ten members effective April 24, 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointed Michael Van de Ven and Lawson Whiting as independent members"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e7990d055f52fbbe416871a56df1852a9a41cb0d947c8a4240328994b22589e8"
+ ]
+}

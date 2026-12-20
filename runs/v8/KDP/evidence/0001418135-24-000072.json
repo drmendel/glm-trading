@@ -1,0 +1,73 @@
+{
+ "filing_id": "0001418135-24-000072",
+ "form": "8-K",
+ "accepted_utc": "2024-07-25T11:04:36.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper reported Q2 2024 results, showing modest increases in net sales, operating income, net income and EPS, and reaffirmed its full‑year guidance. The company also issued $3 billion of notes, repurchased $1.1 billion of stock and paid $591 million in dividends.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales were $3.922 billion in the second quarter of 2024, up from $3.789 billion a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 3,922"
+  },
+  {
+   "id": "F2",
+   "statement": "Operating income was $861 million in the second quarter of 2024, up from $769 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations 861"
+  },
+  {
+   "id": "F3",
+   "statement": "Net income was $515 million in the second quarter of 2024, up from $503 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 515"
+  },
+  {
+   "id": "F6",
+   "statement": "Issued $3,000 million of senior unsecured notes in the second quarter of 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Proceeds from issuance of Notes 3,000"
+  },
+  {
+   "id": "F7",
+   "statement": "Repurchased $1,105 million of common stock in the second quarter of 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Repurchases of common stock (1,105)"
+  },
+  {
+   "id": "F8",
+   "statement": "Paid $591 million of cash dividends in the second quarter of 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Cash dividends paid (591)"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share were $0.38 in the second quarter of 2024, up from $0.36 a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted earnings per share: Basic $ 0.38",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F5",
+   "statement": "The company reaffirmed its full‑year 2024 guidance in the second quarter of 2024.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "reaffirmed its full year outlook",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "2b5fb7a660d40771fdd6ea53f643cefc5b336334b3e4fba2c44066e73061ca58"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "filing_id": "0000077476-24-000019",
+ "form": "8-K",
+ "accepted_utc": "2024-04-22T21:59:24.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported Q1 2024 net revenue of $18.3 billion, operating profit of $2.7 billion and EPS of $1.48, while announcing a 7% dividend increase and $1 billion of share repurchases. The quarter was impacted by a $167 million product recall charge and $108 million cash outflow for the recall.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Product recall-related impact of $167 million reduced operating profit in the quarter ended March 23, 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Product recall-related impact 167"
+  },
+  {
+   "id": "F2",
+   "statement": "Net revenue was $18,250 million in the quarter, up from $17,846 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Revenue $ 18,250 $ 17,846"
+  },
+  {
+   "id": "F4",
+   "statement": "Diluted earnings per share were $1.48 in the quarter, up from $1.40 a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "per common share $ 1.48"
+  },
+  {
+   "id": "F5",
+   "statement": "The company announced a 7 percent annualized dividend increase beginning with the June 2024 payment.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "7 percent annualized dividend increase"
+  },
+  {
+   "id": "F6",
+   "statement": "PepsiCo plans $1.0 billion of share repurchases as part of its 2024 cash‑return program.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "share repurchases of $1.0 billion"
+  },
+  {
+   "id": "F7",
+   "statement": "Proceeds from issuances of long‑term debt totaled $1,761 million in the quarter.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "Proceeds from issuances of long-term debt 1,761"
+  },
+  {
+   "id": "F8",
+   "statement": "Cash payments for product recall-related impact amounted to $108 million in the quarter.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Cash payments for product recall-related impact (108)"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F3",
+   "statement": "Operating profit was $2,717 million in the quarter, up from $2,629 million a year earlier.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Operating Profit $ 2,717 $ 2,629",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "79f897d31b185b6d02dfb725cf33fe7ae702e860828b6dda5dc6d02b315480ec"
+ ]
+}

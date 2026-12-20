@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000021344-25-000047",
+ "form": "8-K",
+ "accepted_utc": "2025-06-26T15:33:16.000Z",
+ "ok": true,
+ "summary": "The Coca‑Cola Company eliminated its Global Ventures operating segment effective January 1 2025, moving its Costa, innocent and doğadan businesses into the Europe, Middle East and Africa segment and reporting other related businesses in the appropriate geographic segments. The filing updates historical segment disclosures in the 2024 Form 10‑K.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Effective January 1 2025, The Coca‑Cola Company sunset its Global Ventures operating segment to streamline and simplify the Company’s operating structure.",
+   "category": "management_governance",
+   "direction": "positive",
+   "quote": "sunset its Global Ventures operating segment"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "fd5eff78c5d402b699f053d34a1f10eeb442721abab71f2a72e6ba8edffb87ee"
+ ]
+}

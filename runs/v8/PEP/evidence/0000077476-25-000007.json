@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000077476-25-000007",
+ "form": "10-K",
+ "accepted_utc": "2025-02-03T23:22:47.000Z",
+ "ok": true,
+ "summary": "The 10‑K filing consists mainly of exhibit listings and references without any disclosed financial results, guidance, charges, lawsuits, or executive changes. Consequently, there are no extractable facts that could move the share price.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "ffea4d0b6ac2f37390a35c905881532d68b06492a3131102d2a68c2e80759127"
+ ]
+}

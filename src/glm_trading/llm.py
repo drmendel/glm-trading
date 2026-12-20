@@ -48,7 +48,8 @@ def openai_transport(cfg: Config) -> Transport:
 
     def call(model: str, temperature: float, messages: list[dict], schema: dict) -> dict:
         # The university endpoint occasionally answers a valid request with a bare HTTP 400 or 5xx;
-        # the same request succeeds moments later, so retry server-side failures with backoff.
+        # the same request succeeds moments later, so retry server-side failures
+        # with backoff, and wait out its limit of 15 requests a minute.
         for attempt in range(5):
             try:
                 r = client.chat.completions.create(
@@ -58,7 +59,7 @@ def openai_transport(cfg: Config) -> Transport:
                     response_format={"type": "json_schema", "json_schema": {"name": "output", "strict": True, "schema": schema}},
                 )
                 break
-            except (openai.BadRequestError, openai.InternalServerError, openai.APIConnectionError):
+            except (openai.BadRequestError, openai.RateLimitError, openai.InternalServerError, openai.APIConnectionError):
                 if attempt == 4:
                     raise
                 time.sleep(15 * (attempt + 1))

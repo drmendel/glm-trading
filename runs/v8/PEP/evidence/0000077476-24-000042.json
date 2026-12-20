@@ -1,0 +1,28 @@
+{
+ "filing_id": "0000077476-24-000042",
+ "form": "10-Q",
+ "accepted_utc": "2024-07-10T21:52:44.000Z",
+ "ok": true,
+ "summary": "PepsiCo disclosed a new lawsuit in Baltimore alleging packaging-related claims, and reported share repurchases of 1.8 million shares at $172.87 average price during the quarter. No financial results or other material adverse events were detailed.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "On June 20, 2024, a lawsuit was filed against PepsiCo alleging littering, packaging defects and plastic pollution claims, with no damages amount specified.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "filed a lawsuit against PepsiCo"
+  },
+  {
+   "id": "F2",
+   "statement": "During the 12 weeks ended June 15, 2024, PepsiCo repurchased 1.8 million shares at an average price of $172.87.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total 1.8 $ 172.87"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "b9677c5bff2ff78a3cb363667556c650618d8d88f63df55a9b404ceca907cc82"
+ ]
+}

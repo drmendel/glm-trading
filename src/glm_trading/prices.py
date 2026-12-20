@@ -54,6 +54,23 @@ def fetch_rates(cfg: Config, refresh: bool = False) -> pd.Series:
     return pd.read_csv(path, index_col="Date", parse_dates=["Date"])["rate_pct"].sort_index() / 100
 
 
+def fetch_dividends(symbol: str, cfg: Config, refresh: bool = False) -> pd.Series:
+    """Cash dividend per share by ex-dividend date, split-adjusted like the prices, cached as CSV."""
+    path = cfg.cache_dir / f"{symbol}_dividends.csv"
+    if not path.exists() or refresh:
+        import yfinance as yf
+
+        out = yf.Ticker(symbol).history(
+            start=cfg.price_history_start.isoformat(), end=(cfg.data_end + timedelta(days=1)).isoformat(), auto_adjust=False
+        )["Dividends"].rename("dividend")
+        out = out[out > 0]
+        out.index = pd.to_datetime(out.index).tz_localize(None).normalize()
+        out.index.name = "Date"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        out.to_csv(path)
+    return pd.read_csv(path, index_col="Date", parse_dates=["Date"])["dividend"].sort_index()
+
+
 def load_prices_csv(path: Path) -> pd.DataFrame:
     df = pd.read_csv(path, index_col="Date", parse_dates=["Date"])
     return df.sort_index()

@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001418135-24-000007",
+ "form": "10-K",
+ "accepted_utc": "2024-02-22T14:06:02.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper reported a 5.4% increase in net sales to $14.8 billion and a 51.9% rise in net income to $2.2 billion for 2023, while its effective tax rate climbed to 20.9%. The company also declared a $0.830 dividend, repurchased $706 million of stock and named Tim Cofer as COO with a planned move to CEO in Q2 2024.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased $757 million, or 5.4%, to $14,814 million for the year ended December 31, 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 14,814 $ 14,057 $ 757"
+  },
+  {
+   "id": "F2",
+   "statement": "Net income attributable to KDP increased $745 million, or 51.9%, to $2,181 million for the year ended December 31, 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income attributable to KDP $ 2,181 $ 1,436 $ 745"
+  },
+  {
+   "id": "F3",
+   "statement": "Effective tax rate increased to 20.9% from 16.5% for the year ended December 31, 2023.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Effective tax rate 20.9 % 16.5 %"
+  },
+  {
+   "id": "F4",
+   "statement": "Impairment of intangible assets was $2 million for the year ended December 31, 2023.",
+   "category": "results",
+   "direction": "neutral",
+   "quote": "Impairment of intangible assets 2 477"
+  },
+  {
+   "id": "F5",
+   "statement": "Interest expense, net decreased $197 million to $496 million for the year ended December 31, 2023.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "Interest expense, net 496 693"
+  },
+  {
+   "id": "F6",
+   "statement": "Declared total dividend of $0.830 per share for 2023.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "total dividends of $0.830 per share"
+  },
+  {
+   "id": "F7",
+   "statement": "Repurchased and retired $706 million of common stock in 2023, leaving $2,915 million available under the program.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "repurchased and retired $706 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Appointed Tim Cofer as Chief Operating Officer, with an expected transition to CEO in the second quarter of 2024.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "appointed Tim Cofer as Chief Operating Officer"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "b0ced24538ff3959ac3728e367061e5456a1f1baf919375e5706af68000d5d3b"
+ ]
+}

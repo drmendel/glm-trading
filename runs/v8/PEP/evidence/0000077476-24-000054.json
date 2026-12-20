@@ -1,0 +1,70 @@
+{
+ "filing_id": "0000077476-24-000054",
+ "form": "8-K",
+ "accepted_utc": "2024-10-07T21:49:45.000Z",
+ "ok": true,
+ "summary": "PepsiCo lowered its organic revenue growth outlook to a low‑single‑digit increase, down from the previously forecast approximately 4 percent growth, while raising its 2024 core constant‑currency EPS target to at least $8.15. The third‑quarter results showed declines in net revenue, operating profit and EPS, and the company recorded a $184 million recall‑related cash outflow and increased long‑term debt issuance.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo now expects a low‑single‑digit organic revenue growth, down from the previously forecast approximately 4 percent growth.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "previously approximately 4 percent"
+  },
+  {
+   "id": "F2",
+   "statement": "PepsiCo projects core constant‑currency EPS of at least $8.15 for 2024, up from $7.62 in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "core EPS of at least $8.15"
+  },
+  {
+   "id": "F3",
+   "statement": "Net revenue for the third quarter was $23,319 million, a decline from $23,453 million a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Net Revenue $ 23,319"
+  },
+  {
+   "id": "F4",
+   "statement": "Operating profit for the third quarter was $3,872 million, down from $4,015 million a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating Profit 3,872 4,015"
+  },
+  {
+   "id": "F5",
+   "statement": "Diluted earnings per share in the third quarter were $2.13, versus $2.24 a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "per common share $ 2.13"
+  },
+  {
+   "id": "F6",
+   "statement": "PepsiCo recorded a $184 million cash outflow related to a product recall in Quaker Foods North America.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Product recall-related impact 184"
+  },
+  {
+   "id": "F7",
+   "statement": "PepsiCo issued $4,014 million of long‑term debt in the quarter, up from $2,986 million in the prior year.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Proceeds from issuances of long-term debt 4,014"
+  },
+  {
+   "id": "F8",
+   "statement": "Senior Vice President and Controller Marie T. Gallagher announced her intent to retire, effective May 3 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "intent to retire from PepsiCo"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "2fd653b5a0cd6f788373354d363bfb9ebbb62635dad892841925a9432d379c63"
+ ]
+}

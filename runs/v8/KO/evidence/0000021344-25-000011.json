@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000021344-25-000011",
+ "form": "10-K",
+ "accepted_utc": "2025-02-20T20:17:12.000Z",
+ "ok": true,
+ "summary": "The company recorded a $760 million impairment on the BodyArmor trademark and net operating revenues rose 3% to $47.1 billion. Unit case volume grew modestly while bottling‑investments volume fell 23% and pension costs are set to rise sharply.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In 2024 the Company recorded an impairment charge of $760 million on the BodyArmor trademark.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "impairment charge of $760 million"
+  },
+  {
+   "id": "F2",
+   "statement": "Net operating revenues were $47,061 million in 2024, an increase of $1,307 million (3%) from the prior year.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net operating revenues were $47,061 million"
+  },
+  {
+   "id": "F3",
+   "statement": "The Coca‑Cola system sold 33.7 billion unit cases in 2024, up from 33.3 billion in 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "sold 33.7 billion and 33.3 billion unit cases"
+  },
+  {
+   "id": "F5",
+   "statement": "Net periodic pension cost was $45 million in 2024 and is expected to rise to approximately $81 million in 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "total net periodic pension cost was $45 million"
+  },
+  {
+   "id": "F7",
+   "statement": "Price, product and geographic mix contributed an 11% favorable impact to consolidated net operating revenues in 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "price, product and geographic mix had an 11% favorable impact"
+  },
+  {
+   "id": "F8",
+   "statement": "Foreign currency exchange rate fluctuations decreased consolidated net operating revenues by 5% in 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "decreased our consolidated net operating revenues by 5%"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Bottling Investments unit case volume decreased 23% in 2024 due to refranchising in several territories.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "unit case volume decreased 23%",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "Worldwide concentrate sales volume grew 1% in 2024 compared with 2023.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "concentrate sales volume grew 1%",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "f089c1f6d4aab76a6f919f69640bac232e35617d5d5fbc52d6837929abf5a5b2"
+ ]
+}

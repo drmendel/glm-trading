@@ -1,0 +1,13 @@
+{
+ "filing_id": "0000077476-24-000008",
+ "form": "10-K",
+ "accepted_utc": "2024-02-08T22:58:51.000Z",
+ "ok": true,
+ "summary": "The 2024 Form 10‑K filing for PepsiCo, Inc. consists mainly of exhibit listings, table of contents, and signatures. It does not contain financial results, guidance, litigation, executive changes, or other material events that could move the share price.",
+ "facts": [],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e565695aa640c71dd3301d61380ae1ba941a43dfd2be0db152808012f87eebc2"
+ ]
+}

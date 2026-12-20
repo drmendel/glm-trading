@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000317540-25-000025",
+ "form": "10-K",
+ "accepted_utc": "2025-02-20T21:16:08.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated reported higher net sales, net income and gross profit in 2024, while also raising its quarterly dividend and authorizing a large share repurchase program. The company disclosed a $654.2 million contingent consideration liability and higher selling, delivery and administrative expenses.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 3.7% to $6.90 billion in 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales increased 3.7% to $6.90 billion"
+  },
+  {
+   "id": "F2",
+   "statement": "Net income increased $224.8 million to $633.1 million in 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "net income in 2024 increased $224.8 million"
+  },
+  {
+   "id": "F3",
+   "statement": "Regular quarterly cash dividend increased from $0.50 to $2.50 per share.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "regular quarterly cash dividend from $0.50 per share"
+  },
+  {
+   "id": "F5",
+   "statement": "The company announced its intention to purchase up to $3.10 billion in value of Common Stock.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "purchase up to $3.10 billion in value of Common Stock"
+  },
+  {
+   "id": "F7",
+   "statement": "Gross profit increased $154.5 million, or 5.9%, in 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Gross profit in 2024 increased $154.5 million"
+  },
+  {
+   "id": "F8",
+   "statement": "Income from operations increased $85.9 million to $920.4 million in 2024.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Income from operations in 2024 increased $85.9 million"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F4",
+   "statement": "Acquisition related contingent consideration liability totaled $654.2 million as of December 31 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "contingent consideration liability ... totaled $654.2 million",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F6",
+   "statement": "SD&A expenses increased $68.6 million in 2024.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "SD&A expenses in 2024 increased $68.6 million",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "05aec71c136437973fa1a87b34136dbc7b5f7221d74fcc8a0e62e657b8dba43b"
+ ]
+}

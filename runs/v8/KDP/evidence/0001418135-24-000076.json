@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001418135-24-000076",
+ "form": "8-K",
+ "accepted_utc": "2024-09-12T20:34:12.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper announced a 7.0% increase in its annualized dividend to $0.92 per share, up from $0.86. The higher quarterly dividend of $0.23 per share will be paid on October 11, 2024.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Board approved a 7.0% increase in the annualized dividend to $0.92 per share, up from $0.86, effective with the regular quarterly dividend announced on September 12, 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "annualized dividend rate to $0.92 per share"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "44a5a2f58a6554fff670766565e78e769b9485569fd2e2f19a3772666548fc9a"
+ ]
+}

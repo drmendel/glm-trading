@@ -1,0 +1,21 @@
+{
+ "filing_id": "0001418135-25-000051",
+ "form": "8-K",
+ "accepted_utc": "2025-03-31T20:10:18.000Z",
+ "ok": true,
+ "summary": "Keurig Dr Pepper entered into a $4 billion unsecured revolving credit agreement that matures on March 31 2030 and terminated its prior revolving credit facility, which had no amounts drawn.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The company entered into a new $4 billion revolving credit facility, maturing March 31 2030, as of March 31 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "provides for a $4 billion revolving credit facility"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "87cda19501749966acd8530c3c44451c72b7e9abc814d30e7d37fd5a3c8db762"
+ ]
+}

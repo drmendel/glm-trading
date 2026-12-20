@@ -1,0 +1,21 @@
+{
+ "filing_id": "0000077476-24-000017",
+ "form": "10-Q",
+ "accepted_utc": "2024-04-22T21:54:46.000Z",
+ "ok": true,
+ "summary": "PepsiCo repurchased 1.0 million shares at an average price of $166.71 during the 12 weeks ended March 23, 2024 under its $10 billion share‑repurchase program. The company indicated the ERP implementation did not adversely affect internal controls.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "PepsiCo repurchased 1.0 million shares at an average price of $166.71 during the 12 weeks ended March 23, 2024.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "Total 1.0 $ 166.71"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "e420d4655cb1c1292b24a3bf0aaaf5be304eacd1f78622070126662425c21c03"
+ ]
+}

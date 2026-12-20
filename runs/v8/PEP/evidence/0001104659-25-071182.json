@@ -1,0 +1,42 @@
+{
+ "filing_id": "0001104659-25-071182",
+ "form": "8-K",
+ "accepted_utc": "2025-07-28T20:30:34.000Z",
+ "ok": true,
+ "summary": "PepsiCo issued €1 billion of senior notes, receiving about €989 million in net proceeds to be used for general corporate purposes, including repayment of commercial paper.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "In July 2025, PepsiCo announced an offering of €500 million of 3.450% senior notes due 2037.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "offering of €500,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F2",
+   "statement": "In July 2025, PepsiCo announced an offering of €500 million of 4.050% senior notes due 2055.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "offering of €500,000,000 aggregate principal amount"
+  },
+  {
+   "id": "F3",
+   "statement": "PepsiCo received net proceeds of approximately €989 million from the notes offering.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "net proceeds of approximately €989 million"
+  },
+  {
+   "id": "F4",
+   "statement": "The net proceeds will be used for general corporate purposes, including repayment of commercial paper.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "used for general corporate purposes"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "a3672ef88691b04c99cd55d982e8e8c04ba7fd6d82cda56943b3614531683551"
+ ]
+}

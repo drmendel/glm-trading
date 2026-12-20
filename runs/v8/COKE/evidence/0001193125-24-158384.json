@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001193125-24-158384",
+ "form": "8-K",
+ "accepted_utc": "2024-06-10T20:36:55.000Z",
+ "ok": true,
+ "summary": "Coca‑Cola Consolidated entered into term loan and revolving credit agreements providing up to $1.8 billion of new borrowing capacity, with options to increase further. The facilities include senior unsecured term loans up to $800 million and $500 million, a $500 million revolving credit facility, swingline and letters of credit, and associated fees.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "The Company entered a term loan agreement for a senior unsecured term loan facility of up to $800 million, maturing June 10, 2027, as of June 10, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "up to $800 million"
+  },
+  {
+   "id": "F2",
+   "statement": "The Company also secured a senior unsecured term loan facility of up to $500 million maturing June 10, 2029, as of June 10, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "up to $500 million maturing"
+  },
+  {
+   "id": "F3",
+   "statement": "The Company entered a five‑year unsecured revolving credit facility with an aggregate maximum borrowing capacity of $500 million, maturing June 10, 2029, as of June 10, 2024.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "aggregate maximum borrowing capacity of $500 million"
+  },
+  {
+   "id": "F4",
+   "statement": "The Company may increase the aggregate principal amount of term loans under the facilities by up to $500 million, at its option.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "by up to $500 million"
+  },
+  {
+   "id": "F5",
+   "statement": "The revolving credit facility may be increased by up to $250 million, at the Company’s option.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "may be increased by up to $250 million"
+  },
+  {
+   "id": "F6",
+   "statement": "Swingline loans are available up to $50 million, subject to the terms of the credit agreements.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "up to $50 million"
+  },
+  {
+   "id": "F7",
+   "statement": "Letters of credit are available up to $75 million in the aggregate under the credit agreements.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "up to $75 million"
+  },
+  {
+   "id": "F8",
+   "statement": "A ticking fee of 0.100% per annum applies to the aggregate unused amount of the term loan facilities.",
+   "category": "debt_and_liquidity",
+   "direction": "neutral",
+   "quote": "ticking fee will be 0.100%"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "cc89a169d2943b3a2f7b1fac9342e8ebaa3712b69be95b5745d14cf32a794652"
+ ]
+}

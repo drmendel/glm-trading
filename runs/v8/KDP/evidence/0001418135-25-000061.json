@@ -1,0 +1,70 @@
+{
+ "filing_id": "0001418135-25-000061",
+ "form": "10-Q",
+ "accepted_utc": "2025-04-24T12:39:03.000Z",
+ "ok": true,
+ "summary": "KDP reported higher sales and earnings in Q1 2025, introduced a $4 billion revolving credit facility and declared a $0.23 dividend. The company also saw board changes after JAB's share sale and maintained its $4 billion share repurchase program.",
+ "facts": [
+  {
+   "id": "F1",
+   "statement": "Net sales increased 4.8% to $3,635 million in the first quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net sales $ 3,635 $ 3,468"
+  },
+  {
+   "id": "F2",
+   "statement": "Net income rose 13.9% to $517 million in the first quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net income $ 517 $ 454"
+  },
+  {
+   "id": "F3",
+   "statement": "Diluted EPS increased 15.2% to $0.38 per share in the first quarter of 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Diluted EPS increased 15.2%"
+  },
+  {
+   "id": "F4",
+   "statement": "The company entered a new revolving credit agreement providing a $4 billion facility maturing March 31 2030.",
+   "category": "debt_and_liquidity",
+   "direction": "positive",
+   "quote": "provides for a $4 billion revolving credit facility"
+  },
+  {
+   "id": "F5",
+   "statement": "KDP declared a quarterly dividend of $0.23 per share for the first quarter of 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "total dividends of $0.23 per share"
+  },
+  {
+   "id": "F6",
+   "statement": "The board authorized a four‑year share repurchase program of up to $4 billion, with $1.81 billion still available as of March 31 2025.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "up to $4 billion of our outstanding common stock"
+  },
+  {
+   "id": "F7",
+   "statement": "Following JAB's sale of its shares, the three board members affiliated with JAB resigned in February 2025.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "the three members of our Board affiliated with JAB resigned"
+  },
+  {
+   "id": "F8",
+   "statement": "Capital expenditures for property, plant and equipment were $120 million in the first quarter of 2025.",
+   "category": "debt_and_liquidity",
+   "direction": "negative",
+   "quote": "Purchases of property, plant, and equipment were $120 million"
+  }
+ ],
+ "rejected": [],
+ "error": null,
+ "llm_keys": [
+  "93615c124879ca194066a0e9d5a5c681d977116273f1494e00391925e1573453"
+ ]
+}

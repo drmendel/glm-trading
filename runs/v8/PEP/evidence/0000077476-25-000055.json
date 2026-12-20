@@ -1,0 +1,73 @@
+{
+ "filing_id": "0000077476-25-000055",
+ "form": "8-K",
+ "accepted_utc": "2025-10-08T23:16:09.000Z",
+ "ok": true,
+ "summary": "PepsiCo reported Q3 2025 results with net revenue of $23.9 billion but operating profit fell to $3.6 billion and EPS to $1.90. The company recorded a $1.99 billion intangible‑asset impairment, a $184 million recall charge, and announced a new CFO with a $2 million sign‑on bonus, while raising its cash‑return target to $8.6 billion.",
+ "facts": [
+  {
+   "id": "F2",
+   "statement": "Product recall-related impact cost $184 million in cash for the 36 weeks ended September 6, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Product recall-related impact — 184"
+  },
+  {
+   "id": "F3",
+   "statement": "Stephen Schmitt was appointed CFO with a sign‑on bonus of which $2,000,000 will be paid immediately.",
+   "category": "management_governance",
+   "direction": "neutral",
+   "quote": "sign-on bonus of which $2,000,000"
+  },
+  {
+   "id": "F4",
+   "statement": "The company now expects a foreign exchange translation headwind of approximately 0.5 percentage points, improving the prior 1.5‑point headwind.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "foreign exchange translation headwind of approximately 0.5"
+  },
+  {
+   "id": "F5",
+   "statement": "PepsiCo projects total cash returns to shareholders of about $8.6 billion for 2025, comprising $7.6 billion in dividends and $1.0 billion in share repurchases.",
+   "category": "shareholder_returns",
+   "direction": "positive",
+   "quote": "total cash returns to shareholders of approximately $8.6"
+  },
+  {
+   "id": "F6",
+   "statement": "Net revenue was $23,937 million for the 12 weeks ended September 6, 2025.",
+   "category": "results",
+   "direction": "positive",
+   "quote": "Net Revenue $ 23,937 $ 23,319"
+  },
+  {
+   "id": "F8",
+   "statement": "Diluted earnings per share were $1.90 for the 12 weeks ended September 6, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "per common share $ 1.90"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "F1",
+   "statement": "Impairment of intangible assets totaled $1,993 million for the 36 weeks ended September 6, 2025.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Impairment of intangible assets $ 1,993",
+   "reason": "quote not found in filing"
+  },
+  {
+   "id": "F7",
+   "statement": "Operating profit was $3,569 million for the 12 weeks ended September 6, 2025, down from $3,872 million a year earlier.",
+   "category": "results",
+   "direction": "negative",
+   "quote": "Operating Profit $ 3,569 $ 3,872",
+   "reason": "quote not found in filing"
+  }
+ ],
+ "error": null,
+ "llm_keys": [
+  "197fab507badc8e90bbca6867e9bd25ffe31e7af8b5d570e994f1aadaa0488b1"
+ ]
+}
