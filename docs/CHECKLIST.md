@@ -61,6 +61,6 @@ Source: *Final Semester Project, Generative Language Models in Stock Trading* (Ã
 
 ## Before submitting
 
-- [x] Commit and push this version (branch `report/coke-single-ticker`)
+- [x] Commit and push this version to `main`
 - [ ] Give the instructor access: the GitHub repository is private
 - [ ] Confirm the deadline and submission channel
